@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-11-28T20:41:45+00:00",
-  "as_of_local": "2026-11-28 20:41:45 UTC",
+  "as_of_utc": "2026-11-28T20:46:57+00:00",
+  "as_of_local": "2026-11-28 20:46:57 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "SYNA"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -12,6 +14,12 @@
       "change_pct": 0.8,
       "market_cap": 3633882162643.4326,
       "headlines": [
+        {
+          "title": "Jensen Huang Won Over His Wife of 41 Years When He Was Only 17 With 'Do You Want to See My Homework?' and a CEO Promise",
+          "url": "https://finance.yahoo.com/technology/articles/jensen-huang-won-over-wife-193443716.html",
+          "publisher": "Benzinga",
+          "published": "2026-11-28T19:34:43Z"
+        },
         {
           "title": "Prediction: This Will Be Anthropic Stock's Price in 1 Year",
           "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-anthropic-stocks-price-1-185002096.html",
@@ -23,12 +31,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-headed-nasdaq-100-heres-184151839.html",
           "publisher": "Motley Fool",
           "published": "2026-11-28T18:41:51Z"
-        },
-        {
-          "title": "Nvidia's $950 billion comeback hides a 2028 retirement test",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidias-950-billion-comeback-hides-183300690.html",
-          "publisher": "TheStreet",
-          "published": "2026-11-28T18:33:00Z"
         }
       ]
     },
@@ -341,34 +343,6 @@
       ]
     },
     {
-      "symbol": "SYNA",
-      "name": "Synaptics",
-      "price": 117.27,
-      "previous_close": 116.63,
-      "change_pct": 0.55,
-      "market_cap": 4658962937.95401,
-      "headlines": [
-        {
-          "title": "3 AI Stocks With Revenue Growth Up To 34%",
-          "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-141014567.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-11-27T14:10:14Z"
-        },
-        {
-          "title": "Top 3 AI Infrastructure Stocks To Watch In November 2026",
-          "url": "https://finance.yahoo.com/technology/ai/articles/top-3-ai-infrastructure-stocks-091108294.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-11-19T09:11:08Z"
-        },
-        {
-          "title": "SYNA Q1 Earnings Beat Estimates, Revenues Miss on Weak Demand",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/syna-q1-earnings-beat-estimates-152400592.html",
-          "publisher": "Zacks",
-          "published": "2026-11-06T15:24:00Z"
-        }
-      ]
-    },
-    {
       "symbol": "CEVA",
       "name": "CEVA",
       "price": 23.49,
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 59198.29,
-      "change_pct": -1.12
+      "price": 59217.36,
+      "change_pct": -1.08
     },
     {
       "label": "Gold",

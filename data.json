@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-11-28T21:55:04+00:00",
-  "as_of_local": "2026-11-28 21:55:04 UTC",
+  "as_of_utc": "2026-11-28T22:10:10+00:00",
+  "as_of_local": "2026-11-28 22:10:10 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AMD"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -113,34 +115,6 @@
           "url": "https://www.barrons.com/articles/trump-accounts-company-contributions-micron-strategy-a92809ba?siteid=yhoof2&yptr=yahoo",
           "publisher": "Barrons.com",
           "published": "2026-11-28T17:05:00Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AMD",
-      "name": "AMD",
-      "price": 424.54,
-      "previous_close": 406.03,
-      "change_pct": 4.56,
-      "market_cap": 702641552503.826,
-      "headlines": [
-        {
-          "title": "Bloom Energy Rose Nearly 7% as AI Stocks Rebounded. Here\u2019s the Oracle Number That Matters",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-rose-nearly-7-152019322.html",
-          "publisher": "TIKR",
-          "published": "2026-11-28T15:20:19Z"
-        },
-        {
-          "title": "Why Is Advanced Micro Devices (AMD) Powering A New U.S. AI Factory?",
-          "url": "https://finance.yahoo.com/technology/ai/articles/why-advanced-micro-devices-amd-151109684.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-11-28T15:11:09Z"
-        },
-        {
-          "title": "Intel Is Up 56% in a Year but 59% Off Its June High: Sell, or Load Up?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/intel-56-59-off-june-143448665.html",
-          "publisher": "TIKR",
-          "published": "2026-11-28T14:34:48Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 59213.66,
-      "change_pct": -1.09
+      "price": 59223.72,
+      "change_pct": -1.07
     },
     {
       "label": "Gold",

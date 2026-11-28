@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-11-28T21:32:16+00:00",
-  "as_of_local": "2026-11-28 21:32:16 UTC",
+  "as_of_utc": "2026-11-28T21:37:20+00:00",
+  "as_of_local": "2026-11-28 21:37:20 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "ARM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -197,34 +199,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-soared-most-during-wild-201600003.html",
           "publisher": "MarketWatch",
           "published": "2026-11-27T20:16:00Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ARM",
-      "name": "Arm Holdings",
-      "price": 171.55,
-      "previous_close": 161.51,
-      "change_pct": 6.22,
-      "market_cap": 183558503265.38086,
-      "headlines": [
-        {
-          "title": "Jim Cramer Likes Arm Holdings With One Supply Caveat",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-likes-arm-holdings-184936769.html",
-          "publisher": "Insider Monkey",
-          "published": "2026-11-27T18:49:36Z"
-        },
-        {
-          "title": "Arm Holdings Stocks Climb 3.12% as CEO Haas Commits Through 2033",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-stocks-climb-3-180219496.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-11-27T18:02:19Z"
-        },
-        {
-          "title": "PLTR vs. ARM: Which AI-Tech Stock is Better Positioned Now?",
-          "url": "https://finance.yahoo.com/technology/ai/articles/pltr-vs-arm-ai-tech-165200990.html",
-          "publisher": "Zacks",
-          "published": "2026-11-27T16:52:00Z"
         }
       ]
     },
@@ -463,8 +437,8 @@
           "name": "Western Digital",
           "short": "Western",
           "weight_pct": 3.67,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 7.22,
+          "price": 292.11,
           "currency": "USD"
         },
         {
@@ -553,8 +527,8 @@
         "name": "Western Digital",
         "short": "Western",
         "weight_pct": 3.67,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 7.22,
+        "price": 292.11,
         "currency": "USD"
       },
       {
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 59137.88,
-      "change_pct": -1.22
+      "price": 59183.78,
+      "change_pct": -1.14
     },
     {
       "label": "Gold",

@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-11-29T12:37:54+00:00",
-  "as_of_local": "2026-11-29 12:37:54 UTC",
+  "as_of_utc": "2026-11-29T12:53:01+00:00",
+  "as_of_local": "2026-11-29 12:53:01 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "MU"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -87,6 +85,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/openai-countersues-apple-saying-pushed-041240092.html",
           "publisher": "TIKR",
           "published": "2026-11-29T04:12:40Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "price": 646.95,
+      "previous_close": 601.25,
+      "change_pct": 7.6,
+      "market_cap": 734245767649.5286,
+      "headlines": [
+        {
+          "title": "Billionaire Stanley Druckenmiller Sells Alphabet Stock and Buys an AI Storage Stock That Could Soar 112% (Hint: Not Micron)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-stanley-druckenmiller-sells-alphabet-093202627.html",
+          "publisher": "Motley Fool",
+          "published": "2026-11-29T09:32:02Z"
+        },
+        {
+          "title": "Micron Stock Has Fallen About 47% Since June. Here's My Price Target for the End of 2030.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-fallen-47-since-090702971.html",
+          "publisher": "Motley Fool",
+          "published": "2026-11-29T09:07:02Z"
+        },
+        {
+          "title": "Nvidia \u201cCannot Survive in Its Current Form,\u201d Warns Leopold Aschenbrenner. Rising Component Costs Are His Reason",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-cannot-survive-current-form-041136715.html",
+          "publisher": "TIKR",
+          "published": "2026-11-29T04:11:36Z"
         }
       ]
     },
@@ -383,8 +409,8 @@
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 7.6,
+          "price": 646.95,
           "currency": "USD"
         },
         {
@@ -473,8 +499,8 @@
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 7.6,
+        "price": 646.95,
         "currency": "USD"
       },
       {
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 58677.96,
-      "change_pct": -1.08
+      "price": 58803.71,
+      "change_pct": -0.87
     },
     {
       "label": "Gold",

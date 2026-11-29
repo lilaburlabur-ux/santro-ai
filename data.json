@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-11-29T22:34:14+00:00",
-  "as_of_local": "2026-11-29 22:34:14 UTC",
+  "as_of_utc": "2026-11-29T22:49:12+00:00",
+  "as_of_local": "2026-11-29 22:49:12 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AMD"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -115,6 +113,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-sees-memory-taking-nearly-174739565.html",
           "publisher": "TIKR",
           "published": "2026-11-29T17:47:39Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AMD",
+      "name": "AMD",
+      "price": 424.54,
+      "previous_close": 406.03,
+      "change_pct": 4.56,
+      "market_cap": 702641552503.826,
+      "headlines": [
+        {
+          "title": "Microsoft CEO Satya Nadella Says Jensen Huang Is a Unique Talent, but Founders Are \u2018Not Gods\u2019",
+          "url": "https://finance.yahoo.com/technology/articles/microsoft-ceo-satya-nadella-says-165736941.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-11-29T16:57:36Z"
+        },
+        {
+          "title": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Chip Stock I'd Buy Before 2027.",
+          "url": "https://finance.yahoo.com/technology/ai/articles/not-nvidia-not-amd-artificial-143202483.html",
+          "publisher": "Motley Fool",
+          "published": "2026-11-29T14:32:02Z"
+        },
+        {
+          "title": "Musk Says Superintelligent AI Erases Software Moats. What That Means for Nvidia\u2019s CUDA Edge.",
+          "url": "https://finance.yahoo.com/technology/ai/articles/musk-says-superintelligent-ai-erases-134653734.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-11-29T13:46:53Z"
         }
       ]
     },
@@ -351,6 +377,12 @@
       "market_cap": 670105659.7306252,
       "headlines": [
         {
+          "title": "CEVA: 3 Key Takeaways for Long-Term Investors",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ceva-3-key-takeaways-long-223124392.html",
+          "publisher": "Motley Fool",
+          "published": "2026-11-29T22:31:24Z"
+        },
+        {
           "title": "Why Is CEVA (CEVA) Stock Down Today? AI Chip Selloff Drags Shares",
           "url": "https://finance.yahoo.com/markets/stocks/articles/why-ceva-ceva-stock-down-204653822.html",
           "publisher": "GuruFocus.com",
@@ -361,12 +393,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-news-investors-rethinking-u-070751605.html",
           "publisher": "Simply Wall St.",
           "published": "2026-11-23T07:07:51Z"
-        },
-        {
-          "title": "Nvidia Up 8.9% After a Strong Anthropic IPO? That\u2019s What Tilt\u2019s New Investing Tool Modeled",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-8-9-strong-anthropic-204406766.html",
-          "publisher": "Benzinga Prediction Markets",
-          "published": "2026-11-19T20:44:06Z"
         }
       ]
     }
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 59401.51,
-      "change_pct": 0.14
+      "price": 59235.82,
+      "change_pct": -0.14
     },
     {
       "label": "Gold",

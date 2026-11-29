@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-11-29T12:32:36+00:00",
-  "as_of_local": "2026-11-29 12:32:36 UTC",
+  "as_of_utc": "2026-11-29T12:37:54+00:00",
+  "as_of_local": "2026-11-29 12:37:54 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "MU"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -19,16 +21,16 @@
           "published": "2026-11-29T11:00:00Z"
         },
         {
-          "title": "Procter & Gamble Plans to Return $15 Billion to Shareholders in Fiscal 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-plans-return-15-120302607.html",
-          "publisher": "Motley Fool",
-          "published": "2026-11-29T12:03:02Z"
+          "title": "Cathie Wood bought Nvidia at $227 and sold as it hit $125 \u2014 right before its best day since 2003. Avoid the same mistake",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-bought-nvidia-227-123000771.html",
+          "publisher": "Moneywise",
+          "published": "2026-11-29T12:30:00Z"
         },
         {
-          "title": "The Stock Market Is Doing Something for Only the 3rd Time in 156 Years, and History Makes It Clear What Comes Next for Stocks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-doing-something-only-115602214.html",
+          "title": "Once Upon a Time, Google Helped Create SpaceX Starlink. Google's Next Move: Use Blue Origin to Put AI in Space.",
+          "url": "https://finance.yahoo.com/technology/ai/articles/once-upon-time-google-helped-122702822.html",
           "publisher": "Motley Fool",
-          "published": "2026-11-29T11:56:02Z"
+          "published": "2026-11-29T12:27:02Z"
         }
       ]
     },
@@ -85,34 +87,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/openai-countersues-apple-saying-pushed-041240092.html",
           "publisher": "TIKR",
           "published": "2026-11-29T04:12:40Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "price": 646.95,
-      "previous_close": 601.25,
-      "change_pct": 7.6,
-      "market_cap": 734245767649.5286,
-      "headlines": [
-        {
-          "title": "Billionaire Stanley Druckenmiller Sells Alphabet Stock and Buys an AI Storage Stock That Could Soar 112% (Hint: Not Micron)",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-stanley-druckenmiller-sells-alphabet-093202627.html",
-          "publisher": "Motley Fool",
-          "published": "2026-11-29T09:32:02Z"
-        },
-        {
-          "title": "Micron Stock Has Fallen About 47% Since June. Here's My Price Target for the End of 2030.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-fallen-47-since-090702971.html",
-          "publisher": "Motley Fool",
-          "published": "2026-11-29T09:07:02Z"
-        },
-        {
-          "title": "Nvidia \u201cCannot Survive in Its Current Form,\u201d Warns Leopold Aschenbrenner. Rising Component Costs Are His Reason",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-cannot-survive-current-form-041136715.html",
-          "publisher": "TIKR",
-          "published": "2026-11-29T04:11:36Z"
         }
       ]
     },
@@ -409,8 +383,8 @@
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": 7.6,
-          "price": 646.95,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -463,8 +437,8 @@
           "name": "Western Digital",
           "short": "Western",
           "weight_pct": 3.67,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 7.22,
+          "price": 292.11,
           "currency": "USD"
         },
         {
@@ -499,8 +473,8 @@
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": 7.6,
-        "price": 646.95,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -553,8 +527,8 @@
         "name": "Western Digital",
         "short": "Western",
         "weight_pct": 3.67,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 7.22,
+        "price": 292.11,
         "currency": "USD"
       },
       {
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 58660.56,
-      "change_pct": -1.11
+      "price": 58677.96,
+      "change_pct": -1.08
     },
     {
       "label": "Gold",

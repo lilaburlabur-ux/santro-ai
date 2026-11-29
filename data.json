@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-11-29T12:17:28+00:00",
-  "as_of_local": "2026-11-29 12:17:28 UTC",
+  "as_of_utc": "2026-11-29T12:32:36+00:00",
+  "as_of_local": "2026-11-29 12:32:36 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -41,6 +41,12 @@
       "market_cap": 1832588348706.5286,
       "headlines": [
         {
+          "title": "Taiwan Semiconductor Manufacturing (TSM) Reached Version 0.9 Of Its A14 Process Kit",
+          "url": "https://finance.yahoo.com/technology/articles/taiwan-semiconductor-manufacturing-tsm-reached-120919876.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-11-29T12:09:19Z"
+        },
+        {
           "title": "Taiwan, South Korea share chip whiplash but not the factory boom",
           "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-south-korea-share-chip-050619945.html",
           "publisher": "IntelliNews",
@@ -51,12 +57,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-climb-1-84-194609822.html",
           "publisher": "GuruFocus.com",
           "published": "2026-11-27T19:46:09Z"
-        },
-        {
-          "title": "Stanley Druckenmiller, David Tepper and 5 Other Famous Investors Own Taiwan Semiconductor. Here\u2019s Who Sold Recently",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stanley-druckenmiller-david-tepper-5-182819474.html",
-          "publisher": "TIKR",
-          "published": "2026-11-27T18:28:19Z"
         }
       ]
     },
@@ -153,6 +153,12 @@
       "market_cap": 305081008110.0464,
       "headlines": [
         {
+          "title": "Taiwan Semiconductor Manufacturing (TSM) Reached Version 0.9 Of Its A14 Process Kit",
+          "url": "https://finance.yahoo.com/technology/articles/taiwan-semiconductor-manufacturing-tsm-reached-120919876.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-11-29T12:09:19Z"
+        },
+        {
           "title": "Broadcom vs. Intel: Which Technology Stock Is a Better Buy for 2027?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-vs-intel-technology-stock-173202991.html",
           "publisher": "Motley Fool",
@@ -163,12 +169,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/intel-56-59-off-june-143448665.html",
           "publisher": "TIKR",
           "published": "2026-11-28T14:34:48Z"
-        },
-        {
-          "title": "Intel (INTC) Expands Foundry Deal With A Major Cloud Customer",
-          "url": "https://finance.yahoo.com/technology/articles/intel-intc-expands-foundry-deal-130853190.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-11-28T13:08:53Z"
         }
       ]
     },
@@ -237,6 +237,12 @@
       "market_cap": 126453091015.37137,
       "headlines": [
         {
+          "title": "Marvell\u2019s Worst November Since 2000 Is Lumentum\u2019s Problem. Here\u2019s the Number That Matters",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-worst-november-since-2000-120600013.html",
+          "publisher": "TIKR",
+          "published": "2026-11-29T12:06:00Z"
+        },
+        {
           "title": "What To Expect In Markets This Week: MRVL, OKTA, MDB, CRM, AI Earnings, Jobs Report And More",
           "url": "https://finance.yahoo.com/markets/stocks/articles/expect-markets-week-mrvl-okta-084135657.html",
           "publisher": "Stocktwits",
@@ -247,12 +253,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/jensen-back-10-ai-stocks-172943500.html",
           "publisher": "Insider Monkey",
           "published": "2026-11-28T17:29:43Z"
-        },
-        {
-          "title": "Marvell Stock Heads Into Tuesday\u2019s Earnings on Pace for Its Worst November Since 2000",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-stock-heads-tuesday-earnings-131729171.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-11-28T13:17:29Z"
         }
       ]
     },
@@ -463,8 +463,8 @@
           "name": "Western Digital",
           "short": "Western",
           "weight_pct": 3.67,
-          "change_pct": 7.22,
-          "price": 292.11,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -553,8 +553,8 @@
         "name": "Western Digital",
         "short": "Western",
         "weight_pct": 3.67,
-        "change_pct": 7.22,
-        "price": 292.11,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -585,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 58956.07,
-      "change_pct": -0.62
+      "price": 58660.56,
+      "change_pct": -1.11
     },
     {
       "label": "Gold",

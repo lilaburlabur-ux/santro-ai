@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-11-29T08:45:42+00:00",
-  "as_of_local": "2026-11-29 08:45:42 UTC",
+  "as_of_utc": "2026-11-29T08:50:53+00:00",
+  "as_of_local": "2026-11-29 08:50:53 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "MU"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -87,6 +85,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-vs-intel-technology-stock-173202991.html",
           "publisher": "Motley Fool",
           "published": "2026-11-28T17:32:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "price": 646.95,
+      "previous_close": 601.25,
+      "change_pct": 7.6,
+      "market_cap": 734245767649.5286,
+      "headlines": [
+        {
+          "title": "Micron's Dec. 17 Report Matters Less Than Its Forecast for the Next Quarter",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/microns-dec-17-report-matters-005702936.html",
+          "publisher": "Motley Fool",
+          "published": "2026-11-29T00:57:02Z"
+        },
+        {
+          "title": "Billionaire-Led Hedge Funds Kept Gobbling Up Micron Stock in Q3",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-led-hedge-funds-kept-183003278.html",
+          "publisher": "Barchart",
+          "published": "2026-11-28T18:30:03Z"
+        },
+        {
+          "title": "Huawei is coming for the chip that made three giants rich",
+          "url": "https://finance.yahoo.com/technology/ai/articles/huawei-coming-chip-made-three-180700503.html",
+          "publisher": "TheStreet",
+          "published": "2026-11-28T18:07:00Z"
         }
       ]
     },
@@ -383,8 +409,8 @@
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 7.6,
+          "price": 646.95,
           "currency": "USD"
         },
         {
@@ -446,8 +472,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": 0.65,
-          "price": 308.0,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "TWD"
         },
         {
@@ -473,8 +499,8 @@
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 7.6,
+        "price": 646.95,
         "currency": "USD"
       },
       {
@@ -536,8 +562,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": 0.65,
-        "price": 308.0,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "TWD"
       },
       {
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 58727.46,
-      "change_pct": -1.0
+      "price": 58643.76,
+      "change_pct": -1.14
     },
     {
       "label": "Gold",

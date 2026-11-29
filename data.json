@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-11-29T15:39:31+00:00",
-  "as_of_local": "2026-11-29 15:39:31 UTC",
+  "as_of_utc": "2026-11-29T15:54:37+00:00",
+  "as_of_local": "2026-11-29 15:54:37 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AVGO"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -21,16 +19,16 @@
           "published": "2026-11-29T11:00:00Z"
         },
         {
+          "title": "Not Alphabet. Not Meta. This Is the Magnificent Seven Stock I\u2019d Buy Right Now.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/not-alphabet-not-meta-magnificent-153501140.html",
+          "publisher": "Motley Fool",
+          "published": "2026-11-29T15:35:01Z"
+        },
+        {
           "title": "Jensen Huang Is Back at Nvidia: Here Are 3 Beaten-Up AI Infrastructure Stocks to Buy Now (You've Probably Never Heard of 2 of Them)",
           "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-back-nvidia-3-153002663.html",
           "publisher": "Motley Fool",
           "published": "2026-11-29T15:30:02Z"
-        },
-        {
-          "title": "Netflix's Advertising Business Was Supposed to Be Its Next Growth Engine. What Went Wrong?",
-          "url": "https://finance.yahoo.com/media-advertising/articles/netflixs-advertising-business-supposed-next-152002465.html",
-          "publisher": "Motley Fool",
-          "published": "2026-11-29T15:20:02Z"
         }
       ]
     },
@@ -59,6 +57,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-climb-1-84-194609822.html",
           "publisher": "GuruFocus.com",
           "published": "2026-11-27T19:46:09Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "price": 312.34,
+      "previous_close": 300.86,
+      "change_pct": 3.82,
+      "market_cap": 1490995534552.5454,
+      "headlines": [
+        {
+          "title": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Chip Stock I'd Buy Before 2027.",
+          "url": "https://finance.yahoo.com/technology/ai/articles/not-nvidia-not-amd-artificial-143202483.html",
+          "publisher": "Motley Fool",
+          "published": "2026-11-29T14:32:02Z"
+        },
+        {
+          "title": "Big Short\u2019s Steve Eisman: 70% of Microsoft, Amazon and Google\u2019s AI Revenue Is From \u201cJust Anthropic and OpenAI\u201d",
+          "url": "https://finance.yahoo.com/technology/ai/articles/big-short-steve-eisman-70-110527610.html",
+          "publisher": "TIKR",
+          "published": "2026-11-29T11:05:27Z"
+        },
+        {
+          "title": "Anthropic\u2019s Run Rate Is \u201cPlausibly Approaching $1T\u201d by 2027\u2019s End, per Leopold Aschenbrenner. The Stock Just Reclaimed Its IPO Price",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-run-rate-plausibly-approaching-090520377.html",
+          "publisher": "TIKR",
+          "published": "2026-11-29T09:05:20Z"
         }
       ]
     },
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 59887.92,
-      "change_pct": 0.95
+      "price": 59955.97,
+      "change_pct": 1.07
     },
     {
       "label": "Gold",

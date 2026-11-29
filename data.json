@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-11-29T03:13:05+00:00",
-  "as_of_local": "2026-11-29 03:13:05 UTC",
+  "as_of_utc": "2026-11-29T03:28:08+00:00",
+  "as_of_local": "2026-11-29 03:28:08 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "MRVL"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -227,6 +225,34 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/pltr-vs-arm-ai-tech-165200990.html",
           "publisher": "Zacks",
           "published": "2026-11-27T16:52:00Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MRVL",
+      "name": "Marvell Technology",
+      "price": 140.54,
+      "previous_close": 130.93,
+      "change_pct": 7.34,
+      "market_cap": 126453091015.37137,
+      "headlines": [
+        {
+          "title": "Jensen Is Back: These 10 AI Stocks Are Riding Nvidia\u2019s Rebound",
+          "url": "https://finance.yahoo.com/technology/ai/articles/jensen-back-10-ai-stocks-172943500.html",
+          "publisher": "Insider Monkey",
+          "published": "2026-11-28T17:29:43Z"
+        },
+        {
+          "title": "Marvell Stock Heads Into Tuesday\u2019s Earnings on Pace for Its Worst November Since 2000",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-stock-heads-tuesday-earnings-131729171.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-11-28T13:17:29Z"
+        },
+        {
+          "title": "Astera Labs is suddenly back in the AI spotlight after rough patch",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/astera-labs-suddenly-back-ai-191700851.html",
+          "publisher": "TheStreet",
+          "published": "2026-11-27T19:17:00Z"
         }
       ]
     },
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 59331.32,
-      "change_pct": -0.89
+      "price": 59300.01,
+      "change_pct": -0.95
     },
     {
       "label": "Gold",

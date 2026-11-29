@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-11-29T01:01:37+00:00",
-  "as_of_local": "2026-11-29 01:01:37 UTC",
+  "as_of_utc": "2026-11-29T01:16:45+00:00",
+  "as_of_local": "2026-11-29 01:16:45 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "QCOM"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -15,22 +13,22 @@
       "market_cap": 3633882162643.4326,
       "headlines": [
         {
+          "title": "Nvidia faces a troubling new threat in four countries",
+          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-faces-troubling-threat-four-010300902.html",
+          "publisher": "TheStreet",
+          "published": "2026-11-29T01:03:00Z"
+        },
+        {
+          "title": "Micron's Dec. 17 Report Matters Less Than Its Forecast for the Next Quarter",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/microns-dec-17-report-matters-005702936.html",
+          "publisher": "Motley Fool",
+          "published": "2026-11-29T00:57:02Z"
+        },
+        {
           "title": "A Bear Market Is Coming Eventually. Warren Buffett Says This Is the Smartest Move Investors Can Make Right Now.",
           "url": "https://finance.yahoo.com/markets/stocks/articles/bear-market-coming-eventually-warren-002002263.html",
           "publisher": "Motley Fool",
           "published": "2026-11-29T00:20:02Z"
-        },
-        {
-          "title": "Nvidia Is Headed for Its Worst Month Since April 2022. History Says What the Stock Usually Did Next.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-headed-worst-month-since-000702934.html",
-          "publisher": "Motley Fool",
-          "published": "2026-11-29T00:07:02Z"
-        },
-        {
-          "title": "The Stock Market Just Flashed a Warning for Only the 6th Time in 156 Years, and History Is Clear About What Comes Next for Stocks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-just-flashed-warning-235357964.html",
-          "publisher": "Motley Fool",
-          "published": "2026-11-28T23:53:57Z"
         }
       ]
     },
@@ -99,6 +97,12 @@
       "market_cap": 734245767649.5286,
       "headlines": [
         {
+          "title": "Micron's Dec. 17 Report Matters Less Than Its Forecast for the Next Quarter",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/microns-dec-17-report-matters-005702936.html",
+          "publisher": "Motley Fool",
+          "published": "2026-11-29T00:57:02Z"
+        },
+        {
           "title": "Billionaire-Led Hedge Funds Kept Gobbling Up Micron Stock in Q3",
           "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-led-hedge-funds-kept-183003278.html",
           "publisher": "Barchart",
@@ -109,12 +113,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/huawei-coming-chip-made-three-180700503.html",
           "publisher": "TheStreet",
           "published": "2026-11-28T18:07:00Z"
-        },
-        {
-          "title": "Jensen Is Back: These 10 AI Stocks Are Riding Nvidia\u2019s Rebound",
-          "url": "https://finance.yahoo.com/technology/ai/articles/jensen-back-10-ai-stocks-172943500.html",
-          "publisher": "Insider Monkey",
-          "published": "2026-11-28T17:29:43Z"
         }
       ]
     },
@@ -171,6 +169,34 @@
           "url": "https://finance.yahoo.com/technology/articles/intel-intc-expands-foundry-deal-130853190.html",
           "publisher": "Simply Wall St.",
           "published": "2026-11-28T13:08:53Z"
+        }
+      ]
+    },
+    {
+      "symbol": "QCOM",
+      "name": "Qualcomm",
+      "price": 179.27,
+      "previous_close": 168.66,
+      "change_pct": 6.29,
+      "market_cap": 191818904571.5332,
+      "headlines": [
+        {
+          "title": "Qualcomm Is Betting Its Stock Can Nearly Triple. Its CEO Gets Paid If It Does",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-betting-stock-nearly-triple-162708059.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-11-28T16:27:08Z"
+        },
+        {
+          "title": "How Many Shares of Microchip or Qualcomm Pay $1,000 a Month in Dividends?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/many-shares-microchip-qualcomm-pay-223520370.html",
+          "publisher": "TIKR",
+          "published": "2026-11-27T22:35:20Z"
+        },
+        {
+          "title": "These stocks soared the most during a wild week highlighted by Huang\u2019s return to Nvidia",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-soared-most-during-wild-201600003.html",
+          "publisher": "MarketWatch",
+          "published": "2026-11-27T20:16:00Z"
         }
       ]
     },
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 59192.36,
-      "change_pct": -1.13
+      "price": 59171.82,
+      "change_pct": -1.16
     },
     {
       "label": "Gold",

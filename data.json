@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-11-29T22:19:03+00:00",
-  "as_of_local": "2026-11-29 22:19:03 UTC",
+  "as_of_utc": "2026-11-29T22:34:14+00:00",
+  "as_of_local": "2026-11-29 22:34:14 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AMD"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -25,10 +27,10 @@
           "published": "2026-11-29T11:00:00Z"
         },
         {
-          "title": "\"Big Short\" Investor Steve Eisman Recommends These 4 Types of Investments to Navigate the S&P 500 Correction",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/big-short-investor-steve-eisman-220502863.html",
+          "title": "Billionaire Investor Bill Ackman Has Invested 32% of Pershing Square's $20.5 Billion Stock Portfolio in Just 3 Artificial Intelligence (AI) Stocks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-investor-bill-ackman-invested-222002296.html",
           "publisher": "Motley Fool",
-          "published": "2026-11-29T22:05:02Z"
+          "published": "2026-11-29T22:20:02Z"
         }
       ]
     },
@@ -69,6 +71,12 @@
       "market_cap": 1490995534552.5454,
       "headlines": [
         {
+          "title": "Gene Munster Says AI Stock Owners \u201cWill Be More Than Rewarded a Year From Now\u201d",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/gene-munster-says-ai-stock-221716489.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-11-29T22:17:16Z"
+        },
+        {
           "title": "One Eli Lilly Drug Is \u201cOutselling the Top AI Lab on the Planet.\u201d And It Actually Makes Money",
           "url": "https://finance.yahoo.com/healthcare/articles/one-eli-lilly-drug-outselling-182015201.html",
           "publisher": "TIKR",
@@ -79,12 +87,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-just-shared-bad-news-182002608.html",
           "publisher": "Motley Fool",
           "published": "2026-11-29T18:20:02Z"
-        },
-        {
-          "title": "Broadcom Is the Real Winner as TPUs Beat Nvidia on Performance per Dollar",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-real-winner-tpus-beat-175031440.html",
-          "publisher": "TIKR",
-          "published": "2026-11-29T17:50:31Z"
         }
       ]
     },
@@ -113,34 +115,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-sees-memory-taking-nearly-174739565.html",
           "publisher": "TIKR",
           "published": "2026-11-29T17:47:39Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AMD",
-      "name": "AMD",
-      "price": 424.54,
-      "previous_close": 406.03,
-      "change_pct": 4.56,
-      "market_cap": 702641552503.826,
-      "headlines": [
-        {
-          "title": "Microsoft CEO Satya Nadella Says Jensen Huang Is a Unique Talent, but Founders Are \u2018Not Gods\u2019",
-          "url": "https://finance.yahoo.com/technology/articles/microsoft-ceo-satya-nadella-says-165736941.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-11-29T16:57:36Z"
-        },
-        {
-          "title": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Chip Stock I'd Buy Before 2027.",
-          "url": "https://finance.yahoo.com/technology/ai/articles/not-nvidia-not-amd-artificial-143202483.html",
-          "publisher": "Motley Fool",
-          "published": "2026-11-29T14:32:02Z"
-        },
-        {
-          "title": "Musk Says Superintelligent AI Erases Software Moats. What That Means for Nvidia\u2019s CUDA Edge.",
-          "url": "https://finance.yahoo.com/technology/ai/articles/musk-says-superintelligent-ai-erases-134653734.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-11-29T13:46:53Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 59248.38,
-      "change_pct": -0.12
+      "price": 59401.51,
+      "change_pct": 0.14
     },
     {
       "label": "Gold",

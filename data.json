@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-11-29T04:53:50+00:00",
-  "as_of_local": "2026-11-29 04:53:50 UTC",
+  "as_of_utc": "2026-11-29T05:08:55+00:00",
+  "as_of_local": "2026-11-29 05:08:55 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AVGO"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -57,34 +59,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/stanley-druckenmiller-david-tepper-5-182819474.html",
           "publisher": "TIKR",
           "published": "2026-11-27T18:28:19Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AVGO",
-      "name": "Broadcom",
-      "price": 312.34,
-      "previous_close": 300.86,
-      "change_pct": 3.82,
-      "market_cap": 1490995534552.5454,
-      "headlines": [
-        {
-          "title": "Jensen Huang Is Back as Nvidia CEO. His $500 Billion AI Financing Plan Still Hasn\u2019t Deployed a Single Dollar. What It Means for NVDA Stock.",
-          "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-back-nvidia-ceo-195540890.html",
-          "publisher": "Barchart",
-          "published": "2026-11-28T19:55:40Z"
-        },
-        {
-          "title": "2 Stocks to Buy in the AI Chip Stock Sell-Off and Hold for 5 Years",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/2-stocks-buy-ai-chip-182002233.html",
-          "publisher": "Motley Fool",
-          "published": "2026-11-28T18:20:02Z"
-        },
-        {
-          "title": "Broadcom vs. Intel: Which Technology Stock Is a Better Buy for 2027?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-vs-intel-technology-stock-173202991.html",
-          "publisher": "Motley Fool",
-          "published": "2026-11-28T17:32:02Z"
         }
       ]
     },
@@ -481,8 +455,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": 0.48,
-          "price": 104.0,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "TWD"
         }
       ]
@@ -571,8 +545,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": 0.48,
-        "price": 104.0,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "TWD"
       }
     ]
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 59282.67,
-      "change_pct": -0.98
+      "price": 59341.55,
+      "change_pct": -0.88
     },
     {
       "label": "Gold",
-      "price": 3639.6,
-      "change_pct": 2.94
+      "price": 3668.5,
+      "change_pct": 3.75
     },
     {
       "label": "Nasdaq100",

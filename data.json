@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-11-29T08:00:25+00:00",
-  "as_of_local": "2026-11-29 08:00:25 UTC",
+  "as_of_utc": "2026-11-29T08:15:34+00:00",
+  "as_of_local": "2026-11-29 08:15:34 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "TSM"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -35,6 +33,34 @@
       ]
     },
     {
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor (TSMC)",
+      "price": 353.34,
+      "previous_close": 342.34,
+      "change_pct": 3.21,
+      "market_cap": 1832588348706.5286,
+      "headlines": [
+        {
+          "title": "Taiwan, South Korea share chip whiplash but not the factory boom",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-south-korea-share-chip-050619945.html",
+          "publisher": "IntelliNews",
+          "published": "2026-11-28T05:06:19Z"
+        },
+        {
+          "title": "TSMC Stocks Climb 1.84% as U.S. Tariff Proposal Leaves Chips Off the List",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-climb-1-84-194609822.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-11-27T19:46:09Z"
+        },
+        {
+          "title": "Stanley Druckenmiller, David Tepper and 5 Other Famous Investors Own Taiwan Semiconductor. Here\u2019s Who Sold Recently",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stanley-druckenmiller-david-tepper-5-182819474.html",
+          "publisher": "TIKR",
+          "published": "2026-11-27T18:28:19Z"
+        }
+      ]
+    },
+    {
       "symbol": "AVGO",
       "name": "Broadcom",
       "price": 312.34,
@@ -42,6 +68,12 @@
       "change_pct": 3.82,
       "market_cap": 1490995534552.5454,
       "headlines": [
+        {
+          "title": "Jensen Huang Is Back as Nvidia CEO. His $500 Billion AI Financing Plan Still Hasn\u2019t Deployed a Single Dollar. What It Means for NVDA Stock.",
+          "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-back-nvidia-ceo-195540890.html",
+          "publisher": "Barchart",
+          "published": "2026-11-28T19:55:40Z"
+        },
         {
           "title": "2 Stocks to Buy in the AI Chip Stock Sell-Off and Hold for 5 Years",
           "url": "https://finance.yahoo.com/markets/stocks/articles/2-stocks-buy-ai-chip-182002233.html",
@@ -53,12 +85,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-vs-intel-technology-stock-173202991.html",
           "publisher": "Motley Fool",
           "published": "2026-11-28T17:32:02Z"
-        },
-        {
-          "title": "Marvell Stock Heads Into Tuesday\u2019s Earnings on Pace for Its Worst November Since 2000",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-stock-heads-tuesday-earnings-131729171.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-11-28T13:17:29Z"
         }
       ]
     },
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 59304.75,
-      "change_pct": -0.03
+      "price": 59256.02,
+      "change_pct": -0.11
     },
     {
       "label": "Gold",

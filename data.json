@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-11-29T00:56:30+00:00",
-  "as_of_local": "2026-11-29 00:56:30 UTC",
+  "as_of_utc": "2026-11-29T01:01:37+00:00",
+  "as_of_local": "2026-11-29 01:01:37 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "QCOM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -169,34 +171,6 @@
           "url": "https://finance.yahoo.com/technology/articles/intel-intc-expands-foundry-deal-130853190.html",
           "publisher": "Simply Wall St.",
           "published": "2026-11-28T13:08:53Z"
-        }
-      ]
-    },
-    {
-      "symbol": "QCOM",
-      "name": "Qualcomm",
-      "price": 179.27,
-      "previous_close": 168.66,
-      "change_pct": 6.29,
-      "market_cap": 191818904571.5332,
-      "headlines": [
-        {
-          "title": "Qualcomm Is Betting Its Stock Can Nearly Triple. Its CEO Gets Paid If It Does",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-betting-stock-nearly-triple-162708059.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-11-28T16:27:08Z"
-        },
-        {
-          "title": "How Many Shares of Microchip or Qualcomm Pay $1,000 a Month in Dividends?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/many-shares-microchip-qualcomm-pay-223520370.html",
-          "publisher": "TIKR",
-          "published": "2026-11-27T22:35:20Z"
-        },
-        {
-          "title": "These stocks soared the most during a wild week highlighted by Huang\u2019s return to Nvidia",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-soared-most-during-wild-201600003.html",
-          "publisher": "MarketWatch",
-          "published": "2026-11-27T20:16:00Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 59165.78,
-      "change_pct": -1.17
+      "price": 59192.36,
+      "change_pct": -1.13
     },
     {
       "label": "Gold",

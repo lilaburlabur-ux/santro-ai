@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-11-30T06:37:05+00:00",
-  "as_of_local": "2026-11-30 06:37:05 UTC",
+  "as_of_utc": "2026-11-30T06:52:12+00:00",
+  "as_of_local": "2026-11-30 06:52:12 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "CEVA"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -21,16 +19,16 @@
           "published": "2026-11-29T17:58:46Z"
         },
         {
+          "title": "Jensen Huang's Comeback Proves Nvidia's Biggest Strength Is Also Its Biggest Risk",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/jensen-huangs-comeback-proves-nvidias-063502994.html",
+          "publisher": "Motley Fool",
+          "published": "2026-11-30T06:35:02Z"
+        },
+        {
           "title": "Jensen Huang\u2019s Congress Hearings, Reports From Marvell And Salesforce To Keep AI Investors Busy This Week",
           "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-congress-hearings-reports-061500984.html",
           "publisher": "Stocktwits",
           "published": "2026-11-30T06:15:00Z"
-        },
-        {
-          "title": "3 US Chip Stocks Facing Export Controls Investors Should Watch",
-          "url": "https://finance.yahoo.com/technology/articles/3-us-chip-stocks-facing-061000107.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-11-30T06:10:00Z"
         }
       ]
     },
@@ -369,6 +367,34 @@
           "published": "2026-11-06T15:24:00Z"
         }
       ]
+    },
+    {
+      "symbol": "CEVA",
+      "name": "CEVA",
+      "price": 23.49,
+      "previous_close": 22.4,
+      "change_pct": 4.87,
+      "market_cap": 670105659.7306252,
+      "headlines": [
+        {
+          "title": "CEVA: 3 Key Takeaways for Long-Term Investors",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ceva-3-key-takeaways-long-223124392.html",
+          "publisher": "Motley Fool",
+          "published": "2026-11-29T22:31:24Z"
+        },
+        {
+          "title": "Why Is CEVA (CEVA) Stock Down Today? AI Chip Selloff Drags Shares",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-ceva-ceva-stock-down-204653822.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-11-24T20:46:53Z"
+        },
+        {
+          "title": "Nvidia News Has Investors Rethinking These U.S. AI Chip Stocks",
+          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-news-investors-rethinking-u-070751605.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-11-23T07:07:51Z"
+        }
+      ]
     }
   ],
   "etfs": [
@@ -401,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 4.91,
-          "price": 187900.0,
+          "change_pct": 4.86,
+          "price": 187800.0,
           "currency": "KRW"
         },
         {
@@ -410,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 12.12,
-          "price": 9474.0,
+          "change_pct": 12.38,
+          "price": 9496.0,
           "currency": "JPY"
         },
         {
@@ -491,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 4.91,
-        "price": 187900.0,
+        "change_pct": 4.86,
+        "price": 187800.0,
         "currency": "KRW"
       },
       {
@@ -500,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 12.12,
-        "price": 9474.0,
+        "change_pct": 12.38,
+        "price": 9496.0,
         "currency": "JPY"
       },
       {
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 60019.94,
-      "change_pct": 1.18
+      "price": 59961.12,
+      "change_pct": 1.08
     },
     {
       "label": "Gold",
-      "price": 3689.9,
-      "change_pct": 1.38
+      "price": 3683.5,
+      "change_pct": 1.21
     },
     {
       "label": "Nasdaq100",

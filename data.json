@@ -1,19 +1,23 @@
 {
-  "as_of_utc": "2026-11-30T14:43:41+00:00",
-  "as_of_local": "2026-11-30 14:43:41 UTC",
+  "as_of_utc": "2026-11-30T14:48:53+00:00",
+  "as_of_local": "2026-11-30 14:48:53 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AVAV"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
       "name": "NVIDIA",
-      "price": 147.54,
+      "price": 149.07,
       "previous_close": 150.49,
-      "change_pct": -1.96,
-      "market_cap": 3564097347381.592,
+      "change_pct": -0.94,
+      "market_cap": 3599593466857.91,
       "headlines": [
+        {
+          "title": "Tech moves higher as Anthropic stock extends gains, Nvidia stock slips: AlphaCheck",
+          "url": "https://finance.yahoo.com/markets/article/tech-moves-higher-as-anthropic-extends-gains-nvdia-stock-slips-alphacheck-144523932.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-11-30T14:45:23Z"
+        },
         {
           "title": "Nvidia's Jensen Huang to face questioning from DC lawmakers",
           "url": "https://finance.yahoo.com/video/nvidias-jensen-huang-to-face-questioning-from-dc-lawmakers-140824129.html",
@@ -25,22 +29,16 @@
           "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-crypto-141605527.html",
           "publisher": "Yahoo Finance",
           "published": "2026-11-30T09:05:24Z"
-        },
-        {
-          "title": "Nvidia Gets the Attention. This Stock Could Get the Orders.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-gets-attention-stock-could-143319427.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-11-30T14:33:19Z"
         }
       ]
     },
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
-      "price": 366.21,
+      "price": 369.2,
       "previous_close": 353.34,
-      "change_pct": 3.64,
-      "market_cap": 1898715879380.0286,
+      "change_pct": 4.49,
+      "market_cap": 1914845892696.2378,
       "headlines": [
         {
           "title": "Amazon Is Coming for Nvidia\u2019s Customers With Its Own Trainium AI Chips",
@@ -65,11 +63,17 @@
     {
       "symbol": "AVGO",
       "name": "Broadcom",
-      "price": 324.76,
+      "price": 327.3,
       "previous_close": 312.34,
-      "change_pct": 3.97,
-      "market_cap": 1550260190116.8145,
+      "change_pct": 4.79,
+      "market_cap": 1562188000555.5537,
       "headlines": [
+        {
+          "title": "Tech moves higher as Anthropic stock extends gains, Nvidia stock slips: AlphaCheck",
+          "url": "https://finance.yahoo.com/markets/article/tech-moves-higher-as-anthropic-extends-gains-nvdia-stock-slips-alphacheck-144523932.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-11-30T14:45:23Z"
+        },
         {
           "title": "Nvidia Gets the Attention. This Stock Could Get the Orders.",
           "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-gets-attention-stock-could-143319427.html",
@@ -81,22 +85,16 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-climbs-4-gf-securities-142156142.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-11-30T14:21:56Z"
-        },
-        {
-          "title": "Bernstein names top chip stocks to buy at a discount",
-          "url": "https://finance.yahoo.com/technology/articles/bernstein-names-top-chip-stocks-135909199.html",
-          "publisher": "Investing.com",
-          "published": "2026-11-30T13:59:09Z"
         }
       ]
     },
     {
       "symbol": "MU",
       "name": "Micron Technology",
-      "price": 684.89,
+      "price": 692.25,
       "previous_close": 646.95,
-      "change_pct": 5.86,
-      "market_cap": 777293817829.1115,
+      "change_pct": 7.0,
+      "market_cap": 785351823743.0542,
       "headlines": [
         {
           "title": "7 Big Funds Bought AT&T Last Quarter, While 9 Sold. Who\u2019s Right?",
@@ -121,10 +119,10 @@
     {
       "symbol": "AMD",
       "name": "AMD",
-      "price": 430.64,
+      "price": 433.37,
       "previous_close": 424.54,
-      "change_pct": 1.44,
-      "market_cap": 713109003810.4084,
+      "change_pct": 2.08,
+      "market_cap": 716208463615.314,
       "headlines": [
         {
           "title": "Nvidia Gets the Attention. This Stock Could Get the Orders.",
@@ -149,10 +147,10 @@
     {
       "symbol": "INTC",
       "name": "Intel",
-      "price": 57.65,
+      "price": 57.79,
       "previous_close": 57.4,
-      "change_pct": 0.43,
-      "market_cap": 306303455677.0325,
+      "change_pct": 0.68,
+      "market_cap": 306997594547.2717,
       "headlines": [
         {
           "title": "Acorns CEO: You should get to decide where your tax dollars go",
@@ -177,10 +175,10 @@
     {
       "symbol": "QCOM",
       "name": "Qualcomm",
-      "price": 175.63,
+      "price": 177.95,
       "previous_close": 179.27,
-      "change_pct": -2.03,
-      "market_cap": 187934799346.92383,
+      "change_pct": -0.74,
+      "market_cap": 190299506530.76172,
       "headlines": [
         {
           "title": "The 3 Highest-Yielding Dividend Stocks in Bridgewater\u2019s Top Holdings",
@@ -205,10 +203,10 @@
     {
       "symbol": "ARM",
       "name": "Arm Holdings",
-      "price": 173.71,
+      "price": 175.68,
       "previous_close": 171.55,
-      "change_pct": 1.26,
-      "market_cap": 185916891937.25586,
+      "change_pct": 2.4,
+      "market_cap": 187865246734.61914,
       "headlines": [
         {
           "title": "What Arm Holders Bought Into",
@@ -233,10 +231,10 @@
     {
       "symbol": "MRVL",
       "name": "Marvell Technology",
-      "price": 144.58,
+      "price": 146.2,
       "previous_close": 140.54,
-      "change_pct": 2.87,
-      "market_cap": 130007177232.74161,
+      "change_pct": 4.02,
+      "market_cap": 131514274101.62137,
       "headlines": [
         {
           "title": "Stock market today: Dow, S&P 500, Nasdaq rise as stocks look to build on last week's gains",
@@ -261,10 +259,10 @@
     {
       "symbol": "NXPI",
       "name": "NXP Semiconductors",
-      "price": 251.69,
+      "price": 255.73,
       "previous_close": 253.19,
-      "change_pct": -0.59,
-      "market_cap": 63441736310.395325,
+      "change_pct": 1.0,
+      "market_cap": 64457509544.353455,
       "headlines": [
         {
           "title": "Is ADI Stock Still Worth Owning After Its Quarter?",
@@ -289,10 +287,10 @@
     {
       "symbol": "LSCC",
       "name": "Lattice Semiconductor",
-      "price": 107.89,
+      "price": 109.59,
       "previous_close": 103.62,
-      "change_pct": 4.12,
-      "market_cap": 15320551608.135345,
+      "change_pct": 5.76,
+      "market_cap": 15586512955.843964,
       "headlines": [
         {
           "title": "If You Invested $1000 in Lattice Semiconductor 10 Years Ago, This Is How Much You'd Have Now",
@@ -315,12 +313,40 @@
       ]
     },
     {
+      "symbol": "AVAV",
+      "name": "AeroVironment",
+      "price": 97.46,
+      "previous_close": 95.78,
+      "change_pct": 1.75,
+      "market_cap": 4935198402.238495,
+      "headlines": [
+        {
+          "title": "Caught Out By AeroVironment's 66% Fall? Here's What Bears Saw",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/caught-aerovironments-66-fall-heres-120822638.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-11-28T12:08:22Z"
+        },
+        {
+          "title": "Ondas Rises 4% as It Tries to Snap a Three-Week Losing Streak; Unusual Machines Gains 2%, Red Cat Ticks Up",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ondas-rises-4-tries-snap-150216429.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-11-27T15:02:16Z"
+        },
+        {
+          "title": "Can Draganfly's AI Partnership Boost Its Unmanned Systems Business?",
+          "url": "https://finance.yahoo.com/technology/ai/articles/draganflys-ai-partnership-boost-unmanned-110500226.html",
+          "publisher": "Zacks",
+          "published": "2026-11-26T11:05:00Z"
+        }
+      ]
+    },
+    {
       "symbol": "SYNA",
       "name": "Synaptics",
-      "price": 117.05,
+      "price": 117.19,
       "previous_close": 117.27,
-      "change_pct": -0.19,
-      "market_cap": 4650222919.041809,
+      "change_pct": -0.07,
+      "market_cap": 4655784887.033447,
       "headlines": [
         {
           "title": "3 AI Stocks With Revenue Growth Up To 34%",
@@ -345,10 +371,10 @@
     {
       "symbol": "CEVA",
       "name": "CEVA",
-      "price": 24.17,
+      "price": 24.29,
       "previous_close": 23.49,
-      "change_pct": 2.87,
-      "market_cap": 689361602.3274994,
+      "change_pct": 3.41,
+      "market_cap": 692927511.5774994,
       "headlines": [
         {
           "title": "CEVA: 3 Key Takeaways for Long-Term Investors",
@@ -375,16 +401,16 @@
     {
       "symbol": "DRAM",
       "name": "Roundhill Memory ETF",
-      "price": 40.6,
-      "change_pct": 8.05,
+      "price": 40.97,
+      "change_pct": 9.05,
       "holdings": [
         {
           "symbol": "MU",
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": 5.86,
-          "price": 684.89,
+          "change_pct": 7.0,
+          "price": 692.25,
           "currency": "USD"
         },
         {
@@ -428,8 +454,8 @@
           "name": "Seagate Technology Holdings",
           "short": "Seagate",
           "weight_pct": 4.09,
-          "change_pct": 9.68,
-          "price": 559.01,
+          "change_pct": 10.78,
+          "price": 564.58,
           "currency": "USD"
         },
         {
@@ -437,8 +463,8 @@
           "name": "Western Digital",
           "short": "Western",
           "weight_pct": 3.67,
-          "change_pct": 8.88,
-          "price": 318.04,
+          "change_pct": 9.65,
+          "price": 320.29,
           "currency": "USD"
         },
         {
@@ -465,16 +491,16 @@
   "etf": {
     "symbol": "DRAM",
     "name": "Roundhill Memory ETF",
-    "price": 40.6,
-    "change_pct": 8.05,
+    "price": 40.97,
+    "change_pct": 9.05,
     "holdings": [
       {
         "symbol": "MU",
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": 5.86,
-        "price": 684.89,
+        "change_pct": 7.0,
+        "price": 692.25,
         "currency": "USD"
       },
       {
@@ -518,8 +544,8 @@
         "name": "Seagate Technology Holdings",
         "short": "Seagate",
         "weight_pct": 4.09,
-        "change_pct": 9.68,
-        "price": 559.01,
+        "change_pct": 10.78,
+        "price": 564.58,
         "currency": "USD"
       },
       {
@@ -527,8 +553,8 @@
         "name": "Western Digital",
         "short": "Western",
         "weight_pct": 3.67,
-        "change_pct": 8.88,
-        "price": 318.04,
+        "change_pct": 9.65,
+        "price": 320.29,
         "currency": "USD"
       },
       {
@@ -554,23 +580,23 @@
   "tape": [
     {
       "label": "SPX",
-      "price": 7326.47,
-      "change_pct": 0.4
+      "price": 7345.1,
+      "change_pct": 0.65
     },
     {
       "label": "BTC",
-      "price": 59255.11,
-      "change_pct": -1.17
+      "price": 59284.65,
+      "change_pct": -1.13
     },
     {
       "label": "Gold",
-      "price": 3647.1,
-      "change_pct": 0.21
+      "price": 3640.7,
+      "change_pct": 0.03
     },
     {
       "label": "Nasdaq100",
-      "price": 26920.22,
-      "change_pct": 0.73
+      "price": 27028.62,
+      "change_pct": 1.13
     }
   ]
 }

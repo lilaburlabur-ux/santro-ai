@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-11-30T22:01:14+00:00",
-  "as_of_local": "2026-11-30 22:01:14 UTC",
+  "as_of_utc": "2026-11-30T22:06:22+00:00",
+  "as_of_local": "2026-11-30 22:06:22 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "MU"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -89,34 +91,6 @@
       ]
     },
     {
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "price": 690.46,
-      "previous_close": 646.95,
-      "change_pct": 6.73,
-      "market_cap": 783626770691.5015,
-      "headlines": [
-        {
-          "title": "Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Nvidia's Huang hearings",
-          "url": "https://finance.yahoo.com/markets/article/micron-sk-hynix-sandisk-stocks-extend-gains-while-broadcom-bumps-nvidia-off-analyst-top-pick-list-144919765.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-11-30T14:49:19Z"
-        },
-        {
-          "title": "Broadcom Replaces Nvidia as Morgan Stanley\u2019s Top Chip Pick, Sees 61.7% Upside",
-          "url": "https://finance.yahoo.com/technology/articles/broadcom-replaces-nvidia-morgan-stanley-213200980.html",
-          "publisher": "TipRanks",
-          "published": "2026-11-30T21:32:00Z"
-        },
-        {
-          "title": "5 Best Data Storage Stocks To Buy for 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-data-storage-stocks-211421582.html",
-          "publisher": "Insider Monkey",
-          "published": "2026-11-30T21:14:21Z"
-        }
-      ]
-    },
-    {
       "symbol": "AMD",
       "name": "AMD",
       "price": 427.78,
@@ -159,16 +133,16 @@
           "published": "2026-11-30T11:00:00Z"
         },
         {
+          "title": "Billionaire Steve Cohen\u2019s 5 Biggest Stock Bets for 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-steve-cohen-5-biggest-215308185.html",
+          "publisher": "Insider Monkey",
+          "published": "2026-11-30T21:53:08Z"
+        },
+        {
           "title": "Billionaire George Soros\u2019 Fund Grew Its Intel Stake 2,730% to $340 Million, Making It the Top Holding",
           "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-george-soros-fund-grew-214433181.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-11-30T21:44:33Z"
-        },
-        {
-          "title": "5 Best Stocks to Buy for 2027 According to Jim Simons\u2019 Renaissance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-stocks-buy-2027-210715642.html",
-          "publisher": "Insider Monkey",
-          "published": "2026-11-30T21:07:15Z"
         }
       ]
     },
@@ -409,8 +383,8 @@
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": 6.73,
-          "price": 690.46,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -499,8 +473,8 @@
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": 6.73,
-        "price": 690.46,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 58908.14,
-      "change_pct": -1.75
+      "price": 58971.45,
+      "change_pct": -1.65
     },
     {
       "label": "Gold",
-      "price": 3652.6,
-      "change_pct": 0.36
+      "price": 3653.6,
+      "change_pct": 0.38
     },
     {
       "label": "Nasdaq100",

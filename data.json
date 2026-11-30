@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-11-30T09:24:02+00:00",
-  "as_of_local": "2026-11-30 09:24:02 UTC",
+  "as_of_utc": "2026-11-30T09:29:06+00:00",
+  "as_of_local": "2026-11-30 09:29:06 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "NXPI"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -253,34 +255,6 @@
           "url": "https://finance.yahoo.com/economy/policy/articles/rate-hike-bets-nvidia-testimony-180002642.html",
           "publisher": "Barchart",
           "published": "2026-11-29T18:00:02Z"
-        }
-      ]
-    },
-    {
-      "symbol": "NXPI",
-      "name": "NXP Semiconductors",
-      "price": 253.19,
-      "previous_close": 242.96,
-      "change_pct": 4.21,
-      "market_cap": 63817296647.08374,
-      "headlines": [
-        {
-          "title": "Is ADI Stock Still Worth Owning After Its Quarter?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/adi-stock-still-worth-owning-172500661.html",
-          "publisher": "Trefis",
-          "published": "2026-11-27T17:25:00Z"
-        },
-        {
-          "title": "ETFs Are Net Sellers of NXP Semiconductors (NXPI) on Nov. 25",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/etfs-net-sellers-nxp-semiconductors-110204408.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-11-27T11:02:04Z"
-        },
-        {
-          "title": "NXP (NXPI) Down 3.5% Since Last Earnings Report: Can It Rebound?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nxp-nxpi-down-3-5-153015864.html",
-          "publisher": "Zacks",
-          "published": "2026-11-26T15:30:15Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 59284.09,
-      "change_pct": -1.13
+      "price": 59220.29,
+      "change_pct": -1.23
     },
     {
       "label": "Gold",
-      "price": 3682.2,
-      "change_pct": 1.17
+      "price": 3683.2,
+      "change_pct": 1.2
     },
     {
       "label": "Nasdaq100",

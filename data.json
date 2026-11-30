@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-11-30T12:16:01+00:00",
-  "as_of_local": "2026-11-30 12:16:01 UTC",
+  "as_of_utc": "2026-11-30T12:21:09+00:00",
+  "as_of_local": "2026-11-30 12:21:09 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -125,6 +125,12 @@
       "market_cap": 702641552503.826,
       "headlines": [
         {
+          "title": "Everyone is looking at Elon wrong",
+          "url": "https://finance.yahoo.com/video/everyone-looking-elon-wrong-120000040.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-11-30T12:00:00Z"
+        },
+        {
           "title": "Amazon Is Building a Multibillion-Dollar AI Chip Business to Challange Nvidia",
           "url": "https://finance.yahoo.com/technology/ai/articles/amazon-building-multibillion-dollar-ai-111406400.html",
           "publisher": "GuruFocus.com",
@@ -135,12 +141,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/bull-day-celestica-cls-092000649.html",
           "publisher": "Zacks",
           "published": "2026-11-30T09:20:00Z"
-        },
-        {
-          "title": "Why Retail Investors Are Watching AI Infrastructure Stocks For The Inference Shift",
-          "url": "https://finance.yahoo.com/technology/ai/articles/why-retail-investors-watching-ai-010749325.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-11-30T01:07:49Z"
         }
       ]
     },
@@ -454,8 +454,8 @@
           "name": "Seagate Technology Holdings",
           "short": "Seagate",
           "weight_pct": 4.09,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 7.9,
+          "price": 509.66,
           "currency": "USD"
         },
         {
@@ -544,8 +544,8 @@
         "name": "Seagate Technology Holdings",
         "short": "Seagate",
         "weight_pct": 4.09,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 7.9,
+        "price": 509.66,
         "currency": "USD"
       },
       {
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 59276.81,
-      "change_pct": -1.14
+      "price": 59192.35,
+      "change_pct": -1.28
     },
     {
       "label": "Gold",
-      "price": 3674.7,
-      "change_pct": 0.96
+      "price": 3667.4,
+      "change_pct": 0.76
     },
     {
       "label": "Nasdaq100",

@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-11-30T21:10:16+00:00",
-  "as_of_local": "2026-11-30 21:10:16 UTC",
+  "as_of_utc": "2026-11-30T21:15:28+00:00",
+  "as_of_local": "2026-11-30 21:15:28 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -13,6 +13,12 @@
       "market_cap": 3683624923690.796,
       "headlines": [
         {
+          "title": "Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Nvidia's Huang hearings",
+          "url": "https://finance.yahoo.com/markets/article/micron-sk-hynix-sandisk-stocks-extend-gains-while-broadcom-bumps-nvidia-off-analyst-top-pick-list-144919765.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-11-30T14:49:19Z"
+        },
+        {
           "title": "Nvidia hosts GTC DC event as CEO Jensen Huang testifies across town",
           "url": "https://finance.yahoo.com/technology/article/nvidia-hosts-gtc-dc-event-as-ceo-jensen-huang-testifies-across-town-192355142.html",
           "publisher": "Yahoo Finance",
@@ -23,22 +29,16 @@
           "url": "https://finance.yahoo.com/video/is-jensen-huangs-week-in-washington-a-clearing-event-185517801.html",
           "publisher": "Yahoo Finance Video",
           "published": "2026-11-30T18:55:17Z"
-        },
-        {
-          "title": "Nvidia CEO Jensen Huang heads to D.C. to face lawmakers. AMD's Lisa Su posts her Thanksgiving turkey.",
-          "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-heads-to-dc-to-face-lawmakers-amds-lisa-su-posts-her-thanksgiving-turkey-185236420.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-11-30T18:52:36Z"
         }
       ]
     },
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
-      "price": 365.01,
+      "price": 365.37,
       "previous_close": 353.34,
-      "change_pct": 3.3,
-      "market_cap": 1893114558189.0903,
+      "change_pct": 3.4,
+      "market_cap": 1894981612493.2048,
       "headlines": [
         {
           "title": "Nvidia vs. Taiwan Semiconductor: Which Is the Better Buy for 2027?",
@@ -75,16 +75,16 @@
           "published": "2026-11-30T16:05:38Z"
         },
         {
+          "title": "Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Nvidia's Huang hearings",
+          "url": "https://finance.yahoo.com/markets/article/micron-sk-hynix-sandisk-stocks-extend-gains-while-broadcom-bumps-nvidia-off-analyst-top-pick-list-144919765.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-11-30T14:49:19Z"
+        },
+        {
           "title": "5 Stocks That Will Make You Rich in 10 Years",
           "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-rich-10-years-203421454.html",
           "publisher": "Insider Monkey",
           "published": "2026-11-30T20:34:21Z"
-        },
-        {
-          "title": "Mohamed El-Erian Says Anthropic Is Tracing SpaceX\u2019s Post-IPO Path \u201cin Fast-Forward.\u201d Here\u2019s What Came Next for SpaceX",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/mohamed-el-erian-says-anthropic-200552689.html",
-          "publisher": "TIKR",
-          "published": "2026-11-30T20:05:52Z"
         }
       ]
     },
@@ -401,8 +401,8 @@
     {
       "symbol": "DRAM",
       "name": "Roundhill Memory ETF",
-      "price": 40.87,
-      "change_pct": 8.78,
+      "price": 40.93,
+      "change_pct": 8.94,
       "holdings": [
         {
           "symbol": "MU",
@@ -491,8 +491,8 @@
   "etf": {
     "symbol": "DRAM",
     "name": "Roundhill Memory ETF",
-    "price": 40.87,
-    "change_pct": 8.78,
+    "price": 40.93,
+    "change_pct": 8.94,
     "holdings": [
       {
         "symbol": "MU",
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 58719.34,
-      "change_pct": -2.07
+      "price": 58654.24,
+      "change_pct": -2.18
     },
     {
       "label": "Gold",
-      "price": 3650.7,
-      "change_pct": 0.3
+      "price": 3651.5,
+      "change_pct": 0.33
     },
     {
       "label": "Nasdaq100",

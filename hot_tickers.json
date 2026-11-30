@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-11-30T10:35:42+00:00",
+  "as_of": "2026-11-30T10:50:43+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -11,16 +11,16 @@
    "rank": 1,
    "ticker": "SKHY",
    "company": "SK hynix Inc (ADR)",
-   "move_pct": 6.49,
-   "price": 127.26,
+   "move_pct": 7.05,
+   "price": 127.92,
    "volume": 17538700,
    "volume_vs_avg": "~0.7x",
-   "heat_score": 41,
+   "heat_score": 43,
    "direction": "up",
-   "why": "MU, SNDK, SKHY Jump Overnight: Analyst Says AI Could Gobble Up A Third Of DRAM Wafer Capacity Next Year",
+   "why": "Nasdaq Futures Rise As Tech Stocks Extend Gains \u2014 NVDA, SKHY, MRVL, SNDK In Focus",
    "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/technology/ai/articles/mu-sndk-skhy-jump-overnight-083558184.html",
-   "published": "2026-11-30T08:35:58+00:00",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-rise-tech-stocks-102541646.html",
+   "published": "2026-11-30T10:25:41+00:00",
    "sector": "Chip Equipment & AI Hardware"
   }
  ]

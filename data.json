@@ -1,9 +1,9 @@
 {
-  "as_of_utc": "2026-11-30T02:55:04+00:00",
-  "as_of_local": "2026-11-30 02:55:04 UTC",
+  "as_of_utc": "2026-11-30T03:00:21+00:00",
+  "as_of_local": "2026-11-30 03:00:21 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [
-    "AMD"
+    "NXPI"
   ],
   "stocks": [
     {
@@ -119,6 +119,34 @@
       ]
     },
     {
+      "symbol": "AMD",
+      "name": "AMD",
+      "price": 424.54,
+      "previous_close": 406.03,
+      "change_pct": 4.56,
+      "market_cap": 702641552503.826,
+      "headlines": [
+        {
+          "title": "Why Retail Investors Are Watching AI Infrastructure Stocks For The Inference Shift",
+          "url": "https://finance.yahoo.com/technology/ai/articles/why-retail-investors-watching-ai-010749325.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-11-30T01:07:49Z"
+        },
+        {
+          "title": "Microsoft CEO Satya Nadella Says Jensen Huang Is a Unique Talent, but Founders Are \u2018Not Gods\u2019",
+          "url": "https://finance.yahoo.com/technology/articles/microsoft-ceo-satya-nadella-says-165736941.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-11-29T16:57:36Z"
+        },
+        {
+          "title": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Chip Stock I'd Buy Before 2027.",
+          "url": "https://finance.yahoo.com/technology/ai/articles/not-nvidia-not-amd-artificial-143202483.html",
+          "publisher": "Motley Fool",
+          "published": "2026-11-29T14:32:02Z"
+        }
+      ]
+    },
+    {
       "symbol": "INTC",
       "name": "Intel",
       "price": 57.4,
@@ -227,34 +255,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/expect-markets-week-mrvl-okta-084135657.html",
           "publisher": "Stocktwits",
           "published": "2026-11-29T08:41:35Z"
-        }
-      ]
-    },
-    {
-      "symbol": "NXPI",
-      "name": "NXP Semiconductors",
-      "price": 253.19,
-      "previous_close": 242.96,
-      "change_pct": 4.21,
-      "market_cap": 63817296647.08374,
-      "headlines": [
-        {
-          "title": "Is ADI Stock Still Worth Owning After Its Quarter?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/adi-stock-still-worth-owning-172500661.html",
-          "publisher": "Trefis",
-          "published": "2026-11-27T17:25:00Z"
-        },
-        {
-          "title": "ETFs Are Net Sellers of NXP Semiconductors (NXPI) on Nov. 25",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/etfs-net-sellers-nxp-semiconductors-110204408.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-11-27T11:02:04Z"
-        },
-        {
-          "title": "NXP (NXPI) Down 3.5% Since Last Earnings Report: Can It Rebound?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nxp-nxpi-down-3-5-153015864.html",
-          "publisher": "Zacks",
-          "published": "2026-11-26T15:30:15Z"
         }
       ]
     },
@@ -392,8 +392,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 6.94,
-          "price": 1187000.0,
+          "change_pct": 7.12,
+          "price": 1189000.0,
           "currency": "KRW"
         },
         {
@@ -401,8 +401,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 3.07,
-          "price": 184600.0,
+          "change_pct": 3.18,
+          "price": 184800.0,
           "currency": "KRW"
         },
         {
@@ -446,8 +446,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": 7.79,
-          "price": 332.0,
+          "change_pct": 8.77,
+          "price": 335.0,
           "currency": "TWD"
         },
         {
@@ -455,8 +455,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": 4.33,
-          "price": 108.5,
+          "change_pct": 5.29,
+          "price": 109.5,
           "currency": "TWD"
         }
       ]
@@ -482,8 +482,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 6.94,
-        "price": 1187000.0,
+        "change_pct": 7.12,
+        "price": 1189000.0,
         "currency": "KRW"
       },
       {
@@ -491,8 +491,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 3.07,
-        "price": 184600.0,
+        "change_pct": 3.18,
+        "price": 184800.0,
         "currency": "KRW"
       },
       {
@@ -536,8 +536,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": 7.79,
-        "price": 332.0,
+        "change_pct": 8.77,
+        "price": 335.0,
         "currency": "TWD"
       },
       {
@@ -545,8 +545,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": 4.33,
-        "price": 108.5,
+        "change_pct": 5.29,
+        "price": 109.5,
         "currency": "TWD"
       }
     ]
@@ -559,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 60401.9,
-      "change_pct": 1.82
+      "price": 60340.41,
+      "change_pct": 1.72
     },
     {
       "label": "Gold",
-      "price": 3690.7,
-      "change_pct": 1.4
+      "price": 3689.9,
+      "change_pct": 1.38
     },
     {
       "label": "Nasdaq100",

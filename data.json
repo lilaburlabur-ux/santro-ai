@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-11-30T02:09:51+00:00",
-  "as_of_local": "2026-11-30 02:09:51 UTC",
+  "as_of_utc": "2026-11-30T02:24:57+00:00",
+  "as_of_local": "2026-11-30 02:24:57 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "LSCC"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -28,7 +30,7 @@
           "title": "Dow Jones Futures Rise After Big Market Rally. SpaceX-Tesla Merger Seen Close.",
           "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-bullish-move-tesla-new-buys-nvidia-ceo-jensen-huang-congress/?src=A00220&yptr=yahoo",
           "publisher": "Investor's Business Daily",
-          "published": "2026-11-30T02:02:38Z"
+          "published": "2026-11-30T02:14:37Z"
         }
       ]
     },
@@ -285,34 +287,6 @@
       ]
     },
     {
-      "symbol": "LSCC",
-      "name": "Lattice Semiconductor",
-      "price": 103.62,
-      "previous_close": 98.23,
-      "change_pct": 5.49,
-      "market_cap": 14737426492.054527,
-      "headlines": [
-        {
-          "title": "3 AI Infrastructure Stocks With Revenue Growth Up To 168%",
-          "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-revenue-100924358.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-11-26T10:09:24Z"
-        },
-        {
-          "title": "Should You Add RMBS to Your Portfolio After a 27.6% Decline in a Year?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/add-rmbs-portfolio-27-6-122300088.html",
-          "publisher": "Zacks",
-          "published": "2026-11-25T12:23:00Z"
-        },
-        {
-          "title": "Lattice Semiconductor (LSCC) Could Be 37% Below Fair Value On AI Chip Optimism",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-lscc-could-37-031232846.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-11-25T03:12:32Z"
-        }
-      ]
-    },
-    {
       "symbol": "AVAV",
       "name": "AeroVironment",
       "price": 95.78,
@@ -418,8 +392,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 6.4,
-          "price": 1181000.0,
+          "change_pct": 6.31,
+          "price": 1180000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +401,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 3.18,
-          "price": 184800.0,
+          "change_pct": 2.96,
+          "price": 184400.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +410,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 7.96,
-          "price": 9123.0,
+          "change_pct": 6.69,
+          "price": 9015.0,
           "currency": "JPY"
         },
         {
@@ -472,8 +446,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": 9.25,
-          "price": 336.5,
+          "change_pct": 7.47,
+          "price": 331.0,
           "currency": "TWD"
         },
         {
@@ -481,8 +455,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": 5.29,
-          "price": 109.5,
+          "change_pct": 4.33,
+          "price": 108.5,
           "currency": "TWD"
         }
       ]
@@ -508,8 +482,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 6.4,
-        "price": 1181000.0,
+        "change_pct": 6.31,
+        "price": 1180000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +491,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 3.18,
-        "price": 184800.0,
+        "change_pct": 2.96,
+        "price": 184400.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +500,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 7.96,
-        "price": 9123.0,
+        "change_pct": 6.69,
+        "price": 9015.0,
         "currency": "JPY"
       },
       {
@@ -562,8 +536,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": 9.25,
-        "price": 336.5,
+        "change_pct": 7.47,
+        "price": 331.0,
         "currency": "TWD"
       },
       {
@@ -571,8 +545,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": 5.29,
-        "price": 109.5,
+        "change_pct": 4.33,
+        "price": 108.5,
         "currency": "TWD"
       }
     ]
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 59818.68,
-      "change_pct": 0.84
+      "price": 59920.57,
+      "change_pct": 1.01
     },
     {
       "label": "Gold",
-      "price": 3700.1,
-      "change_pct": 1.66
+      "price": 3692.3,
+      "change_pct": 1.45
     },
     {
       "label": "Nasdaq100",

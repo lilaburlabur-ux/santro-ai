@@ -1,10 +1,27 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-11-30T14:23:55+00:00",
+  "as_of": "2026-11-30T14:38:38+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
  },
- "hot_tickers": []
+ "hot_tickers": [
+  {
+   "rank": 1,
+   "ticker": "MU",
+   "company": "Micron Technology Inc",
+   "move_pct": 6.52,
+   "price": 689.12,
+   "volume": 5045626,
+   "volume_vs_avg": "~0.2x",
+   "heat_score": 39,
+   "direction": "up",
+   "why": "Nvidia Soared on Monday, but Micron Could Outperform It in 2027",
+   "catalyst_type": "momentum_narrative",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-soared-monday-micron-could-140502517.html",
+   "published": "2026-11-30T14:05:02+00:00",
+   "sector": "AI Chips & Compute"
+  }
+ ]
 }

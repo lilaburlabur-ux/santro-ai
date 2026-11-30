@@ -4,8 +4,8 @@ Signed file: `CEVA.research.30.11.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $25.00 (2026-11-30, ~15-min delayed) |
-| Market cap | $713.18M |
+| Current price | $24.98 (2026-11-30, ~15-min delayed) |
+| Market cap | $712.61M |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, weak fundamentals, value: fair-to-demanding, risk: high. |
@@ -15,10 +15,10 @@ Signed file: `CEVA.research.30.11.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-19.05%) with negative half-year (-44.08%). |
-| Fresh setup quality | Poor / broken | -50.06% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-19.12%) with negative half-year (-44.13%). |
+| Fresh setup quality | Poor / broken | -50.10% from 52w high — base needs to rebuild. |
 | Fundamental quality | Weak | Negative profit margin (-9.25%). |
-| Value attractiveness | Fair-to-demanding | Forward P/E 33.27, EV/Sales 4.00. |
+| Value attractiveness | Fair-to-demanding | Forward P/E 33.24, EV/Sales 4.00. |
 | Risk level | High | Beta 1.98, ATR 9.0% of price, short float 9.26%. |
 
 **Bottom line:** Low technical momentum, weak fundamentals, value: fair-to-demanding, risk: high.
@@ -44,22 +44,22 @@ CEVA, Inc. provides silicon and software intellectual property (IP) solutions to
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $25.00; 52w high $50.06 (-50.06%); 52w low $17.21 (+45.26%) |
-| Trend | -19.05% vs SMA200, -15.40% vs SMA50, -1.46% vs SMA20 |
+| Price vs 52-week range | Close $24.98; 52w high $50.06 (-50.10%); 52w low $17.21 (+45.15%) |
+| Trend | -19.12% vs SMA200, -15.47% vs SMA50, -1.53% vs SMA20 |
 | Momentum | RSI(14) 46.5 (neutral) |
 | Volatility | ATR(14) 2.25 (~9.0% of price); beta 1.98 |
-| Setup perspective | -50.06% from 52w high — base needs to rebuild. |
+| Setup perspective | -50.10% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +11.6% |
-| Month | -22.2% |
-| Quarter | -7.6% |
+| Week | +11.5% |
+| Month | -22.3% |
+| Quarter | -7.7% |
 | Half Y | -44.1% |
-| 1Y | +21.3% |
-| YTD | +11.5% |
+| 1Y | +21.2% |
+| YTD | +11.4% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ CEVA, Inc. provides silicon and software intellectual property (IP) solutions to
 | Revenue (ttm) | $116.41M | Revenue growth 2.40% y/y |
 | Profitability | Gross 86.81%, operating -9.51%, net -9.25% | ROA -1.99%, ROE -3.52% |
 | Balance sheet | Cash $220.68M, debt $16.84M | Current ratio 10.88, debt/equity 4.92 |
-| Valuation | P/E —, forward P/E 33.27, P/S 6.13, P/B 2.08 | EV/Sales 4.00, EV/EBITDA -62.71 |
+| Valuation | P/E —, forward P/E 33.24, P/S 6.12, P/B 2.08 | EV/Sales 4.00, EV/EBITDA -62.71 |
 | Growth expectations | Earnings growth —, EPS q/q — | Analyst mean target $37.11 (9 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ CEVA, Inc. provides silicon and software intellectual property (IP) solutions to
 | Two Sigma Investments, LP | 776,078 | 2.72% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Valuation risk:** Forward P/E 33.27, EV/Sales 4.00. Multiple compression is the main downside if growth disappoints.
+- **Valuation risk:** Forward P/E 33.24, EV/Sales 4.00. Multiple compression is the main downside if growth disappoints.
 - **Volatility risk:** Beta 1.98, ATR 9.0% of price, short float 9.26%. Size positions accordingly.
 - **Short interest risk:** short float 9.26% can fuel squeezes both ways around news.
 - **Profitability risk:** trailing margins are negative; not yet a proven compounding earnings story.
@@ -114,20 +114,20 @@ CEVA, Inc. provides silicon and software intellectual property (IP) solutions to
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $25.00 | EV/Sales | 4.00 |
-| Market cap | $713.18M | EV/EBITDA | -62.71 |
+| Price | $24.98 | EV/Sales | 4.00 |
+| Market cap | $712.61M | EV/EBITDA | -62.71 |
 | Beta | 1.98 | Gross margin | 86.81% |
 | RSI(14) | 46.5 | Operating margin | -9.51% |
 | ATR(14) | 2.25 | Profit margin | -9.25% |
-| SMA20 dist | -1.46% | ROA | -1.99% |
-| SMA50 dist | -15.40% | ROE | -3.52% |
-| SMA200 dist | -19.05% | Revenue (ttm) | $116.41M |
+| SMA20 dist | -1.53% | ROA | -1.99% |
+| SMA50 dist | -15.47% | ROE | -3.52% |
+| SMA200 dist | -19.12% | Revenue (ttm) | $116.41M |
 | 52W high | $50.06 | Revenue growth y/y | 2.40% |
 | 52W low | $17.21 | Inst. ownership | 97.12% |
 | P/E (ttm) | — | Insider ownership | 3.46% |
-| Forward P/E | 33.27 | Short float | 9.26% |
+| Forward P/E | 33.24 | Short float | 9.26% |
 | PEG (trailing) | 1.67 | Avg volume | 573,607 |
-| P/S | 6.13 | Employees | 394 |
+| P/S | 6.12 | Employees | 394 |
 | P/B | 2.08 | Analyst rec (1=buy..5=sell) | 1.3 |
 
 ## 8. Analyst Actions

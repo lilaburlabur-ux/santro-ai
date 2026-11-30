@@ -4,8 +4,8 @@ Signed file: `NXPI.research.30.11.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $258.63 (2026-11-30, ~15-min delayed) |
-| Market cap | $65.19B |
+| Current price | $258.61 (2026-11-30, ~15-min delayed) |
+| Market cap | $65.18B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Moderate technical momentum, strong fundamentals, value: reasonable, risk: high. |
@@ -15,8 +15,8 @@ Signed file: `NXPI.research.30.11.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Moderate | 1Y +35.84%; price +4.51% vs SMA200. |
-| Fresh setup quality | Moderate / wait | -21.64% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | Moderate | 1Y +35.83%; price +4.50% vs SMA200. |
+| Fresh setup quality | Moderate / wait | -21.65% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Strong | Profit margin 23.39%, revenue growth 19.30%. |
 | Value attractiveness | Reasonable | Forward P/E 14.10, EV/Sales 5.16. |
 | Risk level | High | Beta 1.86, ATR 5.3% of price, short float 3.01%. |
@@ -44,11 +44,11 @@ NXP Semiconductors N.V. provides semiconductor products in the United States, Ge
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $258.63; 52w high $330.06 (-21.64%); 52w low $185.92 (+39.11%) |
-| Trend | +4.51% vs SMA200, +5.71% vs SMA50, +1.54% vs SMA20 |
+| Price vs 52-week range | Close $258.61; 52w high $330.06 (-21.65%); 52w low $185.92 (+39.10%) |
+| Trend | +4.50% vs SMA200, +5.70% vs SMA50, +1.54% vs SMA20 |
 | Momentum | RSI(14) 54.4 (neutral) |
 | Volatility | ATR(14) 13.65 (~5.3% of price); beta 1.86 |
-| Setup perspective | -21.64% from 52w high; no clean fresh pivot by default. |
+| Setup perspective | -21.65% from 52w high; no clean fresh pivot by default. |
 
 **Performance snapshot:**
 
@@ -110,14 +110,14 @@ NXP Semiconductors N.V. provides semiconductor products in the United States, Ge
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $258.63 | EV/Sales | 5.16 |
-| Market cap | $65.19B | EV/EBITDA | 13.22 |
+| Price | $258.61 | EV/Sales | 5.16 |
+| Market cap | $65.18B | EV/EBITDA | 13.22 |
 | Beta | 1.86 | Gross margin | 56.46% |
 | RSI(14) | 54.4 | Operating margin | 33.84% |
 | ATR(14) | 13.65 | Profit margin | 23.39% |
 | SMA20 dist | +1.54% | ROA | 10.82% |
-| SMA50 dist | +5.71% | ROE | 28.67% |
-| SMA200 dist | +4.51% | Revenue (ttm) | $13.80B |
+| SMA50 dist | +5.70% | ROE | 28.67% |
+| SMA200 dist | +4.50% | Revenue (ttm) | $13.80B |
 | 52W high | $330.06 | Revenue growth y/y | 19.30% |
 | 52W low | $185.92 | Inst. ownership | 100.86% |
 | P/E (ttm) | 20.35 | Insider ownership | 0.39% |

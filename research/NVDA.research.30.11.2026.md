@@ -4,7 +4,7 @@ Signed file: `NVDA.research.30.11.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $150.26 (2026-11-30, ~15-min delayed) |
+| Current price | $150.15 (2026-11-30, ~15-min delayed) |
 | Market cap | $3.63T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
@@ -15,10 +15,10 @@ Signed file: `NVDA.research.30.11.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-25.70%) with negative half-year (-32.87%). |
-| Fresh setup quality | Poor / broken | -37.19% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-25.76%) with negative half-year (-32.92%). |
+| Fresh setup quality | Poor / broken | -37.24% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 62.53%, revenue growth 103.20%. |
-| Value attractiveness | Reasonable | Forward P/E 9.05, EV/Sales 9.86. |
+| Value attractiveness | Reasonable | Forward P/E 9.04, EV/Sales 9.86. |
 | Risk level | High | Beta 2.25, ATR 8.2% of price, short float 1.32%. |
 
 **Bottom line:** Low technical momentum, strong fundamentals, value: reasonable, risk: high.
@@ -37,29 +37,29 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 | Headline | Source | Date |
 |---|---|---|
 | Nvidia hosts GTC DC event as CEO Jensen Huang testifies across town | Yahoo Finance | 2026-11-30 |
+| Is Jensen Huang's week in Washington a clearing event? | Yahoo Finance Video | 2026-11-30 |
 | Nvidia CEO Jensen Huang heads to D.C. to face lawmakers. AMD's Lisa Su posts her Thanksgiving turkey. | Yahoo Finance | 2026-11-30 |
 | AI stocks face an uncomfortable reality despite Wall Street's recent rally | Yahoo Finance | 2026-11-30 |
-| Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Nvidia's Huang hearings | Yahoo Finance | 2026-11-30 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $150.26; 52w high $239.24 (-37.19%); 52w low $125.53 (+19.70%) |
-| Trend | -25.70% vs SMA200, -25.18% vs SMA50, -9.81% vs SMA20 |
+| Price vs 52-week range | Close $150.15; 52w high $239.24 (-37.24%); 52w low $125.53 (+19.62%) |
+| Trend | -25.76% vs SMA200, -25.23% vs SMA50, -9.87% vs SMA20 |
 | Momentum | RSI(14) 38.0 (neutral) |
 | Volatility | ATR(14) 12.35 (~8.2% of price); beta 2.25 |
-| Setup perspective | -37.19% from 52w high — base needs to rebuild. |
+| Setup perspective | -37.24% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +19.7% |
+| Week | +19.6% |
 | Month | -29.7% |
 | Quarter | -31.9% |
 | Half Y | -32.9% |
-| 1Y | -16.4% |
-| YTD | -20.2% |
+| 1Y | -16.5% |
+| YTD | -20.3% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 | Revenue (ttm) | $361.81B | Revenue growth 103.20% y/y |
 | Profitability | Gross 74.92%, operating 66.08%, net 62.53% | ROA 56.04%, ROE 117.36% |
 | Balance sheet | Cash $97.73B, debt $38.15B | Current ratio 4.08, debt/equity 14.31 |
-| Valuation | P/E 16.02, forward P/E 9.05, P/S 10.03, P/B 13.58 | EV/Sales 9.86, EV/EBITDA 14.67 |
+| Valuation | P/E 16.01, forward P/E 9.04, P/S 10.02, P/B 13.57 | EV/Sales 9.86, EV/EBITDA 14.67 |
 | Growth expectations | Earnings growth 107.70%, EPS q/q 104.60% | Analyst mean target $242.26 (59 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -111,21 +111,21 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $150.26 | EV/Sales | 9.86 |
+| Price | $150.15 | EV/Sales | 9.86 |
 | Market cap | $3.63T | EV/EBITDA | 14.67 |
 | Beta | 2.25 | Gross margin | 74.92% |
 | RSI(14) | 38.0 | Operating margin | 66.08% |
 | ATR(14) | 12.35 | Profit margin | 62.53% |
-| SMA20 dist | -9.81% | ROA | 56.04% |
-| SMA50 dist | -25.18% | ROE | 117.36% |
-| SMA200 dist | -25.70% | Revenue (ttm) | $361.81B |
+| SMA20 dist | -9.87% | ROA | 56.04% |
+| SMA50 dist | -25.23% | ROE | 117.36% |
+| SMA200 dist | -25.76% | Revenue (ttm) | $361.81B |
 | 52W high | $239.24 | Revenue growth y/y | 103.20% |
 | 52W low | $125.53 | Inst. ownership | 71.60% |
-| P/E (ttm) | 16.02 | Insider ownership | 4.04% |
-| Forward P/E | 9.05 | Short float | 1.32% |
+| P/E (ttm) | 16.01 | Insider ownership | 4.04% |
+| Forward P/E | 9.04 | Short float | 1.32% |
 | PEG (trailing) | 0.15 | Avg volume | 185,815,038 |
-| P/S | 10.03 | Employees | 42,000 |
-| P/B | 13.58 | Analyst rec (1=buy..5=sell) | 1.7 |
+| P/S | 10.02 | Employees | 42,000 |
+| P/B | 13.57 | Analyst rec (1=buy..5=sell) | 1.7 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

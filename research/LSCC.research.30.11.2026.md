@@ -1,27 +1,27 @@
 # LSCC Research Report
-**Lattice Semiconductor Corporation** — Technical + Fundamental Analysis, Data Snapshot, Institutional Investors
+**Lattice Semiconductor** — Technical + Fundamental Analysis, Data Snapshot, Institutional Investors
 Signed file: `LSCC.research.30.11.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $115.12 (2026-11-30, ~15-min delayed) |
-| Market cap | $16.37B |
-| Sector / Industry | Technology / Semiconductors |
+| Current price | $114.41 (2026-11-30, ~15-min delayed) |
+| Market cap | — |
+| Sector / Industry | — / — |
 | Main theme | Semiconductors — see catalysts below |
-| Current stance | High technical momentum, mixed fundamentals, value: fair-to-demanding, risk: high. |
+| Current stance | High technical momentum, mixed fundamentals, value: low (expensive), risk: high. |
 
 > Research journal, not financial advice. For education and decision journaling only — not a recommendation to buy, hold, or sell. Public Yahoo Finance data retrieved 2026-11-30.
 
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | High | 1Y +64.42%; price -2.39% vs SMA200. |
-| Fresh setup quality | Poor / broken | -25.85% from 52w high — base needs to rebuild. |
-| Fundamental quality | Mixed | Profit margin 5.53%, revenue growth 118.30%. |
-| Value attractiveness | Fair-to-demanding | Forward P/E 26.23, EV/Sales 19.21. |
-| Risk level | High | Beta 1.91, ATR 8.0% of price, short float 10.82%. |
+| Technical momentum | High | 1Y +63.40%; price -2.99% vs SMA200. |
+| Fresh setup quality | Poor / broken | -26.32% from 52w high — base needs to rebuild. |
+| Fundamental quality | Mixed | Profit margin —, revenue growth —. |
+| Value attractiveness | Low (expensive) | Forward P/E —, EV/Sales —. |
+| Risk level | High | Beta —, ATR 8.0% of price, short float —. |
 
-**Bottom line:** High technical momentum, mixed fundamentals, value: fair-to-demanding, risk: high.
+**Bottom line:** High technical momentum, mixed fundamentals, value: low (expensive), risk: high.
 
 **Key questions before any trade (standard):**
 - Is the stock forming a new tight base, or is it simply extended after news-driven gaps?
@@ -30,7 +30,7 @@ Signed file: `LSCC.research.30.11.2026`
 - Can earnings convert fast enough to justify the valuation?
 
 ## 2. Company Overview and Recent Catalysts
-Lattice Semiconductor Corporation, together with its subsidiaries, develops and sells semiconductor, silicon-based and silicon-enabling, evaluation boards, and development hardware products in Asia, Europe, and the Americas. It offers field programmable gate arrays (FPGA), which are regular arrays of logic that can be custom-configured by the user through software.
+—
 
 **Recent headlines (potential catalysts):**
 
@@ -44,62 +44,46 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $115.12; 52w high $155.27 (-25.85%); 52w low $68.61 (+67.80%) |
-| Trend | -2.39% vs SMA200, +1.93% vs SMA50, +6.60% vs SMA20 |
-| Momentum | RSI(14) 54.1 (neutral) |
-| Volatility | ATR(14) 9.21 (~8.0% of price); beta 1.91 |
-| Setup perspective | -25.85% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $114.41; 52w high $155.27 (-26.32%); 52w low $68.61 (+66.75%) |
+| Trend | -2.99% vs SMA200, +1.31% vs SMA50, +5.98% vs SMA20 |
+| Momentum | RSI(14) 53.7 (neutral) |
+| Volatility | ATR(14) 9.21 (~8.0% of price); beta — |
+| Setup perspective | -26.32% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +17.1% |
-| Month | +11.8% |
-| Quarter | -0.2% |
-| Half Y | -20.5% |
-| 1Y | +64.4% |
-| YTD | +46.4% |
+| Week | +16.4% |
+| Month | +11.1% |
+| Quarter | -0.8% |
+| Half Y | -21.0% |
+| 1Y | +63.4% |
+| YTD | +45.5% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
 |---|---|---|
-| Next earnings | 2027-02-08 | Next scheduled report (Yahoo estimate) |
-| Revenue (ttm) | $808.80M | Revenue growth 118.30% y/y |
-| Profitability | Gross 69.49%, operating 13.09%, net 5.53% | ROA 3.83%, ROE 4.21% |
-| Balance sheet | Cash $128.28M, debt $925.31M | Current ratio 1.92, debt/equity 65.29 |
-| Valuation | P/E 348.86, forward P/E 26.23, P/S 20.24, P/B 11.54 | EV/Sales 19.21, EV/EBITDA 98.02 |
-| Growth expectations | Earnings growth 297.80%, EPS q/q 301.10% | Analyst mean target $156.19 (13 analysts) |
+| Next earnings | — | Next scheduled report (Yahoo estimate) |
+| Revenue (ttm) | — | Revenue growth — y/y |
+| Profitability | Gross —, operating —, net — | ROA —, ROE — |
+| Balance sheet | Cash —, debt — | Current ratio —, debt/equity — |
+| Valuation | P/E —, forward P/E —, P/S —, P/B — | EV/Sales —, EV/EBITDA — |
+| Growth expectations | Earnings growth —, EPS q/q — | Analyst mean target $— (— analysts) |
 
 ## 5. Institutional Investors and Ownership
 | Metric | Value |
 |---|---|
-| Institutional ownership | 108.65% |
-| Insider ownership | 0.58% |
-| Short float | 10.82% |
-| Short ratio (days to cover) | 2.9 |
-
-**Top institutional holders:**
-
-| Holder | Shares | % Out | Reported |
-|---|---|---|---|
-| Blackrock Inc. | 17,568,347 | 12.35% | 2026-09-30 |
-| Price (T.Rowe) Associates Inc | 11,142,560 | 7.83% | 2026-09-30 |
-| Vanguard Portfolio Management LLC | 7,290,715 | 5.13% | 2026-09-30 |
-| Vanguard Capital Management LLC | 6,382,789 | 4.49% | 2026-09-30 |
-| T. Rowe Price Investment Management, Inc. | 6,338,712 | 4.46% | 2026-09-30 |
-| D1 Capital Partners, LP | 6,094,735 | 4.29% | 2026-09-30 |
-| Capital Research Global Investors | 5,906,709 | 4.15% | 2026-09-30 |
-| Invesco Ltd. | 5,752,394 | 4.04% | 2026-09-30 |
-| State Street Corporation | 5,148,764 | 3.62% | 2026-09-30 |
-| Thomas H Lee Partners LP | 4,713,306 | 3.31% | 2026-09-30 |
+| Institutional ownership | — |
+| Insider ownership | — |
+| Short float | — |
+| Short ratio (days to cover) | — |
 
 ## 6. Risk Review and Setup Plan
-- **Valuation risk:** Forward P/E 26.23, EV/Sales 19.21. Multiple compression is the main downside if growth disappoints.
-- **Volatility risk:** Beta 1.91, ATR 8.0% of price, short float 10.82%. Size positions accordingly.
-- **Short interest risk:** short float 10.82% can fuel squeezes both ways around news.
+- **Valuation risk:** Forward P/E —, EV/Sales —. Multiple compression is the main downside if growth disappoints.
+- **Volatility risk:** Beta —, ATR 8.0% of price, short float —. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
-- **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
+- **Macro/sector risk:** broad sector sentiment, interest rates, and policy headlines can move the whole group regardless of company-specific execution.
 
 ### Setup checklist for your journal
 | Question | Pass condition |
@@ -113,36 +97,27 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $115.12 | EV/Sales | 19.21 |
-| Market cap | $16.37B | EV/EBITDA | 98.02 |
-| Beta | 1.91 | Gross margin | 69.49% |
-| RSI(14) | 54.1 | Operating margin | 13.09% |
-| ATR(14) | 9.21 | Profit margin | 5.53% |
-| SMA20 dist | +6.60% | ROA | 3.83% |
-| SMA50 dist | +1.93% | ROE | 4.21% |
-| SMA200 dist | -2.39% | Revenue (ttm) | $808.80M |
-| 52W high | $155.27 | Revenue growth y/y | 118.30% |
-| 52W low | $68.61 | Inst. ownership | 108.65% |
-| P/E (ttm) | 348.86 | Insider ownership | 0.58% |
-| Forward P/E | 26.23 | Short float | 10.82% |
-| PEG (trailing) | — | Avg volume | 2,180,265 |
-| P/S | 20.24 | Employees | 1,174 |
-| P/B | 11.54 | Analyst rec (1=buy..5=sell) | 1.4 |
+| Price | $114.41 | EV/Sales | — |
+| Market cap | — | EV/EBITDA | — |
+| Beta | — | Gross margin | — |
+| RSI(14) | 53.7 | Operating margin | — |
+| ATR(14) | 9.21 | Profit margin | — |
+| SMA20 dist | +5.98% | ROA | — |
+| SMA50 dist | +1.31% | ROE | — |
+| SMA200 dist | -2.99% | Revenue (ttm) | — |
+| 52W high | $155.27 | Revenue growth y/y | — |
+| 52W low | $68.61 | Inst. ownership | — |
+| P/E (ttm) | — | Insider ownership | — |
+| Forward P/E | — | Short float | — |
+| PEG (trailing) | — | Avg volume | 0 |
+| P/S | — | Employees | 0 |
+| P/B | — | Analyst rec (1=buy..5=sell) | — |
 
 ## 8. Analyst Actions
-| Date | Action | Firm | Rating change |
-|---|---|---|---|
-| 2026-11-03 | main | Stifel | Buy → Buy |
-| 2026-11-03 | main | Rosenblatt | Buy → Buy |
-| 2026-10-19 | main | TD Cowen | Buy → Buy |
-| 2026-10-06 | init | William Blair | — → Outperform |
-| 2026-08-05 | main | RBC Capital | Outperform → Outperform |
-| 2026-08-05 | main | Keybanc | Overweight → Overweight |
-| 2026-08-05 | main | Needham | Buy → Buy |
-| 2026-08-05 | main | Jefferies | Buy → Buy |
+_No recent analyst actions available from Yahoo._
 
 ## 9. Conclusion
-LSCC: High momentum / mixed fundamentals / fair-to-demanding value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
+LSCC: High momentum / mixed fundamentals / low (expensive) value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
 
 ## Sources
 | Source | URL | Used for |

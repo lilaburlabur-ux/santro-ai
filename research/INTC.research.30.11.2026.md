@@ -1,27 +1,27 @@
 # INTC Research Report
-**Intel Corporation** — Technical + Fundamental Analysis, Data Snapshot, Institutional Investors
+**Intel** — Technical + Fundamental Analysis, Data Snapshot, Institutional Investors
 Signed file: `INTC.research.30.11.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $58.94 (2026-11-30, ~15-min delayed) |
-| Market cap | $313.27B |
-| Sector / Industry | Technology / Semiconductors |
+| Current price | $59.20 (2026-11-30, ~15-min delayed) |
+| Market cap | — |
+| Sector / Industry | — / — |
 | Main theme | Semiconductors — see catalysts below |
-| Current stance | High technical momentum, weak fundamentals, value: fair-to-demanding, risk: high. |
+| Current stance | High technical momentum, mixed fundamentals, value: low (expensive), risk: high. |
 
 > Research journal, not financial advice. For education and decision journaling only — not a recommendation to buy, hold, or sell. Public Yahoo Finance data retrieved 2026-11-30.
 
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | High | 1Y +60.13%; price -32.84% vs SMA200. |
-| Fresh setup quality | Poor / broken | -58.18% from 52w high — base needs to rebuild. |
-| Fundamental quality | Weak | Negative profit margin (-20.09%). |
-| Value attractiveness | Fair-to-demanding | Forward P/E 32.96, EV/Sales 5.31. |
-| Risk level | High | Beta 2.43, ATR 8.8% of price, short float 3.20%. |
+| Technical momentum | High | 1Y +60.83%; price -32.55% vs SMA200. |
+| Fresh setup quality | Poor / broken | -58.00% from 52w high — base needs to rebuild. |
+| Fundamental quality | Mixed | Profit margin —, revenue growth —. |
+| Value attractiveness | Low (expensive) | Forward P/E —, EV/Sales —. |
+| Risk level | High | Beta —, ATR 8.8% of price, short float —. |
 
-**Bottom line:** High technical momentum, weak fundamentals, value: fair-to-demanding, risk: high.
+**Bottom line:** High technical momentum, mixed fundamentals, value: low (expensive), risk: high.
 
 **Key questions before any trade (standard):**
 - Is the stock forming a new tight base, or is it simply extended after news-driven gaps?
@@ -30,76 +30,60 @@ Signed file: `INTC.research.30.11.2026`
 - Can earnings convert fast enough to justify the valuation?
 
 ## 2. Company Overview and Recent Catalysts
-Intel Corporation designs, develops, manufactures, markets, sells, and services computing and related end products and services in the United States, Ireland, Israel, and internationally. It operates through three segments: CCG, DCAI, and Intel Foundry.
+—
 
 **Recent headlines (potential catalysts):**
 
 | Headline | Source | Date |
 |---|---|---|
 | Acorns CEO: You should get to decide where your tax dollars go | Yahoo Finance Video | 2026-11-30 |
+| 5 Best Stocks to Buy for 2027 According to Jim Simons’ Renaissance | Insider Monkey | 2026-11-30 |
 | How Risky Is Intel Stock If The Market Turns? | Trefis | 2026-11-30 |
 | How Much More Could You Lose In Micron Stock? | Trefis | 2026-11-30 |
-| The AMDL 2X AMD ETF Has Doubled in 2026. Could This Leveraged AMD Fund Double Again in 2027? | 24/7 Wall St. | 2026-11-30 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $58.94; 52w high $140.94 (-58.18%); 52w low $36.05 (+63.51%) |
-| Trend | -32.84% vs SMA200, -31.20% vs SMA50, +2.89% vs SMA20 |
-| Momentum | RSI(14) 41.8 (neutral) |
-| Volatility | ATR(14) 5.19 (~8.8% of price); beta 2.43 |
-| Setup perspective | -58.18% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $59.20; 52w high $140.94 (-58.00%); 52w low $36.05 (+64.22%) |
+| Trend | -32.55% vs SMA200, -30.91% vs SMA50, +3.31% vs SMA20 |
+| Momentum | RSI(14) 42.2 (neutral) |
+| Volatility | ATR(14) 5.19 (~8.8% of price); beta — |
+| Setup perspective | -58.00% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +14.9% |
-| Month | -36.0% |
-| Quarter | -34.1% |
-| Half Y | -46.1% |
-| 1Y | +60.1% |
-| YTD | +49.7% |
+| Week | +15.4% |
+| Month | -35.7% |
+| Quarter | -33.9% |
+| Half Y | -45.9% |
+| 1Y | +60.8% |
+| YTD | +50.3% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
 |---|---|---|
-| Next earnings | 2027-01-28 | Next scheduled report (Yahoo estimate) |
-| Revenue (ttm) | $59.89B | Revenue growth 20.90% y/y |
-| Profitability | Gross 40.15%, operating 10.32%, net -20.09% | ROA 1.78%, ROE -9.62% |
-| Balance sheet | Cash $54.00B, debt $50.13B | Current ratio 2.21, debt/equity 38.11 |
-| Valuation | P/E —, forward P/E 32.96, P/S 5.23, P/B 2.72 | EV/Sales 5.31, EV/EBITDA 16.61 |
-| Growth expectations | Earnings growth -32.70%, EPS q/q -18.30% | Analyst mean target $89.21 (43 analysts) |
+| Next earnings | — | Next scheduled report (Yahoo estimate) |
+| Revenue (ttm) | — | Revenue growth — y/y |
+| Profitability | Gross —, operating —, net — | ROA —, ROE — |
+| Balance sheet | Cash —, debt — | Current ratio —, debt/equity — |
+| Valuation | P/E —, forward P/E —, P/S —, P/B — | EV/Sales —, EV/EBITDA — |
+| Growth expectations | Earnings growth —, EPS q/q — | Analyst mean target $— (— analysts) |
 
 ## 5. Institutional Investors and Ownership
 | Metric | Value |
 |---|---|
-| Institutional ownership | 69.06% |
-| Insider ownership | 12.91% |
-| Short float | 3.20% |
-| Short ratio (days to cover) | 1.2 |
-
-**Top institutional holders:**
-
-| Holder | Shares | % Out | Reported |
-|---|---|---|---|
-| Blackrock Inc. | 460,492,943 | 8.66% | 2026-09-30 |
-| Vanguard Capital Management LLC | 309,290,682 | 5.82% | 2026-09-30 |
-| State Street Corporation | 223,326,623 | 4.20% | 2026-09-30 |
-| Invesco Ltd. | 169,821,684 | 3.20% | 2026-09-30 |
-| Nvidia Corp                           | 161,082,488 | 3.03% | 2026-09-30 |
-| Geode Capital Management, LLC | 119,071,798 | 2.24% | 2026-09-30 |
-| Capital Research Global Investors | 105,887,008 | 1.99% | 2026-09-30 |
-| FMR, LLC | 101,067,636 | 1.90% | 2026-09-30 |
-| Vanguard Portfolio Management LLC | 99,360,137 | 1.87% | 2026-09-30 |
-| Softbank Group Corporation | 86,956,522 | 1.64% | 2026-09-30 |
+| Institutional ownership | — |
+| Insider ownership | — |
+| Short float | — |
+| Short ratio (days to cover) | — |
 
 ## 6. Risk Review and Setup Plan
-- **Valuation risk:** Forward P/E 32.96, EV/Sales 5.31. Multiple compression is the main downside if growth disappoints.
-- **Volatility risk:** Beta 2.43, ATR 8.8% of price, short float 3.20%. Size positions accordingly.
-- **Profitability risk:** trailing margins are negative; not yet a proven compounding earnings story.
+- **Valuation risk:** Forward P/E —, EV/Sales —. Multiple compression is the main downside if growth disappoints.
+- **Volatility risk:** Beta —, ATR 8.8% of price, short float —. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
-- **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
+- **Macro/sector risk:** broad sector sentiment, interest rates, and policy headlines can move the whole group regardless of company-specific execution.
 
 ### Setup checklist for your journal
 | Question | Pass condition |
@@ -113,36 +97,27 @@ Intel Corporation designs, develops, manufactures, markets, sells, and services 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $58.94 | EV/Sales | 5.31 |
-| Market cap | $313.27B | EV/EBITDA | 16.61 |
-| Beta | 2.43 | Gross margin | 40.15% |
-| RSI(14) | 41.8 | Operating margin | 10.32% |
-| ATR(14) | 5.19 | Profit margin | -20.09% |
-| SMA20 dist | +2.89% | ROA | 1.78% |
-| SMA50 dist | -31.20% | ROE | -9.62% |
-| SMA200 dist | -32.84% | Revenue (ttm) | $59.89B |
-| 52W high | $140.94 | Revenue growth y/y | 20.90% |
-| 52W low | $36.05 | Inst. ownership | 69.06% |
-| P/E (ttm) | — | Insider ownership | 12.91% |
-| Forward P/E | 32.96 | Short float | 3.20% |
-| PEG (trailing) | — | Avg volume | 120,119,998 |
-| P/S | 5.23 | Employees | 81,100 |
-| P/B | 2.72 | Analyst rec (1=buy..5=sell) | 2.5 |
+| Price | $59.20 | EV/Sales | — |
+| Market cap | — | EV/EBITDA | — |
+| Beta | — | Gross margin | — |
+| RSI(14) | 42.2 | Operating margin | — |
+| ATR(14) | 5.19 | Profit margin | — |
+| SMA20 dist | +3.31% | ROA | — |
+| SMA50 dist | -30.91% | ROE | — |
+| SMA200 dist | -32.55% | Revenue (ttm) | — |
+| 52W high | $140.94 | Revenue growth y/y | — |
+| 52W low | $36.05 | Inst. ownership | — |
+| P/E (ttm) | — | Insider ownership | — |
+| Forward P/E | — | Short float | — |
+| PEG (trailing) | — | Avg volume | 0 |
+| P/S | — | Employees | 0 |
+| P/B | — | Analyst rec (1=buy..5=sell) | — |
 
 ## 8. Analyst Actions
-| Date | Action | Firm | Rating change |
-|---|---|---|---|
-| 2026-11-12 | main | B of A Securities | Neutral → Neutral |
-| 2026-10-31 | main | UBS | Neutral → Neutral |
-| 2026-10-31 | down | Freedom Broker | Buy → Hold |
-| 2026-10-30 | main | JP Morgan | Neutral → Neutral |
-| 2026-10-30 | main | Citigroup | Buy → Buy |
-| 2026-10-30 | main | TD Cowen | Hold → Hold |
-| 2026-10-30 | main | DA Davidson | Neutral → Neutral |
-| 2026-10-30 | main | Rosenblatt | Sell → Sell |
+_No recent analyst actions available from Yahoo._
 
 ## 9. Conclusion
-INTC: High momentum / weak fundamentals / fair-to-demanding value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
+INTC: High momentum / mixed fundamentals / low (expensive) value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
 
 ## Sources
 | Source | URL | Used for |

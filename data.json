@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-11-30T12:06:39+00:00",
-  "as_of_local": "2026-11-30 12:06:39 UTC",
+  "as_of_utc": "2026-11-30T12:10:54+00:00",
+  "as_of_local": "2026-11-30 12:10:54 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "CEVA"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -19,16 +21,16 @@
           "published": "2026-11-29T17:58:46Z"
         },
         {
+          "title": "Morgan Stanley just picked this AI chip stock over Nvidia as its new Top Pick",
+          "url": "https://finance.yahoo.com/technology/ai/articles/morgan-stanley-just-picked-ai-115826629.html",
+          "publisher": "Investing.com",
+          "published": "2026-11-30T11:58:26Z"
+        },
+        {
           "title": "Nebius, CoreWeave Risk Nasdaq-100 Removal After AI Selloff",
           "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-coreweave-risk-nasdaq-100-115510339.html",
           "publisher": "GuruFocus.com",
           "published": "2026-11-30T11:55:10Z"
-        },
-        {
-          "title": "Huang's Nvidia Comeback Tour Takes Him to a Hostile Congress",
-          "url": "https://finance.yahoo.com/technology/ai/articles/huang-nvidia-comeback-tour-takes-180000116.html",
-          "publisher": "Bloomberg",
-          "published": "2026-11-29T18:00:00Z"
         }
       ]
     },
@@ -367,34 +369,6 @@
           "published": "2026-11-06T15:24:00Z"
         }
       ]
-    },
-    {
-      "symbol": "CEVA",
-      "name": "CEVA",
-      "price": 23.49,
-      "previous_close": 22.4,
-      "change_pct": 4.87,
-      "market_cap": 670105659.7306252,
-      "headlines": [
-        {
-          "title": "CEVA: 3 Key Takeaways for Long-Term Investors",
-          "url": "https://finance.yahoo.com/technology/ai/articles/ceva-3-key-takeaways-long-223124392.html",
-          "publisher": "Motley Fool",
-          "published": "2026-11-29T22:31:24Z"
-        },
-        {
-          "title": "Why Is CEVA (CEVA) Stock Down Today? AI Chip Selloff Drags Shares",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/why-ceva-ceva-stock-down-204653822.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-11-24T20:46:53Z"
-        },
-        {
-          "title": "Nvidia News Has Investors Rethinking These U.S. AI Chip Stocks",
-          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-news-investors-rethinking-u-070751605.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-11-23T07:07:51Z"
-        }
-      ]
     }
   ],
   "etfs": [
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 59262.2,
-      "change_pct": -1.16
+      "price": 59161.71,
+      "change_pct": -1.33
     },
     {
       "label": "Gold",
-      "price": 3681.0,
-      "change_pct": 1.14
+      "price": 3677.7,
+      "change_pct": 1.05
     },
     {
       "label": "Nasdaq100",

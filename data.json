@@ -1,16 +1,16 @@
 {
-  "as_of_utc": "2026-12-01T14:41:34+00:00",
-  "as_of_local": "2026-12-01 14:41:34 UTC",
+  "as_of_utc": "2026-12-01T14:46:42+00:00",
+  "as_of_local": "2026-12-01 14:46:42 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
       "name": "NVIDIA",
-      "price": 156.08,
+      "price": 157.24,
       "previous_close": 152.55,
-      "change_pct": 2.31,
-      "market_cap": 3767064643432.617,
+      "change_pct": 3.07,
+      "market_cap": 3796753559738.159,
       "headlines": [
         {
           "title": "Nvidia CEO Jensen Huang testifies as company's GTC event kicks off in DC",
@@ -19,27 +19,33 @@
           "published": "2026-12-01T14:35:29Z"
         },
         {
+          "title": "Jensen Huang says he didn't share sensitive info with alleged Chinese spy",
+          "url": "https://finance.yahoo.com/video/jensen-huang-says-he-didnt-share-sensitive-info-with-alleged-chinese-spy-144032362.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-01T14:40:32Z"
+        },
+        {
           "title": "Nvidia CEO Jensen Huang says he did not believe Alice Huang was a spy ahead of hearing",
           "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-says-he-did-not-believe-alice-huang-was-a-spy-ahead-of-hearing-141513808.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-01T14:15:13Z"
-        },
-        {
-          "title": "Chip stocks rise amid Jensen Huang's appearance before Congress",
-          "url": "https://finance.yahoo.com/news/chip-stocks-rise-amid-jensen-huangs-appearance-before-congress-140520046.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-01T14:05:20Z"
         }
       ]
     },
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
-      "price": 369.24,
+      "price": 371.84,
       "previous_close": 365.37,
-      "change_pct": 1.06,
-      "market_cap": 1914327213741.119,
+      "change_pct": 1.77,
+      "market_cap": 1926826632650.0903,
       "headlines": [
+        {
+          "title": "Cerebras Soars 18% on Nvidia Inference Deal: CTO Says Each Model Generation \u201cChanges the Shape of Inference\u201d",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cerebras-soars-18-nvidia-inference-143410219.html",
+          "publisher": "TIKR",
+          "published": "2026-12-01T14:34:10Z"
+        },
         {
           "title": "Taiwan Semiconductor\u2019s Selloff Looks Familiar. Here\u2019s What Happened Last Time We Said Buy the Fear.",
           "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-selloff-looks-familiar-130501360.html",
@@ -51,22 +57,16 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-nvidia-reach-20-trillion-123413362.html",
           "publisher": "TIKR",
           "published": "2026-12-01T12:34:13Z"
-        },
-        {
-          "title": "Taiwan Semiconductor Will Cross $200B in Annual Revenue Before ASML Reaches $60B\u2014Making Foundry Scale the Faster Cash-Growth Bet",
-          "url": "https://finance.yahoo.com/technology/articles/taiwan-semiconductor-cross-200b-annual-121515537.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-01T12:15:15Z"
         }
       ]
     },
     {
       "symbol": "AVGO",
       "name": "Broadcom",
-      "price": 331.56,
+      "price": 334.3,
       "previous_close": 324.3,
-      "change_pct": 2.24,
-      "market_cap": 1581742284903.6746,
+      "change_pct": 3.09,
+      "market_cap": 1595275484780.6553,
       "headlines": [
         {
           "title": "Chip stocks rise amid Jensen Huang's appearance before Congress",
@@ -91,10 +91,10 @@
     {
       "symbol": "MU",
       "name": "Micron Technology",
-      "price": 695.04,
+      "price": 702.2,
       "previous_close": 690.46,
-      "change_pct": 0.66,
-      "market_cap": 788802068387.9458,
+      "change_pct": 1.7,
+      "market_cap": 795997513140.6656,
       "headlines": [
         {
           "title": "Chip stocks rise amid Jensen Huang's appearance before Congress",
@@ -119,10 +119,10 @@
     {
       "symbol": "AMD",
       "name": "AMD",
-      "price": 437.54,
+      "price": 444.73,
       "previous_close": 427.78,
-      "change_pct": 2.28,
-      "market_cap": 723858141539.7393,
+      "change_pct": 3.96,
+      "market_cap": 735461480592.6351,
       "headlines": [
         {
           "title": "Chip stocks rise amid Jensen Huang's appearance before Congress",
@@ -131,26 +131,26 @@
           "published": "2026-12-01T14:05:20Z"
         },
         {
+          "title": "Cerebras Soars 18% on Nvidia Inference Deal: CTO Says Each Model Generation \u201cChanges the Shape of Inference\u201d",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cerebras-soars-18-nvidia-inference-143410219.html",
+          "publisher": "TIKR",
+          "published": "2026-12-01T14:34:10Z"
+        },
+        {
           "title": "Stock Market Today: S&P 500 Looks to Put Worst November Since 2008 Behind It as Nvidia Surges",
           "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-p-500-141549545.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-01T14:15:49Z"
-        },
-        {
-          "title": "NVIDIA Rises 4% Despite Michael Burry\u2019s Warning on Falling AI Chip Rental Prices; AMD Gains 3%, Broadcom Advances 2%",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-rises-4-despite-michael-140910722.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-01T14:09:10Z"
         }
       ]
     },
     {
       "symbol": "INTC",
       "name": "Intel",
-      "price": 60.18,
+      "price": 60.67,
       "previous_close": 59.2,
-      "change_pct": 1.65,
-      "market_cap": 319936423377.9907,
+      "change_pct": 2.47,
+      "market_cap": 322142153244.01855,
       "headlines": [
         {
           "title": "Chip stocks rise amid Jensen Huang's appearance before Congress",
@@ -175,10 +175,10 @@
     {
       "symbol": "ARM",
       "name": "Arm Holdings",
-      "price": 173.27,
+      "price": 174.48,
       "previous_close": 171.32,
-      "change_pct": 1.14,
-      "market_cap": 185334707183.8379,
+      "change_pct": 1.84,
+      "market_cap": 186704305877.68555,
       "headlines": [
         {
           "title": "Dear Arm Stock Fans, Nvidia\u2019s CEO Drama May Have Just Handed You a Huge Win",
@@ -203,10 +203,10 @@
     {
       "symbol": "QCOM",
       "name": "Qualcomm",
-      "price": 169.9,
+      "price": 170.49,
       "previous_close": 170.73,
-      "change_pct": -0.49,
-      "market_cap": 181686003265.38086,
+      "change_pct": -0.14,
+      "market_cap": 182435000000.0,
       "headlines": [
         {
           "title": "Investors Heavily Search QUALCOMM Incorporated (QCOM): Here is What You Need to Know",
@@ -231,11 +231,17 @@
     {
       "symbol": "MRVL",
       "name": "Marvell Technology",
-      "price": 147.95,
+      "price": 149.82,
       "previous_close": 144.93,
-      "change_pct": 2.08,
-      "market_cap": 133048376577.9519,
+      "change_pct": 3.37,
+      "market_cap": 134739034693.20526,
       "headlines": [
+        {
+          "title": "Credo Is Still Down 15% in 2026: Will Its Dec. 1 Report Mark the Bottom?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/credo-still-down-15-2026-143619146.html",
+          "publisher": "TIKR",
+          "published": "2026-12-01T14:36:19Z"
+        },
         {
           "title": "Chip Stocks Just Fell More Than 10% for a Second Straight Month, a First Since 2008",
           "url": "https://finance.yahoo.com/markets/stocks/articles/chip-stocks-just-fell-more-142800678.html",
@@ -247,22 +253,16 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-spx-looks-snap-142015908.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-01T14:20:15Z"
-        },
-        {
-          "title": "What Happens To Marvell Stock After A Bad Report?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/happens-marvell-stock-bad-report-140213559.html",
-          "publisher": "Trefis",
-          "published": "2026-12-01T14:02:13Z"
         }
       ]
     },
     {
       "symbol": "NXPI",
       "name": "NXP Semiconductors",
-      "price": 260.86,
+      "price": 262.93,
       "previous_close": 257.75,
-      "change_pct": 1.21,
-      "market_cap": 65750538757.49756,
+      "change_pct": 2.01,
+      "market_cap": 66272290288.74878,
       "headlines": [
         {
           "title": "Is ADI Stock Still Worth Owning After Its Quarter?",
@@ -287,38 +287,38 @@
     {
       "symbol": "LSCC",
       "name": "Lattice Semiconductor",
-      "price": 116.04,
+      "price": 116.71,
       "previous_close": 114.41,
-      "change_pct": 1.42,
-      "market_cap": 16474002048.953018,
+      "change_pct": 2.01,
+      "market_cap": 16599160266.39849,
       "headlines": [
+        {
+          "title": "Lattice Semiconductor (LSCC) Recently Broke Out Above the 20-Day Moving Average",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-lscc-recently-broke-133502995.html",
+          "publisher": "Zacks",
+          "published": "2026-12-01T13:35:02Z"
+        },
+        {
+          "title": "Lattice Semiconductor (LSCC) Recently Broke Out Above the 50-Day Moving Average",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-lscc-recently-broke-133002661.html",
+          "publisher": "Zacks",
+          "published": "2026-12-01T13:30:02Z"
+        },
         {
           "title": "How Much Upside is Left in Lattice (LSCC)? Wall Street Analysts Think 55.51%",
           "url": "https://finance.yahoo.com/markets/stocks/articles/much-upside-left-lattice-lscc-135503710.html",
           "publisher": "Zacks",
           "published": "2026-11-30T13:55:03Z"
-        },
-        {
-          "title": "If You Invested $1000 in Lattice Semiconductor 10 Years Ago, This Is How Much You'd Have Now",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/invested-1000-lattice-semiconductor-10-123003915.html",
-          "publisher": "Zacks",
-          "published": "2026-11-30T12:30:03Z"
-        },
-        {
-          "title": "3 AI Infrastructure Stocks With Revenue Growth Up To 168%",
-          "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-revenue-100924358.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-11-26T10:09:24Z"
         }
       ]
     },
     {
       "symbol": "AVAV",
       "name": "AeroVironment",
-      "price": 102.19,
+      "price": 103.28,
       "previous_close": 100.26,
-      "change_pct": 1.92,
-      "market_cap": 5214203947.653763,
+      "change_pct": 3.01,
+      "market_cap": 5248762040.52301,
       "headlines": [
         {
           "title": "Red Cat Soars 18% as Beaten-Down Drone Stocks Rebound; Unusual Machines Rises 5%, AeroVironment Climbs 4%",
@@ -343,10 +343,10 @@
     {
       "symbol": "SYNA",
       "name": "Synaptics",
-      "price": 116.55,
+      "price": 116.69,
       "previous_close": 116.38,
-      "change_pct": 0.15,
-      "market_cap": 4630358661.041809,
+      "change_pct": 0.27,
+      "market_cap": 4635920629.033447,
       "headlines": [
         {
           "title": "3 AI Stocks With Revenue Growth Up To 34%",
@@ -371,10 +371,10 @@
     {
       "symbol": "CEVA",
       "name": "CEVA",
-      "price": 25.17,
+      "price": 25.45,
       "previous_close": 24.79,
-      "change_pct": 1.53,
-      "market_cap": 718034318.1522255,
+      "change_pct": 2.68,
+      "market_cap": 726161757.4935417,
       "headlines": [
         {
           "title": "CEVA: 3 Key Takeaways for Long-Term Investors",
@@ -401,16 +401,16 @@
     {
       "symbol": "DRAM",
       "name": "Roundhill Memory ETF",
-      "price": 41.15,
-      "change_pct": 0.54,
+      "price": 41.5,
+      "change_pct": 1.39,
       "holdings": [
         {
           "symbol": "MU",
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": 0.66,
-          "price": 695.04,
+          "change_pct": 1.7,
+          "price": 702.2,
           "currency": "USD"
         },
         {
@@ -454,8 +454,8 @@
           "name": "Seagate Technology Holdings",
           "short": "Seagate",
           "weight_pct": 4.09,
-          "change_pct": -0.47,
-          "price": 560.96,
+          "change_pct": 0.08,
+          "price": 564.05,
           "currency": "USD"
         },
         {
@@ -463,8 +463,8 @@
           "name": "Western Digital",
           "short": "Western",
           "weight_pct": 3.67,
-          "change_pct": 0.16,
-          "price": 322.15,
+          "change_pct": 0.58,
+          "price": 323.5,
           "currency": "USD"
         },
         {
@@ -491,16 +491,16 @@
   "etf": {
     "symbol": "DRAM",
     "name": "Roundhill Memory ETF",
-    "price": 41.15,
-    "change_pct": 0.54,
+    "price": 41.5,
+    "change_pct": 1.39,
     "holdings": [
       {
         "symbol": "MU",
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": 0.66,
-        "price": 695.04,
+        "change_pct": 1.7,
+        "price": 702.2,
         "currency": "USD"
       },
       {
@@ -544,8 +544,8 @@
         "name": "Seagate Technology Holdings",
         "short": "Seagate",
         "weight_pct": 4.09,
-        "change_pct": -0.47,
-        "price": 560.96,
+        "change_pct": 0.08,
+        "price": 564.05,
         "currency": "USD"
       },
       {
@@ -553,8 +553,8 @@
         "name": "Western Digital",
         "short": "Western",
         "weight_pct": 3.67,
-        "change_pct": 0.16,
-        "price": 322.15,
+        "change_pct": 0.58,
+        "price": 323.5,
         "currency": "USD"
       },
       {
@@ -580,23 +580,23 @@
   "tape": [
     {
       "label": "SPX",
-      "price": 7368.65,
-      "change_pct": 0.33
+      "price": 7380.06,
+      "change_pct": 0.48
     },
     {
       "label": "BTC",
-      "price": 60418.58,
-      "change_pct": 1.48
+      "price": 60755.49,
+      "change_pct": 2.05
     },
     {
       "label": "Gold",
-      "price": 3656.8,
-      "change_pct": -0.25
+      "price": 3653.4,
+      "change_pct": -0.34
     },
     {
       "label": "Nasdaq100",
-      "price": 27142.27,
-      "change_pct": 0.28
+      "price": 27211.68,
+      "change_pct": 0.54
     }
   ]
 }

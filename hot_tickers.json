@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-01T08:04:57+00:00",
+  "as_of": "2026-12-01T08:20:16+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -41,6 +41,22 @@
   },
   {
    "rank": 3,
+   "ticker": "MU",
+   "company": "Micron Technology Inc",
+   "move_pct": 6.73,
+   "price": 690.46,
+   "volume": 41414300,
+   "volume_vs_avg": "~1.2x",
+   "heat_score": 45,
+   "direction": "up",
+   "why": "Zacks.com featured highlights include Micron, NVIDIA and Microsoft",
+   "catalyst_type": "momentum_narrative",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-micron-065600496.html",
+   "published": "2026-12-01T06:56:00+00:00",
+   "sector": "AI Chips & Compute"
+  },
+  {
+   "rank": 4,
    "ticker": "SKHY",
    "company": "SK hynix Inc (ADR)",
    "move_pct": 6.66,

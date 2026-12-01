@@ -24,7 +24,7 @@ sys.path.insert(0, HERE)
 os.chdir(HERE)
 
 import yfinance as yf
-from live_bar import with_live_bar
+from live_bar import perf_chips, with_live_bar
 
 
 def load(path):
@@ -74,7 +74,7 @@ def main():
         if t.get("yf") and t.get("base_close"):
             base_ref[t["yf"]] = t["base_close"]
 
-    px = yf.download(symbols, period="5d", interval="1d", auto_adjust=True,
+    px = yf.download(symbols, period="1y", interval="1d", auto_adjust=True,
                      progress=False, group_by="ticker", threads=True)
 
     # during pre/after-market, daily bars are frozen at the last official close
@@ -138,7 +138,7 @@ def main():
                 x = (now_px / base - 1) * 100
                 if abs(x) < 40 and base > 0:
                     last, chg = now_px, x
-            quotes[sym] = (last, chg, int(v.iloc[-1]) if len(v) else None)
+            quotes[sym] = (last, chg, int(v.iloc[-1]) if len(v) else None, perf_chips(c, last))
         except Exception:
             continue
 
@@ -152,7 +152,7 @@ def main():
         q = quotes.get(t["ticker"])
         if not q:
             continue
-        last, chg, vol = q
+        last, chg, vol, perf = q
         old = t.get("price")
         if old and old > 0 and last > 0 and t.get("market_cap_b"):
             # cap is split-invariant — only scale by the price ratio while it's
@@ -166,6 +166,7 @@ def main():
         t["change_pct"] = round(chg, 2)
         if vol is not None:
             t["volume"] = vol
+        t["perf"] = perf
         patched += 1
 
     stamp = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")

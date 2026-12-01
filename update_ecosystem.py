@@ -61,13 +61,15 @@ def main():
     # Premarket / after-hours: update_quotes owns the live extended-session
     # price and change in this file; keep them instead of flapping to the close.
     ext = session_now() in ("pre", "post")
-    held = {}
-    if ext:
-        try:
-            held = {t["ticker"]: (t["price"], t["change_pct"])
-                    for t in json.load(open("ecosystem.json"))["tickers"]}
-        except Exception:
-            held = {}
+    held, held_perf = {}, {}
+    try:
+        for t in json.load(open("ecosystem.json"))["tickers"]:
+            if ext:
+                held[t["ticker"]] = (t["price"], t["change_pct"])
+            if (t.get("perf") or {}).get("1W") is not None:
+                held_perf[t["ticker"]] = t["perf"]
+    except Exception:
+        pass
     px = yf.download(ECOSYSTEM, period="1y", interval="1d", auto_adjust=True,
                      progress=False, group_by="ticker", threads=True)
     out, failed = [], []
@@ -136,6 +138,8 @@ def main():
     for t in out:
         if t["ticker"] in held:
             t["price"], t["change_pct"] = held[t["ticker"]]
+        if t["ticker"] in held_perf:
+            t["perf"] = held_perf[t["ticker"]]
     out.sort(key=lambda t: -(t["market_cap_b"] or 0))
     json.dump({
         "meta": {"label": "NVIDIA Ecosystem", "count": len(out),

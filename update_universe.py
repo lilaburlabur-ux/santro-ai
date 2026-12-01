@@ -129,8 +129,11 @@ def main():
                     if len(c) > nbars:
                         return round((last / float(c.iloc[-1 - nbars]) - 1) * 100, 1)
                     return None
-                t["perf"] = {"1W": perf(5), "1M": perf(21),
-                             "1Y": round((last / float(c.iloc[0]) - 1) * 100, 1) if len(c) > 200 else None}
+                # performance is owned by update_quotes (refreshed every few minutes);
+                # compute here only for a ticker that has none yet
+                if not (t.get("perf") or {}).get("1W"):
+                    t["perf"] = {"1W": perf(5), "1M": perf(21),
+                                 "1Y": round((last / float(c.iloc[0]) - 1) * 100, 1) if len(c) > 200 else None}
                 # sample from the END so the latest bar is always included
                 tail = c.iloc[-60:]
                 step = max(1, len(tail) // 30)

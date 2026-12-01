@@ -50,3 +50,11 @@ def session_now():
     if 960 <= m < 1200:
         return "post"
     return "closed"
+
+
+def perf_chips(c, last):
+    """1W / 1M / 1Y % from daily closes c, measured against the live price `last`."""
+    def back(n):
+        return round((last / float(c.iloc[-1 - n]) - 1) * 100, 1) if len(c) > n else None
+    return {"1W": back(5), "1M": back(21),
+            "1Y": round((last / float(c.iloc[0]) - 1) * 100, 1) if len(c) > 200 else None}

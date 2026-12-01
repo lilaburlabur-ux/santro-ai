@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-01T22:51:46+00:00",
-  "as_of_local": "2026-12-01 22:51:46 UTC",
+  "as_of_utc": "2026-12-01T22:56:56+00:00",
+  "as_of_local": "2026-12-01 22:56:56 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AVAV"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -103,16 +105,16 @@
           "published": "2026-12-01T17:13:34Z"
         },
         {
+          "title": "GitLab Stock Rises 30% Because Its Earnings Report Had Something for Everyone",
+          "url": "https://www.barrons.com/articles/gitlab-earnings-stock-price-9116f365?siteid=yhoof2&yptr=yahoo",
+          "publisher": "Barrons.com",
+          "published": "2026-12-01T22:52:00Z"
+        },
+        {
           "title": "SK Hynix Soars 5%, Micron Up 6% on Record Korean Chip Exports and HBM Pricing",
           "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-soars-5-micron-215158830.html",
           "publisher": "TIKR",
           "published": "2026-12-01T21:51:58Z"
-        },
-        {
-          "title": "Gavin Baker Floated a Day When \u201cMicron Just Goes Private.\u201d Here\u2019s the Math at 3.9x Earnings",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/gavin-baker-floated-day-micron-213522268.html",
-          "publisher": "TIKR",
-          "published": "2026-12-01T21:35:22Z"
         }
       ]
     },
@@ -246,13 +248,13 @@
           "title": "Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound",
           "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-bloom-energy-lead-ai-rebound-okta/?src=A00220&yptr=yahoo",
           "publisher": "Investor's Business Daily",
-          "published": "2026-12-01T22:34:12Z"
+          "published": "2026-12-01T22:49:02Z"
         },
         {
-          "title": "Stock Market Today, Dec. 1: Marvell Technology Surges 6% Ahead of Earnings on AI Infrastructure Demand",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-1-221559367.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-01T22:15:59Z"
+          "title": "Marvell Reports Higher Third-Quarter Revenue on Strong Data-Center Demand",
+          "url": "https://www.wsj.com/business/earnings/marvell-reports-higher-third-quarter-revenue-on-strong-data-center-demand-d8f06ef4?siteid=yhoof2&yptr=yahoo",
+          "publisher": "The Wall Street Journal",
+          "published": "2026-12-01T22:39:00Z"
         }
       ]
     },
@@ -309,34 +311,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/much-upside-left-lattice-lscc-135503710.html",
           "publisher": "Zacks",
           "published": "2026-11-30T13:55:03Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AVAV",
-      "name": "AeroVironment",
-      "price": 102.93,
-      "previous_close": 100.26,
-      "change_pct": 2.66,
-      "market_cap": 5230974872.369247,
-      "headlines": [
-        {
-          "title": "Red Cat Soars 18% as Beaten-Down Drone Stocks Rebound; Unusual Machines Rises 5%, AeroVironment Climbs 4%",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/red-cat-soars-18-beaten-185133812.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-11-30T18:51:33Z"
-        },
-        {
-          "title": "Caught Out By AeroVironment's 66% Fall? Here's What Bears Saw",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/caught-aerovironments-66-fall-heres-120822638.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-11-28T12:08:22Z"
-        },
-        {
-          "title": "Ondas Rises 4% as It Tries to Snap a Three-Week Losing Streak; Unusual Machines Gains 2%, Red Cat Ticks Up",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ondas-rises-4-tries-snap-150216429.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-11-27T15:02:16Z"
         }
       ]
     },
@@ -445,8 +419,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 4.5,
-          "price": 93.87,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -535,8 +509,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 4.5,
-        "price": 93.87,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 59664.57,
-      "change_pct": 0.22
+      "price": 59748.03,
+      "change_pct": 0.36
     },
     {
       "label": "Gold",

@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-01T02:50:24+00:00",
-  "as_of_local": "2026-12-01 02:50:24 UTC",
+  "as_of_utc": "2026-12-01T03:01:49+00:00",
+  "as_of_local": "2026-12-01 03:01:49 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -153,12 +153,6 @@
       "market_cap": 314648004055.0232,
       "headlines": [
         {
-          "title": "Acorns CEO: You should get to decide where your tax dollars go",
-          "url": "https://finance.yahoo.com/video/acorns-ceo-you-should-get-to-decide-where-your-tax-dollars-go-153852375.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-11-30T11:00:00Z"
-        },
-        {
           "title": "What Is SK Hynix (KOSE:A000660) Signaling With Its Bigger Buyback And First US Fab?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-kose-a000660-signaling-011143708.html",
           "publisher": "Simply Wall St.",
@@ -169,6 +163,12 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/intel-corporation-intc-officially-7-224239708.html",
           "publisher": "Insider Monkey",
           "published": "2026-11-30T22:42:39Z"
+        },
+        {
+          "title": "Billionaire Steve Cohen\u2019s 5 Biggest Stock Bets for 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-steve-cohen-5-biggest-215308185.html",
+          "publisher": "Insider Monkey",
+          "published": "2026-11-30T21:53:08Z"
         }
       ]
     },
@@ -418,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 5.66,
-          "price": 1307000.0,
+          "change_pct": 6.14,
+          "price": 1313000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 2.92,
-          "price": 197300.0,
+          "change_pct": 2.79,
+          "price": 197050.0,
           "currency": "KRW"
         },
         {
@@ -481,8 +481,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": 8.77,
-          "price": 124.0,
+          "change_pct": 9.65,
+          "price": 125.0,
           "currency": "TWD"
         }
       ]
@@ -508,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 5.66,
-        "price": 1307000.0,
+        "change_pct": 6.14,
+        "price": 1313000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 2.92,
-        "price": 197300.0,
+        "change_pct": 2.79,
+        "price": 197050.0,
         "currency": "KRW"
       },
       {
@@ -571,8 +571,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": 8.77,
-        "price": 124.0,
+        "change_pct": 9.65,
+        "price": 125.0,
         "currency": "TWD"
       }
     ]
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 60313.6,
-      "change_pct": 0.59
+      "price": 60184.93,
+      "change_pct": 0.38
     },
     {
       "label": "Gold",
-      "price": 3639.9,
-      "change_pct": 0.01
+      "price": 3649.2,
+      "change_pct": 0.26
     },
     {
       "label": "Nasdaq100",

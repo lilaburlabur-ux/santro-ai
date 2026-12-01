@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-01T23:06:54+00:00",
-  "as_of_local": "2026-12-01 23:06:54 UTC",
+  "as_of_utc": "2026-12-01T23:11:57+00:00",
+  "as_of_local": "2026-12-01 23:11:57 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "CEVA"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -367,34 +369,6 @@
           "published": "2026-11-06T15:24:00Z"
         }
       ]
-    },
-    {
-      "symbol": "CEVA",
-      "name": "CEVA",
-      "price": 26.22,
-      "previous_close": 24.79,
-      "change_pct": 5.77,
-      "market_cap": 747985104.6918755,
-      "headlines": [
-        {
-          "title": "CEVA: 3 Key Takeaways for Long-Term Investors",
-          "url": "https://finance.yahoo.com/technology/ai/articles/ceva-3-key-takeaways-long-223124392.html",
-          "publisher": "Motley Fool",
-          "published": "2026-11-29T22:31:24Z"
-        },
-        {
-          "title": "Why Is CEVA (CEVA) Stock Down Today? AI Chip Selloff Drags Shares",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/why-ceva-ceva-stock-down-204653822.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-11-24T20:46:53Z"
-        },
-        {
-          "title": "Nvidia News Has Investors Rethinking These U.S. AI Chip Stocks",
-          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-news-investors-rethinking-u-070751605.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-11-23T07:07:51Z"
-        }
-      ]
     }
   ],
   "etfs": [
@@ -445,8 +419,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 4.5,
+          "price": 93.87,
           "currency": "USD"
         },
         {
@@ -535,8 +509,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 4.5,
+        "price": 93.87,
         "currency": "USD"
       },
       {
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 59754.62,
-      "change_pct": 0.37
+      "price": 59712.67,
+      "change_pct": 0.3
     },
     {
       "label": "Gold",
-      "price": 3632.0,
-      "change_pct": -0.92
+      "price": 3631.0,
+      "change_pct": -0.95
     },
     {
       "label": "Nasdaq100",

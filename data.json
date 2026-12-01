@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-01T23:42:31+00:00",
-  "as_of_local": "2026-12-01 23:42:31 UTC",
+  "as_of_utc": "2026-12-01T23:47:43+00:00",
+  "as_of_local": "2026-12-01 23:47:43 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "MRVL"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -227,6 +225,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-stock-buy-today-just-171816516.html",
           "publisher": "Trefis",
           "published": "2026-12-01T17:18:16Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MRVL",
+      "name": "Marvell Technology",
+      "price": 153.67,
+      "previous_close": 144.93,
+      "change_pct": 6.03,
+      "market_cap": 138267021439.41946,
+      "headlines": [
+        {
+          "title": "Marvell stock tumbles as Q3 results narrowly top estimates",
+          "url": "https://finance.yahoo.com/markets/stocks/article/marvell-stock-tumbles-as-q3-results-narrowly-top-estimates-212417597.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-01T21:24:17Z"
+        },
+        {
+          "title": "Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound; Warren Buffett Dies",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-bloom-energy-lead-ai-rebound-okta/?src=A00220&yptr=yahoo",
+          "publisher": "Investor's Business Daily",
+          "published": "2026-12-01T23:33:27Z"
+        },
+        {
+          "title": "Marvell Technology Inc (MRVL) (Q3 2027) Earnings Call Highlights: Record $3. ...",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-technology-inc-mrvl-q3-232026439.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-12-01T23:20:26Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 59547.23,
-      "change_pct": 0.02
+      "price": 59535.45,
+      "change_pct": -0.0
     },
     {
       "label": "Gold",
-      "price": 3626.9,
-      "change_pct": -1.06
+      "price": 3626.2,
+      "change_pct": -1.08
     },
     {
       "label": "Nasdaq100",

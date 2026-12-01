@@ -4,8 +4,8 @@ Signed file: `AVAV.research.01.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $100.26 (2026-12-01, ~15-min delayed) |
-| Market cap | $5.10B |
+| Current price | $102.79 (2026-12-01, ~15-min delayed) |
+| Market cap | $5.22B |
 | Sector / Industry | Industrials / Aerospace & Defense |
 | Main theme | Aerospace & Defense — see catalysts below |
 | Current stance | Low technical momentum, weak fundamentals, value: fair-to-demanding, risk: high. |
@@ -15,11 +15,11 @@ Signed file: `AVAV.research.01.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-39.93%) with negative half-year (-50.87%). |
-| Fresh setup quality | Poor / broken | -74.48% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-38.15%) with negative half-year (-49.70%). |
+| Fresh setup quality | Poor / broken | -73.84% from 52w high — base needs to rebuild. |
 | Fundamental quality | Weak | Negative profit margin (-10.13%). |
-| Value attractiveness | Fair-to-demanding | Forward P/E 22.74, EV/Sales 2.67. |
-| Risk level | High | Beta 1.40, ATR 7.6% of price, short float 14.54%. |
+| Value attractiveness | Fair-to-demanding | Forward P/E 23.32, EV/Sales 2.67. |
+| Risk level | High | Beta 1.40, ATR 7.2% of price, short float 14.54%. |
 
 **Bottom line:** Low technical momentum, weak fundamentals, value: fair-to-demanding, risk: high.
 
@@ -44,22 +44,22 @@ AeroVironment, Inc., a defense technology provider, designs, develops, produces,
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $100.26; 52w high $392.86 (-74.48%); 52w low $86.79 (+15.52%) |
-| Trend | -39.93% vs SMA200, -19.20% vs SMA50, -6.87% vs SMA20 |
-| Momentum | RSI(14) 42.0 (neutral) |
-| Volatility | ATR(14) 7.60 (~7.6% of price); beta 1.40 |
-| Setup perspective | -74.48% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $102.79; 52w high $392.86 (-73.84%); 52w low $86.79 (+18.44%) |
+| Trend | -38.15% vs SMA200, -16.38% vs SMA50, -3.61% vs SMA20 |
+| Momentum | RSI(14) 44.3 (neutral) |
+| Volatility | ATR(14) 7.38 (~7.2% of price); beta 1.40 |
+| Setup perspective | -73.84% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +15.5% |
-| Month | -25.7% |
-| Quarter | -32.4% |
-| Half Y | -50.9% |
-| 1Y | -64.1% |
-| YTD | -60.9% |
+| Week | +13.4% |
+| Month | -18.5% |
+| Quarter | -28.7% |
+| Half Y | -49.7% |
+| 1Y | -63.2% |
+| YTD | -59.9% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ AeroVironment, Inc., a defense technology provider, designs, develops, produces,
 | Revenue (ttm) | $2.00B | Revenue growth 5.70% y/y |
 | Profitability | Gross 26.47%, operating -0.60%, net -10.13% | ROA -0.13%, ROE -4.60% |
 | Balance sheet | Cash $580.23M, debt $850.82M | Current ratio 4.26, debt/equity 19.35 |
-| Valuation | P/E —, forward P/E 22.74, P/S 2.54, P/B 1.15 | EV/Sales 2.67, EV/EBITDA 24.44 |
+| Valuation | P/E —, forward P/E 23.32, P/S 2.61, P/B 1.18 | EV/Sales 2.67, EV/EBITDA 24.44 |
 | Growth expectations | Earnings growth —, EPS q/q — | Analyst mean target $210.86 (24 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,8 +95,8 @@ AeroVironment, Inc., a defense technology provider, designs, develops, produces,
 | Alyeska Investment Group, L.p. | 639,382 | 1.26% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Valuation risk:** Forward P/E 22.74, EV/Sales 2.67. Multiple compression is the main downside if growth disappoints.
-- **Volatility risk:** Beta 1.40, ATR 7.6% of price, short float 14.54%. Size positions accordingly.
+- **Valuation risk:** Forward P/E 23.32, EV/Sales 2.67. Multiple compression is the main downside if growth disappoints.
+- **Volatility risk:** Beta 1.40, ATR 7.2% of price, short float 14.54%. Size positions accordingly.
 - **Short interest risk:** short float 14.54% can fuel squeezes both ways around news.
 - **Profitability risk:** trailing margins are negative; not yet a proven compounding earnings story.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
@@ -114,21 +114,21 @@ AeroVironment, Inc., a defense technology provider, designs, develops, produces,
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $100.26 | EV/Sales | 2.67 |
-| Market cap | $5.10B | EV/EBITDA | 24.44 |
+| Price | $102.79 | EV/Sales | 2.67 |
+| Market cap | $5.22B | EV/EBITDA | 24.44 |
 | Beta | 1.40 | Gross margin | 26.47% |
-| RSI(14) | 42.0 | Operating margin | -0.60% |
-| ATR(14) | 7.60 | Profit margin | -10.13% |
-| SMA20 dist | -6.87% | ROA | -0.13% |
-| SMA50 dist | -19.20% | ROE | -4.60% |
-| SMA200 dist | -39.93% | Revenue (ttm) | $2.00B |
+| RSI(14) | 44.3 | Operating margin | -0.60% |
+| ATR(14) | 7.38 | Profit margin | -10.13% |
+| SMA20 dist | -3.61% | ROA | -0.13% |
+| SMA50 dist | -16.38% | ROE | -4.60% |
+| SMA200 dist | -38.15% | Revenue (ttm) | $2.00B |
 | 52W high | $392.86 | Revenue growth y/y | 5.70% |
 | 52W low | $86.79 | Inst. ownership | 91.68% |
 | P/E (ttm) | — | Insider ownership | 0.90% |
-| Forward P/E | 22.74 | Short float | 14.54% |
-| PEG (trailing) | 0.75 | Avg volume | 1,680,609 |
-| P/S | 2.54 | Employees | 3,991 |
-| P/B | 1.15 | Analyst rec (1=buy..5=sell) | 1.6 |
+| Forward P/E | 23.32 | Short float | 14.54% |
+| PEG (trailing) | 0.75 | Avg volume | 1,704,438 |
+| P/S | 2.61 | Employees | 3,991 |
+| P/B | 1.18 | Analyst rec (1=buy..5=sell) | 1.6 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

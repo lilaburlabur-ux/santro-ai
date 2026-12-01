@@ -4,8 +4,8 @@ Signed file: `TSM.research.01.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $365.37 (2026-12-01, ~15-min delayed) |
-| Market cap | $1.89T |
+| Current price | $378.17 (2026-12-01, ~15-min delayed) |
+| Market cap | $1.96T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, strong fundamentals, value: reasonable, risk: high. |
@@ -15,11 +15,11 @@ Signed file: `TSM.research.01.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-9.14%) with negative half-year (-15.71%). |
-| Fresh setup quality | Moderate / wait | -24.79% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | Low | Below SMA200 (-5.98%) with negative half-year (-14.91%). |
+| Fresh setup quality | Moderate / wait | -22.16% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Strong | Profit margin 51.12%, revenue growth 50.90%. |
-| Value attractiveness | Reasonable | Forward P/E 15.60, EV/Sales 2.48. |
-| Risk level | High | Beta 1.23, ATR 6.0% of price, short float 0.69%. |
+| Value attractiveness | Reasonable | Forward P/E 16.15, EV/Sales 2.48. |
+| Risk level | High | Beta 1.23, ATR 5.6% of price, short float 0.69%. |
 
 **Bottom line:** Low technical momentum, strong fundamentals, value: reasonable, risk: high.
 
@@ -36,30 +36,30 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 
 | Headline | Source | Date |
 |---|---|---|
-| Market Chatter: Update: Amazon Prepares to Sell AI Chips to Outside Customers | MT Newswires | 2026-12-01 |
-| Warning for TSMC: SemiAnalysis Sees “Order Cancellations and Freezes” After a US Rule on Chinese Chip Designers | TIKR | 2026-12-01 |
-| Seagate (STX) Is Giving Investors Another Reason to Cheer | Insider Monkey | 2026-12-01 |
-| Taiwan Semiconductor Manufacturing (TSM) is Officially the #6 Stock Among Hedge Funds | Insider Monkey | 2026-11-30 |
+| Jensen Huang faces Congress. Should you still bet on Nvidia? | Yahoo Finance Video | 2026-12-01 |
+| ASML vs. Taiwan Semiconductor: Which Chip Stock Is a Better Buy for 2027? | Motley Fool | 2026-12-01 |
+| Best AI Stocks to Buy Now in December for 70% Upside: AEIS | Zacks | 2026-12-01 |
+| AMD stock climbs on Waymo self-driving deal | Yahoo Finance | 2026-12-01 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $365.37; 52w high $485.80 (-24.79%); 52w low $274.80 (+32.96%) |
-| Trend | -9.14% vs SMA200, -12.03% vs SMA50, -2.19% vs SMA20 |
-| Momentum | RSI(14) 45.6 (neutral) |
-| Volatility | ATR(14) 21.84 (~6.0% of price); beta 1.23 |
-| Setup perspective | -24.79% from 52w high; no clean fresh pivot by default. |
+| Price vs 52-week range | Close $378.17; 52w high $485.80 (-22.16%); 52w low $274.80 (+37.62%) |
+| Trend | -5.98% vs SMA200, -8.65% vs SMA50, +1.52% vs SMA20 |
+| Momentum | RSI(14) 49.1 (neutral) |
+| Volatility | ATR(14) 21.27 (~5.6% of price); beta 1.23 |
+| Setup perspective | -22.16% from 52w high; no clean fresh pivot by default. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +14.6% |
-| Month | -15.4% |
-| Quarter | -11.8% |
-| Half Y | -15.7% |
-| 1Y | +27.3% |
-| YTD | +15.2% |
+| Week | +4.0% |
+| Month | -6.9% |
+| Quarter | -8.4% |
+| Half Y | -14.9% |
+| 1Y | +31.1% |
+| YTD | +19.3% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,8 +68,8 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 | Revenue (ttm) | $4.94T | Revenue growth 50.90% y/y |
 | Profitability | Gross 65.85%, operating 57.96%, net 51.12% | ROA 20.58%, ROE 41.86% |
 | Balance sheet | Cash $4.02T, debt $1.07T | Current ratio 2.58, debt/equity 15.19 |
-| Valuation | P/E 23.68, forward P/E 15.60, P/S 0.38, P/B 70.18 | EV/Sales 2.48, EV/EBITDA 3.40 |
-| Growth expectations | Earnings growth 68.70%, EPS q/q 68.70% | Analyst mean target $586.69 (20 analysts) |
+| Valuation | P/E 24.51, forward P/E 16.15, P/S 0.40, P/B 72.64 | EV/Sales 2.48, EV/EBITDA 3.40 |
+| Growth expectations | Earnings growth 68.70%, EPS q/q 68.70% | Analyst mean target $590.09 (20 analysts) |
 
 ## 5. Institutional Investors and Ownership
 | Metric | Value |
@@ -95,7 +95,7 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 | Price (T.Rowe) Associates Inc | 12,370,378 | 0.24% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 1.23, ATR 6.0% of price, short float 0.69%. Size positions accordingly.
+- **Volatility risk:** Beta 1.23, ATR 5.6% of price, short float 0.69%. Size positions accordingly.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
 ### Setup checklist for your journal
@@ -110,21 +110,21 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $365.37 | EV/Sales | 2.48 |
-| Market cap | $1.89T | EV/EBITDA | 3.40 |
+| Price | $378.17 | EV/Sales | 2.48 |
+| Market cap | $1.96T | EV/EBITDA | 3.40 |
 | Beta | 1.23 | Gross margin | 65.85% |
-| RSI(14) | 45.6 | Operating margin | 57.96% |
-| ATR(14) | 21.84 | Profit margin | 51.12% |
-| SMA20 dist | -2.19% | ROA | 20.58% |
-| SMA50 dist | -12.03% | ROE | 41.86% |
-| SMA200 dist | -9.14% | Revenue (ttm) | $4.94T |
+| RSI(14) | 49.1 | Operating margin | 57.96% |
+| ATR(14) | 21.27 | Profit margin | 51.12% |
+| SMA20 dist | +1.52% | ROA | 20.58% |
+| SMA50 dist | -8.65% | ROE | 41.86% |
+| SMA200 dist | -5.98% | Revenue (ttm) | $4.94T |
 | 52W high | $485.80 | Revenue growth y/y | 50.90% |
 | 52W low | $274.80 | Inst. ownership | 15.42% |
-| P/E (ttm) | 23.68 | Insider ownership | 0.02% |
-| Forward P/E | 15.60 | Short float | 0.69% |
-| PEG (trailing) | 0.58 | Avg volume | 13,333,145 |
-| P/S | 0.38 | Employees | 76,907 |
-| P/B | 70.18 | Analyst rec (1=buy..5=sell) | 1.4 |
+| P/E (ttm) | 24.51 | Insider ownership | 0.02% |
+| Forward P/E | 16.15 | Short float | 0.69% |
+| PEG (trailing) | 0.58 | Avg volume | 13,526,653 |
+| P/S | 0.40 | Employees | 76,907 |
+| P/B | 72.64 | Analyst rec (1=buy..5=sell) | 1.4 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

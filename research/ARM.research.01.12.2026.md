@@ -4,8 +4,8 @@ Signed file: `ARM.research.01.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $171.32 (2026-12-01, ~15-min delayed) |
-| Market cap | $183.31B |
+| Current price | $180.73 (2026-12-01, ~15-min delayed) |
+| Market cap | $193.38B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, strong fundamentals, value: low (expensive), risk: high. |
@@ -15,11 +15,11 @@ Signed file: `ARM.research.01.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-27.29%) with negative half-year (-58.10%). |
-| Fresh setup quality | Poor / broken | -61.02% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-23.38%) with negative half-year (-55.12%). |
+| Fresh setup quality | Poor / broken | -58.87% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 17.13%, revenue growth 27.10%. |
-| Value attractiveness | Low (expensive) | Forward P/E 55.50, EV/Sales 32.98. |
-| Risk level | High | Beta 3.94, ATR 9.7% of price, short float 11.45%. |
+| Value attractiveness | Low (expensive) | Forward P/E 58.55, EV/Sales 32.98. |
+| Risk level | High | Beta 3.94, ATR 9.0% of price, short float 11.45%. |
 
 **Bottom line:** Low technical momentum, strong fundamentals, value: low (expensive), risk: high.
 
@@ -36,30 +36,30 @@ Arm Holdings plc researches, develops, licenses, and markets central processing 
 
 | Headline | Source | Date |
 |---|---|---|
+| Arm vs. Credo: Which Tech Stock Is the Better Buy for 2027? | Motley Fool | 2026-12-01 |
+| Anthropic Has a Path to Be the Next Apple. There’s a Darker Path Too. | Barrons.com | 2026-12-01 |
+| Arm Holdings’ New Chip Could Change the Math on Jim Cramer’s Pick | Insider Monkey | 2026-12-01 |
 | Dear Arm Stock Fans, Nvidia’s CEO Drama May Have Just Handed You a Huge Win | Barchart | 2026-11-30 |
-| Arm vs. Sandisk: Which Tech Stock Is the Better Buy for 2027? | Motley Fool | 2026-11-30 |
-| Applied Materials Is Up 32% This Year. Can AMAT Stock Get Back to $400? | 24/7 Wall St. | 2026-11-30 |
-| COHR vs. ARM: Which Tech Stock Offers More Upside Now? | Zacks | 2026-11-30 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $171.32; 52w high $439.46 (-61.02%); 52w low $104.55 (+63.86%) |
-| Trend | -27.29% vs SMA200, -25.89% vs SMA50, -5.01% vs SMA20 |
-| Momentum | RSI(14) 42.1 (neutral) |
-| Volatility | ATR(14) 16.60 (~9.7% of price); beta 3.94 |
-| Setup perspective | -61.02% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $180.73; 52w high $439.46 (-58.87%); 52w low $104.55 (+72.86%) |
+| Trend | -23.38% vs SMA200, -20.84% vs SMA50, +0.66% vs SMA20 |
+| Momentum | RSI(14) 46.0 (neutral) |
+| Volatility | ATR(14) 16.18 (~9.0% of price); beta 3.94 |
+| Setup perspective | -58.87% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +12.6% |
-| Month | -25.1% |
-| Quarter | -29.2% |
-| Half Y | -58.1% |
-| 1Y | +29.2% |
-| YTD | +49.3% |
+| Week | +2.3% |
+| Month | -12.3% |
+| Quarter | -23.0% |
+| Half Y | -55.1% |
+| 1Y | +33.3% |
+| YTD | +57.5% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Arm Holdings plc researches, develops, licenses, and markets central processing 
 | Revenue (ttm) | $5.46B | Revenue growth 27.10% y/y |
 | Profitability | Gross 97.44%, operating 17.02%, net 17.13% | ROA 5.50%, ROE 11.35% |
 | Balance sheet | Cash $3.62B, debt $500.00M | Current ratio 6.35, debt/equity 5.50 |
-| Valuation | P/E 196.92, forward P/E 55.50, P/S 33.55, P/B 20.17 | EV/Sales 32.98, EV/EBITDA 159.79 |
+| Valuation | P/E 207.74, forward P/E 58.55, P/S 35.39, P/B 21.28 | EV/Sales 32.98, EV/EBITDA 159.79 |
 | Growth expectations | Earnings growth -45.50%, EPS q/q -45.40% | Analyst mean target $267.42 (41 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,8 +95,8 @@ Arm Holdings plc researches, develops, licenses, and markets central processing 
 | Capital International Investors | 2,048,256 | 0.19% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Valuation risk:** Forward P/E 55.50, EV/Sales 32.98. Multiple compression is the main downside if growth disappoints.
-- **Volatility risk:** Beta 3.94, ATR 9.7% of price, short float 11.45%. Size positions accordingly.
+- **Valuation risk:** Forward P/E 58.55, EV/Sales 32.98. Multiple compression is the main downside if growth disappoints.
+- **Volatility risk:** Beta 3.94, ATR 9.0% of price, short float 11.45%. Size positions accordingly.
 - **Short interest risk:** short float 11.45% can fuel squeezes both ways around news.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
@@ -113,21 +113,21 @@ Arm Holdings plc researches, develops, licenses, and markets central processing 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $171.32 | EV/Sales | 32.98 |
-| Market cap | $183.31B | EV/EBITDA | 159.79 |
+| Price | $180.73 | EV/Sales | 32.98 |
+| Market cap | $193.38B | EV/EBITDA | 159.79 |
 | Beta | 3.94 | Gross margin | 97.44% |
-| RSI(14) | 42.1 | Operating margin | 17.02% |
-| ATR(14) | 16.60 | Profit margin | 17.13% |
-| SMA20 dist | -5.01% | ROA | 5.50% |
-| SMA50 dist | -25.89% | ROE | 11.35% |
-| SMA200 dist | -27.29% | Revenue (ttm) | $5.46B |
+| RSI(14) | 46.0 | Operating margin | 17.02% |
+| ATR(14) | 16.18 | Profit margin | 17.13% |
+| SMA20 dist | +0.66% | ROA | 5.50% |
+| SMA50 dist | -20.84% | ROE | 11.35% |
+| SMA200 dist | -23.38% | Revenue (ttm) | $5.46B |
 | 52W high | $439.46 | Revenue growth y/y | 27.10% |
 | 52W low | $104.55 | Inst. ownership | 95.77% |
-| P/E (ttm) | 196.92 | Insider ownership | 0.08% |
-| Forward P/E | 55.50 | Short float | 11.45% |
-| PEG (trailing) | 1.24 | Avg volume | 5,556,801 |
-| P/S | 33.55 | Employees | 9,584 |
-| P/B | 20.17 | Analyst rec (1=buy..5=sell) | 1.9 |
+| P/E (ttm) | 207.74 | Insider ownership | 0.08% |
+| Forward P/E | 58.55 | Short float | 11.45% |
+| PEG (trailing) | 1.24 | Avg volume | 5,649,861 |
+| P/S | 35.39 | Employees | 9,584 |
+| P/B | 21.28 | Analyst rec (1=buy..5=sell) | — |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

@@ -4,8 +4,8 @@ Signed file: `NVDA.research.01.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $152.55 (2026-12-01, ~15-min delayed) |
-| Market cap | $3.68T |
+| Current price | $157.06 (2026-12-01, ~15-min delayed) |
+| Market cap | $3.79T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, strong fundamentals, value: reasonable, risk: high. |
@@ -15,11 +15,11 @@ Signed file: `NVDA.research.01.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-24.58%) with negative half-year (-31.85%). |
-| Fresh setup quality | Poor / broken | -36.24% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-22.30%) with negative half-year (-29.35%). |
+| Fresh setup quality | Poor / broken | -34.35% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 62.53%, revenue growth 103.20%. |
-| Value attractiveness | Reasonable | Forward P/E 9.19, EV/Sales 10.00. |
-| Risk level | High | Beta 2.25, ATR 8.2% of price, short float 1.32%. |
+| Value attractiveness | Reasonable | Forward P/E 9.46, EV/Sales 10.00. |
+| Risk level | High | Beta 2.25, ATR 7.7% of price, short float 1.32%. |
 
 **Bottom line:** Low technical momentum, strong fundamentals, value: reasonable, risk: high.
 
@@ -36,30 +36,30 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 
 | Headline | Source | Date |
 |---|---|---|
-| Nvidia hosts GTC DC event as CEO Jensen Huang testifies across town | Yahoo Finance | 2026-11-30 |
-| Is Jensen Huang's week in Washington a clearing event? | Yahoo Finance Video | 2026-11-30 |
-| Nvidia CEO Jensen Huang heads to D.C. to face lawmakers. AMD's Lisa Su posts her Thanksgiving turkey. | Yahoo Finance | 2026-11-30 |
-| AI stocks face an uncomfortable reality despite Wall Street's recent rally | Yahoo Finance | 2026-11-30 |
+| The billionaire founder discount is real. Just ask Lululemon and Nvidia shareholders. | Yahoo Finance | 2026-12-01 |
+| Amazon's AI chip rival to Nvidia is coming in 2027: AWS CEO Matt Garman | Yahoo Finance | 2026-12-01 |
+| Nvidia's governance issue is 'perfectly fixable' while overlooked by investors | Yahoo Finance Video | 2026-12-01 |
+| Nvidia's AI empire faces a 2027 stress test as investors question its neocloud customers | Yahoo Finance | 2026-12-01 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $152.55; 52w high $239.24 (-36.24%); 52w low $125.53 (+21.52%) |
-| Trend | -24.58% vs SMA200, -24.06% vs SMA50, -8.50% vs SMA20 |
-| Momentum | RSI(14) 39.3 (neutral) |
-| Volatility | ATR(14) 12.45 (~8.2% of price); beta 2.25 |
-| Setup perspective | -36.24% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $157.06; 52w high $239.24 (-34.35%); 52w low $125.53 (+25.12%) |
+| Trend | -22.30% vs SMA200, -21.26% vs SMA50, -4.50% vs SMA20 |
+| Momentum | RSI(14) 42.0 (neutral) |
+| Volatility | ATR(14) 12.09 (~7.7% of price); beta 2.25 |
+| Setup perspective | -34.35% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +21.5% |
-| Month | -28.6% |
-| Quarter | -30.8% |
-| Half Y | -31.9% |
-| 1Y | -15.2% |
-| YTD | -19.0% |
+| Week | -4.8% |
+| Month | -23.3% |
+| Quarter | -27.7% |
+| Half Y | -29.4% |
+| 1Y | -11.1% |
+| YTD | -16.6% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,8 +68,8 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 | Revenue (ttm) | $361.81B | Revenue growth 103.20% y/y |
 | Profitability | Gross 74.92%, operating 66.08%, net 62.53% | ROA 56.04%, ROE 117.36% |
 | Balance sheet | Cash $97.73B, debt $38.15B | Current ratio 4.08, debt/equity 14.31 |
-| Valuation | P/E 16.39, forward P/E 9.19, P/S 10.18, P/B 13.79 | EV/Sales 10.00, EV/EBITDA 14.87 |
-| Growth expectations | Earnings growth 107.70%, EPS q/q 104.60% | Analyst mean target $242.26 (59 analysts) |
+| Valuation | P/E 16.87, forward P/E 9.46, P/S 10.48, P/B 14.20 | EV/Sales 10.00, EV/EBITDA 14.87 |
+| Growth expectations | Earnings growth 107.70%, EPS q/q 104.60% | Analyst mean target $239.11 (58 analysts) |
 
 ## 5. Institutional Investors and Ownership
 | Metric | Value |
@@ -95,7 +95,7 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 | NORGES BANK | 325,951,734 | 1.35% | 2026-06-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 2.25, ATR 8.2% of price, short float 1.32%. Size positions accordingly.
+- **Volatility risk:** Beta 2.25, ATR 7.7% of price, short float 1.32%. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
@@ -111,21 +111,21 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $152.55 | EV/Sales | 10.00 |
-| Market cap | $3.68T | EV/EBITDA | 14.87 |
+| Price | $157.06 | EV/Sales | 10.00 |
+| Market cap | $3.79T | EV/EBITDA | 14.87 |
 | Beta | 2.25 | Gross margin | 74.92% |
-| RSI(14) | 39.3 | Operating margin | 66.08% |
-| ATR(14) | 12.45 | Profit margin | 62.53% |
-| SMA20 dist | -8.50% | ROA | 56.04% |
-| SMA50 dist | -24.06% | ROE | 117.36% |
-| SMA200 dist | -24.58% | Revenue (ttm) | $361.81B |
+| RSI(14) | 42.0 | Operating margin | 66.08% |
+| ATR(14) | 12.09 | Profit margin | 62.53% |
+| SMA20 dist | -4.50% | ROA | 56.04% |
+| SMA50 dist | -21.26% | ROE | 117.36% |
+| SMA200 dist | -22.30% | Revenue (ttm) | $361.81B |
 | 52W high | $239.24 | Revenue growth y/y | 103.20% |
 | 52W low | $125.53 | Inst. ownership | 71.60% |
-| P/E (ttm) | 16.39 | Insider ownership | 4.04% |
-| Forward P/E | 9.19 | Short float | 1.32% |
-| PEG (trailing) | 0.15 | Avg volume | 187,309,162 |
-| P/S | 10.18 | Employees | 42,000 |
-| P/B | 13.79 | Analyst rec (1=buy..5=sell) | 1.7 |
+| P/E (ttm) | 16.87 | Insider ownership | 4.04% |
+| Forward P/E | 9.46 | Short float | 1.32% |
+| PEG (trailing) | 0.15 | Avg volume | 189,569,798 |
+| P/S | 10.48 | Employees | 42,000 |
+| P/B | 14.20 | Analyst rec (1=buy..5=sell) | 1.7 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

@@ -4,8 +4,8 @@ Signed file: `LSCC.research.01.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $114.41 (2026-12-01, ~15-min delayed) |
-| Market cap | $16.27B |
+| Current price | $120.71 (2026-12-01, ~15-min delayed) |
+| Market cap | $17.17B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | High technical momentum, mixed fundamentals, value: fair-to-demanding, risk: high. |
@@ -15,11 +15,11 @@ Signed file: `LSCC.research.01.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | High | 1Y +63.40%; price -2.99% vs SMA200. |
-| Fresh setup quality | Poor / broken | -26.32% from 52w high — base needs to rebuild. |
+| Technical momentum | High | 1Y +71.93%; price +2.25% vs SMA200. |
+| Fresh setup quality | Moderate / wait | -22.26% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Mixed | Profit margin 5.53%, revenue growth 118.30%. |
-| Value attractiveness | Fair-to-demanding | Forward P/E 26.07, EV/Sales 21.10. |
-| Risk level | High | Beta 1.91, ATR 8.0% of price, short float 10.82%. |
+| Value attractiveness | Fair-to-demanding | Forward P/E 27.50, EV/Sales 21.10. |
+| Risk level | High | Beta 1.91, ATR 7.5% of price, short float 10.82%. |
 
 **Bottom line:** High technical momentum, mixed fundamentals, value: fair-to-demanding, risk: high.
 
@@ -36,30 +36,30 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 
 | Headline | Source | Date |
 |---|---|---|
+| Lattice Semiconductor (LSCC) Recently Broke Out Above the 20-Day Moving Average | Zacks | 2026-12-01 |
+| Lattice Semiconductor (LSCC) Recently Broke Out Above the 50-Day Moving Average | Zacks | 2026-12-01 |
 | How Much Upside is Left in Lattice (LSCC)? Wall Street Analysts Think 55.51% | Zacks | 2026-11-30 |
 | If You Invested $1000 in Lattice Semiconductor 10 Years Ago, This Is How Much You'd Have Now | Zacks | 2026-11-30 |
-| 3 AI Infrastructure Stocks With Revenue Growth Up To 168% | Simply Wall St. | 2026-11-26 |
-| Should You Add RMBS to Your Portfolio After a 27.6% Decline in a Year? | Zacks | 2026-11-25 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $114.41; 52w high $155.27 (-26.32%); 52w low $68.61 (+66.75%) |
-| Trend | -2.99% vs SMA200, +1.31% vs SMA50, +5.98% vs SMA20 |
-| Momentum | RSI(14) 53.7 (neutral) |
-| Volatility | ATR(14) 9.21 (~8.0% of price); beta 1.91 |
-| Setup perspective | -26.32% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $120.71; 52w high $155.27 (-22.26%); 52w low $68.61 (+75.94%) |
+| Trend | +2.25% vs SMA200, +6.82% vs SMA50, +10.52% vs SMA20 |
+| Momentum | RSI(14) 57.1 (neutral) |
+| Volatility | ATR(14) 9.10 (~7.5% of price); beta 1.91 |
+| Setup perspective | -22.26% from 52w high; no clean fresh pivot by default. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +16.4% |
-| Month | +11.1% |
-| Quarter | -0.8% |
-| Half Y | -21.0% |
-| 1Y | +63.4% |
-| YTD | +45.5% |
+| Week | +6.9% |
+| Month | +29.8% |
+| Quarter | +8.1% |
+| Half Y | -20.2% |
+| 1Y | +71.9% |
+| YTD | +53.5% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 | Revenue (ttm) | $808.80M | Revenue growth 118.30% y/y |
 | Profitability | Gross 69.49%, operating 13.09%, net 5.53% | ROA 3.83%, ROE 4.21% |
 | Balance sheet | Cash $128.28M, debt $925.31M | Current ratio 1.92, debt/equity 65.29 |
-| Valuation | P/E 369.06, forward P/E 26.07, P/S 20.12, P/B 11.47 | EV/Sales 21.10, EV/EBITDA 107.71 |
+| Valuation | P/E 389.39, forward P/E 27.50, P/S 21.23, P/B 12.10 | EV/Sales 21.10, EV/EBITDA 107.71 |
 | Growth expectations | Earnings growth 297.80%, EPS q/q 301.10% | Analyst mean target $156.19 (13 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,10 +95,9 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 | Thomas H Lee Partners LP | 4,713,306 | 3.31% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Valuation risk:** Forward P/E 26.07, EV/Sales 21.10. Multiple compression is the main downside if growth disappoints.
-- **Volatility risk:** Beta 1.91, ATR 8.0% of price, short float 10.82%. Size positions accordingly.
+- **Valuation risk:** Forward P/E 27.50, EV/Sales 21.10. Multiple compression is the main downside if growth disappoints.
+- **Volatility risk:** Beta 1.91, ATR 7.5% of price, short float 10.82%. Size positions accordingly.
 - **Short interest risk:** short float 10.82% can fuel squeezes both ways around news.
-- **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
 ### Setup checklist for your journal
@@ -113,21 +112,21 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $114.41 | EV/Sales | 21.10 |
-| Market cap | $16.27B | EV/EBITDA | 107.71 |
+| Price | $120.71 | EV/Sales | 21.10 |
+| Market cap | $17.17B | EV/EBITDA | 107.71 |
 | Beta | 1.91 | Gross margin | 69.49% |
-| RSI(14) | 53.7 | Operating margin | 13.09% |
-| ATR(14) | 9.21 | Profit margin | 5.53% |
-| SMA20 dist | +5.98% | ROA | 3.83% |
-| SMA50 dist | +1.31% | ROE | 4.21% |
-| SMA200 dist | -2.99% | Revenue (ttm) | $808.80M |
+| RSI(14) | 57.1 | Operating margin | 13.09% |
+| ATR(14) | 9.10 | Profit margin | 5.53% |
+| SMA20 dist | +10.52% | ROA | 3.83% |
+| SMA50 dist | +6.82% | ROE | 4.21% |
+| SMA200 dist | +2.25% | Revenue (ttm) | $808.80M |
 | 52W high | $155.27 | Revenue growth y/y | 118.30% |
 | 52W low | $68.61 | Inst. ownership | 108.65% |
-| P/E (ttm) | 369.06 | Insider ownership | 0.58% |
-| Forward P/E | 26.07 | Short float | 10.82% |
-| PEG (trailing) | — | Avg volume | 2,203,709 |
-| P/S | 20.12 | Employees | 1,174 |
-| P/B | 11.47 | Analyst rec (1=buy..5=sell) | 1.4 |
+| P/E (ttm) | 389.39 | Insider ownership | 0.58% |
+| Forward P/E | 27.50 | Short float | 10.82% |
+| PEG (trailing) | — | Avg volume | 2,237,175 |
+| P/S | 21.23 | Employees | 1,174 |
+| P/B | 12.10 | Analyst rec (1=buy..5=sell) | 1.4 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

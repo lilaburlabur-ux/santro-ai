@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-01T13:14:56+00:00",
-  "as_of_local": "2026-12-01 13:14:56 UTC",
+  "as_of_utc": "2026-12-01T13:20:01+00:00",
+  "as_of_local": "2026-12-01 13:20:01 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "ARM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -13,7 +15,7 @@
       "market_cap": 3683624923690.796,
       "headlines": [
         {
-          "title": "Cerebras stock soars 20% on news of team up with Nvidia",
+          "title": "Cerebras stock soars 20% on news of team-up with Nvidia",
           "url": "https://finance.yahoo.com/technology/article/cerebras-stock-soars-20-on-news-of-team-up-with-nvidia-131325797.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-01T13:13:25Z"
@@ -169,34 +171,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/trump-reportedly-serious-us-stake-114117385.html",
           "publisher": "Stocktwits",
           "published": "2026-12-01T11:41:17Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ARM",
-      "name": "Arm Holdings",
-      "price": 171.32,
-      "previous_close": 171.55,
-      "change_pct": -0.13,
-      "market_cap": 183312407836.91406,
-      "headlines": [
-        {
-          "title": "Dear Arm Stock Fans, Nvidia\u2019s CEO Drama May Have Just Handed You a Huge Win",
-          "url": "https://finance.yahoo.com/technology/ai/articles/dear-arm-stock-fans-nvidia-193825406.html",
-          "publisher": "Barchart",
-          "published": "2026-11-30T19:38:25Z"
-        },
-        {
-          "title": "Arm vs. Sandisk: Which Tech Stock Is the Better Buy for 2027?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/arm-vs-sandisk-tech-stock-193202338.html",
-          "publisher": "Motley Fool",
-          "published": "2026-11-30T19:32:02Z"
-        },
-        {
-          "title": "Applied Materials Is Up 32% This Year. Can AMAT Stock Get Back to $400?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-32-amat-stock-165449992.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-11-30T16:54:49Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 61011.1,
-      "change_pct": 2.48
+      "price": 60918.34,
+      "change_pct": 2.32
     },
     {
       "label": "Gold",
-      "price": 3690.9,
-      "change_pct": 0.68
+      "price": 3692.5,
+      "change_pct": 0.73
     },
     {
       "label": "Nasdaq100",

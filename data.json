@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-01T09:58:27+00:00",
-  "as_of_local": "2026-12-01 09:58:27 UTC",
+  "as_of_utc": "2026-12-01T10:01:40+00:00",
+  "as_of_local": "2026-12-01 10:01:40 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -13,6 +13,12 @@
       "market_cap": 3683624923690.796,
       "headlines": [
         {
+          "title": "Nvidia debuts space-based AI server for orbital data centers at GTC DC event",
+          "url": "https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-at-gtc-dc-event-100000888.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-01T10:00:00Z"
+        },
+        {
           "title": "Nvidia hosts GTC DC event as CEO Jensen Huang testifies across town",
           "url": "https://finance.yahoo.com/technology/article/nvidia-hosts-gtc-dc-event-as-ceo-jensen-huang-testifies-across-town-192355142.html",
           "publisher": "Yahoo Finance",
@@ -23,12 +29,6 @@
           "url": "https://finance.yahoo.com/video/is-jensen-huangs-week-in-washington-a-clearing-event-185517801.html",
           "publisher": "Yahoo Finance Video",
           "published": "2026-11-30T18:55:17Z"
-        },
-        {
-          "title": "Nvidia CEO Jensen Huang heads to D.C. to face lawmakers. AMD's Lisa Su posts her Thanksgiving turkey.",
-          "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-heads-to-dc-to-face-lawmakers-amds-lisa-su-posts-her-thanksgiving-turkey-185236420.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-11-30T18:52:36Z"
         }
       ]
     },
@@ -445,8 +445,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 5.24,
+          "price": 89.83,
           "currency": "USD"
         },
         {
@@ -535,8 +535,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 5.24,
+        "price": 89.83,
         "currency": "USD"
       },
       {
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 60917.58,
-      "change_pct": 2.32
+      "price": 60892.51,
+      "change_pct": 2.28
     },
     {
       "label": "Gold",
-      "price": 3680.4,
-      "change_pct": 0.4
+      "price": 3676.3,
+      "change_pct": 0.29
     },
     {
       "label": "Nasdaq100",

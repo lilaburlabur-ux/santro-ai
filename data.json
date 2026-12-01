@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-01T00:48:53+00:00",
-  "as_of_local": "2026-12-01 00:48:53 UTC",
+  "as_of_utc": "2026-12-01T00:54:17+00:00",
+  "as_of_local": "2026-12-01 00:54:17 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AMD"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -115,6 +113,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/stock-picks-billionaires-love-204941647.html",
           "publisher": "Kiplinger",
           "published": "2026-11-30T21:53:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AMD",
+      "name": "AMD",
+      "price": 427.78,
+      "previous_close": 424.54,
+      "change_pct": 0.76,
+      "market_cap": 708003948797.5963,
+      "headlines": [
+        {
+          "title": "Is Jensen Huang's week in Washington a clearing event?",
+          "url": "https://finance.yahoo.com/video/is-jensen-huangs-week-in-washington-a-clearing-event-185517801.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-11-30T18:55:17Z"
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang heads to D.C. to face lawmakers. AMD's Lisa Su posts her Thanksgiving turkey.",
+          "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-heads-to-dc-to-face-lawmakers-amds-lisa-su-posts-her-thanksgiving-turkey-185236420.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-11-30T18:52:36Z"
+        },
+        {
+          "title": "Jensen Huang heads to Capitol Hill as Lisa Su stacks wins",
+          "url": "https://finance.yahoo.com/video/jensen-huang-heads-to-capitol-hill-as-lisa-su-stacks-wins-153255767.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-11-30T15:32:55Z"
         }
       ]
     },
@@ -392,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 0.16,
-          "price": 1239000.0,
+          "change_pct": 0.65,
+          "price": 1245000.0,
           "currency": "KRW"
         },
         {
@@ -401,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": -0.94,
-          "price": 189900.0,
+          "change_pct": -0.89,
+          "price": 190000.0,
           "currency": "KRW"
         },
         {
@@ -410,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -3.0,
-          "price": 9211.0,
+          "change_pct": -1.89,
+          "price": 9317.0,
           "currency": "JPY"
         },
         {
@@ -482,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 0.16,
-        "price": 1239000.0,
+        "change_pct": 0.65,
+        "price": 1245000.0,
         "currency": "KRW"
       },
       {
@@ -491,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": -0.94,
-        "price": 189900.0,
+        "change_pct": -0.89,
+        "price": 190000.0,
         "currency": "KRW"
       },
       {
@@ -500,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -3.0,
-        "price": 9211.0,
+        "change_pct": -1.89,
+        "price": 9317.0,
         "currency": "JPY"
       },
       {
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 59349.13,
-      "change_pct": -1.02
+      "price": 59411.52,
+      "change_pct": -0.91
     },
     {
       "label": "Gold",
-      "price": 3633.0,
-      "change_pct": -0.18
+      "price": 3637.2,
+      "change_pct": -0.07
     },
     {
       "label": "Nasdaq100",

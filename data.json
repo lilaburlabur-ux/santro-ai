@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-01T09:20:55+00:00",
-  "as_of_local": "2026-12-01 09:20:55 UTC",
+  "as_of_utc": "2026-12-01T09:25:42+00:00",
+  "as_of_local": "2026-12-01 09:25:42 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -41,6 +41,12 @@
       "market_cap": 1894981612493.2048,
       "headlines": [
         {
+          "title": "Market Chatter: Update: Amazon Prepares to Sell AI Chips to Outside Customers",
+          "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-amazon-prepares-sell-091245252.html",
+          "publisher": "MT Newswires",
+          "published": "2026-12-01T09:12:45Z"
+        },
+        {
           "title": "Warning for TSMC: SemiAnalysis Sees \u201cOrder Cancellations and Freezes\u201d After a US Rule on Chinese Chip Designers",
           "url": "https://finance.yahoo.com/technology/articles/warning-tsmc-semianalysis-sees-order-030801482.html",
           "publisher": "TIKR",
@@ -51,12 +57,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/seagate-stx-giving-investors-another-022333123.html",
           "publisher": "Insider Monkey",
           "published": "2026-12-01T02:23:33Z"
-        },
-        {
-          "title": "Taiwan Semiconductor Manufacturing (TSM) is Officially the #6 Stock Among Hedge Funds",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-manufacturing-tsm-officially-224053160.html",
-          "publisher": "Insider Monkey",
-          "published": "2026-11-30T22:40:53Z"
         }
       ]
     },
@@ -445,8 +445,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 5.24,
+          "price": 89.83,
           "currency": "USD"
         },
         {
@@ -535,8 +535,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 5.24,
+        "price": 89.83,
         "currency": "USD"
       },
       {
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 60813.63,
-      "change_pct": 2.15
+      "price": 60742.27,
+      "change_pct": 2.03
     },
     {
       "label": "Gold",
-      "price": 3681.1,
-      "change_pct": 0.42
+      "price": 3680.9,
+      "change_pct": 0.41
     },
     {
       "label": "Nasdaq100",

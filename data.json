@@ -1,9 +1,9 @@
 {
-  "as_of_utc": "2026-12-01T12:49:20+00:00",
-  "as_of_local": "2026-12-01 12:49:20 UTC",
+  "as_of_utc": "2026-12-01T12:54:23+00:00",
+  "as_of_local": "2026-12-01 12:54:23 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [
-    "LSCC"
+    "SYNA"
   ],
   "stocks": [
     {
@@ -287,6 +287,34 @@
       ]
     },
     {
+      "symbol": "LSCC",
+      "name": "Lattice Semiconductor",
+      "price": 114.41,
+      "previous_close": 103.62,
+      "change_pct": 10.41,
+      "market_cap": 16272041828.156036,
+      "headlines": [
+        {
+          "title": "How Much Upside is Left in Lattice (LSCC)? Wall Street Analysts Think 55.51%",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/much-upside-left-lattice-lscc-135503710.html",
+          "publisher": "Zacks",
+          "published": "2026-11-30T13:55:03Z"
+        },
+        {
+          "title": "If You Invested $1000 in Lattice Semiconductor 10 Years Ago, This Is How Much You'd Have Now",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/invested-1000-lattice-semiconductor-10-123003915.html",
+          "publisher": "Zacks",
+          "published": "2026-11-30T12:30:03Z"
+        },
+        {
+          "title": "3 AI Infrastructure Stocks With Revenue Growth Up To 168%",
+          "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-revenue-100924358.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-11-26T10:09:24Z"
+        }
+      ]
+    },
+    {
       "symbol": "AVAV",
       "name": "AeroVironment",
       "price": 100.26,
@@ -311,34 +339,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/ondas-rises-4-tries-snap-150216429.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-11-27T15:02:16Z"
-        }
-      ]
-    },
-    {
-      "symbol": "SYNA",
-      "name": "Synaptics",
-      "price": 116.38,
-      "previous_close": 117.27,
-      "change_pct": -0.76,
-      "market_cap": 4623604582.962372,
-      "headlines": [
-        {
-          "title": "3 AI Stocks With Revenue Growth Up To 34%",
-          "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-141014567.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-11-27T14:10:14Z"
-        },
-        {
-          "title": "Top 3 AI Infrastructure Stocks To Watch In November 2026",
-          "url": "https://finance.yahoo.com/technology/ai/articles/top-3-ai-infrastructure-stocks-091108294.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-11-19T09:11:08Z"
-        },
-        {
-          "title": "SYNA Q1 Earnings Beat Estimates, Revenues Miss on Weak Demand",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/syna-q1-earnings-beat-estimates-152400592.html",
-          "publisher": "Zacks",
-          "published": "2026-11-06T15:24:00Z"
         }
       ]
     },
@@ -559,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 61178.01,
-      "change_pct": 2.76
+      "price": 61235.46,
+      "change_pct": 2.86
     },
     {
       "label": "Gold",
-      "price": 3695.1,
-      "change_pct": 0.8
+      "price": 3693.2,
+      "change_pct": 0.75
     },
     {
       "label": "Nasdaq100",

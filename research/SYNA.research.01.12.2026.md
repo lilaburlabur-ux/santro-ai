@@ -4,8 +4,8 @@ Signed file: `SYNA.research.01.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $116.91 (2026-12-01, ~15-min delayed) |
-| Market cap | $4.64B |
+| Current price | $116.93 (2026-12-01, ~15-min delayed) |
+| Market cap | $4.65B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | High technical momentum, weak fundamentals, value: reasonable, risk: high. |
@@ -15,8 +15,8 @@ Signed file: `SYNA.research.01.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | High | 1Y +70.65%; price +10.36% vs SMA200. |
-| Fresh setup quality | Moderate / wait | -20.78% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | High | 1Y +70.68%; price +10.38% vs SMA200. |
+| Fresh setup quality | Moderate / wait | -20.76% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Weak | Negative profit margin (-40.70%). |
 | Value attractiveness | Reasonable | Forward P/E 17.97, EV/Sales 4.28. |
 | Risk level | High | Beta 2.02, ATR 1.2% of price, short float 10.38%. |
@@ -44,11 +44,11 @@ Synaptics Incorporated develops, markets, and sells semiconductor products world
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $116.91; 52w high $147.57 (-20.78%); 52w low $65.08 (+79.64%) |
-| Trend | +10.36% vs SMA200, +1.66% vs SMA50, -0.21% vs SMA20 |
-| Momentum | RSI(14) 52.8 (neutral) |
+| Price vs 52-week range | Close $116.93; 52w high $147.57 (-20.76%); 52w low $65.08 (+79.67%) |
+| Trend | +10.38% vs SMA200, +1.68% vs SMA50, -0.19% vs SMA20 |
+| Momentum | RSI(14) 52.9 (neutral) |
 | Volatility | ATR(14) 1.40 (~1.2% of price); beta 2.02 |
-| Setup perspective | -20.78% from 52w high; no clean fresh pivot by default. |
+| Setup perspective | -20.76% from 52w high; no clean fresh pivot by default. |
 
 **Performance snapshot:**
 
@@ -56,9 +56,9 @@ Synaptics Incorporated develops, markets, and sells semiconductor products world
 |---|---|
 | Week | -0.1% |
 | Month | -0.8% |
-| Quarter | +22.8% |
+| Quarter | +22.9% |
 | Half Y | -19.9% |
-| 1Y | +70.6% |
+| 1Y | +70.7% |
 | YTD | +54.4% |
 
 ## 4. Fundamental Analysis
@@ -68,7 +68,7 @@ Synaptics Incorporated develops, markets, and sells semiconductor products world
 | Revenue (ttm) | $1.20B | Revenue growth 0.50% y/y |
 | Profitability | Gross 45.98%, operating -2.90%, net -40.70% | ROA -0.94%, ROE -42.09% |
 | Balance sheet | Cash $367.70M, debt $877.00M | Current ratio 1.15, debt/equity 95.54 |
-| Valuation | P/E —, forward P/E 17.97, P/S 3.87, P/B 5.06 | EV/Sales 4.28, EV/EBITDA 51.33 |
+| Valuation | P/E —, forward P/E 17.97, P/S 3.88, P/B 5.06 | EV/Sales 4.28, EV/EBITDA 51.33 |
 | Growth expectations | Earnings growth —, EPS q/q — | Analyst mean target $130.12 (8 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -112,20 +112,20 @@ Synaptics Incorporated develops, markets, and sells semiconductor products world
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $116.91 | EV/Sales | 4.28 |
-| Market cap | $4.64B | EV/EBITDA | 51.33 |
+| Price | $116.93 | EV/Sales | 4.28 |
+| Market cap | $4.65B | EV/EBITDA | 51.33 |
 | Beta | 2.02 | Gross margin | 45.98% |
-| RSI(14) | 52.8 | Operating margin | -2.90% |
+| RSI(14) | 52.9 | Operating margin | -2.90% |
 | ATR(14) | 1.40 | Profit margin | -40.70% |
-| SMA20 dist | -0.21% | ROA | -0.94% |
-| SMA50 dist | +1.66% | ROE | -42.09% |
-| SMA200 dist | +10.36% | Revenue (ttm) | $1.20B |
+| SMA20 dist | -0.19% | ROA | -0.94% |
+| SMA50 dist | +1.68% | ROE | -42.09% |
+| SMA200 dist | +10.38% | Revenue (ttm) | $1.20B |
 | 52W high | $147.57 | Revenue growth y/y | 0.50% |
 | 52W low | $65.08 | Inst. ownership | 100.39% |
 | P/E (ttm) | — | Insider ownership | 1.04% |
 | Forward P/E | 17.97 | Short float | 10.38% |
 | PEG (trailing) | — | Avg volume | 1,173,746 |
-| P/S | 3.87 | Employees | 1,700 |
+| P/S | 3.88 | Employees | 1,700 |
 | P/B | 5.06 | Analyst rec (1=buy..5=sell) | — |
 
 ## 8. Analyst Actions

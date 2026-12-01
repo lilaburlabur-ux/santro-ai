@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-01T10:27:02+00:00",
-  "as_of_local": "2026-12-01 10:27:02 UTC",
+  "as_of_utc": "2026-12-01T10:32:06+00:00",
+  "as_of_local": "2026-12-01 10:32:06 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -69,6 +69,12 @@
       "market_cap": 1548088106947.6511,
       "headlines": [
         {
+          "title": "Should You Buy Broadcom Stock Before the End of 2026?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/buy-broadcom-stock-end-2026-102002566.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-01T10:20:02Z"
+        },
+        {
           "title": "Analysis-US investors seek protection from market falls as tech risks multiply\u200b",
           "url": "https://finance.yahoo.com/markets/options/articles/analysis-us-investors-seek-protection-100342777.html",
           "publisher": "Reuters",
@@ -79,12 +85,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-2-other-top-growth-090855128.html",
           "publisher": "Simply Wall St.",
           "published": "2026-12-01T09:08:55Z"
-        },
-        {
-          "title": "Broadcom and Eli Lilly\u2019s Market Caps Are \u201cNow Converging.\u201d Only One Is Priced Like a Cyclical",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-eli-lilly-market-caps-090325896.html",
-          "publisher": "TIKR",
-          "published": "2026-12-01T09:03:25Z"
         }
       ]
     },
@@ -445,8 +445,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 5.24,
+          "price": 89.83,
           "currency": "USD"
         },
         {
@@ -535,8 +535,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 5.24,
+        "price": 89.83,
         "currency": "USD"
       },
       {
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 61051.12,
-      "change_pct": 2.55
+      "price": 61080.61,
+      "change_pct": 2.59
     },
     {
       "label": "Gold",
-      "price": 3680.2,
-      "change_pct": 0.39
+      "price": 3677.4,
+      "change_pct": 0.32
     },
     {
       "label": "Nasdaq100",

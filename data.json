@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-01T07:14:10+00:00",
-  "as_of_local": "2026-12-01 07:14:10 UTC",
+  "as_of_utc": "2026-12-01T07:29:15+00:00",
+  "as_of_local": "2026-12-01 07:29:15 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "ARM"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -175,6 +173,34 @@
       ]
     },
     {
+      "symbol": "ARM",
+      "name": "Arm Holdings",
+      "price": 171.32,
+      "previous_close": 171.55,
+      "change_pct": -0.13,
+      "market_cap": 183312407836.91406,
+      "headlines": [
+        {
+          "title": "Dear Arm Stock Fans, Nvidia\u2019s CEO Drama May Have Just Handed You a Huge Win",
+          "url": "https://finance.yahoo.com/technology/ai/articles/dear-arm-stock-fans-nvidia-193825406.html",
+          "publisher": "Barchart",
+          "published": "2026-11-30T19:38:25Z"
+        },
+        {
+          "title": "Arm vs. Sandisk: Which Tech Stock Is the Better Buy for 2027?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/arm-vs-sandisk-tech-stock-193202338.html",
+          "publisher": "Motley Fool",
+          "published": "2026-11-30T19:32:02Z"
+        },
+        {
+          "title": "Applied Materials Is Up 32% This Year. Can AMAT Stock Get Back to $400?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-32-amat-stock-165449992.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-11-30T16:54:49Z"
+        }
+      ]
+    },
+    {
       "symbol": "QCOM",
       "name": "Qualcomm",
       "price": 170.73,
@@ -217,16 +243,16 @@
           "published": "2026-11-30T18:55:17Z"
         },
         {
+          "title": "MRVL Stock Rises Overnight Ahead Of Q3 Results: Lumentum Acquisition In Focus",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/mrvl-stock-rises-overnight-ahead-071653514.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-01T07:16:53Z"
+        },
+        {
           "title": "Review & Preview: Goodbye, November",
           "url": "https://www.barrons.com/articles/stocks-today-indexes-rise-end-november-fe3a4117?siteid=yhoof2&yptr=yahoo",
           "publisher": "Barrons.com",
           "published": "2026-12-01T00:55:00Z"
-        },
-        {
-          "title": "5 Must-See AI Stock Earnings Charts",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/5-must-see-ai-stock-222000900.html",
-          "publisher": "Zacks",
-          "published": "2026-11-30T22:20:00Z"
         }
       ]
     },
@@ -419,8 +445,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 5.24,
-          "price": 89.83,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -509,8 +535,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 5.24,
-        "price": 89.83,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 60635.95,
-      "change_pct": 1.85
+      "price": 60508.76,
+      "change_pct": 1.63
     },
     {
       "label": "Gold",
-      "price": 3674.3,
-      "change_pct": 0.23
+      "price": 3667.0,
+      "change_pct": 0.03
     },
     {
       "label": "Nasdaq100",

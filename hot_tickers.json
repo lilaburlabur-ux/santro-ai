@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-01T12:34:34+00:00",
+  "as_of": "2026-12-01T12:49:46+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -11,32 +11,32 @@
    "rank": 1,
    "ticker": "RBRK",
    "company": "Rubrik, Inc.",
-   "move_pct": -15.79,
-   "price": 98.3,
+   "move_pct": -16.24,
+   "price": 97.77,
    "volume": 8770800,
    "volume_vs_avg": "~3x",
    "heat_score": 92,
    "direction": "down",
-   "why": "Wedbush Adjusts Price Target on Rubrik to $130 From $150, Keeps Outperform Rating",
-   "catalyst_type": "analyst_action",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/wedbush-adjusts-price-target-rubrik-120212656.html",
-   "published": "2026-12-01T12:02:12+00:00",
+   "why": "Stocks to Watch: Anthropic, Nvidia, Rubrik",
+   "catalyst_type": "momentum_narrative",
+   "source_url": "https://finance.yahoo.com/m/c2556970-41c4-3f19-803b-51fe1a69d252/stocks-to-watch%3A-anthropic%2C.html",
+   "published": "2026-12-01T12:23:41+00:00",
    "sector": "Cybersecurity"
   },
   {
    "rank": 2,
    "ticker": "CBRS",
    "company": "Cerebras Systems Inc",
-   "move_pct": 20.58,
-   "price": 120.05,
+   "move_pct": 21.9,
+   "price": 121.36,
    "volume": 10654300,
    "volume_vs_avg": "~0.9x",
    "heat_score": 82,
    "direction": "up",
-   "why": "Cerebras soars 22% on multiyear AI inference deal with Nvidia",
+   "why": "CBRS Stock Jumps On Nvidia Deal: Chipmaker Also Unveils SpaceX Space Computer At GTC Washington",
    "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/technology/ai/articles/cerebras-soars-22-multiyear-ai-121127376.html",
-   "published": "2026-12-01T12:11:27+00:00",
+   "source_url": "https://finance.yahoo.com/technology/ai/articles/cbrs-stock-jumps-nvidia-deal-122949510.html",
+   "published": "2026-12-01T12:29:49+00:00",
    "sector": "AI Chips & Compute"
   }
  ]

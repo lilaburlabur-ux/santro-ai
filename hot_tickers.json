@@ -1,91 +1,10 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-01T08:55:46+00:00",
+  "as_of": "2026-12-01T09:11:19+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
  },
- "hot_tickers": [
-  {
-   "rank": 1,
-   "ticker": "RXRX",
-   "company": "Recursion Pharmaceuticals Inc",
-   "move_pct": 12.18,
-   "price": 3.04,
-   "volume": 36009300,
-   "volume_vs_avg": "~2x",
-   "heat_score": 75,
-   "direction": "up",
-   "why": "Recursion Pharmaceuticals Targets 2027 Phase 3 Trial After FDA Alignment on Key Endpoint",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/healthcare/articles/recursion-pharmaceuticals-targets-2027-phase-051207192.html",
-   "published": "2026-12-01T05:12:07+00:00",
-   "sector": "Applied AI: Industrial, Defense & Vertical"
-  },
-  {
-   "rank": 2,
-   "ticker": "CRWD",
-   "company": "Crowdstrike Holdings Inc",
-   "move_pct": 8.31,
-   "price": 235.24,
-   "volume": 17474900,
-   "volume_vs_avg": "~2x",
-   "heat_score": 62,
-   "direction": "up",
-   "why": "CrowdStrike Holdings Insider Sold Shares Worth $4,153,391, According to a Recent SEC Filing",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-holdings-insider-sold-shares-082311204.html",
-   "published": "2026-12-01T08:23:11+00:00",
-   "sector": "Cybersecurity"
-  },
-  {
-   "rank": 3,
-   "ticker": "GOOGL",
-   "company": "Alphabet Inc",
-   "move_pct": 7.35,
-   "price": 295.16,
-   "volume": 70342500,
-   "volume_vs_avg": "~2x",
-   "heat_score": 50,
-   "direction": "up",
-   "why": "OpenAI Beats Anthropic\u2019s Claude Fable 5.2 on Legal Tasks at 14x Lower Cost, per SemiAnalysis. Google Leads the Field",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/technology/ai/articles/openai-beats-anthropic-claude-fable-065435021.html",
-   "published": "2026-12-01T06:54:35+00:00",
-   "sector": "AI Platforms, Internet & AdTech"
-  },
-  {
-   "rank": 4,
-   "ticker": "MU",
-   "company": "Micron Technology Inc",
-   "move_pct": 6.73,
-   "price": 690.46,
-   "volume": 41414300,
-   "volume_vs_avg": "~1.2x",
-   "heat_score": 45,
-   "direction": "up",
-   "why": "Zacks.com featured highlights include Micron, NVIDIA and Microsoft",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-micron-065600496.html",
-   "published": "2026-12-01T06:56:00+00:00",
-   "sector": "AI Chips & Compute"
-  },
-  {
-   "rank": 5,
-   "ticker": "SKHY",
-   "company": "SK hynix Inc (ADR)",
-   "move_pct": 6.66,
-   "price": 127.46,
-   "volume": 27801300,
-   "volume_vs_avg": "~1.2x",
-   "heat_score": 44,
-   "direction": "up",
-   "why": "MU, SNDK, SKHY End November In The Red \u2014 But This Analyst Favors SK Hynix As Memory Prices Climb Toward A 2028 Peak",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/mu-sndk-skhy-end-november-064129087.html",
-   "published": "2026-12-01T06:41:29+00:00",
-   "sector": "Chip Equipment & AI Hardware"
-  }
- ]
+ "hot_tickers": []
 }

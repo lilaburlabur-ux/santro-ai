@@ -1,37 +1,11 @@
 {
-  "as_of_utc": "2026-12-01T02:14:59+00:00",
-  "as_of_local": "2026-12-01 02:14:59 UTC",
+  "as_of_utc": "2026-12-01T02:29:57+00:00",
+  "as_of_local": "2026-12-01 02:29:57 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "NVDA"
+  ],
   "stocks": [
-    {
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "price": 152.55,
-      "previous_close": 150.49,
-      "change_pct": 1.37,
-      "market_cap": 3683624923690.796,
-      "headlines": [
-        {
-          "title": "Nvidia hosts GTC DC event as CEO Jensen Huang testifies across town",
-          "url": "https://finance.yahoo.com/technology/article/nvidia-hosts-gtc-dc-event-as-ceo-jensen-huang-testifies-across-town-192355142.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-11-30T19:23:55Z"
-        },
-        {
-          "title": "Is Jensen Huang's week in Washington a clearing event?",
-          "url": "https://finance.yahoo.com/video/is-jensen-huangs-week-in-washington-a-clearing-event-185517801.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-11-30T18:55:17Z"
-        },
-        {
-          "title": "Nvidia CEO Jensen Huang heads to D.C. to face lawmakers. AMD's Lisa Su posts her Thanksgiving turkey.",
-          "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-heads-to-dc-to-face-lawmakers-amds-lisa-su-posts-her-thanksgiving-turkey-185236420.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-11-30T18:52:36Z"
-        }
-      ]
-    },
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
@@ -175,10 +149,10 @@
     {
       "symbol": "ARM",
       "name": "Arm Holdings",
-      "price": 171.55,
-      "previous_close": 161.51,
-      "change_pct": 6.22,
-      "market_cap": 183312400000.0,
+      "price": 171.32,
+      "previous_close": 171.55,
+      "change_pct": -0.13,
+      "market_cap": 183312407836.91406,
       "headlines": [
         {
           "title": "Dear Arm Stock Fans, Nvidia\u2019s CEO Drama May Have Just Handed You a Huge Win",
@@ -401,8 +375,8 @@
     {
       "symbol": "DRAM",
       "name": "Roundhill Memory ETF",
-      "price": 37.57,
-      "change_pct": 7.87,
+      "price": 40.93,
+      "change_pct": 8.94,
       "holdings": [
         {
           "symbol": "MU",
@@ -418,8 +392,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 4.12,
-          "price": 1288000.0,
+          "change_pct": 4.69,
+          "price": 1295000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +401,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 1.3,
-          "price": 194200.0,
+          "change_pct": 1.77,
+          "price": 195100.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +410,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 0.71,
-          "price": 9563.0,
+          "change_pct": 1.37,
+          "price": 9626.0,
           "currency": "JPY"
         },
         {
@@ -481,8 +455,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": 9.21,
-          "price": 124.5,
+          "change_pct": 8.77,
+          "price": 124.0,
           "currency": "TWD"
         }
       ]
@@ -491,8 +465,8 @@
   "etf": {
     "symbol": "DRAM",
     "name": "Roundhill Memory ETF",
-    "price": 37.57,
-    "change_pct": 7.87,
+    "price": 40.93,
+    "change_pct": 8.94,
     "holdings": [
       {
         "symbol": "MU",
@@ -508,8 +482,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 4.12,
-        "price": 1288000.0,
+        "change_pct": 4.69,
+        "price": 1295000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +491,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 1.3,
-        "price": 194200.0,
+        "change_pct": 1.77,
+        "price": 195100.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +500,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 0.71,
-        "price": 9563.0,
+        "change_pct": 1.37,
+        "price": 9626.0,
         "currency": "JPY"
       },
       {
@@ -571,8 +545,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": 9.21,
-        "price": 124.5,
+        "change_pct": 8.77,
+        "price": 124.0,
         "currency": "TWD"
       }
     ]
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 59586.51,
-      "change_pct": -0.62
+      "price": 60299.2,
+      "change_pct": 0.57
     },
     {
       "label": "Gold",
-      "price": 3616.1,
-      "change_pct": -0.65
+      "price": 3627.8,
+      "change_pct": -0.32
     },
     {
       "label": "Nasdaq100",

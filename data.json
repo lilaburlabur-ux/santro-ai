@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-01T21:45:48+00:00",
-  "as_of_local": "2026-12-01 21:45:48 UTC",
+  "as_of_utc": "2026-12-01T21:50:49+00:00",
+  "as_of_local": "2026-12-01 21:50:49 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "NXPI"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -47,16 +49,16 @@
           "published": "2026-12-01T17:06:11Z"
         },
         {
+          "title": "Opinion: SemiAnalysis Sees a Shorter Chip Downturn After the \u201cWorst Start\u201d Since 1994. Nvidia Is the Test",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-semianalysis-sees-shorter-chip-212032630.html",
+          "publisher": "TIKR",
+          "published": "2026-12-01T21:20:32Z"
+        },
+        {
           "title": "TSMC vs ASML: which chip stock offers better value",
           "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-vs-asml-chip-stock-210104801.html",
           "publisher": "Investing.com",
           "published": "2026-12-01T21:01:04Z"
-        },
-        {
-          "title": "Semiconductor Crash: 3 AI Chip Stocks I'd Buy Instead of Nvidia",
-          "url": "https://finance.yahoo.com/technology/ai/articles/semiconductor-crash-3-ai-chip-204002016.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-01T20:40:02Z"
         }
       ]
     },
@@ -109,10 +111,10 @@
           "published": "2026-12-01T21:28:06Z"
         },
         {
-          "title": "Nvidia, Broadcom lead $500B rally as chips get their best start to December in nearly 30 years",
-          "url": "https://finance.yahoo.com/markets/article/nvidia-broadcom-lead-500b-rally-as-chips-get-their-best-start-to-december-in-nearly-30-years-211320709.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-01T20:23:46Z"
+          "title": "Opinion: SemiAnalysis Sees a Shorter Chip Downturn After the \u201cWorst Start\u201d Since 1994. Nvidia Is the Test",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-semianalysis-sees-shorter-chip-212032630.html",
+          "publisher": "TIKR",
+          "published": "2026-12-01T21:20:32Z"
         }
       ]
     },
@@ -253,34 +255,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-fiscal-q3-earnings-snapshot-211621995.html",
           "publisher": "Associated Press",
           "published": "2026-12-01T21:16:21Z"
-        }
-      ]
-    },
-    {
-      "symbol": "NXPI",
-      "name": "NXP Semiconductors",
-      "price": 270.27,
-      "previous_close": 257.75,
-      "change_pct": 4.86,
-      "market_cap": 68122358297.62317,
-      "headlines": [
-        {
-          "title": "Bernstein Names Its Top Chip Stocks After 37% Semiconductor Sell-Off",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/bernstein-names-top-chip-stocks-204918254.html",
-          "publisher": "TipRanks",
-          "published": "2026-12-01T20:49:18Z"
-        },
-        {
-          "title": "Is Analog Devices Still Worth Owning After Its Drop?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/analog-devices-still-worth-owning-175034320.html",
-          "publisher": "Trefis",
-          "published": "2026-12-01T17:50:34Z"
-        },
-        {
-          "title": "Should Analog Devices Stock's Drop After Earnings Worry You?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/analog-devices-stocks-drop-earnings-174412341.html",
-          "publisher": "Trefis",
-          "published": "2026-12-01T17:44:12Z"
         }
       ]
     },
@@ -445,8 +419,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 4.5,
+          "price": 93.87,
           "currency": "USD"
         },
         {
@@ -535,8 +509,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 4.5,
+        "price": 93.87,
         "currency": "USD"
       },
       {
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 60271.29,
-      "change_pct": 1.24
+      "price": 60282.8,
+      "change_pct": 1.25
     },
     {
       "label": "Gold",
-      "price": 3630.4,
-      "change_pct": -0.97
+      "price": 3631.2,
+      "change_pct": -0.94
     },
     {
       "label": "Nasdaq100",

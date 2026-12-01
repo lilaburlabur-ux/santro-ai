@@ -68,7 +68,7 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 | Revenue (ttm) | $361.81B | Revenue growth 103.20% y/y |
 | Profitability | Gross 74.92%, operating 66.08%, net 62.53% | ROA 56.04%, ROE 117.36% |
 | Balance sheet | Cash $97.73B, debt $38.15B | Current ratio 4.08, debt/equity 14.31 |
-| Valuation | P/E 16.62, forward P/E 9.19, P/S 10.18, P/B 13.79 | EV/Sales 10.00, EV/EBITDA 14.87 |
+| Valuation | P/E 16.39, forward P/E 9.19, P/S 10.18, P/B 13.79 | EV/Sales 10.00, EV/EBITDA 14.87 |
 | Growth expectations | Earnings growth 107.70%, EPS q/q 104.60% | Analyst mean target $242.26 (59 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -121,7 +121,7 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 | SMA200 dist | -24.58% | Revenue (ttm) | $361.81B |
 | 52W high | $239.24 | Revenue growth y/y | 103.20% |
 | 52W low | $125.53 | Inst. ownership | 71.60% |
-| P/E (ttm) | 16.62 | Insider ownership | 4.04% |
+| P/E (ttm) | 16.39 | Insider ownership | 4.04% |
 | Forward P/E | 9.19 | Short float | 1.32% |
 | PEG (trailing) | 0.15 | Avg volume | 187,309,162 |
 | P/S | 10.18 | Employees | 42,000 |

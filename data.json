@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-01T12:54:23+00:00",
-  "as_of_local": "2026-12-01 12:54:23 UTC",
+  "as_of_utc": "2026-12-01T12:59:30+00:00",
+  "as_of_local": "2026-12-01 12:59:30 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "SYNA"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -15,22 +13,22 @@
       "market_cap": 3683624923690.796,
       "headlines": [
         {
+          "title": "Nvidia debuts space-based AI server for orbital data centers designed with SpaceX",
+          "url": "https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-designed-with-spacex-125723910.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-01T10:00:00Z"
+        },
+        {
           "title": "Nvidia debuts Nemotron 4 family of open AI models at first GTC since CEO saga",
           "url": "https://finance.yahoo.com/technology/article/nvidia-debuts-nemotron-4-family-of-open-ai-models-at-first-gtc-since-ceo-saga-115427724.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-01T11:54:27Z"
         },
         {
-          "title": "Nvidia debuts space-based AI server for orbital data centers at GTC DC event",
-          "url": "https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-at-gtc-dc-event-100000888.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-01T10:00:00Z"
-        },
-        {
-          "title": "\u2018What the hell is going on?\u2019: Suze Orman issues strong message to US retirees before 2027 \u2014 brutal mistake. Stop it now",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/hell-going-suze-orman-issues-124500075.html",
-          "publisher": "Moneywise",
-          "published": "2026-12-01T12:45:00Z"
+          "title": "Stocks Rise Pre-Bell as Traders Await Nvidia CEO Jensen Huang's Congressional Testimony",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-rise-pre-bell-traders-125413271.html",
+          "publisher": "MT Newswires",
+          "published": "2026-12-01T12:54:13Z"
         }
       ]
     },
@@ -343,6 +341,34 @@
       ]
     },
     {
+      "symbol": "SYNA",
+      "name": "Synaptics",
+      "price": 116.38,
+      "previous_close": 117.27,
+      "change_pct": -0.76,
+      "market_cap": 4623604582.962372,
+      "headlines": [
+        {
+          "title": "3 AI Stocks With Revenue Growth Up To 34%",
+          "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-141014567.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-11-27T14:10:14Z"
+        },
+        {
+          "title": "Top 3 AI Infrastructure Stocks To Watch In November 2026",
+          "url": "https://finance.yahoo.com/technology/ai/articles/top-3-ai-infrastructure-stocks-091108294.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-11-19T09:11:08Z"
+        },
+        {
+          "title": "SYNA Q1 Earnings Beat Estimates, Revenues Miss on Weak Demand",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/syna-q1-earnings-beat-estimates-152400592.html",
+          "publisher": "Zacks",
+          "published": "2026-11-06T15:24:00Z"
+        }
+      ]
+    },
+    {
       "symbol": "CEVA",
       "name": "CEVA",
       "price": 24.79,
@@ -419,8 +445,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 5.24,
+          "price": 89.83,
           "currency": "USD"
         },
         {
@@ -509,8 +535,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 5.24,
+        "price": 89.83,
         "currency": "USD"
       },
       {
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 61235.46,
-      "change_pct": 2.86
+      "price": 61134.18,
+      "change_pct": 2.68
     },
     {
       "label": "Gold",
-      "price": 3693.2,
-      "change_pct": 0.75
+      "price": 3690.1,
+      "change_pct": 0.66
     },
     {
       "label": "Nasdaq100",

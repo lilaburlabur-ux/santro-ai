@@ -4,8 +4,8 @@ Signed file: `AVGO.research.01.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $345.04 (2026-12-01, ~15-min delayed) |
-| Market cap | $1.65T |
+| Current price | $341.86 (2026-12-01, ~15-min delayed) |
+| Market cap | $1.63T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, strong fundamentals, value: reasonable, risk: high. |
@@ -15,11 +15,11 @@ Signed file: `AVGO.research.01.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-5.82%) with negative half-year (-28.11%). |
-| Fresh setup quality | Poor / broken | -28.11% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-6.69%) with negative half-year (-28.77%). |
+| Fresh setup quality | Poor / broken | -28.77% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 42.94%, revenue growth 85.50%. |
-| Value attractiveness | Reasonable | Forward P/E 17.85, EV/Sales 17.77. |
-| Risk level | High | Beta 1.51, ATR 5.6% of price, short float 1.23%. |
+| Value attractiveness | Reasonable | Forward P/E 17.69, EV/Sales 17.77. |
+| Risk level | High | Beta 1.51, ATR 5.7% of price, short float 1.23%. |
 
 **Bottom line:** Low technical momentum, strong fundamentals, value: reasonable, risk: high.
 
@@ -36,30 +36,30 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 
 | Headline | Source | Date |
 |---|---|---|
+| Nvidia, Broadcom lead $500B rally as chips get their best start to December in nearly 30 years | Yahoo Finance | 2026-12-01 |
 | Jensen Huang faces Congress. Should you still bet on Nvidia? | Yahoo Finance Video | 2026-12-01 |
-| NVIDIA Is Testing the $150 Floor. Could NVDA Stock Break Below the 52-Week Low of $124.50? | 24/7 Wall St. | 2026-12-01 |
-| Broadcom Stocks Jump 5.46% as $21.7 Billion AI Quarter Looms | GuruFocus.com | 2026-12-01 |
-| Morgan Stanley benches Nvidia for Broadcom before earnings | TheStreet | 2026-12-01 |
+| Bernstein Names Its Top Chip Stocks After 37% Semiconductor Sell-Off | TipRanks | 2026-12-01 |
+| Broadcom Stock (AVGO) Rises as Top Analysts Say Buy Ahead of Q4 Earnings – Here’s Why | TipRanks | 2026-12-01 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $345.04; 52w high $479.94 (-28.11%); 52w low $291.53 (+18.35%) |
-| Trend | -5.82% vs SMA200, +1.83% vs SMA50, +5.71% vs SMA20 |
-| Momentum | RSI(14) 54.6 (neutral) |
-| Volatility | ATR(14) 19.46 (~5.6% of price); beta 1.51 |
-| Setup perspective | -28.11% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $341.86; 52w high $479.94 (-28.77%); 52w low $291.53 (+17.26%) |
+| Trend | -6.69% vs SMA200, +0.91% vs SMA50, +4.78% vs SMA20 |
+| Momentum | RSI(14) 53.7 (neutral) |
+| Volatility | ATR(14) 19.46 (~5.7% of price); beta 1.51 |
+| Setup perspective | -28.77% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +10.0% |
-| Month | +5.8% |
-| Quarter | -6.5% |
-| Half Y | -28.1% |
-| 1Y | -13.7% |
-| YTD | -0.2% |
+| Week | +9.0% |
+| Month | +4.8% |
+| Quarter | -7.4% |
+| Half Y | -28.8% |
+| 1Y | -14.5% |
+| YTD | -1.1% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Revenue (ttm) | $89.10B | Revenue growth 85.50% y/y |
 | Profitability | Gross 75.52%, operating 48.81%, net 42.94% | ROA 15.37%, ROE 44.25% |
 | Balance sheet | Cash $23.98B, debt $59.42B | Current ratio 2.50, debt/equity 59.60 |
-| Valuation | P/E 44.07, forward P/E 17.85, P/S 18.49, P/B 16.52 | EV/Sales 17.77, EV/EBITDA 30.30 |
+| Valuation | P/E 43.66, forward P/E 17.69, P/S 18.31, P/B 16.37 | EV/Sales 17.77, EV/EBITDA 30.30 |
 | Growth expectations | Earnings growth 215.30%, EPS q/q 216.10% | Analyst mean target $522.22 (47 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Capital International Investors | 82,221,573 | 1.72% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 1.51, ATR 5.6% of price, short float 1.23%. Size positions accordingly.
+- **Volatility risk:** Beta 1.51, ATR 5.7% of price, short float 1.23%. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
@@ -111,21 +111,21 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $345.04 | EV/Sales | 17.77 |
-| Market cap | $1.65T | EV/EBITDA | 30.30 |
+| Price | $341.86 | EV/Sales | 17.77 |
+| Market cap | $1.63T | EV/EBITDA | 30.30 |
 | Beta | 1.51 | Gross margin | 75.52% |
-| RSI(14) | 54.6 | Operating margin | 48.81% |
+| RSI(14) | 53.7 | Operating margin | 48.81% |
 | ATR(14) | 19.46 | Profit margin | 42.94% |
-| SMA20 dist | +5.71% | ROA | 15.37% |
-| SMA50 dist | +1.83% | ROE | 44.25% |
-| SMA200 dist | -5.82% | Revenue (ttm) | $89.10B |
+| SMA20 dist | +4.78% | ROA | 15.37% |
+| SMA50 dist | +0.91% | ROE | 44.25% |
+| SMA200 dist | -6.69% | Revenue (ttm) | $89.10B |
 | 52W high | $479.94 | Revenue growth y/y | 85.50% |
 | 52W low | $291.53 | Inst. ownership | 79.68% |
-| P/E (ttm) | 44.07 | Insider ownership | 1.96% |
-| Forward P/E | 17.85 | Short float | 1.23% |
+| P/E (ttm) | 43.66 | Insider ownership | 1.96% |
+| Forward P/E | 17.69 | Short float | 1.23% |
 | PEG (trailing) | 0.30 | Avg volume | 27,277,262 |
-| P/S | 18.49 | Employees | 33,000 |
-| P/B | 16.52 | Analyst rec (1=buy..5=sell) | 1.3 |
+| P/S | 18.31 | Employees | 33,000 |
+| P/B | 16.37 | Analyst rec (1=buy..5=sell) | 1.3 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

@@ -4,8 +4,8 @@ Signed file: `LSCC.research.01.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $121.19 (2026-12-01, ~15-min delayed) |
-| Market cap | $17.24B |
+| Current price | $121.81 (2026-12-01, ~15-min delayed) |
+| Market cap | $17.32B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | High technical momentum, mixed fundamentals, value: fair-to-demanding, risk: high. |
@@ -15,10 +15,10 @@ Signed file: `LSCC.research.01.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | High | 1Y +72.62%; price +2.66% vs SMA200. |
-| Fresh setup quality | Moderate / wait | -21.95% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | High | 1Y +73.49%; price +3.18% vs SMA200. |
+| Fresh setup quality | Moderate / wait | -21.55% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Mixed | Profit margin 5.53%, revenue growth 118.30%. |
-| Value attractiveness | Fair-to-demanding | Forward P/E 27.61, EV/Sales 21.10. |
+| Value attractiveness | Fair-to-demanding | Forward P/E 27.75, EV/Sales 21.10. |
 | Risk level | High | Beta 1.91, ATR 7.5% of price, short float 10.82%. |
 
 **Bottom line:** High technical momentum, mixed fundamentals, value: fair-to-demanding, risk: high.
@@ -44,22 +44,22 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $121.19; 52w high $155.27 (-21.95%); 52w low $68.61 (+76.64%) |
-| Trend | +2.66% vs SMA200, +7.24% vs SMA50, +10.94% vs SMA20 |
-| Momentum | RSI(14) 57.3 (neutral) |
-| Volatility | ATR(14) 9.10 (~7.5% of price); beta 1.91 |
-| Setup perspective | -21.95% from 52w high; no clean fresh pivot by default. |
+| Price vs 52-week range | Close $121.81; 52w high $155.27 (-21.55%); 52w low $68.61 (+77.54%) |
+| Trend | +3.18% vs SMA200, +7.78% vs SMA50, +11.47% vs SMA20 |
+| Momentum | RSI(14) 57.6 (neutral) |
+| Volatility | ATR(14) 9.13 (~7.5% of price); beta 1.91 |
+| Setup perspective | -21.55% from 52w high; no clean fresh pivot by default. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +7.3% |
-| Month | +30.4% |
-| Quarter | +8.5% |
-| Half Y | -19.9% |
-| 1Y | +72.6% |
-| YTD | +54.1% |
+| Week | +7.8% |
+| Month | +31.0% |
+| Quarter | +9.1% |
+| Half Y | -19.5% |
+| 1Y | +73.5% |
+| YTD | +54.9% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 | Revenue (ttm) | $808.80M | Revenue growth 118.30% y/y |
 | Profitability | Gross 69.49%, operating 13.09%, net 5.53% | ROA 3.83%, ROE 4.21% |
 | Balance sheet | Cash $128.28M, debt $925.31M | Current ratio 1.92, debt/equity 65.29 |
-| Valuation | P/E 390.95, forward P/E 27.61, P/S 21.31, P/B 12.15 | EV/Sales 21.10, EV/EBITDA 107.71 |
+| Valuation | P/E 392.94, forward P/E 27.75, P/S 21.42, P/B 12.22 | EV/Sales 21.10, EV/EBITDA 107.71 |
 | Growth expectations | Earnings growth 297.80%, EPS q/q 301.10% | Analyst mean target $156.19 (13 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 | Thomas H Lee Partners LP | 4,713,306 | 3.31% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Valuation risk:** Forward P/E 27.61, EV/Sales 21.10. Multiple compression is the main downside if growth disappoints.
+- **Valuation risk:** Forward P/E 27.75, EV/Sales 21.10. Multiple compression is the main downside if growth disappoints.
 - **Volatility risk:** Beta 1.91, ATR 7.5% of price, short float 10.82%. Size positions accordingly.
 - **Short interest risk:** short float 10.82% can fuel squeezes both ways around news.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
@@ -112,21 +112,21 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $121.19 | EV/Sales | 21.10 |
-| Market cap | $17.24B | EV/EBITDA | 107.71 |
+| Price | $121.81 | EV/Sales | 21.10 |
+| Market cap | $17.32B | EV/EBITDA | 107.71 |
 | Beta | 1.91 | Gross margin | 69.49% |
-| RSI(14) | 57.3 | Operating margin | 13.09% |
-| ATR(14) | 9.10 | Profit margin | 5.53% |
-| SMA20 dist | +10.94% | ROA | 3.83% |
-| SMA50 dist | +7.24% | ROE | 4.21% |
-| SMA200 dist | +2.66% | Revenue (ttm) | $808.80M |
+| RSI(14) | 57.6 | Operating margin | 13.09% |
+| ATR(14) | 9.13 | Profit margin | 5.53% |
+| SMA20 dist | +11.47% | ROA | 3.83% |
+| SMA50 dist | +7.78% | ROE | 4.21% |
+| SMA200 dist | +3.18% | Revenue (ttm) | $808.80M |
 | 52W high | $155.27 | Revenue growth y/y | 118.30% |
 | 52W low | $68.61 | Inst. ownership | 108.65% |
-| P/E (ttm) | 390.95 | Insider ownership | 0.58% |
-| Forward P/E | 27.61 | Short float | 10.82% |
+| P/E (ttm) | 392.94 | Insider ownership | 0.58% |
+| Forward P/E | 27.75 | Short float | 10.82% |
 | PEG (trailing) | — | Avg volume | 2,237,175 |
-| P/S | 21.31 | Employees | 1,174 |
-| P/B | 12.15 | Analyst rec (1=buy..5=sell) | 1.4 |
+| P/S | 21.42 | Employees | 1,174 |
+| P/B | 12.22 | Analyst rec (1=buy..5=sell) | 1.4 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

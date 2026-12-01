@@ -4,7 +4,7 @@ Signed file: `TSM.research.01.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $378.60 (2026-12-01, ~15-min delayed) |
+| Current price | $378.32 (2026-12-01, ~15-min delayed) |
 | Market cap | $1.96T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
@@ -15,10 +15,10 @@ Signed file: `TSM.research.01.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-5.87%) with negative half-year (-14.82%). |
-| Fresh setup quality | Moderate / wait | -22.07% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | Low | Below SMA200 (-5.94%) with negative half-year (-14.88%). |
+| Fresh setup quality | Moderate / wait | -22.12% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Strong | Profit margin 51.12%, revenue growth 50.90%. |
-| Value attractiveness | Reasonable | Forward P/E 16.17, EV/Sales 2.48. |
+| Value attractiveness | Reasonable | Forward P/E 16.16, EV/Sales 2.48. |
 | Risk level | High | Beta 1.23, ATR 5.6% of price, short float 0.69%. |
 
 **Bottom line:** Low technical momentum, strong fundamentals, value: reasonable, risk: high.
@@ -37,29 +37,29 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 | Headline | Source | Date |
 |---|---|---|
 | Jensen Huang faces Congress. Should you still bet on Nvidia? | Yahoo Finance Video | 2026-12-01 |
+| TSMC vs ASML: which chip stock offers better value | Investing.com | 2026-12-01 |
+| Semiconductor Crash: 3 AI Chip Stocks I'd Buy Instead of Nvidia | Motley Fool | 2026-12-01 |
 | ASML vs. Taiwan Semiconductor: Which Chip Stock Is a Better Buy for 2027? | Motley Fool | 2026-12-01 |
-| Best AI Stocks to Buy Now in December for 70% Upside: AEIS | Zacks | 2026-12-01 |
-| AMD stock climbs on Waymo self-driving deal | Yahoo Finance | 2026-12-01 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $378.60; 52w high $485.80 (-22.07%); 52w low $274.80 (+37.77%) |
-| Trend | -5.87% vs SMA200, -8.55% vs SMA50, +1.63% vs SMA20 |
-| Momentum | RSI(14) 49.2 (neutral) |
+| Price vs 52-week range | Close $378.32; 52w high $485.80 (-22.12%); 52w low $274.80 (+37.67%) |
+| Trend | -5.94% vs SMA200, -8.62% vs SMA50, +1.56% vs SMA20 |
+| Momentum | RSI(14) 49.1 (neutral) |
 | Volatility | ATR(14) 21.27 (~5.6% of price); beta 1.23 |
-| Setup perspective | -22.07% from 52w high; no clean fresh pivot by default. |
+| Setup perspective | -22.12% from 52w high; no clean fresh pivot by default. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +4.1% |
+| Week | +4.0% |
 | Month | -6.8% |
-| Quarter | -8.3% |
-| Half Y | -14.8% |
-| 1Y | +31.3% |
-| YTD | +19.4% |
+| Quarter | -8.4% |
+| Half Y | -14.9% |
+| 1Y | +31.2% |
+| YTD | +19.3% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 | Revenue (ttm) | $4.94T | Revenue growth 50.90% y/y |
 | Profitability | Gross 65.85%, operating 57.96%, net 51.12% | ROA 20.58%, ROE 41.86% |
 | Balance sheet | Cash $4.02T, debt $1.07T | Current ratio 2.58, debt/equity 15.19 |
-| Valuation | P/E 24.54, forward P/E 16.17, P/S 0.40, P/B 72.72 | EV/Sales 2.48, EV/EBITDA 3.40 |
+| Valuation | P/E 24.52, forward P/E 16.16, P/S 0.40, P/B 72.67 | EV/Sales 2.48, EV/EBITDA 3.40 |
 | Growth expectations | Earnings growth 68.70%, EPS q/q 68.70% | Analyst mean target $590.09 (20 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -110,21 +110,21 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $378.60 | EV/Sales | 2.48 |
+| Price | $378.32 | EV/Sales | 2.48 |
 | Market cap | $1.96T | EV/EBITDA | 3.40 |
 | Beta | 1.23 | Gross margin | 65.85% |
-| RSI(14) | 49.2 | Operating margin | 57.96% |
+| RSI(14) | 49.1 | Operating margin | 57.96% |
 | ATR(14) | 21.27 | Profit margin | 51.12% |
-| SMA20 dist | +1.63% | ROA | 20.58% |
-| SMA50 dist | -8.55% | ROE | 41.86% |
-| SMA200 dist | -5.87% | Revenue (ttm) | $4.94T |
+| SMA20 dist | +1.56% | ROA | 20.58% |
+| SMA50 dist | -8.62% | ROE | 41.86% |
+| SMA200 dist | -5.94% | Revenue (ttm) | $4.94T |
 | 52W high | $485.80 | Revenue growth y/y | 50.90% |
 | 52W low | $274.80 | Inst. ownership | 15.42% |
-| P/E (ttm) | 24.54 | Insider ownership | 0.02% |
-| Forward P/E | 16.17 | Short float | 0.69% |
+| P/E (ttm) | 24.52 | Insider ownership | 0.02% |
+| Forward P/E | 16.16 | Short float | 0.69% |
 | PEG (trailing) | 0.58 | Avg volume | 13,526,653 |
 | P/S | 0.40 | Employees | 76,907 |
-| P/B | 72.72 | Analyst rec (1=buy..5=sell) | 1.4 |
+| P/B | 72.67 | Analyst rec (1=buy..5=sell) | 1.4 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

@@ -26,7 +26,7 @@ from live_bar import session_now
 
 ECOSYSTEM = ["SNDK","INTC","WDC","LITE","MU","NBIS","NVTS","FLEX","VRT","STM",
              "ARM","ASX","GLW","NOK","ON","AMKR","CRWV","DELL","COHR","CAMT",
-             "KEYS","MPWR","LRCX","JBL","ADI","FN","KLAC","ASML","TSM","ETN"]
+             "KEYS","MPWR","LRCX","JBL","ADI","FN","KLAC","ASML","TSM","ETN","ANT"]
 
 
 def repair(vals, sym):

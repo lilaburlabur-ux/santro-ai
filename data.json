@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-01T03:16:50+00:00",
-  "as_of_local": "2026-12-01 03:16:50 UTC",
+  "as_of_utc": "2026-12-01T03:31:56+00:00",
+  "as_of_local": "2026-12-01 03:31:56 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -41,6 +41,12 @@
       "market_cap": 1894981612493.2048,
       "headlines": [
         {
+          "title": "Warning for TSMC: SemiAnalysis Sees \u201cOrder Cancellations and Freezes\u201d After a US Rule on Chinese Chip Designers",
+          "url": "https://finance.yahoo.com/technology/articles/warning-tsmc-semianalysis-sees-order-030801482.html",
+          "publisher": "TIKR",
+          "published": "2026-12-01T03:08:01Z"
+        },
+        {
           "title": "Seagate (STX) Is Giving Investors Another Reason to Cheer",
           "url": "https://finance.yahoo.com/markets/stocks/articles/seagate-stx-giving-investors-another-022333123.html",
           "publisher": "Insider Monkey",
@@ -51,12 +57,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-manufacturing-tsm-officially-224053160.html",
           "publisher": "Insider Monkey",
           "published": "2026-11-30T22:40:53Z"
-        },
-        {
-          "title": "Stock Picks That Billionaires Love",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-picks-billionaires-love-204941647.html",
-          "publisher": "Kiplinger",
-          "published": "2026-11-30T21:53:02Z"
         }
       ]
     },
@@ -418,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 6.87,
-          "price": 1322000.0,
+          "change_pct": 6.47,
+          "price": 1317000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 3.18,
-          "price": 197800.0,
+          "change_pct": 3.13,
+          "price": 197700.0,
           "currency": "KRW"
         },
         {
@@ -445,8 +445,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 5.24,
+          "price": 89.83,
           "currency": "USD"
         },
         {
@@ -508,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 6.87,
-        "price": 1322000.0,
+        "change_pct": 6.47,
+        "price": 1317000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 3.18,
-        "price": 197800.0,
+        "change_pct": 3.13,
+        "price": 197700.0,
         "currency": "KRW"
       },
       {
@@ -535,8 +535,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 5.24,
+        "price": 89.83,
         "currency": "USD"
       },
       {
@@ -585,13 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 60171.18,
-      "change_pct": 0.35
-    },
-    {
-      "label": "Gold",
-      "price": 3646.4,
-      "change_pct": 0.19
+      "price": 60401.0,
+      "change_pct": 0.74
     },
     {
       "label": "Nasdaq100",

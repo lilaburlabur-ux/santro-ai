@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-01T07:59:28+00:00",
-  "as_of_local": "2026-12-01 07:59:28 UTC",
+  "as_of_utc": "2026-12-01T08:04:50+00:00",
+  "as_of_local": "2026-12-01 08:04:50 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "ARM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -109,10 +111,10 @@
           "published": "2026-12-01T07:37:54Z"
         },
         {
-          "title": "Should You Buy Micron Stock Before Dec. 9?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/buy-micron-stock-dec-9-065002135.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-01T06:50:02Z"
+          "title": "Zacks.com featured highlights include Micron, NVIDIA and Microsoft",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-micron-065600496.html",
+          "publisher": "Zacks",
+          "published": "2026-12-01T06:56:00Z"
         }
       ]
     },
@@ -169,34 +171,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-steve-cohen-5-biggest-215308185.html",
           "publisher": "Insider Monkey",
           "published": "2026-11-30T21:53:08Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ARM",
-      "name": "Arm Holdings",
-      "price": 171.32,
-      "previous_close": 171.55,
-      "change_pct": -0.13,
-      "market_cap": 183312407836.91406,
-      "headlines": [
-        {
-          "title": "Dear Arm Stock Fans, Nvidia\u2019s CEO Drama May Have Just Handed You a Huge Win",
-          "url": "https://finance.yahoo.com/technology/ai/articles/dear-arm-stock-fans-nvidia-193825406.html",
-          "publisher": "Barchart",
-          "published": "2026-11-30T19:38:25Z"
-        },
-        {
-          "title": "Arm vs. Sandisk: Which Tech Stock Is the Better Buy for 2027?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/arm-vs-sandisk-tech-stock-193202338.html",
-          "publisher": "Motley Fool",
-          "published": "2026-11-30T19:32:02Z"
-        },
-        {
-          "title": "Applied Materials Is Up 32% This Year. Can AMAT Stock Get Back to $400?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-32-amat-stock-165449992.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-11-30T16:54:49Z"
         }
       ]
     },
@@ -445,8 +419,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 5.24,
-          "price": 89.83,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -535,8 +509,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 5.24,
-        "price": 89.83,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -585,12 +559,12 @@
     },
     {
       "label": "BTC",
-      "price": 60622.86,
-      "change_pct": 1.83
+      "price": 60737.69,
+      "change_pct": 2.02
     },
     {
       "label": "Gold",
-      "price": 3673.1,
+      "price": 3673.0,
       "change_pct": 0.2
     },
     {

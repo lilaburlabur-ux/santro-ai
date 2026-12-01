@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-01T13:10:00+00:00",
-  "as_of_local": "2026-12-01 13:10:00 UTC",
+  "as_of_utc": "2026-12-01T13:14:56+00:00",
+  "as_of_local": "2026-12-01 13:14:56 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -13,6 +13,12 @@
       "market_cap": 3683624923690.796,
       "headlines": [
         {
+          "title": "Cerebras stock soars 20% on news of team up with Nvidia",
+          "url": "https://finance.yahoo.com/technology/article/cerebras-stock-soars-20-on-news-of-team-up-with-nvidia-131325797.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-01T13:13:25Z"
+        },
+        {
           "title": "Nvidia debuts space-based AI server for orbital data centers designed with SpaceX",
           "url": "https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-designed-with-spacex-125723910.html",
           "publisher": "Yahoo Finance",
@@ -23,12 +29,6 @@
           "url": "https://finance.yahoo.com/technology/article/nvidia-debuts-nemotron-4-family-of-open-ai-models-at-first-gtc-since-ceo-saga-115427724.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-01T11:54:27Z"
-        },
-        {
-          "title": "US Equity Futures Edge Higher Pre-Bell as AI Stocks Continue Recovery",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-edge-higher-130258373.html",
-          "publisher": "MT Newswires",
-          "published": "2026-12-01T13:02:58Z"
         }
       ]
     },
@@ -97,12 +97,6 @@
       "market_cap": 783626770691.5015,
       "headlines": [
         {
-          "title": "Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Nvidia's Huang hearings",
-          "url": "https://finance.yahoo.com/markets/article/micron-sk-hynix-sandisk-stocks-extend-gains-while-broadcom-bumps-nvidia-off-analyst-top-pick-list-144919765.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-11-30T14:49:19Z"
-        },
-        {
           "title": "HSBC\u2019s framework flashes a Strong Buy signal: What it means for stocks",
           "url": "https://finance.yahoo.com/markets/stocks/articles/hsbc-framework-flashes-strong-buy-125907541.html",
           "publisher": "Investing.com",
@@ -113,6 +107,12 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-shares-jump-ai-deals-121334339.html",
           "publisher": "GuruFocus.com",
           "published": "2026-12-01T12:13:34Z"
+        },
+        {
+          "title": "5 Stocks That Will Go To The Moon in 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-moon-2027-120251274.html",
+          "publisher": "Insider Monkey",
+          "published": "2026-12-01T12:02:51Z"
         }
       ]
     },
@@ -445,8 +445,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 5.24,
-          "price": 89.83,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -535,8 +535,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 5.24,
-        "price": 89.83,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 61095.46,
-      "change_pct": 2.62
+      "price": 61011.1,
+      "change_pct": 2.48
     },
     {
       "label": "Gold",
-      "price": 3690.5,
-      "change_pct": 0.67
+      "price": 3690.9,
+      "change_pct": 0.68
     },
     {
       "label": "Nasdaq100",

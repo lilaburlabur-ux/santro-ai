@@ -68,7 +68,7 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 | Revenue (ttm) | $43.12B | Revenue growth -8.40% y/y |
 | Profitability | Gross 53.10%, operating 20.85%, net 31.61% | ROA 10.13%, ROE 52.81% |
 | Balance sheet | Cash $7.68B, debt $15.99B | Current ratio 1.86, debt/equity 52.60 |
-| Valuation | P/E 13.44, forward P/E 14.01, P/S 4.24, P/B 6.02 | EV/Sales 4.43, EV/EBITDA 17.98 |
+| Valuation | P/E 12.79, forward P/E 14.01, P/S 4.24, P/B 6.02 | EV/Sales 4.43, EV/EBITDA 17.98 |
 | Growth expectations | Earnings growth —, EPS q/q — | Analyst mean target $185.25 (28 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -121,7 +121,7 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 | SMA200 dist | +0.06% | Revenue (ttm) | $43.12B |
 | 52W high | $248.74 | Revenue growth y/y | -8.40% |
 | 52W low | $122.94 | Inst. ownership | 82.09% |
-| P/E (ttm) | 13.44 | Insider ownership | 0.14% |
+| P/E (ttm) | 12.79 | Insider ownership | 0.14% |
 | Forward P/E | 14.01 | Short float | 3.73% |
 | PEG (trailing) | 0.89 | Avg volume | 13,554,875 |
 | P/S | 4.24 | Employees | 57,000 |

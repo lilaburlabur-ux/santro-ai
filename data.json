@@ -1,11 +1,37 @@
 {
-  "as_of_utc": "2026-12-01T02:29:57+00:00",
-  "as_of_local": "2026-12-01 02:29:57 UTC",
+  "as_of_utc": "2026-12-01T02:35:20+00:00",
+  "as_of_local": "2026-12-01 02:35:20 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "NVDA"
-  ],
+  "errors": [],
   "stocks": [
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "price": 152.55,
+      "previous_close": 150.49,
+      "change_pct": 1.37,
+      "market_cap": 3683624923690.796,
+      "headlines": [
+        {
+          "title": "Nvidia hosts GTC DC event as CEO Jensen Huang testifies across town",
+          "url": "https://finance.yahoo.com/technology/article/nvidia-hosts-gtc-dc-event-as-ceo-jensen-huang-testifies-across-town-192355142.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-11-30T19:23:55Z"
+        },
+        {
+          "title": "Is Jensen Huang's week in Washington a clearing event?",
+          "url": "https://finance.yahoo.com/video/is-jensen-huangs-week-in-washington-a-clearing-event-185517801.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-11-30T18:55:17Z"
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang heads to D.C. to face lawmakers. AMD's Lisa Su posts her Thanksgiving turkey.",
+          "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-heads-to-dc-to-face-lawmakers-amds-lisa-su-posts-her-thanksgiving-turkey-185236420.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-11-30T18:52:36Z"
+        }
+      ]
+    },
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
@@ -14,6 +40,12 @@
       "change_pct": 3.4,
       "market_cap": 1894981612493.2048,
       "headlines": [
+        {
+          "title": "Seagate (STX) Is Giving Investors Another Reason to Cheer",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/seagate-stx-giving-investors-another-022333123.html",
+          "publisher": "Insider Monkey",
+          "published": "2026-12-01T02:23:33Z"
+        },
         {
           "title": "Taiwan Semiconductor Manufacturing (TSM) is Officially the #6 Stock Among Hedge Funds",
           "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-manufacturing-tsm-officially-224053160.html",
@@ -25,12 +57,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/stock-picks-billionaires-love-204941647.html",
           "publisher": "Kiplinger",
           "published": "2026-11-30T21:53:02Z"
-        },
-        {
-          "title": "Amazon\u2019s new AI chip plan won\u2019t derail Nvidia stock anytime soon",
-          "url": "https://finance.yahoo.com/technology/ai/articles/amazon-ai-chip-plan-won-212300728.html",
-          "publisher": "TheStreet",
-          "published": "2026-11-30T21:23:00Z"
         }
       ]
     },
@@ -49,16 +75,16 @@
           "published": "2026-11-30T16:05:38Z"
         },
         {
+          "title": "Seagate (STX) Is Giving Investors Another Reason to Cheer",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/seagate-stx-giving-investors-another-022333123.html",
+          "publisher": "Insider Monkey",
+          "published": "2026-12-01T02:23:33Z"
+        },
+        {
           "title": "Broadcom (AVGO) is Officially the #11 Stock Among Hedge Funds",
           "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-officially-11-stock-224443401.html",
           "publisher": "Insider Monkey",
           "published": "2026-11-30T22:44:43Z"
-        },
-        {
-          "title": "Broadcom Replaces Nvidia as Morgan Stanley\u2019s Top Chip Pick, Sees 61.7% Upside",
-          "url": "https://finance.yahoo.com/technology/articles/broadcom-replaces-nvidia-morgan-stanley-213200980.html",
-          "publisher": "TipRanks",
-          "published": "2026-11-30T21:32:00Z"
         }
       ]
     },
@@ -392,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 4.69,
-          "price": 1295000.0,
+          "change_pct": 5.01,
+          "price": 1299000.0,
           "currency": "KRW"
         },
         {
@@ -401,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 1.77,
-          "price": 195100.0,
+          "change_pct": 2.09,
+          "price": 195700.0,
           "currency": "KRW"
         },
         {
@@ -410,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 1.37,
-          "price": 9626.0,
+          "change_pct": 2.02,
+          "price": 9688.0,
           "currency": "JPY"
         },
         {
@@ -482,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 4.69,
-        "price": 1295000.0,
+        "change_pct": 5.01,
+        "price": 1299000.0,
         "currency": "KRW"
       },
       {
@@ -491,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 1.77,
-        "price": 195100.0,
+        "change_pct": 2.09,
+        "price": 195700.0,
         "currency": "KRW"
       },
       {
@@ -500,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 1.37,
-        "price": 9626.0,
+        "change_pct": 2.02,
+        "price": 9688.0,
         "currency": "JPY"
       },
       {
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 60299.2,
-      "change_pct": 0.57
+      "price": 60178.39,
+      "change_pct": 0.37
     },
     {
       "label": "Gold",
-      "price": 3627.8,
-      "change_pct": -0.32
+      "price": 3630.2,
+      "change_pct": -0.26
     },
     {
       "label": "Nasdaq100",

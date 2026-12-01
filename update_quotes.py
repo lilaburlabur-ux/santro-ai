@@ -53,6 +53,11 @@ def session_now():
 def main():
     universe = load("universe.json")
     eco = load("ecosystem.json")
+    try:
+        ipos_doc = json.load(open("ipos.json"))
+    except Exception:
+        ipos_doc = None
+
     if not universe and not eco:
         print("nothing to update"); return
 
@@ -66,13 +71,18 @@ def main():
     # ticker (SKHYV day one -> SKHY from conversion). Data-only: set/remove the
     # "yf" field on the universe ticker; no code change needed later.
     yf_alias = {t["ticker"]: t["yf"] for t in refs if t.get("yf")}
-    symbols = sorted({yf_alias.get(t["ticker"], t["ticker"]) for t in refs})
+    ipo_rows = (ipos_doc or {}).get("listed", [])
+    symbols = sorted({yf_alias.get(t["ticker"], t["ticker"]) for t in refs}
+                     | {r["ticker"] for r in ipo_rows})
     # fresh IPOs have a single daily bar and no previous close — their seeded
     # base_close (the IPO reference price) anchors the day move instead
     base_ref = {t["ticker"]: t["base_close"] for t in refs if t.get("base_close")}
     for t in refs:
         if t.get("yf") and t.get("base_close"):
             base_ref[t["yf"]] = t["base_close"]
+    for r in ipo_rows:
+        if r.get("ipo_price"):
+            base_ref.setdefault(r["ticker"], r["ipo_price"])
 
     px = yf.download(symbols, period="1y", interval="1d", auto_adjust=True,
                      progress=False, group_by="ticker", threads=True)
@@ -170,6 +180,19 @@ def main():
         patched += 1
 
     stamp = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    if ipos_doc and ipo_rows:
+        for r in ipo_rows:
+            q = quotes.get(r["ticker"])
+            if not q:
+                continue
+            last, chg, vol = q[0], q[1], q[2]
+            r["price"], r["change_pct"] = round(last, 2), round(chg, 2)
+            if r.get("ipo_price"):
+                r["since_ipo"] = round((last / r["ipo_price"] - 1) * 100, 1)
+            if vol is not None:
+                r["volume"] = vol
+        ipos_doc["as_of"] = stamp
+        json.dump(ipos_doc, open("ipos.json", "w"), indent=1)
     if universe:
         for b in universe.get("bubbles", []):
             members = b.get("tickers", [])

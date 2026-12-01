@@ -43,7 +43,7 @@ jobs:
         run: |
           git config user.name "santro-data-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data.json universe.json ecosystem.json tweets.json
+          git add data.json universe.json ecosystem.json tweets.json ipos.json
           if git diff --cached --quiet; then
             echo "no data changes this cycle"; exit 0
           fi

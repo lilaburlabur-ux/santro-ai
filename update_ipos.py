@@ -94,6 +94,19 @@ def main():
                **({"brief": f"/ipos/{s}"} if os.path.exists(os.path.join(HERE, "ipos", f"{s}.html")) else {})}
               for n, s, w, val, st in PREIPO]
 
+    # live price fields belong to update_quotes (every few minutes); keep them
+    # so the daily rebuild can't flap the IPO pages back to the last close
+    try:
+        live = {r["ticker"]: r for r in json.load(open("ipos.json")).get("listed", [])}
+    except Exception:
+        live = {}
+    for r in listed:
+        old = live.get(r["ticker"], {})
+        if old.get("price") is not None and r.get("price") is not None:
+            for k in ("price", "change_pct", "since_ipo", "volume"):
+                if old.get(k) is not None:
+                    r[k] = old[k]
+
     json.dump({
         "as_of": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
         "listed": listed,

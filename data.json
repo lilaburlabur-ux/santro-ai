@@ -1,9 +1,9 @@
 {
-  "as_of_utc": "2026-12-01T08:55:33+00:00",
-  "as_of_local": "2026-12-01 08:55:33 UTC",
+  "as_of_utc": "2026-12-01T09:00:37+00:00",
+  "as_of_local": "2026-12-01 09:00:37 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [
-    "SYNA"
+    "NXPI"
   ],
   "stocks": [
     {
@@ -259,34 +259,6 @@
       ]
     },
     {
-      "symbol": "NXPI",
-      "name": "NXP Semiconductors",
-      "price": 257.75,
-      "previous_close": 253.19,
-      "change_pct": 1.8,
-      "market_cap": 64966657657.0,
-      "headlines": [
-        {
-          "title": "Is ADI Stock Still Worth Owning After Its Quarter?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/adi-stock-still-worth-owning-172500661.html",
-          "publisher": "Trefis",
-          "published": "2026-11-27T17:25:00Z"
-        },
-        {
-          "title": "ETFs Are Net Sellers of NXP Semiconductors (NXPI) on Nov. 25",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/etfs-net-sellers-nxp-semiconductors-110204408.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-11-27T11:02:04Z"
-        },
-        {
-          "title": "NXP (NXPI) Down 3.5% Since Last Earnings Report: Can It Rebound?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nxp-nxpi-down-3-5-153015864.html",
-          "publisher": "Zacks",
-          "published": "2026-11-26T15:30:15Z"
-        }
-      ]
-    },
-    {
       "symbol": "LSCC",
       "name": "Lattice Semiconductor",
       "price": 114.41,
@@ -339,6 +311,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/ondas-rises-4-tries-snap-150216429.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-11-27T15:02:16Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SYNA",
+      "name": "Synaptics",
+      "price": 116.38,
+      "previous_close": 117.27,
+      "change_pct": -0.76,
+      "market_cap": 4623604582.962372,
+      "headlines": [
+        {
+          "title": "3 AI Stocks With Revenue Growth Up To 34%",
+          "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-141014567.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-11-27T14:10:14Z"
+        },
+        {
+          "title": "Top 3 AI Infrastructure Stocks To Watch In November 2026",
+          "url": "https://finance.yahoo.com/technology/ai/articles/top-3-ai-infrastructure-stocks-091108294.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-11-19T09:11:08Z"
+        },
+        {
+          "title": "SYNA Q1 Earnings Beat Estimates, Revenues Miss on Weak Demand",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/syna-q1-earnings-beat-estimates-152400592.html",
+          "publisher": "Zacks",
+          "published": "2026-11-06T15:24:00Z"
         }
       ]
     },
@@ -559,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 60901.29,
-      "change_pct": 2.29
+      "price": 60841.45,
+      "change_pct": 2.19
     },
     {
       "label": "Gold",
-      "price": 3676.1,
-      "change_pct": 0.28
+      "price": 3675.2,
+      "change_pct": 0.26
     },
     {
       "label": "Nasdaq100",

@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-01T08:29:58+00:00",
-  "as_of_local": "2026-12-01 08:29:58 UTC",
+  "as_of_utc": "2026-12-01T08:35:10+00:00",
+  "as_of_local": "2026-12-01 08:35:10 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "INTC"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -141,34 +143,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/ai-design-gains-impact-amd-060750186.html",
           "publisher": "Simply Wall St.",
           "published": "2026-12-01T06:07:50Z"
-        }
-      ]
-    },
-    {
-      "symbol": "INTC",
-      "name": "Intel",
-      "price": 59.2,
-      "previous_close": 57.4,
-      "change_pct": 3.14,
-      "market_cap": 314648004055.0232,
-      "headlines": [
-        {
-          "title": "What Is SK Hynix (KOSE:A000660) Signaling With Its Bigger Buyback And First US Fab?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-kose-a000660-signaling-011143708.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-01T01:11:43Z"
-        },
-        {
-          "title": "Intel Corporation (INTC) is Officially the #7 Stock Among Hedge Funds",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/intel-corporation-intc-officially-7-224239708.html",
-          "publisher": "Insider Monkey",
-          "published": "2026-11-30T22:42:39Z"
-        },
-        {
-          "title": "Billionaire Steve Cohen\u2019s 5 Biggest Stock Bets for 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-steve-cohen-5-biggest-215308185.html",
-          "publisher": "Insider Monkey",
-          "published": "2026-11-30T21:53:08Z"
         }
       ]
     },
@@ -445,8 +419,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 5.24,
+          "price": 89.83,
           "currency": "USD"
         },
         {
@@ -535,8 +509,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 5.24,
+        "price": 89.83,
         "currency": "USD"
       },
       {
@@ -585,8 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 60570.45,
-      "change_pct": 1.74
+      "price": 60745.76,
+      "change_pct": 2.03
+    },
+    {
+      "label": "Gold",
+      "price": 3670.8,
+      "change_pct": 0.14
     },
     {
       "label": "Nasdaq100",

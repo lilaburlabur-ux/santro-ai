@@ -1,28 +1,28 @@
 {
-  "as_of_utc": "2026-12-01T16:59:32+00:00",
-  "as_of_local": "2026-12-01 16:59:32 UTC",
+  "as_of_utc": "2026-12-01T17:04:30+00:00",
+  "as_of_local": "2026-12-01 17:04:30 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
       "name": "NVIDIA",
-      "price": 157.26,
+      "price": 157.1,
       "previous_close": 152.55,
-      "change_pct": 3.09,
-      "market_cap": 3797598793167.1143,
+      "change_pct": 2.98,
+      "market_cap": 3793614331832.8857,
       "headlines": [
-        {
-          "title": "Lawmakers say they want more detail from Huang as his Washington hearing gets underway",
-          "url": "https://finance.yahoo.com/technology/article/lawmakers-say-they-want-more-detail-from-huang-as-his-washington-hearing-gets-underway-165433066.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-01T16:54:33Z"
-        },
         {
           "title": "Nvidia CEO testifies live updates: Jensen Huang testifies as company's GTC event kicks off in DC",
           "url": "https://finance.yahoo.com/markets/stocks/live/nvidia-ceo-jensen-huang-testifies-as-companys-gtc-event-kicks-off-in-dc-143529681.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-01T14:35:29Z"
+        },
+        {
+          "title": "Lawmakers say they want more detail from Huang as his Washington hearing gets underway",
+          "url": "https://finance.yahoo.com/technology/article/lawmakers-say-they-want-more-detail-from-huang-as-his-washington-hearing-gets-underway-165433066.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-01T16:54:33Z"
         },
         {
           "title": "How big is Nvidia's China risk?",
@@ -35,10 +35,10 @@
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
-      "price": 376.19,
+      "price": 376.2,
       "previous_close": 365.37,
       "change_pct": 2.96,
-      "market_cap": 1951241897289.0513,
+      "market_cap": 1951566051851.1763,
       "headlines": [
         {
           "title": "AMD stock climbs on Waymo self-driving deal",
@@ -63,10 +63,10 @@
     {
       "symbol": "AVGO",
       "name": "Broadcom",
-      "price": 342.73,
+      "price": 342.94,
       "previous_close": 324.3,
-      "change_pct": 5.68,
-      "market_cap": 1636113853312.6208,
+      "change_pct": 5.75,
+      "market_cap": 1637140166252.0413,
       "headlines": [
         {
           "title": "NVIDIA Says AI Demand Still Outstrips Supply Despite Export Controls",
@@ -91,11 +91,17 @@
     {
       "symbol": "MU",
       "name": "Micron Technology",
-      "price": 719.5,
+      "price": 718.55,
       "previous_close": 690.46,
-      "change_pct": 4.21,
-      "market_cap": 816426330774.6656,
+      "change_pct": 4.07,
+      "market_cap": 815507036751.9714,
       "headlines": [
+        {
+          "title": "Nvidia and Micron Both Look Cheap. Only 1 Is.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-micron-both-look-cheap-165001131.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-01T16:50:01Z"
+        },
         {
           "title": "Micron sees memory shortages deepening through 2028 as AI demand reshapes industry",
           "url": "https://finance.yahoo.com/technology/ai/articles/micron-sees-memory-shortages-deepening-164013803.html",
@@ -107,22 +113,16 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/nxp-vs-micron-stock-better-155608552.html",
           "publisher": "Trefis",
           "published": "2026-12-01T15:56:08Z"
-        },
-        {
-          "title": "Why the market hasn\u2019t plunged despite AI worries",
-          "url": "https://finance.yahoo.com/video/why-the-market-hasnt-plunged-despite-ai-worries-154509217.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-01T15:45:09Z"
         }
       ]
     },
     {
       "symbol": "AMD",
       "name": "AMD",
-      "price": 461.05,
+      "price": 459.86,
       "previous_close": 427.78,
-      "change_pct": 7.78,
-      "market_cap": 763034879099.8463,
+      "change_pct": 7.5,
+      "market_cap": 761131563792.6149,
       "headlines": [
         {
           "title": "AMD stock climbs on Waymo self-driving deal",
@@ -147,10 +147,10 @@
     {
       "symbol": "INTC",
       "name": "Intel",
-      "price": 62.22,
+      "price": 62.31,
       "previous_close": 59.2,
-      "change_pct": 5.1,
-      "market_cap": 330615326957.70264,
+      "change_pct": 5.25,
+      "market_cap": 331071354866.02783,
       "headlines": [
         {
           "title": "President Trump eyes Nvidia next after landing a massive stake in Intel",
@@ -175,10 +175,10 @@
     {
       "symbol": "ARM",
       "name": "Arm Holdings",
-      "price": 177.96,
+      "price": 177.99,
       "previous_close": 171.32,
-      "change_pct": 3.88,
-      "market_cap": 190427901306.15234,
+      "change_pct": 3.89,
+      "market_cap": 190449305877.68555,
       "headlines": [
         {
           "title": "Arm Holdings\u2019 New Chip Could Change the Math on Jim Cramer\u2019s Pick",
@@ -203,10 +203,10 @@
     {
       "symbol": "QCOM",
       "name": "Qualcomm",
-      "price": 168.46,
+      "price": 168.66,
       "previous_close": 170.73,
-      "change_pct": -1.33,
-      "market_cap": 180284305877.68555,
+      "change_pct": -1.21,
+      "market_cap": 180407345428.4668,
       "headlines": [
         {
           "title": "4 Debt-Free Tech Stocks Paying Reliable Passive Income Right Now",
@@ -231,10 +231,10 @@
     {
       "symbol": "MRVL",
       "name": "Marvell Technology",
-      "price": 152.3,
+      "price": 151.98,
       "previous_close": 144.93,
-      "change_pct": 5.09,
-      "market_cap": 136989355534.5,
+      "change_pct": 4.86,
+      "market_cap": 136732918963.08893,
       "headlines": [
         {
           "title": "Marvell surges ahead of earnings while bearish put bets pile up",
@@ -259,10 +259,10 @@
     {
       "symbol": "NXPI",
       "name": "NXP Semiconductors",
-      "price": 265.92,
+      "price": 265.91,
       "previous_close": 257.75,
       "change_pct": 3.17,
-      "market_cap": 67025933953.46057,
+      "market_cap": 67036010534.70691,
       "headlines": [
         {
           "title": "NXP Vs Micron: Which Stock Is The Better Buy?",
@@ -287,10 +287,10 @@
     {
       "symbol": "LSCC",
       "name": "Lattice Semiconductor",
-      "price": 118.98,
+      "price": 118.79,
       "previous_close": 114.41,
-      "change_pct": 3.99,
-      "market_cap": 16919168071.14849,
+      "change_pct": 3.83,
+      "market_cap": 16895700701.921982,
       "headlines": [
         {
           "title": "Lattice Semiconductor (LSCC) Recently Broke Out Above the 20-Day Moving Average",
@@ -315,10 +315,10 @@
     {
       "symbol": "AVAV",
       "name": "AeroVironment",
-      "price": 103.27,
+      "price": 103.08,
       "previous_close": 100.26,
-      "change_pct": 3.0,
-      "market_cap": 5251298190.210068,
+      "change_pct": 2.81,
+      "market_cap": 5238598055.215485,
       "headlines": [
         {
           "title": "Red Cat Soars 18% as Beaten-Down Drone Stocks Rebound; Unusual Machines Rises 5%, AeroVironment Climbs 4%",
@@ -371,10 +371,10 @@
     {
       "symbol": "CEVA",
       "name": "CEVA",
-      "price": 25.82,
+      "price": 25.67,
       "previous_close": 24.79,
-      "change_pct": 4.15,
-      "market_cap": 736574205.9741669,
+      "change_pct": 3.55,
+      "market_cap": 732295125.7564583,
       "headlines": [
         {
           "title": "CEVA: 3 Key Takeaways for Long-Term Investors",
@@ -401,16 +401,16 @@
     {
       "symbol": "DRAM",
       "name": "Roundhill Memory ETF",
-      "price": 42.21,
-      "change_pct": 3.12,
+      "price": 42.15,
+      "change_pct": 2.98,
       "holdings": [
         {
           "symbol": "MU",
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": 4.21,
-          "price": 719.5,
+          "change_pct": 4.07,
+          "price": 718.55,
           "currency": "USD"
         },
         {
@@ -454,8 +454,8 @@
           "name": "Seagate Technology Holdings",
           "short": "Seagate",
           "weight_pct": 4.09,
-          "change_pct": 2.52,
-          "price": 577.78,
+          "change_pct": 2.45,
+          "price": 577.42,
           "currency": "USD"
         },
         {
@@ -463,8 +463,8 @@
           "name": "Western Digital",
           "short": "Western",
           "weight_pct": 3.67,
-          "change_pct": 2.2,
-          "price": 328.72,
+          "change_pct": 2.11,
+          "price": 328.41,
           "currency": "USD"
         },
         {
@@ -491,16 +491,16 @@
   "etf": {
     "symbol": "DRAM",
     "name": "Roundhill Memory ETF",
-    "price": 42.21,
-    "change_pct": 3.12,
+    "price": 42.15,
+    "change_pct": 2.98,
     "holdings": [
       {
         "symbol": "MU",
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": 4.21,
-        "price": 719.5,
+        "change_pct": 4.07,
+        "price": 718.55,
         "currency": "USD"
       },
       {
@@ -544,8 +544,8 @@
         "name": "Seagate Technology Holdings",
         "short": "Seagate",
         "weight_pct": 4.09,
-        "change_pct": 2.52,
-        "price": 577.78,
+        "change_pct": 2.45,
+        "price": 577.42,
         "currency": "USD"
       },
       {
@@ -553,8 +553,8 @@
         "name": "Western Digital",
         "short": "Western",
         "weight_pct": 3.67,
-        "change_pct": 2.2,
-        "price": 328.72,
+        "change_pct": 2.11,
+        "price": 328.41,
         "currency": "USD"
       },
       {
@@ -580,23 +580,23 @@
   "tape": [
     {
       "label": "SPX",
-      "price": 7401.13,
+      "price": 7401.63,
       "change_pct": 0.77
     },
     {
       "label": "BTC",
-      "price": 60691.8,
-      "change_pct": 1.94
+      "price": 60701.52,
+      "change_pct": 1.96
     },
     {
       "label": "Gold",
-      "price": 3635.2,
-      "change_pct": -0.83
+      "price": 3631.0,
+      "change_pct": -0.95
     },
     {
       "label": "Nasdaq100",
-      "price": 27423.7,
-      "change_pct": 1.32
+      "price": 27416.69,
+      "change_pct": 1.3
     }
   ]
 }

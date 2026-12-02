@@ -1,37 +1,11 @@
 {
-  "as_of_utc": "2026-12-02T21:43:03+00:00",
-  "as_of_local": "2026-12-02 21:43:03 UTC",
+  "as_of_utc": "2026-12-02T21:48:21+00:00",
+  "as_of_local": "2026-12-02 21:48:21 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "NVDA"
+  ],
   "stocks": [
-    {
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "price": 151.72,
-      "previous_close": 156.67,
-      "change_pct": -3.16,
-      "market_cap": 3663582869476.3184,
-      "headlines": [
-        {
-          "title": "Jensen Huang gets his swagger back at Nvidia's GTC",
-          "url": "https://finance.yahoo.com/video/jensen-huang-gets-his-swagger-back-at-nvidias-gtc-213647600.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-02T21:36:47Z"
-        },
-        {
-          "title": "Wall Street would rather own Uncrustables than Nvidia right now",
-          "url": "https://finance.yahoo.com/markets/article/wall-street-would-rather-own-uncrustables-than-nvidia-right-now-204152071.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-02T20:41:52Z"
-        },
-        {
-          "title": "Berkshire could drop 99% and still beat the S&P: Buffett's lesson",
-          "url": "https://finance.yahoo.com/video/berkshire-could-drop-99-and-still-beat-the-sp-buffetts-lesson-192922885.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-02T19:29:22Z"
-        }
-      ]
-    },
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
@@ -181,6 +155,12 @@
       "market_cap": 185987407836.91406,
       "headlines": [
         {
+          "title": "Top Stock Reports for Shell, Amgen & Wells Fargo",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/top-stock-reports-shell-amgen-202900013.html",
+          "publisher": "Zacks",
+          "published": "2026-12-02T20:29:00Z"
+        },
+        {
           "title": "Arm\u2019s Server Market Share Could Top 60%. Here\u2019s What That Means for Investors",
           "url": "https://finance.yahoo.com/markets/stocks/articles/arm-server-market-share-could-150427242.html",
           "publisher": "24/7 Wall St.",
@@ -191,12 +171,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/investors-buy-arm-ai-growth-144800263.html",
           "publisher": "Zacks",
           "published": "2026-12-02T14:48:00Z"
-        },
-        {
-          "title": "Nvidia leads chip stocks lower after a $2 trillion rebound as Washington scrutiny builds: AlphaCheck",
-          "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-after-a-2-trillion-rebound-as-washington-scrutiny-builds-alphacheck-144328031.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-02T14:43:28Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 59142.47,
-      "change_pct": -0.8
+      "price": 59068.06,
+      "change_pct": -0.93
     },
     {
       "label": "Gold",
-      "price": 3686.2,
-      "change_pct": 1.61
+      "price": 3686.8,
+      "change_pct": 1.63
     },
     {
       "label": "Nasdaq100",

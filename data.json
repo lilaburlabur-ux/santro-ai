@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-02T21:37:49+00:00",
-  "as_of_local": "2026-12-02 21:37:49 UTC",
+  "as_of_utc": "2026-12-02T21:43:03+00:00",
+  "as_of_local": "2026-12-02 21:43:03 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -13,6 +13,12 @@
       "market_cap": 3663582869476.3184,
       "headlines": [
         {
+          "title": "Jensen Huang gets his swagger back at Nvidia's GTC",
+          "url": "https://finance.yahoo.com/video/jensen-huang-gets-his-swagger-back-at-nvidias-gtc-213647600.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-02T21:36:47Z"
+        },
+        {
           "title": "Wall Street would rather own Uncrustables than Nvidia right now",
           "url": "https://finance.yahoo.com/markets/article/wall-street-would-rather-own-uncrustables-than-nvidia-right-now-204152071.html",
           "publisher": "Yahoo Finance",
@@ -23,12 +29,6 @@
           "url": "https://finance.yahoo.com/video/berkshire-could-drop-99-and-still-beat-the-sp-buffetts-lesson-192922885.html",
           "publisher": "Yahoo Finance Video",
           "published": "2026-12-02T19:29:22Z"
-        },
-        {
-          "title": "Is Nvidia the AI stock still worth 'betting the farm' on?",
-          "url": "https://finance.yahoo.com/video/is-nvidia-the-ai-stock-still-worth-betting-the-farm-on-180653691.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-02T18:06:53Z"
         }
       ]
     },
@@ -137,10 +137,10 @@
           "published": "2026-12-02T15:48:19Z"
         },
         {
-          "title": "Does TSMC Have \u201cOne of the Best Moats of All Time\u201d? Its Gross Margin Is the Test",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/does-tsmc-one-best-moats-203548437.html",
-          "publisher": "TIKR",
-          "published": "2026-12-02T20:35:48Z"
+          "title": "Super Micro Computer (SMCI) On AI Server Ramp Up Has Investors Asking If It Is Undervalued",
+          "url": "https://finance.yahoo.com/technology/ai/articles/super-micro-computer-smci-ai-212052960.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-02T21:20:52Z"
         }
       ]
     },
@@ -445,8 +445,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": -4.05,
+          "price": 90.07,
           "currency": "USD"
         },
         {
@@ -535,8 +535,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": -4.05,
+        "price": 90.07,
         "currency": "USD"
       },
       {
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 59113.54,
-      "change_pct": -0.85
+      "price": 59142.47,
+      "change_pct": -0.8
     },
     {
       "label": "Gold",
-      "price": 3685.9,
-      "change_pct": 1.6
+      "price": 3686.2,
+      "change_pct": 1.61
     },
     {
       "label": "Nasdaq100",

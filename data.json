@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-02T13:33:23+00:00",
-  "as_of_local": "2026-12-02 13:33:23 UTC",
+  "as_of_utc": "2026-12-02T13:38:25+00:00",
+  "as_of_local": "2026-12-02 13:38:25 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -13,6 +13,12 @@
       "market_cap": 3783110445785.5225,
       "headlines": [
         {
+          "title": "How Nvidia and Amazon are chasing China's open-source AI lead",
+          "url": "https://finance.yahoo.com/video/nvidia-amazon-chasing-chinas-open-133000021.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-02T13:30:00Z"
+        },
+        {
           "title": "Nvidia's CEO fiasco highlights corporate governance failures",
           "url": "https://finance.yahoo.com/technology/article/nvidias-ceo-fiasco-highlights-corporate-governance-failures-125257080.html",
           "publisher": "Yahoo Finance",
@@ -23,12 +29,6 @@
           "url": "https://finance.yahoo.com/markets/article/i-had-a-hard-time-believing-what-he-was-saying-lawmakers-are-dissatisfied-with-huangs-testimony-122624199.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-02T12:26:24Z"
-        },
-        {
-          "title": "'The game of espionage has changed': How Silicon Valley is increasingly targeted by foreign intelligence",
-          "url": "https://finance.yahoo.com/markets/article/the-game-of-espionage-has-changed-how-silicon-valley-is-increasingly-targeted-by-foreign-intelligence-110000697.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-02T11:00:00Z"
         }
       ]
     },
@@ -41,6 +41,12 @@
       "market_cap": 1962146501076.9429,
       "headlines": [
         {
+          "title": "5 Dividend Growth Stocks to Buy Ahead of Friday's US Job Data Release",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/5-dividend-growth-stocks-buy-123000397.html",
+          "publisher": "Zacks",
+          "published": "2026-12-02T12:30:00Z"
+        },
+        {
           "title": "Can Micron Grow HBM Volumes 67% Next Year, More Than 2.5x SK Hynix\u2019s Pace? Here\u2019s the Upside Scenario",
           "url": "https://finance.yahoo.com/markets/stocks/articles/micron-grow-hbm-volumes-67-114142002.html",
           "publisher": "TIKR",
@@ -51,12 +57,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/zacks-investment-ideas-feature-highlights-064200511.html",
           "publisher": "Zacks",
           "published": "2026-12-02T06:42:00Z"
-        },
-        {
-          "title": "Morgan Stanley\u2019s Mike Wilson: \u201cThe Next Leg of the Bull Market Is Beginning.\u201d Broadcom, Not Nvidia, Leads It",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-mike-wilson-next-234546808.html",
-          "publisher": "TIKR",
-          "published": "2026-12-01T23:45:46Z"
         }
       ]
     },
@@ -249,10 +249,10 @@
           "published": "2026-12-02T13:27:57Z"
         },
         {
-          "title": "Dow Jones Futures Rise, Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-bloom-energy-lead-ai-rebound-okta/?src=A00220&yptr=yahoo",
-          "publisher": "Investor's Business Daily",
-          "published": "2026-12-02T13:15:06Z"
+          "title": "Nasdaq Futures Weaken as Investors Parse Nvidia CEO\u2019s Testimony",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-weaken-investors-parse-095000601.html",
+          "publisher": "The Wall Street Journal",
+          "published": "2026-12-02T13:17:00Z"
         }
       ]
     },
@@ -327,16 +327,16 @@
           "published": "2026-12-02T12:15:33Z"
         },
         {
-          "title": "Lockheed Martin Targets $500 Billion Backlog as Missile Production Ramps Up",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/lockheed-martin-targets-500-billion-071217951.html",
-          "publisher": "MarketBeat",
-          "published": "2026-12-02T07:12:17Z"
-        },
-        {
           "title": "AeroVironment (AVAV) Beats Stock Market Upswing: What Investors Need to Know",
           "url": "https://finance.yahoo.com/markets/stocks/articles/aerovironment-avav-beats-stock-market-221502659.html",
           "publisher": "Zacks",
           "published": "2026-12-01T22:15:02Z"
+        },
+        {
+          "title": "Red Cat Soars 18% as Beaten-Down Drone Stocks Rebound; Unusual Machines Rises 5%, AeroVironment Climbs 4%",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/red-cat-soars-18-beaten-185133812.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-11-30T18:51:33Z"
         }
       ]
     },
@@ -445,8 +445,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 4.5,
+          "price": 93.87,
           "currency": "USD"
         },
         {
@@ -535,8 +535,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 4.5,
+        "price": 93.87,
         "currency": "USD"
       },
       {
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 59861.86,
-      "change_pct": 0.4
+      "price": 59871.16,
+      "change_pct": 0.42
     },
     {
       "label": "Gold",
-      "price": 3671.4,
-      "change_pct": 1.2
+      "price": 3674.3,
+      "change_pct": 1.28
     },
     {
       "label": "Nasdaq100",

@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-02T05:11:08+00:00",
-  "as_of_local": "2026-12-02 05:11:08 UTC",
+  "as_of_utc": "2026-12-02T05:16:17+00:00",
+  "as_of_local": "2026-12-02 05:16:17 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -159,16 +159,16 @@
           "published": "2026-12-01T17:13:34Z"
         },
         {
+          "title": "Intel\u2019s Custom Chip Run Rate Tops $5B Under CEO Lip-Bu Tan \u2014 Now It\u2019s Coming For Arm\u2019s Server Chip Designs",
+          "url": "https://finance.yahoo.com/technology/articles/intel-custom-chip-run-rate-051210407.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-02T05:12:10Z"
+        },
+        {
           "title": "Intel Sees Data Center Chip Shortage Lasting Into 2027 Despite Capacity Push",
           "url": "https://finance.yahoo.com/technology/articles/intel-sees-data-center-chip-001406412.html",
           "publisher": "MarketBeat",
           "published": "2026-12-02T00:14:06Z"
-        },
-        {
-          "title": "Intel Soars 6% as Chip Stocks Rebound From November Rout and Trump Eyes Nvidia Stake",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/intel-soars-6-chip-stocks-221800787.html",
-          "publisher": "TIKR",
-          "published": "2026-12-01T22:18:00Z"
         }
       ]
     },
@@ -181,6 +181,12 @@
       "market_cap": 192043595428.4668,
       "headlines": [
         {
+          "title": "Intel\u2019s Custom Chip Run Rate Tops $5B Under CEO Lip-Bu Tan \u2014 Now It\u2019s Coming For Arm\u2019s Server Chip Designs",
+          "url": "https://finance.yahoo.com/technology/articles/intel-custom-chip-run-rate-051210407.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-02T05:12:10Z"
+        },
+        {
           "title": "AMD\u2019s AI Growth Could Outrun Wall Street\u2019s Forecasts",
           "url": "https://finance.yahoo.com/technology/ai/articles/amd-ai-growth-could-outrun-214600050.html",
           "publisher": "TipRanks",
@@ -191,12 +197,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/arm-vs-credo-tech-stock-185501515.html",
           "publisher": "Motley Fool",
           "published": "2026-12-01T18:55:01Z"
-        },
-        {
-          "title": "Anthropic Has a Path to Be the Next Apple. There\u2019s a Darker Path Too.",
-          "url": "https://www.barrons.com/articles/anthropic-apple-arm-stocks-ai-tech-0ab1bd49?siteid=yhoof2&yptr=yahoo",
-          "publisher": "Barrons.com",
-          "published": "2026-12-01T17:07:00Z"
         }
       ]
     },
@@ -418,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 2.98,
-          "price": 1297500.0,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "KRW"
         },
         {
@@ -427,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 0.67,
-          "price": 194500.0,
+          "change_pct": 0.78,
+          "price": 194700.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 2.86,
-          "price": 9751.0,
+          "change_pct": 3.31,
+          "price": 9794.0,
           "currency": "JPY"
         },
         {
@@ -445,8 +445,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 4.5,
+          "price": 93.87,
           "currency": "USD"
         },
         {
@@ -472,8 +472,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": -4.07,
+          "price": 354.0,
           "currency": "TWD"
         },
         {
@@ -508,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 2.98,
-        "price": 1297500.0,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "KRW"
       },
       {
@@ -517,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 0.67,
-        "price": 194500.0,
+        "change_pct": 0.78,
+        "price": 194700.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 2.86,
-        "price": 9751.0,
+        "change_pct": 3.31,
+        "price": 9794.0,
         "currency": "JPY"
       },
       {
@@ -535,8 +535,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 4.5,
+        "price": 93.87,
         "currency": "USD"
       },
       {
@@ -562,8 +562,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": -4.07,
+        "price": 354.0,
         "currency": "TWD"
       },
       {
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 60071.07,
-      "change_pct": 0.9
+      "price": 60051.76,
+      "change_pct": 0.87
     },
     {
       "label": "Gold",
-      "price": 3624.7,
-      "change_pct": -0.08
+      "price": 3627.2,
+      "change_pct": -0.01
     },
     {
       "label": "Nasdaq100",

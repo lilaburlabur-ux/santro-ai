@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-02T23:19:26+00:00",
-  "as_of_local": "2026-12-02 23:19:26 UTC",
+  "as_of_utc": "2026-12-02T23:24:31+00:00",
+  "as_of_local": "2026-12-02 23:24:31 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "MRVL"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -231,6 +229,34 @@
       ]
     },
     {
+      "symbol": "MRVL",
+      "name": "Marvell Technology",
+      "price": 153.92,
+      "previous_close": 153.67,
+      "change_pct": 0.16,
+      "market_cap": 138491962909.91946,
+      "headlines": [
+        {
+          "title": "Warren Buffett dies at 96: What the greatest investor taught us",
+          "url": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-02T15:30:56Z"
+        },
+        {
+          "title": "Marvell stock sinks on Q4 sales outlook: Earnings takeaways",
+          "url": "https://finance.yahoo.com/video/marvell-stock-sinks-on-q4-sales-outlook-earnings-takeaways-150611699.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-02T15:06:11Z"
+        },
+        {
+          "title": "Marvell stock tumbles following Q3 results as  Lumentum deal concerns worry investors",
+          "url": "https://finance.yahoo.com/markets/stocks/article/marvell-stock-tumbles-following-q3-results-as-lumentum-deal-concerns-worry-investors-124854797.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-01T21:24:17Z"
+        }
+      ]
+    },
+    {
       "symbol": "NXPI",
       "name": "NXP Semiconductors",
       "price": 263.51,
@@ -419,8 +445,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": -4.05,
+          "price": 90.07,
           "currency": "USD"
         },
         {
@@ -509,8 +535,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": -4.05,
+        "price": 90.07,
         "currency": "USD"
       },
       {
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 58938.42,
-      "change_pct": -1.15
+      "price": 58932.88,
+      "change_pct": -1.16
     },
     {
       "label": "Gold",
-      "price": 3684.5,
-      "change_pct": 1.57
+      "price": 3683.1,
+      "change_pct": 1.53
     },
     {
       "label": "Nasdaq100",

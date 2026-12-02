@@ -4,8 +4,8 @@ Signed file: `AVGO.research.02.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $343.10 (2026-12-02, ~15-min delayed) |
-| Market cap | $1.64T |
+| Current price | $340.36 (2026-12-02, ~15-min delayed) |
+| Market cap | $1.62T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, strong fundamentals, value: reasonable, risk: high. |
@@ -15,10 +15,10 @@ Signed file: `AVGO.research.02.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-6.36%) with negative half-year (-28.16%). |
-| Fresh setup quality | Poor / broken | -28.51% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-7.11%) with negative half-year (-28.74%). |
+| Fresh setup quality | Poor / broken | -29.08% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 42.94%, revenue growth 85.50%. |
-| Value attractiveness | Reasonable | Forward P/E 17.77, EV/Sales 18.71. |
+| Value attractiveness | Reasonable | Forward P/E 17.63, EV/Sales 18.71. |
 | Risk level | High | Beta 1.51, ATR 5.5% of price, short float 1.23%. |
 
 **Bottom line:** Low technical momentum, strong fundamentals, value: reasonable, risk: high.
@@ -36,30 +36,30 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 
 | Headline | Source | Date |
 |---|---|---|
-| 10 Most Popular AI Stocks on Wall Street Right Now | Insider Monkey | 2026-12-02 |
-| Broadcom's Custom Chip Ramp Seen Driving Upside to Results and Outlook, Oppenheimer Says | MT Newswires | 2026-12-02 |
 | Berkshire could drop 99% and still beat the S&P: Buffett's lesson | Yahoo Finance Video | 2026-12-02 |
-| What to Watch When Broadcom Reports on Dec. 9 | Motley Fool | 2026-12-02 |
+| Broadcom Poised for Quarterly Beat Amid Robust AI Demand, Oppenheimer Says | MT Newswires | 2026-12-02 |
+| Google Overtook Anthropic in AI Model Spending on OpenRouter “for the First Time in 2026.” That’s Great News for Alphabet | TIKR | 2026-12-02 |
+| 10 Most Popular AI Stocks on Wall Street Right Now | Insider Monkey | 2026-12-02 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $343.10; 52w high $479.94 (-28.51%); 52w low $291.53 (+17.69%) |
-| Trend | -6.36% vs SMA200, +1.41% vs SMA50, +4.99% vs SMA20 |
-| Momentum | RSI(14) 54.1 (neutral) |
+| Price vs 52-week range | Close $340.36; 52w high $479.94 (-29.08%); 52w low $291.53 (+16.75%) |
+| Trend | -7.11% vs SMA200, +0.61% vs SMA50, +4.19% vs SMA20 |
+| Momentum | RSI(14) 53.3 (neutral) |
 | Volatility | ATR(14) 18.71 (~5.5% of price); beta 1.51 |
-| Setup perspective | -28.51% from 52w high — base needs to rebuild. |
+| Setup perspective | -29.08% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +14.0% |
-| Month | +6.5% |
-| Quarter | -6.4% |
-| Half Y | -28.2% |
-| 1Y | -10.5% |
-| YTD | -0.8% |
+| Week | +13.0% |
+| Month | +5.6% |
+| Quarter | -7.2% |
+| Half Y | -28.7% |
+| 1Y | -11.2% |
+| YTD | -1.5% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Revenue (ttm) | $89.10B | Revenue growth 85.50% y/y |
 | Profitability | Gross 75.52%, operating 48.81%, net 42.94% | ROA 15.37%, ROE 44.25% |
 | Balance sheet | Cash $23.98B, debt $59.42B | Current ratio 2.50, debt/equity 59.60 |
-| Valuation | P/E 41.59, forward P/E 17.77, P/S 18.38, P/B 16.43 | EV/Sales 18.71, EV/EBITDA 31.91 |
+| Valuation | P/E 41.26, forward P/E 17.63, P/S 18.23, P/B 16.30 | EV/Sales 18.71, EV/EBITDA 31.91 |
 | Growth expectations | Earnings growth 215.30%, EPS q/q 216.10% | Analyst mean target $521.05 (47 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -111,21 +111,21 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $343.10 | EV/Sales | 18.71 |
-| Market cap | $1.64T | EV/EBITDA | 31.91 |
+| Price | $340.36 | EV/Sales | 18.71 |
+| Market cap | $1.62T | EV/EBITDA | 31.91 |
 | Beta | 1.51 | Gross margin | 75.52% |
-| RSI(14) | 54.1 | Operating margin | 48.81% |
+| RSI(14) | 53.3 | Operating margin | 48.81% |
 | ATR(14) | 18.71 | Profit margin | 42.94% |
-| SMA20 dist | +4.99% | ROA | 15.37% |
-| SMA50 dist | +1.41% | ROE | 44.25% |
-| SMA200 dist | -6.36% | Revenue (ttm) | $89.10B |
+| SMA20 dist | +4.19% | ROA | 15.37% |
+| SMA50 dist | +0.61% | ROE | 44.25% |
+| SMA200 dist | -7.11% | Revenue (ttm) | $89.10B |
 | 52W high | $479.94 | Revenue growth y/y | 85.50% |
 | 52W low | $291.53 | Inst. ownership | 79.68% |
-| P/E (ttm) | 41.59 | Insider ownership | 1.96% |
-| Forward P/E | 17.77 | Short float | 1.23% |
+| P/E (ttm) | 41.26 | Insider ownership | 1.96% |
+| Forward P/E | 17.63 | Short float | 1.23% |
 | PEG (trailing) | 0.30 | Avg volume | 27,076,735 |
-| P/S | 18.38 | Employees | 33,000 |
-| P/B | 16.43 | Analyst rec (1=buy..5=sell) | 1.3 |
+| P/S | 18.23 | Employees | 33,000 |
+| P/B | 16.30 | Analyst rec (1=buy..5=sell) | 1.3 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

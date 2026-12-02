@@ -4,8 +4,8 @@ Signed file: `LSCC.research.02.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $123.18 (2026-12-02, ~15-min delayed) |
-| Market cap | $17.52B |
+| Current price | $121.92 (2026-12-02, ~15-min delayed) |
+| Market cap | $17.34B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | High technical momentum, mixed fundamentals, value: fair-to-demanding, risk: high. |
@@ -15,11 +15,11 @@ Signed file: `LSCC.research.02.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | High | 1Y +79.54%; price +4.23% vs SMA200. |
-| Fresh setup quality | Moderate / wait | -20.66% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | High | 1Y +77.70%; price +3.17% vs SMA200. |
+| Fresh setup quality | Moderate / wait | -21.48% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Mixed | Profit margin 5.53%, revenue growth 118.30%. |
-| Value attractiveness | Fair-to-demanding | Forward P/E 28.07, EV/Sales 22.41. |
-| Risk level | High | Beta 1.91, ATR 7.3% of price, short float 10.82%. |
+| Value attractiveness | Fair-to-demanding | Forward P/E 27.78, EV/Sales 22.41. |
+| Risk level | High | Beta 1.91, ATR 7.4% of price, short float 10.82%. |
 
 **Bottom line:** High technical momentum, mixed fundamentals, value: fair-to-demanding, risk: high.
 
@@ -44,22 +44,22 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $123.18; 52w high $155.27 (-20.66%); 52w low $71.41 (+72.50%) |
-| Trend | +4.23% vs SMA200, +8.98% vs SMA50, +11.84% vs SMA20 |
-| Momentum | RSI(14) 58.4 (neutral) |
-| Volatility | ATR(14) 8.97 (~7.3% of price); beta 1.91 |
-| Setup perspective | -20.66% from 52w high; no clean fresh pivot by default. |
+| Price vs 52-week range | Close $121.92; 52w high $155.27 (-21.48%); 52w low $71.41 (+70.73%) |
+| Trend | +3.17% vs SMA200, +7.89% vs SMA50, +10.76% vs SMA20 |
+| Momentum | RSI(14) 57.7 (neutral) |
+| Volatility | ATR(14) 8.97 (~7.4% of price); beta 1.91 |
+| Setup perspective | -21.48% from 52w high; no clean fresh pivot by default. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +22.7% |
-| Month | +29.1% |
-| Quarter | +8.2% |
-| Half Y | -20.3% |
-| 1Y | +79.5% |
-| YTD | +56.6% |
+| Week | +21.5% |
+| Month | +27.7% |
+| Quarter | +7.1% |
+| Half Y | -21.1% |
+| 1Y | +77.7% |
+| YTD | +55.0% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 | Revenue (ttm) | $808.80M | Revenue growth 118.30% y/y |
 | Profitability | Gross 69.49%, operating 13.09%, net 5.53% | ROA 3.83%, ROE 4.21% |
 | Balance sheet | Cash $128.28M, debt $925.31M | Current ratio 1.92, debt/equity 65.29 |
-| Valuation | P/E 373.29, forward P/E 28.07, P/S 21.66, P/B 12.35 | EV/Sales 22.41, EV/EBITDA 114.35 |
+| Valuation | P/E 369.45, forward P/E 27.78, P/S 21.44, P/B 12.23 | EV/Sales 22.41, EV/EBITDA 114.35 |
 | Growth expectations | Earnings growth 297.80%, EPS q/q 301.10% | Analyst mean target $156.19 (13 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,8 +95,8 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 | Thomas H Lee Partners LP | 4,713,306 | 3.31% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Valuation risk:** Forward P/E 28.07, EV/Sales 22.41. Multiple compression is the main downside if growth disappoints.
-- **Volatility risk:** Beta 1.91, ATR 7.3% of price, short float 10.82%. Size positions accordingly.
+- **Valuation risk:** Forward P/E 27.78, EV/Sales 22.41. Multiple compression is the main downside if growth disappoints.
+- **Volatility risk:** Beta 1.91, ATR 7.4% of price, short float 10.82%. Size positions accordingly.
 - **Short interest risk:** short float 10.82% can fuel squeezes both ways around news.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
@@ -112,21 +112,21 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $123.18 | EV/Sales | 22.41 |
-| Market cap | $17.52B | EV/EBITDA | 114.35 |
+| Price | $121.92 | EV/Sales | 22.41 |
+| Market cap | $17.34B | EV/EBITDA | 114.35 |
 | Beta | 1.91 | Gross margin | 69.49% |
-| RSI(14) | 58.4 | Operating margin | 13.09% |
+| RSI(14) | 57.7 | Operating margin | 13.09% |
 | ATR(14) | 8.97 | Profit margin | 5.53% |
-| SMA20 dist | +11.84% | ROA | 3.83% |
-| SMA50 dist | +8.98% | ROE | 4.21% |
-| SMA200 dist | +4.23% | Revenue (ttm) | $808.80M |
+| SMA20 dist | +10.76% | ROA | 3.83% |
+| SMA50 dist | +7.89% | ROE | 4.21% |
+| SMA200 dist | +3.17% | Revenue (ttm) | $808.80M |
 | 52W high | $155.27 | Revenue growth y/y | 118.30% |
 | 52W low | $71.41 | Inst. ownership | 108.65% |
-| P/E (ttm) | 373.29 | Insider ownership | 0.58% |
-| Forward P/E | 28.07 | Short float | 10.82% |
+| P/E (ttm) | 369.45 | Insider ownership | 0.58% |
+| Forward P/E | 27.78 | Short float | 10.82% |
 | PEG (trailing) | — | Avg volume | 2,272,379 |
-| P/S | 21.66 | Employees | 1,174 |
-| P/B | 12.35 | Analyst rec (1=buy..5=sell) | 1.4 |
+| P/S | 21.44 | Employees | 1,174 |
+| P/B | 12.23 | Analyst rec (1=buy..5=sell) | 1.4 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

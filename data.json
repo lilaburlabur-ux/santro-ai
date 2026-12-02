@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-02T10:15:00+00:00",
-  "as_of_local": "2026-12-02 10:15:00 UTC",
+  "as_of_utc": "2026-12-02T10:20:19+00:00",
+  "as_of_local": "2026-12-02 10:20:19 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "SYNA"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -341,34 +343,6 @@
       ]
     },
     {
-      "symbol": "SYNA",
-      "name": "Synaptics",
-      "price": 116.83,
-      "previous_close": 116.38,
-      "change_pct": 0.39,
-      "market_cap": 4641482597.025085,
-      "headlines": [
-        {
-          "title": "ON Semiconductor (ON) Stock Looks Rich Based On Cash Flow",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/semiconductor-stock-looks-rich-based-043032340.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-02T04:30:32Z"
-        },
-        {
-          "title": "3 AI Stocks With Revenue Growth Up To 34%",
-          "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-141014567.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-11-27T14:10:14Z"
-        },
-        {
-          "title": "Top 3 AI Infrastructure Stocks To Watch In November 2026",
-          "url": "https://finance.yahoo.com/technology/ai/articles/top-3-ai-infrastructure-stocks-091108294.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-11-19T09:11:08Z"
-        }
-      ]
-    },
-    {
       "symbol": "CEVA",
       "name": "CEVA",
       "price": 26.22,
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 59562.38,
-      "change_pct": -0.1
+      "price": 59529.29,
+      "change_pct": -0.15
     },
     {
       "label": "Gold",
-      "price": 3650.1,
-      "change_pct": 0.62
+      "price": 3648.0,
+      "change_pct": 0.56
     },
     {
       "label": "Nasdaq100",

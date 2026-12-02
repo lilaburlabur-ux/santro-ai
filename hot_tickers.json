@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-02T20:57:23+00:00",
+  "as_of": "2026-12-02T21:13:03+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -11,9 +11,9 @@
    "rank": 1,
    "ticker": "MDB",
    "company": "MongoDB Inc",
-   "move_pct": -19.27,
-   "price": 271.25,
-   "volume": 7407138,
+   "move_pct": -19.35,
+   "price": 271.0,
+   "volume": 7953951,
    "volume_vs_avg": "~6x",
    "heat_score": 99,
    "direction": "down",
@@ -25,19 +25,35 @@
   },
   {
    "rank": 2,
-   "ticker": "CBRS",
-   "company": "Cerebras Systems Inc",
-   "move_pct": 5.38,
-   "price": 123.05,
-   "volume": 11170901,
-   "volume_vs_avg": "~0.8x",
-   "heat_score": 38,
+   "ticker": "CRM",
+   "company": "Salesforce Inc",
+   "move_pct": -12.93,
+   "price": 169.34,
+   "volume": 9805648,
+   "volume_vs_avg": "~1.4x",
+   "heat_score": 77,
+   "direction": "down",
+   "why": "Salesforce\u2019s Earnings Need to Prove AI Won\u2019t Eat Its Lunch",
+   "catalyst_type": "earnings",
+   "source_url": "https://finance.yahoo.com/m/dc9ce493-9175-3cef-83c0-1a95e625606b/salesforce%E2%80%99s-earnings-need-to.html",
+   "published": "2026-12-02T19:19:00+00:00",
+   "sector": "AI Applications & Data Software"
+  },
+  {
+   "rank": 3,
+   "ticker": "SNOW",
+   "company": "Snowflake Inc",
+   "move_pct": 8.79,
+   "price": 326.08,
+   "volume": 7991767,
+   "volume_vs_avg": "~2x",
+   "heat_score": 65,
    "direction": "up",
-   "why": "Cerebras stock soars as Nvidia turns rival into AI partner",
+   "why": "Snowflake (SNOW) Deepens AI Ecosystem With New Marketplace And MCP Connectors",
    "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/technology/ai/articles/cerebras-stock-soars-nvidia-turns-173300323.html",
-   "published": "2026-12-02T17:33:00+00:00",
-   "sector": "AI Chips & Compute"
+   "source_url": "https://finance.yahoo.com/technology/ai/articles/snowflake-snow-deepens-ai-ecosystem-181355530.html",
+   "published": "2026-12-02T18:13:55+00:00",
+   "sector": "AI Applications & Data Software"
   }
  ]
 }

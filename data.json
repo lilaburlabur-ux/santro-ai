@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-02T22:33:44+00:00",
-  "as_of_local": "2026-12-02 22:33:44 UTC",
+  "as_of_utc": "2026-12-02T22:39:12+00:00",
+  "as_of_local": "2026-12-02 22:39:12 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "NXPI"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -75,16 +77,16 @@
           "published": "2026-12-02T19:29:22Z"
         },
         {
-          "title": "Tech stock rebound stalls after US lawmakers grill Nvidia execs",
-          "url": "https://finance.yahoo.com/technology/ai/articles/tech-firms-extend-rally-ai-024809317.html",
-          "publisher": "AFP",
-          "published": "2026-12-02T21:42:39Z"
+          "title": "Stock Market Today, Dec. 2: Marvell Rises on Record Revenue and Raised Outlook",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-2-223004472.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-02T22:30:04Z"
         },
         {
-          "title": "Broadcom Poised for Quarterly Beat Amid Robust AI Demand, Oppenheimer Says",
-          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-poised-quarterly-beat-amid-204343383.html",
-          "publisher": "MT Newswires",
-          "published": "2026-12-02T20:43:43Z"
+          "title": "Tech, Media & Telecom Roundup: Market Talk",
+          "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-9e5f90d3?siteid=yhoof2&yptr=yahoo",
+          "publisher": "The Wall Street Journal",
+          "published": "2026-12-02T21:52:00Z"
         }
       ]
     },
@@ -257,34 +259,6 @@
       ]
     },
     {
-      "symbol": "NXPI",
-      "name": "NXP Semiconductors",
-      "price": 263.51,
-      "previous_close": 270.27,
-      "change_pct": -2.5,
-      "market_cap": 66418485329.33496,
-      "headlines": [
-        {
-          "title": "Will AI Accelerator Launch Change NXP Semiconductors' (NXPI) Narrative",
-          "url": "https://finance.yahoo.com/technology/ai/articles/ai-accelerator-launch-change-nxp-231348865.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-01T23:13:48Z"
-        },
-        {
-          "title": "Bernstein Names Its Top Chip Stocks After 37% Semiconductor Sell-Off",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/bernstein-names-top-chip-stocks-204918254.html",
-          "publisher": "TipRanks",
-          "published": "2026-12-01T20:49:18Z"
-        },
-        {
-          "title": "Is Analog Devices Still Worth Owning After Its Drop?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/analog-devices-still-worth-owning-175034320.html",
-          "publisher": "Trefis",
-          "published": "2026-12-01T17:50:34Z"
-        }
-      ]
-    },
-    {
       "symbol": "LSCC",
       "name": "Lattice Semiconductor",
       "price": 121.92,
@@ -445,8 +419,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": -4.05,
+          "price": 90.07,
           "currency": "USD"
         },
         {
@@ -535,8 +509,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": -4.05,
+        "price": 90.07,
         "currency": "USD"
       },
       {
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 59256.22,
-      "change_pct": -0.61
+      "price": 59197.23,
+      "change_pct": -0.71
     },
     {
       "label": "Gold",

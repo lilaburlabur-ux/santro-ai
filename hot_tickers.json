@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-02T08:18:41+00:00",
+  "as_of": "2026-12-02T08:33:36+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -41,38 +41,6 @@
   },
   {
    "rank": 3,
-   "ticker": "DELL",
-   "company": "Dell Technologies Inc",
-   "move_pct": 7.49,
-   "price": 353.01,
-   "volume": 9939100,
-   "volume_vs_avg": "~1.1x",
-   "heat_score": 47,
-   "direction": "up",
-   "why": "Michael Dell\u2019s $6.25B Trump Accounts Giveaway Has a Problem: 90% of Accounts Remain Unclaimed \u2014 DELL CEO Urges Parents to Claim Funds",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/small-business/articles/michael-dell-6-25b-trump-043004113.html",
-   "published": "2026-12-02T04:30:04+00:00",
-   "sector": "Chip Equipment & AI Hardware"
-  },
-  {
-   "rank": 4,
-   "ticker": "PLTR",
-   "company": "Palantir Technologies Inc",
-   "move_pct": 7.22,
-   "price": 180.55,
-   "volume": 27128800,
-   "volume_vs_avg": "~1.1x",
-   "heat_score": 46,
-   "direction": "up",
-   "why": "Palantir Technologies (PLTR) Signs First Multi Year AI Deal In Pharmaceutical Manufacturing",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/technology/ai/articles/palantir-technologies-pltr-signs-first-042623418.html",
-   "published": "2026-12-02T04:26:23+00:00",
-   "sector": "AI Software & Cloud Infrastructure"
-  },
-  {
-   "rank": 5,
    "ticker": "SMCI",
    "company": "Super Micro Computer Inc",
    "move_pct": 7.78,
@@ -88,7 +56,7 @@
    "sector": "Chip Equipment & AI Hardware"
   },
   {
-   "rank": 6,
+   "rank": 4,
    "ticker": "MRVL",
    "company": "Marvell Technology Inc",
    "move_pct": 6.03,
@@ -104,7 +72,7 @@
    "sector": "AI Chips & Compute"
   },
   {
-   "rank": 7,
+   "rank": 5,
    "ticker": "OKLO",
    "company": "Oklo Inc",
    "move_pct": 6.56,
@@ -120,7 +88,7 @@
    "sector": "Data Center, Power & Energy"
   },
   {
-   "rank": 8,
+   "rank": 6,
    "ticker": "INTC",
    "company": "Intel Corp",
    "move_pct": 5.64,

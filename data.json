@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-02T09:03:49+00:00",
-  "as_of_local": "2026-12-02 09:03:49 UTC",
+  "as_of_utc": "2026-12-02T09:08:55+00:00",
+  "as_of_local": "2026-12-02 09:08:55 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -41,12 +41,6 @@
       "market_cap": 1962146501076.9429,
       "headlines": [
         {
-          "title": "Jensen Huang faces Congress. Should you still bet on Nvidia?",
-          "url": "https://finance.yahoo.com/video/jensen-huang-faces-congress-should-you-still-bet-on-nvidia-170611407.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-01T17:06:11Z"
-        },
-        {
           "title": "Zacks Investment Ideas feature highlights: Advanced Energy, Nvidia and Taiwan Semi",
           "url": "https://finance.yahoo.com/technology/ai/articles/zacks-investment-ideas-feature-highlights-064200511.html",
           "publisher": "Zacks",
@@ -57,6 +51,12 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-mike-wilson-next-234546808.html",
           "publisher": "TIKR",
           "published": "2026-12-01T23:45:46Z"
+        },
+        {
+          "title": "Nvidia is playing nice with Washington: Microsoft shows the risk",
+          "url": "https://finance.yahoo.com/video/nvidia-is-playing-nice-with-washington-microsoft-shows-the-risk-222250211.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-01T22:22:50Z"
         }
       ]
     },
@@ -81,10 +81,10 @@
           "published": "2026-12-01T20:23:46Z"
         },
         {
-          "title": "Jensen Huang faces Congress. Should you still bet on Nvidia?",
-          "url": "https://finance.yahoo.com/video/jensen-huang-faces-congress-should-you-still-bet-on-nvidia-170611407.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-01T17:06:11Z"
+          "title": "Broadcom Sees $21.7 Billion in Quarterly AI Chip Sales. What About Margins?",
+          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-sees-21-7-billion-001721827.html",
+          "publisher": "Insider Monkey",
+          "published": "2026-12-02T00:17:21Z"
         }
       ]
     },
@@ -131,16 +131,16 @@
           "published": "2026-12-01T22:22:50Z"
         },
         {
-          "title": "Jensen Huang faces Congress. Should you still bet on Nvidia?",
-          "url": "https://finance.yahoo.com/video/jensen-huang-faces-congress-should-you-still-bet-on-nvidia-170611407.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-01T17:06:11Z"
-        },
-        {
           "title": "NVDA, AMD, MU, SMCI Slide Overnight: Retail Weighs DOJ\u2019s Move To Subpoena Nvidia In China Chip-Smuggling Probes",
           "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-amd-mu-smci-slide-075411911.html",
           "publisher": "Stocktwits",
           "published": "2026-12-02T07:54:11Z"
+        },
+        {
+          "title": "AMD Warns Memory Crunch Will Hit PC Sales In 2027 \u2014 Sees \u2018Insatiable Demand\u2019 For Computing Power",
+          "url": "https://finance.yahoo.com/technology/articles/amd-warns-memory-crunch-hit-040022300.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-02T04:00:22Z"
         }
       ]
     },
@@ -436,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 1.73,
+          "price": 9644.0,
           "currency": "JPY"
         },
         {
@@ -445,8 +445,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 4.5,
+          "price": 93.87,
           "currency": "USD"
         },
         {
@@ -526,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 1.73,
+        "price": 9644.0,
         "currency": "JPY"
       },
       {
@@ -535,8 +535,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 4.5,
+        "price": 93.87,
         "currency": "USD"
       },
       {
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 59952.55,
-      "change_pct": 0.56
+      "price": 59809.12,
+      "change_pct": 0.31
     },
     {
       "label": "Gold",
-      "price": 3645.7,
-      "change_pct": 0.5
+      "price": 3649.2,
+      "change_pct": 0.59
     },
     {
       "label": "Nasdaq100",

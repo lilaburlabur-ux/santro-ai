@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-02T17:13:06+00:00",
+  "as_of": "2026-12-02T17:28:30+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -11,9 +11,9 @@
    "rank": 1,
    "ticker": "MDB",
    "company": "MongoDB Inc",
-   "move_pct": -17.22,
-   "price": 278.15,
-   "volume": 4055460,
+   "move_pct": -16.95,
+   "price": 279.05,
+   "volume": 4194809,
    "volume_vs_avg": "~3x",
    "heat_score": 93,
    "direction": "down",
@@ -25,6 +25,22 @@
   },
   {
    "rank": 2,
+   "ticker": "CRNC",
+   "company": "Cerence Inc",
+   "move_pct": 6.42,
+   "price": 7.62,
+   "volume": 874185,
+   "volume_vs_avg": "~2x",
+   "heat_score": 45,
+   "direction": "up",
+   "why": "Cerence (CRNC) Q4 2026 Earnings Call Transcript",
+   "catalyst_type": "earnings",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/cerence-crnc-q4-2026-earnings-152837482.html",
+   "published": "2026-12-02T15:28:37+00:00",
+   "sector": "AI Applications & Data Software"
+  },
+  {
+   "rank": 3,
    "ticker": "AES",
    "company": "AES Corp",
    "move_pct": 0.07,

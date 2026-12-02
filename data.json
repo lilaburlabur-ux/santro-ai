@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-02T12:02:01+00:00",
-  "as_of_local": "2026-12-02 12:02:01 UTC",
+  "as_of_utc": "2026-12-02T12:06:57+00:00",
+  "as_of_local": "2026-12-02 12:06:57 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -153,6 +153,12 @@
       "market_cap": 332400104866.02783,
       "headlines": [
         {
+          "title": "Trump\u2019s Portfolio Traded Nvidia 44 Times This Year. A Government Stake Is \u201cProbably Not Too Late,\u201d He Says",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/trump-portfolio-traded-nvidia-44-110535788.html",
+          "publisher": "TIKR",
+          "published": "2026-12-02T11:05:35Z"
+        },
+        {
           "title": "Hiltzik: How a thuggish White House and feckless board led Intel to give 10% of its stock to Trump for free",
           "url": "https://finance.yahoo.com/economy/policy/articles/hiltzik-thuggish-white-house-feckless-110000198.html",
           "publisher": "LA Times",
@@ -163,12 +169,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/trump-says-stopped-market-collapse-092723032.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-02T09:27:23Z"
-        },
-        {
-          "title": "Nvidia\u2019s Colette Kress Says CPU Demand Is \u201cFar Outstripping Supply.\u201d Good News for Intel and AMD",
-          "url": "https://finance.yahoo.com/technology/articles/nvidia-colette-kress-says-cpu-083722559.html",
-          "publisher": "TIKR",
-          "published": "2026-12-02T08:37:22Z"
         }
       ]
     },
@@ -427,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 1.19,
-          "price": 195500.0,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "KRW"
         },
         {
@@ -517,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 1.19,
-        "price": 195500.0,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "KRW"
       },
       {
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 59964.92,
+      "price": 59968.14,
       "change_pct": 0.58
     },
     {
       "label": "Gold",
-      "price": 3660.0,
-      "change_pct": 0.89
+      "price": 3660.2,
+      "change_pct": 0.9
     },
     {
       "label": "Nasdaq100",

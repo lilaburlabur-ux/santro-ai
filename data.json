@@ -1,9 +1,9 @@
 {
-  "as_of_utc": "2026-12-02T06:06:43+00:00",
-  "as_of_local": "2026-12-02 06:06:43 UTC",
+  "as_of_utc": "2026-12-02T06:21:45+00:00",
+  "as_of_local": "2026-12-02 06:21:45 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [
-    "MRVL"
+    "SYNA"
   ],
   "stocks": [
     {
@@ -231,6 +231,34 @@
       ]
     },
     {
+      "symbol": "MRVL",
+      "name": "Marvell Technology",
+      "price": 153.67,
+      "previous_close": 144.93,
+      "change_pct": 6.03,
+      "market_cap": 138267021439.41946,
+      "headlines": [
+        {
+          "title": "Marvell stock tumbles as Q3 results narrowly top estimates",
+          "url": "https://finance.yahoo.com/markets/stocks/article/marvell-stock-tumbles-as-q3-results-narrowly-top-estimates-212417597.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-01T21:24:17Z"
+        },
+        {
+          "title": "Dow Jones Futures: Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-bloom-energy-lead-ai-rebound-okta/?src=A00220&yptr=yahoo",
+          "publisher": "Investor's Business Daily",
+          "published": "2026-12-02T04:07:18Z"
+        },
+        {
+          "title": "Marvell CEO Calls \u2018Scale-Up And Scale-In\u2019 Key To Lumentum Deal \u2014 Sees $11B In Additional Sales By 2031",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-ceo-calls-scale-scale-020740522.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-02T02:07:40Z"
+        }
+      ]
+    },
+    {
       "symbol": "NXPI",
       "name": "NXP Semiconductors",
       "price": 270.27,
@@ -315,34 +343,6 @@
       ]
     },
     {
-      "symbol": "SYNA",
-      "name": "Synaptics",
-      "price": 116.83,
-      "previous_close": 116.38,
-      "change_pct": 0.39,
-      "market_cap": 4641482597.025085,
-      "headlines": [
-        {
-          "title": "ON Semiconductor (ON) Stock Looks Rich Based On Cash Flow",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/semiconductor-stock-looks-rich-based-043032340.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-02T04:30:32Z"
-        },
-        {
-          "title": "3 AI Stocks With Revenue Growth Up To 34%",
-          "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-141014567.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-11-27T14:10:14Z"
-        },
-        {
-          "title": "Top 3 AI Infrastructure Stocks To Watch In November 2026",
-          "url": "https://finance.yahoo.com/technology/ai/articles/top-3-ai-infrastructure-stocks-091108294.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-11-19T09:11:08Z"
-        }
-      ]
-    },
-    {
       "symbol": "CEVA",
       "name": "CEVA",
       "price": 26.22,
@@ -392,8 +392,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 2.54,
-          "price": 1292000.0,
+          "change_pct": 1.59,
+          "price": 1280000.0,
           "currency": "KRW"
         },
         {
@@ -401,8 +401,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 0.8,
-          "price": 194750.0,
+          "change_pct": 0.78,
+          "price": 194700.0,
           "currency": "KRW"
         },
         {
@@ -410,8 +410,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 2.32,
-          "price": 9700.0,
+          "change_pct": 2.05,
+          "price": 9674.0,
           "currency": "JPY"
         },
         {
@@ -419,8 +419,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 4.5,
+          "price": 93.87,
           "currency": "USD"
         },
         {
@@ -482,8 +482,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 2.54,
-        "price": 1292000.0,
+        "change_pct": 1.59,
+        "price": 1280000.0,
         "currency": "KRW"
       },
       {
@@ -491,8 +491,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 0.8,
-        "price": 194750.0,
+        "change_pct": 0.78,
+        "price": 194700.0,
         "currency": "KRW"
       },
       {
@@ -500,8 +500,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 2.32,
-        "price": 9700.0,
+        "change_pct": 2.05,
+        "price": 9674.0,
         "currency": "JPY"
       },
       {
@@ -509,8 +509,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 4.5,
+        "price": 93.87,
         "currency": "USD"
       },
       {
@@ -559,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 59848.71,
-      "change_pct": 0.53
+      "price": 59834.4,
+      "change_pct": 0.5
     },
     {
       "label": "Gold",
-      "price": 3618.7,
-      "change_pct": -0.25
+      "price": 3623.7,
+      "change_pct": -0.11
     },
     {
       "label": "Nasdaq100",

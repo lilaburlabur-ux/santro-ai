@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-02T08:38:30+00:00",
-  "as_of_local": "2026-12-02 08:38:30 UTC",
+  "as_of_utc": "2026-12-02T08:43:42+00:00",
+  "as_of_local": "2026-12-02 08:43:42 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "QCOM"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -199,6 +197,34 @@
           "url": "https://finance.yahoo.com/technology/articles/intel-custom-chip-run-rate-051210407.html",
           "publisher": "Stocktwits",
           "published": "2026-12-02T05:12:10Z"
+        }
+      ]
+    },
+    {
+      "symbol": "QCOM",
+      "name": "Qualcomm",
+      "price": 170.67,
+      "previous_close": 170.73,
+      "change_pct": -0.04,
+      "market_cap": 182616898040.77148,
+      "headlines": [
+        {
+          "title": "Qualcomm Holds 2027 Forecast as Data Center Demand Outpaces Supply",
+          "url": "https://finance.yahoo.com/technology/articles/qualcomm-holds-2027-forecast-data-021205581.html",
+          "publisher": "MarketBeat",
+          "published": "2026-12-02T02:12:05Z"
+        },
+        {
+          "title": "What Is Driving Micron Stock?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/driving-micron-stock-191109740.html",
+          "publisher": "Trefis",
+          "published": "2026-12-01T19:11:09Z"
+        },
+        {
+          "title": "Sonatus partners with Qualcomm on in-vehicle AI for Snapdragon",
+          "url": "https://finance.yahoo.com/news/sonatus-partners-qualcomm-vehicle-ai-183417201.html",
+          "publisher": "Just Auto",
+          "published": "2026-12-01T18:34:17Z"
         }
       ]
     },
@@ -419,8 +445,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 4.5,
+          "price": 93.87,
           "currency": "USD"
         },
         {
@@ -509,8 +535,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 4.5,
+        "price": 93.87,
         "currency": "USD"
       },
       {
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 60235.18,
-      "change_pct": 1.03
+      "price": 60146.21,
+      "change_pct": 0.88
     },
     {
       "label": "Gold",
-      "price": 3645.7,
-      "change_pct": 0.5
+      "price": 3647.8,
+      "change_pct": 0.55
     },
     {
       "label": "Nasdaq100",

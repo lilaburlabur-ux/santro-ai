@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-02T07:27:22+00:00",
-  "as_of_local": "2026-12-02 07:27:22 UTC",
+  "as_of_utc": "2026-12-02T07:42:32+00:00",
+  "as_of_local": "2026-12-02 07:42:32 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -181,6 +181,12 @@
       "market_cap": 192043595428.4668,
       "headlines": [
         {
+          "title": "Arm Holdings (ARM) Extends Strong Growth, Is The Upside Already Priced In?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-arm-extends-strong-071437282.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-02T07:14:37Z"
+        },
+        {
           "title": "Arm Holdings (ARM) Takes A Stake In AI CPU Startup",
           "url": "https://finance.yahoo.com/technology/ai/articles/arm-holdings-arm-takes-stake-061230252.html",
           "publisher": "Simply Wall St.",
@@ -191,12 +197,6 @@
           "url": "https://finance.yahoo.com/technology/articles/intel-custom-chip-run-rate-051210407.html",
           "publisher": "Stocktwits",
           "published": "2026-12-02T05:12:10Z"
-        },
-        {
-          "title": "AMD\u2019s AI Growth Could Outrun Wall Street\u2019s Forecasts",
-          "url": "https://finance.yahoo.com/technology/ai/articles/amd-ai-growth-could-outrun-214600050.html",
-          "publisher": "TipRanks",
-          "published": "2026-12-01T21:46:00Z"
         }
       ]
     },
@@ -445,8 +445,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 4.5,
+          "price": 93.87,
           "currency": "USD"
         },
         {
@@ -535,8 +535,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 4.5,
+        "price": 93.87,
         "currency": "USD"
       },
       {
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 59758.56,
-      "change_pct": 0.23
+      "price": 59845.74,
+      "change_pct": 0.38
     },
     {
       "label": "Gold",
-      "price": 3633.5,
-      "change_pct": 0.16
+      "price": 3633.0,
+      "change_pct": 0.15
     },
     {
       "label": "Nasdaq100",

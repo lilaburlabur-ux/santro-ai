@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-02T10:20:26+00:00",
+  "as_of": "2026-12-02T10:35:47+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -9,18 +9,34 @@
  "hot_tickers": [
   {
    "rank": 1,
+   "ticker": "MDB",
+   "company": "MongoDB Inc",
+   "move_pct": -11.91,
+   "price": 295.98,
+   "volume": 2645200,
+   "volume_vs_avg": "~2x",
+   "heat_score": 77,
+   "direction": "down",
+   "why": "Truist Adjusts Price Target on MongoDB to $425 From $475, Maintains Buy Rating",
+   "catalyst_type": "analyst_action",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/truist-adjusts-price-target-mongodb-101339720.html",
+   "published": "2026-12-02T10:13:39+00:00",
+   "sector": "AI Software & Cloud Infrastructure"
+  },
+  {
+   "rank": 2,
    "ticker": "MRVL",
    "company": "Marvell Technology Inc",
-   "move_pct": -8.61,
-   "price": 140.44,
+   "move_pct": -8.05,
+   "price": 141.3,
    "volume": 52612000,
    "volume_vs_avg": "~2x",
-   "heat_score": 64,
+   "heat_score": 62,
    "direction": "down",
-   "why": "Stock Futures Turn Mixed As AI Stocks Retreat \u2014 MU, MRVL, NVDA, AMD In Focus",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-turn-mixed-ai-100111831.html",
-   "published": "2026-12-02T10:01:11+00:00",
+   "why": "Summit Insights Downgrades Marvell Technology to Hold From Buy",
+   "catalyst_type": "analyst_action",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/summit-insights-downgrades-marvell-technology-101812857.html",
+   "published": "2026-12-02T10:18:12+00:00",
    "sector": "AI Chips & Compute"
   }
  ]

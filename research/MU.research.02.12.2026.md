@@ -4,8 +4,8 @@ Signed file: `MU.research.02.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $734.48 (2026-12-02, ~15-min delayed) |
-| Market cap | $833.45B |
+| Current price | $729.99 (2026-12-02, ~15-min delayed) |
+| Market cap | $828.43B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | High technical momentum, strong fundamentals, value: reasonable, risk: high. |
@@ -15,10 +15,10 @@ Signed file: `MU.research.02.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | High | 1Y +205.79%; price -6.09% vs SMA200. |
-| Fresh setup quality | Poor / broken | -39.46% from 52w high — base needs to rebuild. |
+| Technical momentum | High | 1Y +203.93%; price -6.67% vs SMA200. |
+| Fresh setup quality | Poor / broken | -39.83% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 63.80%, revenue growth 379.30%. |
-| Value attractiveness | Reasonable | Forward P/E 3.60, EV/Sales 5.93. |
+| Value attractiveness | Reasonable | Forward P/E 3.58, EV/Sales 5.93. |
 | Risk level | High | Beta 2.40, ATR 8.8% of price, short float 2.12%. |
 
 **Bottom line:** High technical momentum, strong fundamentals, value: reasonable, risk: high.
@@ -37,29 +37,29 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 | Headline | Source | Date |
 |---|---|---|
 | What Warren Buffett knew that Jensen Huang still doesn't | Yahoo Finance Video | 2026-12-02 |
+| Not Anthropic. Not SpaceX. The Real Winners of the Artificial Intelligence (AI) IPO Wave Are These 3 Stocks. | Motley Fool | 2026-12-02 |
+| Fidelity Runs a Momentum ETF for the Same 0.15% Fee as MTUM. It Has Less Than $1 Billion to MTUM's More Than $15 Billion | 24/7 Wall St. | 2026-12-02 |
 | Sandisk Sinks 8% as Nvidia China Probe Hits AI Stocks: Lawmakers Accuse Huang of “Willful Blindness” | TIKR | 2026-12-02 |
-| GitLab Stock Rises as the Company’s Earnings Have Something for Everyone | Barrons.com | 2026-12-02 |
-| Why Is Micron Stock Up So Much? | Trefis | 2026-12-02 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $734.48; 52w high $1,213.18 (-39.46%); 52w low $225.26 (+226.05%) |
-| Trend | -6.09% vs SMA200, -15.46% vs SMA50, +3.80% vs SMA20 |
-| Momentum | RSI(14) 48.3 (neutral) |
-| Volatility | ATR(14) 64.42 (~8.8% of price); beta 2.40 |
-| Setup perspective | -39.46% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $729.99; 52w high $1,213.18 (-39.83%); 52w low $225.26 (+224.06%) |
+| Trend | -6.67% vs SMA200, -15.97% vs SMA50, +3.20% vs SMA20 |
+| Momentum | RSI(14) 47.9 (neutral) |
+| Volatility | ATR(14) 64.43 (~8.8% of price); beta 2.40 |
+| Setup perspective | -39.83% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +16.6% |
-| Month | -11.9% |
-| Quarter | -23.2% |
-| Half Y | -31.9% |
-| 1Y | +205.8% |
-| YTD | +133.0% |
+| Week | +15.9% |
+| Month | -12.4% |
+| Quarter | -23.6% |
+| Half Y | -32.4% |
+| 1Y | +203.9% |
+| YTD | +131.6% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 | Revenue (ttm) | $133.19B | Revenue growth 379.30% y/y |
 | Profitability | Gross 80.72%, operating 74.59%, net 63.80% | ROA 44.56%, ROE 88.26% |
 | Balance sheet | Cash $43.43B, debt $5.18B | Current ratio 3.31, debt/equity 3.74 |
-| Valuation | P/E 9.32, forward P/E 3.60, P/S 6.26, P/B 6.00 | EV/Sales 5.93, EV/EBITDA 7.25 |
+| Valuation | P/E 9.27, forward P/E 3.58, P/S 6.22, P/B 5.97 | EV/Sales 5.93, EV/EBITDA 7.25 |
 | Growth expectations | Earnings growth 1059.50%, EPS q/q 1077.80% | Analyst mean target $1,503.02 (45 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -111,21 +111,21 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $734.48 | EV/Sales | 5.93 |
-| Market cap | $833.45B | EV/EBITDA | 7.25 |
+| Price | $729.99 | EV/Sales | 5.93 |
+| Market cap | $828.43B | EV/EBITDA | 7.25 |
 | Beta | 2.40 | Gross margin | 80.72% |
-| RSI(14) | 48.3 | Operating margin | 74.59% |
-| ATR(14) | 64.42 | Profit margin | 63.80% |
-| SMA20 dist | +3.80% | ROA | 44.56% |
-| SMA50 dist | -15.46% | ROE | 88.26% |
-| SMA200 dist | -6.09% | Revenue (ttm) | $133.19B |
+| RSI(14) | 47.9 | Operating margin | 74.59% |
+| ATR(14) | 64.43 | Profit margin | 63.80% |
+| SMA20 dist | +3.20% | ROA | 44.56% |
+| SMA50 dist | -15.97% | ROE | 88.26% |
+| SMA200 dist | -6.67% | Revenue (ttm) | $133.19B |
 | 52W high | $1,213.18 | Revenue growth y/y | 379.30% |
 | 52W low | $225.26 | Inst. ownership | 70.50% |
-| P/E (ttm) | 9.32 | Insider ownership | 0.24% |
-| Forward P/E | 3.60 | Short float | 2.12% |
-| PEG (trailing) | — | Avg volume | 30,105,162 |
-| P/S | 6.26 | Employees | 61,000 |
-| P/B | 6.00 | Analyst rec (1=buy..5=sell) | 1.4 |
+| P/E (ttm) | 9.27 | Insider ownership | 0.24% |
+| Forward P/E | 3.58 | Short float | 2.12% |
+| PEG (trailing) | 0.16 | Avg volume | 30,105,162 |
+| P/S | 6.22 | Employees | 61,000 |
+| P/B | 5.97 | Analyst rec (1=buy..5=sell) | 1.4 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

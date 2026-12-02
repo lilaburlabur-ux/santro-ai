@@ -4,8 +4,8 @@ Signed file: `MRVL.research.02.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $150.66 (2026-12-02, ~15-min delayed) |
-| Market cap | $135.64B |
+| Current price | $150.90 (2026-12-02, ~15-min delayed) |
+| Market cap | $135.77B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | High technical momentum, strong fundamentals, value: fair-to-demanding, risk: high. |
@@ -15,10 +15,10 @@ Signed file: `MRVL.research.02.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | High | 1Y +65.66%; price -21.00% vs SMA200. |
-| Fresh setup quality | Poor / broken | -52.37% from 52w high — base needs to rebuild. |
+| Technical momentum | High | 1Y +65.92%; price -20.87% vs SMA200. |
+| Fresh setup quality | Poor / broken | -52.29% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 27.93%, revenue growth 36.50%. |
-| Value attractiveness | Fair-to-demanding | Forward P/E 20.45, EV/Sales 14.40. |
+| Value attractiveness | Fair-to-demanding | Forward P/E 20.41, EV/Sales 14.40. |
 | Risk level | High | Beta 2.33, ATR 9.9% of price, short float 4.36%. |
 
 **Bottom line:** High technical momentum, strong fundamentals, value: fair-to-demanding, risk: high.
@@ -36,30 +36,30 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 
 | Headline | Source | Date |
 |---|---|---|
+| Warren Buffett dies at 96: What the greatest investor taught us | Yahoo Finance Video | 2026-12-02 |
 | Marvell stock sinks on Q4 sales outlook: Earnings takeaways | Yahoo Finance Video | 2026-12-02 |
 | Marvell stock tumbles following Q3 results as  Lumentum deal concerns worry investors | Yahoo Finance | 2026-12-01 |
-| Applied Optoelectronics Falls 6% as Marvell’s Report Hits Optics and Networking Stocks; Coherent Drops 3%, Lumentum Slides 2% | 24/7 Wall St. | 2026-12-02 |
-| Warren Buffett dies at 96: What the greatest investor taught us | Yahoo Finance Video | 2026-12-02 |
+| Stock Market Today: Nasdaq Falls On Nvidia Probe; BAAJA Boosts Energy Stocks (Live Coverage) | Investor's Business Daily | 2026-12-02 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $150.66; 52w high $316.28 (-52.37%); 52w low $73.66 (+104.54%) |
-| Trend | -21.00% vs SMA200, -27.11% vs SMA50, +2.81% vs SMA20 |
-| Momentum | RSI(14) 44.1 (neutral) |
+| Price vs 52-week range | Close $150.90; 52w high $316.28 (-52.29%); 52w low $73.66 (+104.86%) |
+| Trend | -20.87% vs SMA200, -27.00% vs SMA50, +2.96% vs SMA20 |
+| Momentum | RSI(14) 44.2 (neutral) |
 | Volatility | ATR(14) 14.96 (~9.9% of price); beta 2.33 |
-| Setup perspective | -52.37% from 52w high — base needs to rebuild. |
+| Setup perspective | -52.29% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +14.5% |
-| Month | -12.1% |
-| Quarter | -27.0% |
+| Week | +14.7% |
+| Month | -12.0% |
+| Quarter | -26.9% |
 | Half Y | -50.0% |
-| 1Y | +65.7% |
-| YTD | +68.8% |
+| 1Y | +65.9% |
+| YTD | +69.1% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 | Revenue (ttm) | $9.45B | Revenue growth 36.50% y/y |
 | Profitability | Gross 52.22%, operating 16.81%, net 27.93% | ROA 4.12%, ROE 16.52% |
 | Balance sheet | Cash $3.93B, debt $5.29B | Current ratio 3.17, debt/equity 28.52 |
-| Valuation | P/E 49.59, forward P/E 20.45, P/S 14.34, P/B 7.13 | EV/Sales 14.40, EV/EBITDA 47.75 |
+| Valuation | P/E 49.64, forward P/E 20.41, P/S 14.37, P/B 7.14 | EV/Sales 14.40, EV/EBITDA 47.75 |
 | Growth expectations | Earnings growth 50.00%, EPS q/q 58.10% | Analyst mean target $281.20 (39 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 | Van Eck Associates Corporation | 13,574,478 | 1.55% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Valuation risk:** Forward P/E 20.45, EV/Sales 14.40. Multiple compression is the main downside if growth disappoints.
+- **Valuation risk:** Forward P/E 20.41, EV/Sales 14.40. Multiple compression is the main downside if growth disappoints.
 - **Volatility risk:** Beta 2.33, ATR 9.9% of price, short float 4.36%. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
@@ -112,21 +112,21 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $150.66 | EV/Sales | 14.40 |
-| Market cap | $135.64B | EV/EBITDA | 47.75 |
+| Price | $150.90 | EV/Sales | 14.40 |
+| Market cap | $135.77B | EV/EBITDA | 47.75 |
 | Beta | 2.33 | Gross margin | 52.22% |
-| RSI(14) | 44.1 | Operating margin | 16.81% |
+| RSI(14) | 44.2 | Operating margin | 16.81% |
 | ATR(14) | 14.96 | Profit margin | 27.93% |
-| SMA20 dist | +2.81% | ROA | 4.12% |
-| SMA50 dist | -27.11% | ROE | 16.52% |
-| SMA200 dist | -21.00% | Revenue (ttm) | $9.45B |
+| SMA20 dist | +2.96% | ROA | 4.12% |
+| SMA50 dist | -27.00% | ROE | 16.52% |
+| SMA200 dist | -20.87% | Revenue (ttm) | $9.45B |
 | 52W high | $316.28 | Revenue growth y/y | 36.50% |
 | 52W low | $73.66 | Inst. ownership | 80.90% |
-| P/E (ttm) | 49.59 | Insider ownership | 0.53% |
-| Forward P/E | 20.45 | Short float | 4.36% |
-| PEG (trailing) | — | Avg volume | 25,120,990 |
-| P/S | 14.34 | Employees | 7,480 |
-| P/B | 7.13 | Analyst rec (1=buy..5=sell) | 1.4 |
+| P/E (ttm) | 49.64 | Insider ownership | 0.53% |
+| Forward P/E | 20.41 | Short float | 4.36% |
+| PEG (trailing) | 0.30 | Avg volume | 25,120,990 |
+| P/S | 14.37 | Employees | 7,480 |
+| P/B | 7.14 | Analyst rec (1=buy..5=sell) | 1.4 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

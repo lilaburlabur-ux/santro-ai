@@ -4,7 +4,7 @@ Signed file: `TSM.research.02.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $370.82 (2026-12-02, ~15-min delayed) |
+| Current price | $370.73 (2026-12-02, ~15-min delayed) |
 | Market cap | $1.92T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
@@ -15,10 +15,10 @@ Signed file: `TSM.research.02.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-7.82%) with negative half-year (-14.66%). |
-| Fresh setup quality | Moderate / wait | -23.67% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | Low | Below SMA200 (-7.84%) with negative half-year (-14.68%). |
+| Fresh setup quality | Moderate / wait | -23.69% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Strong | Profit margin 51.12%, revenue growth 50.90%. |
-| Value attractiveness | Reasonable | Forward P/E 15.84, EV/Sales 2.59. |
+| Value attractiveness | Reasonable | Forward P/E 15.83, EV/Sales 2.59. |
 | Risk level | High | Beta 1.23, ATR 5.6% of price, short float 0.69%. |
 
 **Bottom line:** Low technical momentum, strong fundamentals, value: reasonable, risk: high.
@@ -37,18 +37,18 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 | Headline | Source | Date |
 |---|---|---|
 | Warren Buffett dies at 96: What the greatest investor taught us | Yahoo Finance Video | 2026-12-02 |
+| Not Anthropic. Not SpaceX. The Real Winners of the Artificial Intelligence (AI) IPO Wave Are These 3 Stocks. | Motley Fool | 2026-12-02 |
 | Market Chatter: Tesla, SpaceX Joint Venture Terafab Faces Delays to Kickstart Chip Manufacturing | MT Newswires | 2026-12-02 |
 | NVIDIA Falls 3% as DOJ Subpoenas It in China Chip-Smuggling Probes; Intel Slips 3% Despite Topping a $5B Custom Chip Run Rate, AMD Dips | 24/7 Wall St. | 2026-12-02 |
-| Nvidia leads chip stocks lower after a $2 trillion rebound as Washington scrutiny builds: AlphaCheck | Yahoo Finance | 2026-12-02 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $370.82; 52w high $485.80 (-23.67%); 52w low $274.80 (+34.94%) |
-| Trend | -7.82% vs SMA200, -10.08% vs SMA50, -0.00% vs SMA20 |
+| Price vs 52-week range | Close $370.73; 52w high $485.80 (-23.69%); 52w low $274.80 (+34.91%) |
+| Trend | -7.84% vs SMA200, -10.10% vs SMA50, -0.02% vs SMA20 |
 | Momentum | RSI(14) 47.2 (neutral) |
 | Volatility | ATR(14) 20.66 (~5.6% of price); beta 1.23 |
-| Setup perspective | -23.67% from 52w high; no clean fresh pivot by default. |
+| Setup perspective | -23.69% from 52w high; no clean fresh pivot by default. |
 
 **Performance snapshot:**
 
@@ -58,7 +58,7 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 | Month | -7.0% |
 | Quarter | -10.5% |
 | Half Y | -14.7% |
-| 1Y | +30.3% |
+| 1Y | +30.2% |
 | YTD | +16.9% |
 
 ## 4. Fundamental Analysis
@@ -68,7 +68,7 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 | Revenue (ttm) | $4.94T | Revenue growth 50.90% y/y |
 | Profitability | Gross 65.85%, operating 57.96%, net 51.12% | ROA 20.58%, ROE 41.86% |
 | Balance sheet | Cash $4.02T, debt $1.07T | Current ratio 2.58, debt/equity 15.19 |
-| Valuation | P/E 23.21, forward P/E 15.84, P/S 0.39, P/B 71.23 | EV/Sales 2.59, EV/EBITDA 3.55 |
+| Valuation | P/E 23.20, forward P/E 15.83, P/S 0.39, P/B 71.21 | EV/Sales 2.59, EV/EBITDA 3.55 |
 | Growth expectations | Earnings growth 68.70%, EPS q/q 68.70% | Analyst mean target $590.09 (20 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -110,21 +110,21 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $370.82 | EV/Sales | 2.59 |
+| Price | $370.73 | EV/Sales | 2.59 |
 | Market cap | $1.92T | EV/EBITDA | 3.55 |
 | Beta | 1.23 | Gross margin | 65.85% |
 | RSI(14) | 47.2 | Operating margin | 57.96% |
 | ATR(14) | 20.66 | Profit margin | 51.12% |
-| SMA20 dist | -0.00% | ROA | 20.58% |
-| SMA50 dist | -10.08% | ROE | 41.86% |
-| SMA200 dist | -7.82% | Revenue (ttm) | $4.94T |
+| SMA20 dist | -0.02% | ROA | 20.58% |
+| SMA50 dist | -10.10% | ROE | 41.86% |
+| SMA200 dist | -7.84% | Revenue (ttm) | $4.94T |
 | 52W high | $485.80 | Revenue growth y/y | 50.90% |
 | 52W low | $274.80 | Inst. ownership | 15.42% |
-| P/E (ttm) | 23.21 | Insider ownership | 0.02% |
-| Forward P/E | 15.84 | Short float | 0.69% |
-| PEG (trailing) | — | Avg volume | 13,648,672 |
+| P/E (ttm) | 23.20 | Insider ownership | 0.02% |
+| Forward P/E | 15.83 | Short float | 0.69% |
+| PEG (trailing) | 0.58 | Avg volume | 13,648,672 |
 | P/S | 0.39 | Employees | 76,907 |
-| P/B | 71.23 | Analyst rec (1=buy..5=sell) | 1.4 |
+| P/B | 71.21 | Analyst rec (1=buy..5=sell) | 1.4 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

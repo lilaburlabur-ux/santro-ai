@@ -4,8 +4,8 @@ Signed file: `AMD.research.02.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $459.72 (2026-12-02, ~15-min delayed) |
-| Market cap | $760.87B |
+| Current price | $459.05 (2026-12-02, ~15-min delayed) |
+| Market cap | $759.76B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | High technical momentum, strong fundamentals, value: fair-to-demanding, risk: high. |
@@ -15,10 +15,10 @@ Signed file: `AMD.research.02.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | High | 1Y +109.19%; price +5.03% vs SMA200. |
-| Fresh setup quality | Poor / broken | -29.21% from 52w high — base needs to rebuild. |
+| Technical momentum | High | 1Y +108.89%; price +4.88% vs SMA200. |
+| Fresh setup quality | Poor / broken | -29.31% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 16.77%, revenue growth 44.70%. |
-| Value attractiveness | Fair-to-demanding | Forward P/E 26.11, EV/Sales 16.59. |
+| Value attractiveness | Fair-to-demanding | Forward P/E 26.03, EV/Sales 16.59. |
 | Risk level | High | Beta 2.54, ATR 8.9% of price, short float 2.97%. |
 
 **Bottom line:** High technical momentum, strong fundamentals, value: fair-to-demanding, risk: high.
@@ -37,29 +37,29 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 | Headline | Source | Date |
 |---|---|---|
 | What Warren Buffett knew that Jensen Huang still doesn't | Yahoo Finance Video | 2026-12-02 |
+| Why Amazon could be a bigger threat to Nvidia than AMD or Google | Yahoo Finance Video | 2026-12-02 |
+| Fidelity Runs a Momentum ETF for the Same 0.15% Fee as MTUM. It Has Less Than $1 Billion to MTUM's More Than $15 Billion | 24/7 Wall St. | 2026-12-02 |
 | Intel Sinks 5% as Chip Stocks Retreat on Nvidia’s China Probe Headlines | TIKR | 2026-12-02 |
-| Cerebras Racks Own High-Speed Inference While AMD Scales $8.55B in Data-Center Sales | 24/7 Wall St. | 2026-12-02 |
-| AMD Dipped 10% Lower Over 6 Months: One Analyst Predicts 50% Gains to Come Within the Next Year | 24/7 Wall St. | 2026-12-02 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $459.72; 52w high $649.42 (-29.21%); 52w low $190.95 (+140.75%) |
-| Trend | +5.03% vs SMA200, -14.39% vs SMA50, -3.60% vs SMA20 |
-| Momentum | RSI(14) 46.3 (neutral) |
+| Price vs 52-week range | Close $459.05; 52w high $649.42 (-29.31%); 52w low $190.95 (+140.40%) |
+| Trend | +4.88% vs SMA200, -14.51% vs SMA50, -3.74% vs SMA20 |
+| Momentum | RSI(14) 46.2 (neutral) |
 | Volatility | ATR(14) 40.89 (~8.9% of price); beta 2.54 |
-| Setup perspective | -29.21% from 52w high — base needs to rebuild. |
+| Setup perspective | -29.31% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +11.2% |
-| Month | -1.5% |
-| Quarter | +0.6% |
-| Half Y | -15.3% |
-| 1Y | +109.2% |
-| YTD | +105.7% |
+| Week | +11.1% |
+| Month | -1.7% |
+| Quarter | +0.4% |
+| Half Y | -15.4% |
+| 1Y | +108.9% |
+| YTD | +105.4% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 | Revenue (ttm) | $45.44B | Revenue growth 44.70% y/y |
 | Profitability | Gross 56.00%, operating 17.82%, net 16.77% | ROA 5.90%, ROE 11.96% |
 | Balance sheet | Cash $15.78B, debt $9.21B | Current ratio 2.73, debt/equity 13.47 |
-| Valuation | P/E 98.23, forward P/E 26.11, P/S 16.75, P/B 11.02 | EV/Sales 16.59, EV/EBITDA 67.66 |
+| Valuation | P/E 98.09, forward P/E 26.03, P/S 16.72, P/B 11.01 | EV/Sales 16.59, EV/EBITDA 67.66 |
 | Growth expectations | Earnings growth 93.80%, EPS q/q 95.30% | Analyst mean target $646.82 (49 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 | Morgan Stanley | 24,001,499 | 1.45% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Valuation risk:** Forward P/E 26.11, EV/Sales 16.59. Multiple compression is the main downside if growth disappoints.
+- **Valuation risk:** Forward P/E 26.03, EV/Sales 16.59. Multiple compression is the main downside if growth disappoints.
 - **Volatility risk:** Beta 2.54, ATR 8.9% of price, short float 2.97%. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
@@ -112,21 +112,21 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $459.72 | EV/Sales | 16.59 |
-| Market cap | $760.87B | EV/EBITDA | 67.66 |
+| Price | $459.05 | EV/Sales | 16.59 |
+| Market cap | $759.76B | EV/EBITDA | 67.66 |
 | Beta | 2.54 | Gross margin | 56.00% |
-| RSI(14) | 46.3 | Operating margin | 17.82% |
+| RSI(14) | 46.2 | Operating margin | 17.82% |
 | ATR(14) | 40.89 | Profit margin | 16.77% |
-| SMA20 dist | -3.60% | ROA | 5.90% |
-| SMA50 dist | -14.39% | ROE | 11.96% |
-| SMA200 dist | +5.03% | Revenue (ttm) | $45.44B |
+| SMA20 dist | -3.74% | ROA | 5.90% |
+| SMA50 dist | -14.51% | ROE | 11.96% |
+| SMA200 dist | +4.88% | Revenue (ttm) | $45.44B |
 | 52W high | $649.42 | Revenue growth y/y | 44.70% |
 | 52W low | $190.95 | Inst. ownership | 75.33% |
-| P/E (ttm) | 98.23 | Insider ownership | 0.45% |
-| Forward P/E | 26.11 | Short float | 2.97% |
-| PEG (trailing) | — | Avg volume | 29,765,683 |
-| P/S | 16.75 | Employees | 31,000 |
-| P/B | 11.02 | Analyst rec (1=buy..5=sell) | 1.3 |
+| P/E (ttm) | 98.09 | Insider ownership | 0.45% |
+| Forward P/E | 26.03 | Short float | 2.97% |
+| PEG (trailing) | 0.40 | Avg volume | 29,765,683 |
+| P/S | 16.72 | Employees | 31,000 |
+| P/B | 11.01 | Analyst rec (1=buy..5=sell) | 1.3 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

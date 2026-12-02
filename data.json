@@ -1,36 +1,36 @@
 {
-  "as_of_utc": "2026-12-02T21:48:21+00:00",
-  "as_of_local": "2026-12-02 21:48:21 UTC",
+  "as_of_utc": "2026-12-02T21:53:18+00:00",
+  "as_of_local": "2026-12-02 21:53:18 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [
-    "NVDA"
+    "TSM"
   ],
   "stocks": [
     {
-      "symbol": "TSM",
-      "name": "Taiwan Semiconductor (TSMC)",
-      "price": 370.61,
-      "previous_close": 378.32,
-      "change_pct": -2.04,
-      "market_cap": 1922158680332.6145,
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "price": 151.72,
+      "previous_close": 156.67,
+      "change_pct": -3.16,
+      "market_cap": 3663582869476.3184,
       "headlines": [
+        {
+          "title": "Jensen Huang gets his swagger back at Nvidia's GTC",
+          "url": "https://finance.yahoo.com/video/jensen-huang-gets-his-swagger-back-at-nvidias-gtc-213647600.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-02T21:36:47Z"
+        },
+        {
+          "title": "Wall Street would rather own Uncrustables than Nvidia right now",
+          "url": "https://finance.yahoo.com/markets/article/wall-street-would-rather-own-uncrustables-than-nvidia-right-now-204152071.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-02T20:41:52Z"
+        },
         {
           "title": "Berkshire could drop 99% and still beat the S&P: Buffett's lesson",
           "url": "https://finance.yahoo.com/video/berkshire-could-drop-99-and-still-beat-the-sp-buffetts-lesson-192922885.html",
           "publisher": "Yahoo Finance Video",
           "published": "2026-12-02T19:29:22Z"
-        },
-        {
-          "title": "Warren Buffett dies at 96: What the greatest investor taught us",
-          "url": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-02T15:30:56Z"
-        },
-        {
-          "title": "Qualcomm vs. Taiwan Semiconductor Manufacturing: Which Chip Stock Is a Better Buy for 2027?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-vs-taiwan-semiconductor-manufacturing-205002426.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-02T20:50:02Z"
         }
       ]
     },
@@ -419,8 +419,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": -4.05,
-          "price": 90.07,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -509,8 +509,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": -4.05,
-        "price": 90.07,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -559,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 59068.06,
-      "change_pct": -0.93
+      "price": 59029.63,
+      "change_pct": -0.99
     },
     {
       "label": "Gold",
-      "price": 3686.8,
-      "change_pct": 1.63
+      "price": 3686.4,
+      "change_pct": 1.62
     },
     {
       "label": "Nasdaq100",

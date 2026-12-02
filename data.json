@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-02T12:47:27+00:00",
-  "as_of_local": "2026-12-02 12:47:27 UTC",
+  "as_of_utc": "2026-12-02T12:53:01+00:00",
+  "as_of_local": "2026-12-02 12:53:01 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -237,8 +237,8 @@
       "market_cap": 138267021439.41946,
       "headlines": [
         {
-          "title": "Marvell stock tumbles as Q3 results narrowly top estimates",
-          "url": "https://finance.yahoo.com/markets/stocks/article/marvell-stock-tumbles-as-q3-results-narrowly-top-estimates-212417597.html",
+          "title": "Marvell stock tumbles following Q3 results as  Lumentum deal concerns worry investors",
+          "url": "https://finance.yahoo.com/markets/stocks/article/marvell-stock-tumbles-following-q3-results-as-lumentum-deal-concerns-worry-investors-124854797.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-01T21:24:17Z"
         },
@@ -445,8 +445,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 4.5,
+          "price": 93.87,
           "currency": "USD"
         },
         {
@@ -535,8 +535,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 4.5,
+        "price": 93.87,
         "currency": "USD"
       },
       {
@@ -579,14 +579,19 @@
   },
   "tape": [
     {
+      "label": "SPX",
+      "price": 7404.2,
+      "change_pct": 0.81
+    },
+    {
       "label": "BTC",
-      "price": 59934.39,
-      "change_pct": 0.52
+      "price": 59958.71,
+      "change_pct": 0.57
     },
     {
       "label": "Gold",
-      "price": 3662.3,
-      "change_pct": 0.95
+      "price": 3663.7,
+      "change_pct": 0.99
     },
     {
       "label": "Nasdaq100",

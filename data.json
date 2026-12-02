@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-02T13:08:01+00:00",
-  "as_of_local": "2026-12-02 13:08:01 UTC",
+  "as_of_utc": "2026-12-02T13:13:07+00:00",
+  "as_of_local": "2026-12-02 13:13:07 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AVAV"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -43,6 +41,12 @@
       "market_cap": 1962146501076.9429,
       "headlines": [
         {
+          "title": "Can Micron Grow HBM Volumes 67% Next Year, More Than 2.5x SK Hynix\u2019s Pace? Here\u2019s the Upside Scenario",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-grow-hbm-volumes-67-114142002.html",
+          "publisher": "TIKR",
+          "published": "2026-12-02T11:41:42Z"
+        },
+        {
           "title": "Zacks Investment Ideas feature highlights: Advanced Energy, Nvidia and Taiwan Semi",
           "url": "https://finance.yahoo.com/technology/ai/articles/zacks-investment-ideas-feature-highlights-064200511.html",
           "publisher": "Zacks",
@@ -53,12 +57,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-mike-wilson-next-234546808.html",
           "publisher": "TIKR",
           "published": "2026-12-01T23:45:46Z"
-        },
-        {
-          "title": "Nvidia is playing nice with Washington: Microsoft shows the risk",
-          "url": "https://finance.yahoo.com/video/nvidia-is-playing-nice-with-washington-microsoft-shows-the-risk-222250211.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-01T22:22:50Z"
         }
       ]
     },
@@ -315,6 +313,34 @@
       ]
     },
     {
+      "symbol": "AVAV",
+      "name": "AeroVironment",
+      "price": 102.93,
+      "previous_close": 100.26,
+      "change_pct": 2.66,
+      "market_cap": 5230974872.369247,
+      "headlines": [
+        {
+          "title": "Ondas Has Cratered by 67% in 6 Months: This Pro Analyst Predicts Prices to Quintuple",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ondas-cratered-67-6-months-121533229.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-02T12:15:33Z"
+        },
+        {
+          "title": "Lockheed Martin Targets $500 Billion Backlog as Missile Production Ramps Up",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/lockheed-martin-targets-500-billion-071217951.html",
+          "publisher": "MarketBeat",
+          "published": "2026-12-02T07:12:17Z"
+        },
+        {
+          "title": "AeroVironment (AVAV) Beats Stock Market Upswing: What Investors Need to Know",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/aerovironment-avav-beats-stock-market-221502659.html",
+          "publisher": "Zacks",
+          "published": "2026-12-01T22:15:02Z"
+        }
+      ]
+    },
+    {
       "symbol": "SYNA",
       "name": "Synaptics",
       "price": 116.83,
@@ -419,8 +445,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 4.5,
-          "price": 93.87,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -509,8 +535,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 4.5,
-        "price": 93.87,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 59779.76,
-      "change_pct": 0.27
+      "price": 59786.84,
+      "change_pct": 0.28
     },
     {
       "label": "Gold",
-      "price": 3666.0,
-      "change_pct": 1.06
+      "price": 3660.0,
+      "change_pct": 0.89
     },
     {
       "label": "Nasdaq100",

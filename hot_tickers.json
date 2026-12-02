@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-02T11:06:07+00:00",
+  "as_of": "2026-12-02T11:11:25+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -12,7 +12,7 @@
    "ticker": "MDB",
    "company": "MongoDB Inc",
    "move_pct": -10.98,
-   "price": 299.1,
+   "price": 299.12,
    "volume": 2645200,
    "volume_vs_avg": "~2x",
    "heat_score": 74,
@@ -27,11 +27,11 @@
    "rank": 2,
    "ticker": "MRVL",
    "company": "Marvell Technology Inc",
-   "move_pct": -8.03,
-   "price": 141.33,
+   "move_pct": -7.85,
+   "price": 141.61,
    "volume": 52612000,
    "volume_vs_avg": "~2x",
-   "heat_score": 62,
+   "heat_score": 51,
    "direction": "down",
    "why": "Stocks to Watch: Nvidia, Marvell Technology, Airbus",
    "catalyst_type": "momentum_narrative",

@@ -47,7 +47,7 @@ AeroVironment, Inc., a defense technology provider, designs, develops, produces,
 | Price vs 52-week range | Close $103.71; 52w high $392.86 (-73.60%); 52w low $86.79 (+19.50%) |
 | Trend | -37.30% vs SMA200, -14.91% vs SMA50, -1.84% vs SMA20 |
 | Momentum | RSI(14) 45.2 (neutral) |
-| Volatility | ATR(14) 7.14 (~6.9% of price); beta 1.40 |
+| Volatility | ATR(14) 7.15 (~6.9% of price); beta 1.40 |
 | Setup perspective | -73.60% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
@@ -118,7 +118,7 @@ AeroVironment, Inc., a defense technology provider, designs, develops, produces,
 | Market cap | $5.27B | EV/EBITDA | 25.05 |
 | Beta | 1.40 | Gross margin | 26.47% |
 | RSI(14) | 45.2 | Operating margin | -0.60% |
-| ATR(14) | 7.14 | Profit margin | -10.13% |
+| ATR(14) | 7.15 | Profit margin | -10.13% |
 | SMA20 dist | -1.84% | ROA | -0.13% |
 | SMA50 dist | -14.91% | ROE | -4.60% |
 | SMA200 dist | -37.30% | Revenue (ttm) | $2.00B |
@@ -126,7 +126,7 @@ AeroVironment, Inc., a defense technology provider, designs, develops, produces,
 | 52W low | $86.79 | Inst. ownership | 91.68% |
 | P/E (ttm) | — | Insider ownership | 0.90% |
 | Forward P/E | 23.53 | Short float | 14.54% |
-| PEG (trailing) | 0.75 | Avg volume | 1,697,603 |
+| PEG (trailing) | — | Avg volume | 1,697,603 |
 | P/S | 2.63 | Employees | 3,991 |
 | P/B | 1.19 | Analyst rec (1=buy..5=sell) | 1.6 |
 

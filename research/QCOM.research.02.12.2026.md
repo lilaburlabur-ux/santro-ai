@@ -123,7 +123,7 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 | 52W low | $122.94 | Inst. ownership | 82.10% |
 | P/E (ttm) | 13.12 | Insider ownership | 0.14% |
 | Forward P/E | 13.68 | Short float | 3.73% |
-| PEG (trailing) | 0.89 | Avg volume | 13,599,066 |
+| PEG (trailing) | — | Avg volume | 13,599,066 |
 | P/S | 4.13 | Employees | 57,000 |
 | P/B | 5.87 | Analyst rec (1=buy..5=sell) | 2.6 |
 

@@ -18,7 +18,7 @@ Signed file: `AVGO.research.02.12.2026`
 | Technical momentum | Low | Below SMA200 (-7.11%) with negative half-year (-28.74%). |
 | Fresh setup quality | Poor / broken | -29.08% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 42.94%, revenue growth 85.50%. |
-| Value attractiveness | Reasonable | Forward P/E 17.63, EV/Sales 18.71. |
+| Value attractiveness | Reasonable | Forward P/E 17.61, EV/Sales 18.71. |
 | Risk level | High | Beta 1.51, ATR 5.5% of price, short float 1.23%. |
 
 **Bottom line:** Low technical momentum, strong fundamentals, value: reasonable, risk: high.
@@ -68,7 +68,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Revenue (ttm) | $89.10B | Revenue growth 85.50% y/y |
 | Profitability | Gross 75.52%, operating 48.81%, net 42.94% | ROA 15.37%, ROE 44.25% |
 | Balance sheet | Cash $23.98B, debt $59.42B | Current ratio 2.50, debt/equity 59.60 |
-| Valuation | P/E 41.26, forward P/E 17.63, P/S 18.23, P/B 16.30 | EV/Sales 18.71, EV/EBITDA 31.91 |
+| Valuation | P/E 43.47, forward P/E 17.61, P/S 18.23, P/B 16.30 | EV/Sales 18.71, EV/EBITDA 31.91 |
 | Growth expectations | Earnings growth 215.30%, EPS q/q 216.10% | Analyst mean target $521.05 (47 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -121,9 +121,9 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | SMA200 dist | -7.11% | Revenue (ttm) | $89.10B |
 | 52W high | $479.94 | Revenue growth y/y | 85.50% |
 | 52W low | $291.53 | Inst. ownership | 79.68% |
-| P/E (ttm) | 41.26 | Insider ownership | 1.96% |
-| Forward P/E | 17.63 | Short float | 1.23% |
-| PEG (trailing) | 0.30 | Avg volume | 27,076,735 |
+| P/E (ttm) | 43.47 | Insider ownership | 1.96% |
+| Forward P/E | 17.61 | Short float | 1.23% |
+| PEG (trailing) | — | Avg volume | 27,076,735 |
 | P/S | 18.23 | Employees | 33,000 |
 | P/B | 16.30 | Analyst rec (1=buy..5=sell) | 1.3 |
 

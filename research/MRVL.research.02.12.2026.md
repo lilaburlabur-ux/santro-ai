@@ -18,7 +18,7 @@ Signed file: `MRVL.research.02.12.2026`
 | Technical momentum | High | 1Y +69.24%; price -19.30% vs SMA200. |
 | Fresh setup quality | Poor / broken | -51.33% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 27.93%, revenue growth 36.50%. |
-| Value attractiveness | Fair-to-demanding | Forward P/E 20.82, EV/Sales 14.40. |
+| Value attractiveness | Fair-to-demanding | Forward P/E 20.88, EV/Sales 14.40. |
 | Risk level | High | Beta 2.33, ATR 9.7% of price, short float 4.36%. |
 
 **Bottom line:** High technical momentum, strong fundamentals, value: fair-to-demanding, risk: high.
@@ -68,7 +68,7 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 | Revenue (ttm) | $9.45B | Revenue growth 36.50% y/y |
 | Profitability | Gross 52.22%, operating 16.81%, net 27.93% | ROA 4.12%, ROE 16.52% |
 | Balance sheet | Cash $3.93B, debt $5.29B | Current ratio 3.17, debt/equity 28.52 |
-| Valuation | P/E 50.63, forward P/E 20.82, P/S 14.65, P/B 7.28 | EV/Sales 14.40, EV/EBITDA 47.75 |
+| Valuation | P/E 50.63, forward P/E 20.88, P/S 14.65, P/B 7.28 | EV/Sales 14.40, EV/EBITDA 47.75 |
 | Growth expectations | Earnings growth 50.00%, EPS q/q 58.10% | Analyst mean target $257.49 (38 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 | Van Eck Associates Corporation | 13,574,478 | 1.55% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Valuation risk:** Forward P/E 20.82, EV/Sales 14.40. Multiple compression is the main downside if growth disappoints.
+- **Valuation risk:** Forward P/E 20.88, EV/Sales 14.40. Multiple compression is the main downside if growth disappoints.
 - **Volatility risk:** Beta 2.33, ATR 9.7% of price, short float 4.36%. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
@@ -123,8 +123,8 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 | 52W high | $316.28 | Revenue growth y/y | 36.50% |
 | 52W low | $73.66 | Inst. ownership | 80.90% |
 | P/E (ttm) | 50.63 | Insider ownership | 0.53% |
-| Forward P/E | 20.82 | Short float | 4.36% |
-| PEG (trailing) | 0.30 | Avg volume | 25,120,990 |
+| Forward P/E | 20.88 | Short float | 4.36% |
+| PEG (trailing) | — | Avg volume | 25,120,990 |
 | P/S | 14.65 | Employees | 7,480 |
 | P/B | 7.28 | Analyst rec (1=buy..5=sell) | 1.4 |
 

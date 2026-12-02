@@ -123,7 +123,7 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 | 52W low | $125.53 | Inst. ownership | 71.60% |
 | P/E (ttm) | 15.87 | Insider ownership | 4.04% |
 | Forward P/E | 9.14 | Short float | 1.32% |
-| PEG (trailing) | 0.15 | Avg volume | 190,794,062 |
+| PEG (trailing) | — | Avg volume | 190,794,062 |
 | P/S | 10.13 | Employees | 42,000 |
 | P/B | 13.72 | Analyst rec (1=buy..5=sell) | 1.7 |
 

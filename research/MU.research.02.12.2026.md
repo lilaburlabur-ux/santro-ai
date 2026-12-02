@@ -47,7 +47,7 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 | Price vs 52-week range | Close $719.51; 52w high $1,213.18 (-40.69%); 52w low $225.26 (+219.41%) |
 | Trend | -8.00% vs SMA200, -17.16% vs SMA50, +1.79% vs SMA20 |
 | Momentum | RSI(14) 47.1 (neutral) |
-| Volatility | ATR(14) 64.43 (~9.0% of price); beta 2.40 |
+| Volatility | ATR(14) 64.42 (~9.0% of price); beta 2.40 |
 | Setup perspective | -40.69% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
@@ -115,7 +115,7 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 | Market cap | $816.60B | EV/EBITDA | 7.25 |
 | Beta | 2.40 | Gross margin | 80.72% |
 | RSI(14) | 47.1 | Operating margin | 74.59% |
-| ATR(14) | 64.43 | Profit margin | 63.80% |
+| ATR(14) | 64.42 | Profit margin | 63.80% |
 | SMA20 dist | +1.79% | ROA | 44.56% |
 | SMA50 dist | -17.16% | ROE | 88.26% |
 | SMA200 dist | -8.00% | Revenue (ttm) | $133.19B |
@@ -123,7 +123,7 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 | 52W low | $225.26 | Inst. ownership | 70.50% |
 | P/E (ttm) | 9.14 | Insider ownership | 0.24% |
 | Forward P/E | 3.53 | Short float | 2.12% |
-| PEG (trailing) | 0.16 | Avg volume | 30,105,162 |
+| PEG (trailing) | — | Avg volume | 30,105,162 |
 | P/S | 6.13 | Employees | 61,000 |
 | P/B | 5.88 | Analyst rec (1=buy..5=sell) | 1.4 |
 

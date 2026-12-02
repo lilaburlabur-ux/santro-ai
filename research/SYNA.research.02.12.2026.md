@@ -38,8 +38,8 @@ Synaptics Incorporated develops, markets, and sells semiconductor products world
 |---|---|---|
 | ON Semiconductor (ON) Stock Looks Rich Based On Cash Flow | Simply Wall St. | 2026-12-02 |
 | 3 AI Stocks With Revenue Growth Up To 34% | Simply Wall St. | 2026-11-27 |
+| Top 3 AI Infrastructure Stocks To Watch In November 2026 | Simply Wall St. | 2026-11-19 |
 | SYNA Q1 Earnings Beat Estimates, Revenues Miss on Weak Demand | Zacks | 2026-11-06 |
-| Synaptics (SYNA) Tops Q1 Earnings Estimates | Zacks | 2026-11-06 |
 
 ## 3. Technical Analysis
 | Technical item | Read |

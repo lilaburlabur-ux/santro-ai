@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-02T07:13:45+00:00",
-  "as_of_local": "2026-12-02 07:13:45 UTC",
+  "as_of_utc": "2026-12-02T07:27:22+00:00",
+  "as_of_local": "2026-12-02 07:27:22 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -321,6 +321,12 @@
       "market_cap": 5230974872.369247,
       "headlines": [
         {
+          "title": "Lockheed Martin Targets $500 Billion Backlog as Missile Production Ramps Up",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/lockheed-martin-targets-500-billion-071217951.html",
+          "publisher": "MarketBeat",
+          "published": "2026-12-02T07:12:17Z"
+        },
+        {
           "title": "AeroVironment (AVAV) Beats Stock Market Upswing: What Investors Need to Know",
           "url": "https://finance.yahoo.com/markets/stocks/articles/aerovironment-avav-beats-stock-market-221502659.html",
           "publisher": "Zacks",
@@ -331,12 +337,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/red-cat-soars-18-beaten-185133812.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-11-30T18:51:33Z"
-        },
-        {
-          "title": "Caught Out By AeroVironment's 66% Fall? Here's What Bears Saw",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/caught-aerovironments-66-fall-heres-120822638.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-11-28T12:08:22Z"
         }
       ]
     },
@@ -472,8 +472,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": -3.12,
+          "price": 357.5,
           "currency": "TWD"
         },
         {
@@ -562,8 +562,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": -3.12,
+        "price": 357.5,
         "currency": "TWD"
       },
       {
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 59656.63,
-      "change_pct": 0.2
+      "price": 59758.56,
+      "change_pct": 0.23
     },
     {
       "label": "Gold",
-      "price": 3630.7,
-      "change_pct": 0.08
+      "price": 3633.5,
+      "change_pct": 0.16
     },
     {
       "label": "Nasdaq100",

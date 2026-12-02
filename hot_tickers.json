@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-02T11:26:30+00:00",
+  "as_of": "2026-12-02T11:41:48+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -11,11 +11,11 @@
    "rank": 1,
    "ticker": "MDB",
    "company": "MongoDB Inc",
-   "move_pct": -11.01,
-   "price": 299.01,
+   "move_pct": -11.55,
+   "price": 297.19,
    "volume": 2645200,
    "volume_vs_avg": "~2x",
-   "heat_score": 74,
+   "heat_score": 76,
    "direction": "down",
    "why": "MongoDB sinks 11% as earnings underwhelm expectations",
    "catalyst_type": "earnings",
@@ -25,35 +25,35 @@
   },
   {
    "rank": 2,
-   "ticker": "MRVL",
-   "company": "Marvell Technology Inc",
-   "move_pct": -7.48,
-   "price": 142.18,
-   "volume": 52612000,
-   "volume_vs_avg": "~2x",
-   "heat_score": 50,
-   "direction": "down",
-   "why": "Stocks to Watch: Nvidia, Marvell Technology, Airbus",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/m/1e32eaa5-53f3-315f-b37f-6ca2bb6e0ff8/stocks-to-watch%3A-nvidia%2C.html",
-   "published": "2026-12-02T10:29:20+00:00",
-   "sector": "AI Chips & Compute"
-  },
-  {
-   "rank": 3,
    "ticker": "OKTA",
    "company": "Okta Inc",
-   "move_pct": -7.91,
-   "price": 189.96,
+   "move_pct": -8.04,
+   "price": 189.7,
    "volume": 6689100,
    "volume_vs_avg": "~2x",
-   "heat_score": 50,
+   "heat_score": 61,
    "direction": "down",
    "why": "Update: Okta Fiscal Q3 Adjusted Earnings, Revenue Rise But Q4 EPS Guidance Lags Analyst Estimate; Shares Drop Pre-Bell",
    "catalyst_type": "earnings",
    "source_url": "https://finance.yahoo.com/markets/stocks/articles/okta-fiscal-q3-adjusted-earnings-105255865.html",
    "published": "2026-12-02T10:52:55+00:00",
    "sector": "Cybersecurity"
+  },
+  {
+   "rank": 3,
+   "ticker": "MRVL",
+   "company": "Marvell Technology Inc",
+   "move_pct": -6.94,
+   "price": 143.0,
+   "volume": 52612000,
+   "volume_vs_avg": "~2x",
+   "heat_score": 48,
+   "direction": "down",
+   "why": "Marvell CEO delivers a massive $22 billion AI forecast",
+   "catalyst_type": "momentum_narrative",
+   "source_url": "https://finance.yahoo.com/technology/ai/articles/marvell-ceo-delivers-massive-22-112424949.html",
+   "published": "2026-12-02T11:24:24+00:00",
+   "sector": "AI Chips & Compute"
   }
  ]
 }

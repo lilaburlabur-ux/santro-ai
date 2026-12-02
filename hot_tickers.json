@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-02T18:04:11+00:00",
+  "as_of": "2026-12-02T18:19:29+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -11,16 +11,16 @@
    "rank": 1,
    "ticker": "MDB",
    "company": "MongoDB Inc",
-   "move_pct": -17.27,
-   "price": 277.98,
-   "volume": 4666347,
-   "volume_vs_avg": "~3x",
+   "move_pct": -17.11,
+   "price": 278.51,
+   "volume": 4777915,
+   "volume_vs_avg": "~4x",
    "heat_score": 95,
    "direction": "down",
-   "why": "Nvidia, Marvell, Astera Labs, Berkshire, MongoDB, and More Stocks That Explain Today\u2019s Market",
+   "why": "Why MongoDB Stock Is Down Again",
    "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/m/c7f11444-dd8a-3953-90b5-4c69dd0eea2d/nvidia%2C-marvell%2C-astera-labs%2C.html",
-   "published": "2026-12-02T17:36:00+00:00",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/why-mongodb-stock-down-again-175002914.html",
+   "published": "2026-12-02T17:50:02+00:00",
    "sector": "AI Software & Cloud Infrastructure"
   },
   {

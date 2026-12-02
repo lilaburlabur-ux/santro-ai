@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-02T10:09:58+00:00",
-  "as_of_local": "2026-12-02 10:09:58 UTC",
+  "as_of_utc": "2026-12-02T10:15:00+00:00",
+  "as_of_local": "2026-12-02 10:15:00 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -209,6 +209,12 @@
       "market_cap": 182616898040.77148,
       "headlines": [
         {
+          "title": "14 Big Funds Bought Stryker Last Quarter, While 8 Sold. Who\u2019s Right?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/14-big-funds-bought-stryker-100431335.html",
+          "publisher": "TIKR",
+          "published": "2026-12-02T10:04:31Z"
+        },
+        {
           "title": "Qualcomm Holds 2027 Forecast as Data Center Demand Outpaces Supply",
           "url": "https://finance.yahoo.com/technology/articles/qualcomm-holds-2027-forecast-data-021205581.html",
           "publisher": "MarketBeat",
@@ -219,12 +225,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/driving-micron-stock-191109740.html",
           "publisher": "Trefis",
           "published": "2026-12-01T19:11:09Z"
-        },
-        {
-          "title": "Sonatus partners with Qualcomm on in-vehicle AI for Snapdragon",
-          "url": "https://finance.yahoo.com/news/sonatus-partners-qualcomm-vehicle-ai-183417201.html",
-          "publisher": "Just Auto",
-          "published": "2026-12-01T18:34:17Z"
         }
       ]
     },
@@ -445,8 +445,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 4.5,
+          "price": 93.87,
           "currency": "USD"
         },
         {
@@ -535,8 +535,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 4.5,
+        "price": 93.87,
         "currency": "USD"
       },
       {
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 59561.85,
+      "price": 59562.38,
       "change_pct": -0.1
     },
     {
       "label": "Gold",
-      "price": 3648.2,
-      "change_pct": 0.57
+      "price": 3650.1,
+      "change_pct": 0.62
     },
     {
       "label": "Nasdaq100",

@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-02T12:27:16+00:00",
-  "as_of_local": "2026-12-02 12:27:16 UTC",
+  "as_of_utc": "2026-12-02T12:32:15+00:00",
+  "as_of_local": "2026-12-02 12:32:15 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "CEVA"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -12,6 +14,12 @@
       "change_pct": 2.7,
       "market_cap": 3783110445785.5225,
       "headlines": [
+        {
+          "title": "'I had a hard time believing what he was saying': Lawmakers are dissatisfied with Huang's testimony",
+          "url": "https://finance.yahoo.com/markets/article/i-had-a-hard-time-believing-what-he-was-saying-lawmakers-are-dissatisfied-with-huangs-testimony-122624199.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-02T12:26:24Z"
+        },
         {
           "title": "'The game of espionage has changed': How Silicon Valley is increasingly targeted by foreign intelligence",
           "url": "https://finance.yahoo.com/markets/article/the-game-of-espionage-has-changed-how-silicon-valley-is-increasingly-targeted-by-foreign-intelligence-110000697.html",
@@ -23,12 +31,6 @@
           "url": "https://finance.yahoo.com/markets/article/nvidia-wants-to-shake-up-its-board-replacing-jensen-huangs-inner-circle-wont-be-easy-230000375.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-01T23:00:00Z"
-        },
-        {
-          "title": "Nvidia is playing nice with Washington: Microsoft shows the risk",
-          "url": "https://finance.yahoo.com/video/nvidia-is-playing-nice-with-washington-microsoft-shows-the-risk-222250211.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-01T22:22:50Z"
         }
       ]
     },
@@ -249,10 +251,10 @@
           "published": "2026-12-02T12:13:03Z"
         },
         {
-          "title": "Dow Jones Futures Rise, Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-bloom-energy-lead-ai-rebound-okta/?src=A00220&yptr=yahoo",
-          "publisher": "Investor's Business Daily",
-          "published": "2026-12-02T12:09:14Z"
+          "title": "Lumentum (LITE) Stock Gets Fair Value Trim As Marvell Deal Splits Analyst Views",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-stock-gets-fair-121023532.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-02T12:10:23Z"
         }
       ]
     },
@@ -367,34 +369,6 @@
           "published": "2026-11-19T09:11:08Z"
         }
       ]
-    },
-    {
-      "symbol": "CEVA",
-      "name": "CEVA",
-      "price": 26.22,
-      "previous_close": 24.79,
-      "change_pct": 5.77,
-      "market_cap": 747985104.6918755,
-      "headlines": [
-        {
-          "title": "CEVA: 3 Key Takeaways for Long-Term Investors",
-          "url": "https://finance.yahoo.com/technology/ai/articles/ceva-3-key-takeaways-long-223124392.html",
-          "publisher": "Motley Fool",
-          "published": "2026-11-29T22:31:24Z"
-        },
-        {
-          "title": "Why Is CEVA (CEVA) Stock Down Today? AI Chip Selloff Drags Shares",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/why-ceva-ceva-stock-down-204653822.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-11-24T20:46:53Z"
-        },
-        {
-          "title": "Nvidia News Has Investors Rethinking These U.S. AI Chip Stocks",
-          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-news-investors-rethinking-u-070751605.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-11-23T07:07:51Z"
-        }
-      ]
     }
   ],
   "etfs": [
@@ -445,8 +419,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 4.5,
+          "price": 93.87,
           "currency": "USD"
         },
         {
@@ -535,8 +509,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 4.5,
+        "price": 93.87,
         "currency": "USD"
       },
       {
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 59986.17,
-      "change_pct": 0.61
+      "price": 60019.47,
+      "change_pct": 0.67
     },
     {
       "label": "Gold",
-      "price": 3662.1,
-      "change_pct": 0.95
+      "price": 3665.2,
+      "change_pct": 1.03
     },
     {
       "label": "Nasdaq100",

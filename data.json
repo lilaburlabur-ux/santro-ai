@@ -1,37 +1,11 @@
 {
-  "as_of_utc": "2026-12-02T03:30:08+00:00",
-  "as_of_local": "2026-12-02 03:30:08 UTC",
+  "as_of_utc": "2026-12-02T03:35:21+00:00",
+  "as_of_local": "2026-12-02 03:35:21 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "NVDA"
+  ],
   "stocks": [
-    {
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "price": 156.67,
-      "previous_close": 152.55,
-      "change_pct": 2.7,
-      "market_cap": 3783110445785.5225,
-      "headlines": [
-        {
-          "title": "Nvidia wants to shake up its board. Replacing Jensen Huang's inner circle won't be easy.",
-          "url": "https://finance.yahoo.com/markets/article/nvidia-wants-to-shake-up-its-board-replacing-jensen-huangs-inner-circle-wont-be-easy-230000375.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-01T23:00:00Z"
-        },
-        {
-          "title": "Nvidia is playing nice with Washington: Microsoft shows the risk",
-          "url": "https://finance.yahoo.com/video/nvidia-is-playing-nice-with-washington-microsoft-shows-the-risk-222250211.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-01T22:22:50Z"
-        },
-        {
-          "title": "Nvidia can't have it both ways: Fmr. Trump official weighs in on Jensen Huang hearing",
-          "url": "https://finance.yahoo.com/video/nvidia-cant-have-it-both-ways-fmr-trump-official-weighs-in-on-jensen-huang-hearing-220826795.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-01T22:08:26Z"
-        }
-      ]
-    },
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
@@ -246,7 +220,7 @@
           "title": "Dow Jones Futures: Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96",
           "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-bloom-energy-lead-ai-rebound-okta/?src=A00220&yptr=yahoo",
           "publisher": "Investor's Business Daily",
-          "published": "2026-12-02T03:16:58Z"
+          "published": "2026-12-02T03:29:57Z"
         },
         {
           "title": "Marvell CEO Calls \u2018Scale-Up And Scale-In\u2019 Key To Lumentum Deal \u2014 Sees $11B In Additional Sales By 2031",
@@ -293,6 +267,12 @@
       "market_cap": 17324511073.47931,
       "headlines": [
         {
+          "title": "Lattice Semiconductor Stock After Earnings Beat And AMI Deal",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-stock-earnings-beat-031222424.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-02T03:12:22Z"
+        },
+        {
           "title": "Lattice Semiconductor (LSCC) Recently Broke Out Above the 20-Day Moving Average",
           "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-lscc-recently-broke-133502995.html",
           "publisher": "Zacks",
@@ -303,12 +283,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-lscc-recently-broke-133002661.html",
           "publisher": "Zacks",
           "published": "2026-12-01T13:30:02Z"
-        },
-        {
-          "title": "How Much Upside is Left in Lattice (LSCC)? Wall Street Analysts Think 55.51%",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/much-upside-left-lattice-lscc-135503710.html",
-          "publisher": "Zacks",
-          "published": "2026-11-30T13:55:03Z"
         }
       ]
     },
@@ -418,8 +392,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 2.46,
-          "price": 1291000.0,
+          "change_pct": 1.83,
+          "price": 1283000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +401,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 0.78,
-          "price": 194700.0,
+          "change_pct": 0.05,
+          "price": 193300.0,
           "currency": "KRW"
         },
         {
@@ -472,8 +446,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": -1.36,
-          "price": 364.0,
+          "change_pct": -2.57,
+          "price": 359.5,
           "currency": "TWD"
         },
         {
@@ -481,8 +455,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": -4.1,
-          "price": 117.0,
+          "change_pct": -5.33,
+          "price": 115.5,
           "currency": "TWD"
         }
       ]
@@ -508,8 +482,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 2.46,
-        "price": 1291000.0,
+        "change_pct": 1.83,
+        "price": 1283000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +491,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 0.78,
-        "price": 194700.0,
+        "change_pct": 0.05,
+        "price": 193300.0,
         "currency": "KRW"
       },
       {
@@ -562,8 +536,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": -1.36,
-        "price": 364.0,
+        "change_pct": -2.57,
+        "price": 359.5,
         "currency": "TWD"
       },
       {
@@ -571,8 +545,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": -4.1,
-        "price": 117.0,
+        "change_pct": -5.33,
+        "price": 115.5,
         "currency": "TWD"
       }
     ]
@@ -585,13 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 59675.88,
-      "change_pct": 0.24
-    },
-    {
-      "label": "Gold",
-      "price": 3598.3,
-      "change_pct": -1.84
+      "price": 59539.72,
+      "change_pct": 0.01
     },
     {
       "label": "Nasdaq100",

@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-02T07:16:17+00:00",
+  "as_of": "2026-12-02T08:03:00+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -25,22 +25,6 @@
   },
   {
    "rank": 2,
-   "ticker": "AMD",
-   "company": "Advanced Micro Devices Inc",
-   "move_pct": 8.4,
-   "price": 463.7,
-   "volume": 29646200,
-   "volume_vs_avg": "~0.8x",
-   "heat_score": 58,
-   "direction": "up",
-   "why": "AMD Warns Memory Crunch Will Hit PC Sales In 2027 \u2014 Sees \u2018Insatiable Demand\u2019 For Computing Power",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/technology/articles/amd-warns-memory-crunch-hit-040022300.html",
-   "published": "2026-12-02T04:00:22+00:00",
-   "sector": "AI Chips & Compute"
-  },
-  {
-   "rank": 3,
    "ticker": "DELL",
    "company": "Dell Technologies Inc",
    "move_pct": 7.49,
@@ -56,7 +40,7 @@
    "sector": "Chip Equipment & AI Hardware"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "ticker": "PLTR",
    "company": "Palantir Technologies Inc",
    "move_pct": 7.22,
@@ -72,23 +56,7 @@
    "sector": "AI Software & Cloud Infrastructure"
   },
   {
-   "rank": 5,
-   "ticker": "ANET",
-   "company": "Arista Networks Inc",
-   "move_pct": 7.46,
-   "price": 195.71,
-   "volume": 8191000,
-   "volume_vs_avg": "~1.0x",
-   "heat_score": 46,
-   "direction": "up",
-   "why": "Arista Networks (ANET) Pairs AI Networking Growth With Strong Cash Generation",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/arista-networks-anet-pairs-ai-040101738.html",
-   "published": "2026-12-02T04:01:01+00:00",
-   "sector": "Chip Equipment & AI Hardware"
-  },
-  {
-   "rank": 6,
+   "rank": 4,
    "ticker": "OKLO",
    "company": "Oklo Inc",
    "move_pct": 6.56,
@@ -104,7 +72,7 @@
    "sector": "Data Center, Power & Energy"
   },
   {
-   "rank": 7,
+   "rank": 5,
    "ticker": "INTC",
    "company": "Intel Corp",
    "move_pct": 5.64,

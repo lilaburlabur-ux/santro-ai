@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-02T11:11:25+00:00",
+  "as_of": "2026-12-02T11:26:30+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -11,33 +11,49 @@
    "rank": 1,
    "ticker": "MDB",
    "company": "MongoDB Inc",
-   "move_pct": -10.98,
-   "price": 299.12,
+   "move_pct": -11.01,
+   "price": 299.01,
    "volume": 2645200,
    "volume_vs_avg": "~2x",
    "heat_score": 74,
    "direction": "down",
-   "why": "MongoDB Delivers a Beat and Raise\u2014and the Stock Gets Punished Anyway",
-   "catalyst_type": "financing",
-   "source_url": "https://finance.yahoo.com/m/6351592f-0223-35a7-928f-829a8b15c751/mongodb-delivers-a-beat-and.html",
-   "published": "2026-12-02T10:41:00+00:00",
+   "why": "MongoDB sinks 11% as earnings underwhelm expectations",
+   "catalyst_type": "earnings",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/mongodb-shares-trade-lower-despite-214417333.html",
+   "published": "2026-12-02T11:09:47+00:00",
    "sector": "AI Software & Cloud Infrastructure"
   },
   {
    "rank": 2,
    "ticker": "MRVL",
    "company": "Marvell Technology Inc",
-   "move_pct": -7.85,
-   "price": 141.61,
+   "move_pct": -7.48,
+   "price": 142.18,
    "volume": 52612000,
    "volume_vs_avg": "~2x",
-   "heat_score": 51,
+   "heat_score": 50,
    "direction": "down",
    "why": "Stocks to Watch: Nvidia, Marvell Technology, Airbus",
    "catalyst_type": "momentum_narrative",
    "source_url": "https://finance.yahoo.com/m/1e32eaa5-53f3-315f-b37f-6ca2bb6e0ff8/stocks-to-watch%3A-nvidia%2C.html",
    "published": "2026-12-02T10:29:20+00:00",
    "sector": "AI Chips & Compute"
+  },
+  {
+   "rank": 3,
+   "ticker": "OKTA",
+   "company": "Okta Inc",
+   "move_pct": -7.91,
+   "price": 189.96,
+   "volume": 6689100,
+   "volume_vs_avg": "~2x",
+   "heat_score": 50,
+   "direction": "down",
+   "why": "Update: Okta Fiscal Q3 Adjusted Earnings, Revenue Rise But Q4 EPS Guidance Lags Analyst Estimate; Shares Drop Pre-Bell",
+   "catalyst_type": "earnings",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/okta-fiscal-q3-adjusted-earnings-105255865.html",
+   "published": "2026-12-02T10:52:55+00:00",
+   "sector": "Cybersecurity"
   }
  ]
 }

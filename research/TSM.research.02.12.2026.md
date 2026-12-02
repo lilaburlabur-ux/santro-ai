@@ -4,8 +4,8 @@ Signed file: `TSM.research.02.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $370.73 (2026-12-02, ~15-min delayed) |
-| Market cap | $1.92T |
+| Current price | $374.35 (2026-12-02, ~15-min delayed) |
+| Market cap | $1.94T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, strong fundamentals, value: reasonable, risk: high. |
@@ -15,11 +15,11 @@ Signed file: `TSM.research.02.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-7.84%) with negative half-year (-14.68%). |
-| Fresh setup quality | Moderate / wait | -23.69% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | Low | Below SMA200 (-6.94%) with negative half-year (-13.84%). |
+| Fresh setup quality | Moderate / wait | -22.94% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Strong | Profit margin 51.12%, revenue growth 50.90%. |
-| Value attractiveness | Reasonable | Forward P/E 15.83, EV/Sales 2.59. |
-| Risk level | High | Beta 1.23, ATR 5.6% of price, short float 0.69%. |
+| Value attractiveness | Reasonable | Forward P/E 15.99, EV/Sales 2.59. |
+| Risk level | High | Beta 1.23, ATR 5.5% of price, short float 0.69%. |
 
 **Bottom line:** Low technical momentum, strong fundamentals, value: reasonable, risk: high.
 
@@ -37,29 +37,29 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 | Headline | Source | Date |
 |---|---|---|
 | Warren Buffett dies at 96: What the greatest investor taught us | Yahoo Finance Video | 2026-12-02 |
-| Not Anthropic. Not SpaceX. The Real Winners of the Artificial Intelligence (AI) IPO Wave Are These 3 Stocks. | Motley Fool | 2026-12-02 |
-| Market Chatter: Tesla, SpaceX Joint Venture Terafab Faces Delays to Kickstart Chip Manufacturing | MT Newswires | 2026-12-02 |
-| NVIDIA Falls 3% as DOJ Subpoenas It in China Chip-Smuggling Probes; Intel Slips 3% Despite Topping a $5B Custom Chip Run Rate, AMD Dips | 24/7 Wall St. | 2026-12-02 |
+| We Analyzed 13F Filings: 5 Most Popular AI Stocks on Wall Street | Insider Monkey | 2026-12-02 |
+| Berkshire could drop 99% and still beat the S&P: Buffett's lesson | Yahoo Finance Video | 2026-12-02 |
+| TSMC Stock: My Price Target After Its 51% Revenue Growth | 24/7 Wall St. | 2026-12-02 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $370.73; 52w high $485.80 (-23.69%); 52w low $274.80 (+34.91%) |
-| Trend | -7.84% vs SMA200, -10.10% vs SMA50, -0.02% vs SMA20 |
-| Momentum | RSI(14) 47.2 (neutral) |
-| Volatility | ATR(14) 20.66 (~5.6% of price); beta 1.23 |
-| Setup perspective | -23.69% from 52w high; no clean fresh pivot by default. |
+| Price vs 52-week range | Close $374.35; 52w high $485.80 (-22.94%); 52w low $274.80 (+36.23%) |
+| Trend | -6.94% vs SMA200, -9.24% vs SMA50, +0.90% vs SMA20 |
+| Momentum | RSI(14) 48.1 (neutral) |
+| Volatility | ATR(14) 20.66 (~5.5% of price); beta 1.23 |
+| Setup perspective | -22.94% from 52w high; no clean fresh pivot by default. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +6.2% |
-| Month | -7.0% |
-| Quarter | -10.5% |
-| Half Y | -14.7% |
-| 1Y | +30.2% |
-| YTD | +16.9% |
+| Week | +7.2% |
+| Month | -6.1% |
+| Quarter | -9.7% |
+| Half Y | -13.8% |
+| 1Y | +31.5% |
+| YTD | +18.0% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 | Revenue (ttm) | $4.94T | Revenue growth 50.90% y/y |
 | Profitability | Gross 65.85%, operating 57.96%, net 51.12% | ROA 20.58%, ROE 41.86% |
 | Balance sheet | Cash $4.02T, debt $1.07T | Current ratio 2.58, debt/equity 15.19 |
-| Valuation | P/E 23.20, forward P/E 15.83, P/S 0.39, P/B 71.21 | EV/Sales 2.59, EV/EBITDA 3.55 |
+| Valuation | P/E 23.43, forward P/E 15.99, P/S 0.39, P/B 71.91 | EV/Sales 2.59, EV/EBITDA 3.55 |
 | Growth expectations | Earnings growth 68.70%, EPS q/q 68.70% | Analyst mean target $590.09 (20 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 | Price (T.Rowe) Associates Inc | 12,370,378 | 0.24% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 1.23, ATR 5.6% of price, short float 0.69%. Size positions accordingly.
+- **Volatility risk:** Beta 1.23, ATR 5.5% of price, short float 0.69%. Size positions accordingly.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
 ### Setup checklist for your journal
@@ -110,21 +110,21 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $370.73 | EV/Sales | 2.59 |
-| Market cap | $1.92T | EV/EBITDA | 3.55 |
+| Price | $374.35 | EV/Sales | 2.59 |
+| Market cap | $1.94T | EV/EBITDA | 3.55 |
 | Beta | 1.23 | Gross margin | 65.85% |
-| RSI(14) | 47.2 | Operating margin | 57.96% |
+| RSI(14) | 48.1 | Operating margin | 57.96% |
 | ATR(14) | 20.66 | Profit margin | 51.12% |
-| SMA20 dist | -0.02% | ROA | 20.58% |
-| SMA50 dist | -10.10% | ROE | 41.86% |
-| SMA200 dist | -7.84% | Revenue (ttm) | $4.94T |
+| SMA20 dist | +0.90% | ROA | 20.58% |
+| SMA50 dist | -9.24% | ROE | 41.86% |
+| SMA200 dist | -6.94% | Revenue (ttm) | $4.94T |
 | 52W high | $485.80 | Revenue growth y/y | 50.90% |
 | 52W low | $274.80 | Inst. ownership | 15.42% |
-| P/E (ttm) | 23.20 | Insider ownership | 0.02% |
-| Forward P/E | 15.83 | Short float | 0.69% |
+| P/E (ttm) | 23.43 | Insider ownership | 0.02% |
+| Forward P/E | 15.99 | Short float | 0.69% |
 | PEG (trailing) | 0.58 | Avg volume | 13,648,672 |
 | P/S | 0.39 | Employees | 76,907 |
-| P/B | 71.21 | Analyst rec (1=buy..5=sell) | 1.4 |
+| P/B | 71.91 | Analyst rec (1=buy..5=sell) | 1.4 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

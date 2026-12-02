@@ -4,8 +4,8 @@ Signed file: `NVDA.research.02.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $151.73 (2026-12-02, ~15-min delayed) |
-| Market cap | $3.66T |
+| Current price | $152.81 (2026-12-02, ~15-min delayed) |
+| Market cap | $3.69T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, strong fundamentals, value: reasonable, risk: high. |
@@ -15,10 +15,10 @@ Signed file: `NVDA.research.02.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-24.87%) with negative half-year (-29.18%). |
-| Fresh setup quality | Poor / broken | -36.58% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-24.34%) with negative half-year (-28.68%). |
+| Fresh setup quality | Poor / broken | -36.13% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 62.53%, revenue growth 103.20%. |
-| Value attractiveness | Reasonable | Forward P/E 9.14, EV/Sales 10.27. |
+| Value attractiveness | Reasonable | Forward P/E 9.20, EV/Sales 10.27. |
 | Risk level | High | Beta 2.25, ATR 7.7% of price, short float 1.32%. |
 
 **Bottom line:** Low technical momentum, strong fundamentals, value: reasonable, risk: high.
@@ -36,30 +36,30 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 
 | Headline | Source | Date |
 |---|---|---|
-| Amazon, Nvidia, and OpenAI can't stay out of each other's business: Chart | Yahoo Finance | 2026-12-02 |
-| Tesla discusses having Intel make its AI chips if SpaceX venture falls behind, report says | Yahoo Finance | 2026-12-02 |
-| What Nvidia's Jensen Huang can learn from Warren Buffett about succession planning | Yahoo Finance Video | 2026-12-02 |
-| What Warren Buffett knew that Jensen Huang still doesn't | Yahoo Finance Video | 2026-12-02 |
+| Is Nvidia the AI stock still worth 'betting the farm' on? | Yahoo Finance Video | 2026-12-02 |
+| Nvidia subpoenaed by DOJ in chip investigation | Yahoo Finance | 2026-12-02 |
+| Howard Lutnick will answer lawmaker questions about Nvidia one week later than originally planned — and without cameras present | Yahoo Finance | 2026-12-02 |
+| Nvidia CEO Jensen Huang's brief appearance was the biggest news from GTC DC | Yahoo Finance | 2026-12-02 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $151.73; 52w high $239.24 (-36.58%); 52w low $125.53 (+20.87%) |
-| Trend | -24.87% vs SMA200, -23.34% vs SMA50, -6.16% vs SMA20 |
-| Momentum | RSI(14) 39.7 (neutral) |
+| Price vs 52-week range | Close $152.81; 52w high $239.24 (-36.13%); 52w low $125.53 (+21.73%) |
+| Trend | -24.34% vs SMA200, -22.80% vs SMA50, -5.53% vs SMA20 |
+| Momentum | RSI(14) 40.1 (neutral) |
 | Volatility | ATR(14) 11.76 (~7.7% of price); beta 2.25 |
-| Setup perspective | -36.58% from 52w high — base needs to rebuild. |
+| Setup perspective | -36.13% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | -2.3% |
-| Month | -24.9% |
-| Quarter | -32.3% |
-| Half Y | -29.2% |
-| 1Y | -15.5% |
-| YTD | -19.5% |
+| Week | -1.7% |
+| Month | -24.4% |
+| Quarter | -31.8% |
+| Half Y | -28.7% |
+| 1Y | -14.9% |
+| YTD | -18.9% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 | Revenue (ttm) | $361.81B | Revenue growth 103.20% y/y |
 | Profitability | Gross 74.92%, operating 66.08%, net 62.53% | ROA 56.04%, ROE 117.36% |
 | Balance sheet | Cash $97.73B, debt $38.15B | Current ratio 4.08, debt/equity 14.31 |
-| Valuation | P/E 15.87, forward P/E 9.14, P/S 10.13, P/B 13.72 | EV/Sales 10.27, EV/EBITDA 15.28 |
+| Valuation | P/E 15.98, forward P/E 9.20, P/S 10.20, P/B 13.81 | EV/Sales 10.27, EV/EBITDA 15.28 |
 | Growth expectations | Earnings growth 107.70%, EPS q/q 104.60% | Analyst mean target $239.11 (58 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -111,21 +111,21 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $151.73 | EV/Sales | 10.27 |
-| Market cap | $3.66T | EV/EBITDA | 15.28 |
+| Price | $152.81 | EV/Sales | 10.27 |
+| Market cap | $3.69T | EV/EBITDA | 15.28 |
 | Beta | 2.25 | Gross margin | 74.92% |
-| RSI(14) | 39.7 | Operating margin | 66.08% |
+| RSI(14) | 40.1 | Operating margin | 66.08% |
 | ATR(14) | 11.76 | Profit margin | 62.53% |
-| SMA20 dist | -6.16% | ROA | 56.04% |
-| SMA50 dist | -23.34% | ROE | 117.36% |
-| SMA200 dist | -24.87% | Revenue (ttm) | $361.81B |
+| SMA20 dist | -5.53% | ROA | 56.04% |
+| SMA50 dist | -22.80% | ROE | 117.36% |
+| SMA200 dist | -24.34% | Revenue (ttm) | $361.81B |
 | 52W high | $239.24 | Revenue growth y/y | 103.20% |
 | 52W low | $125.53 | Inst. ownership | 71.60% |
-| P/E (ttm) | 15.87 | Insider ownership | 4.04% |
-| Forward P/E | 9.14 | Short float | 1.32% |
+| P/E (ttm) | 15.98 | Insider ownership | 4.04% |
+| Forward P/E | 9.20 | Short float | 1.32% |
 | PEG (trailing) | 0.15 | Avg volume | 190,794,062 |
-| P/S | 10.13 | Employees | 42,000 |
-| P/B | 13.72 | Analyst rec (1=buy..5=sell) | 1.7 |
+| P/S | 10.20 | Employees | 42,000 |
+| P/B | 13.81 | Analyst rec (1=buy..5=sell) | 1.7 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

@@ -3,20 +3,20 @@
 
 | Ticker | Mkt cap | 1Y | Fwd P/E | Net margin | Momentum | Value | Risk |
 |---|---|---|---|---|---|---|---|
-| NVDA | $3.66T | -15% | 9.1 | 63% | Low | Reasonable | High |
-| TSM | $1.92T | +30% | 15.8 | 51% | Low | Reasonable | High |
-| AVGO | $1.62T | -11% | 17.6 | 43% | Low | Reasonable | High |
-| MU | $828.43B | +204% | 3.6 | 64% | High | Reasonable | High |
-| AMD | $759.76B | +109% | 26.0 | 17% | High | Fair-to-demanding | High |
-| INTC | $319.80B | +50% | 33.6 | -20% | Low | Fair-to-demanding | High |
-| ARM | $187.68B | +30% | 56.8 | 17% | Low | Low (expensive) | High |
-| MRVL | $135.77B | +66% | 20.4 | 28% | High | Fair-to-demanding | High |
-| QCOM | $180.23B | +2% | 13.8 | 32% | Low | Reasonable | High |
-| NXPI | $67.25B | +36% | 14.5 | 23% | Moderate | Reasonable | Elevated |
-| LSCC | $17.10B | +75% | 27.4 | 6% | High | Fair-to-demanding | High |
+| NVDA | $3.69T | -15% | 9.2 | 63% | Low | Reasonable | High |
+| TSM | $1.94T | +32% | 16.0 | 51% | Low | Reasonable | High |
+| AVGO | $1.64T | -10% | 17.8 | 43% | Low | Reasonable | High |
+| MU | $831.33B | +205% | 3.6 | 64% | High | Reasonable | High |
+| AMD | $770.83B | +112% | 26.4 | 17% | High | Fair-to-demanding | High |
+| INTC | $327.43B | +54% | 34.4 | -20% | Low | Fair-to-demanding | High |
+| ARM | $187.82B | +30% | 56.9 | 17% | Low | Low (expensive) | High |
+| MRVL | $138.67B | +69% | 20.8 | 28% | High | Fair-to-demanding | High |
+| QCOM | $180.59B | +3% | 13.9 | 32% | Low | Reasonable | High |
+| NXPI | $67.10B | +36% | 14.5 | 23% | Moderate | Reasonable | Elevated |
+| LSCC | $17.57B | +80% | 28.1 | 6% | High | Fair-to-demanding | High |
 | SYNA | $4.64B | +74% | 18.0 | -41% | High | Reasonable | High |
-| CEVA | $731.44M | +21% | 34.1 | -9% | Low | Fair-to-demanding | High |
-| AVAV | $5.16B | -61% | 23.1 | -10% | Low | Fair-to-demanding | High |
+| CEVA | $741.14M | +23% | 34.6 | -9% | Low | Fair-to-demanding | High |
+| AVAV | $5.26B | -60% | 23.5 | -10% | Low | Fair-to-demanding | High |
 
 14 reports generated; failed: none.
 

@@ -4,8 +4,8 @@ Signed file: `AVAV.research.02.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $101.62 (2026-12-02, ~15-min delayed) |
-| Market cap | $5.16B |
+| Current price | $103.58 (2026-12-02, ~15-min delayed) |
+| Market cap | $5.26B |
 | Sector / Industry | Industrials / Aerospace & Defense |
 | Main theme | Aerospace & Defense — see catalysts below |
 | Current stance | Low technical momentum, weak fundamentals, value: fair-to-demanding, risk: high. |
@@ -15,11 +15,11 @@ Signed file: `AVAV.research.02.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-38.56%) with negative half-year (-46.93%). |
-| Fresh setup quality | Poor / broken | -74.13% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-37.38%) with negative half-year (-45.90%). |
+| Fresh setup quality | Poor / broken | -73.63% from 52w high — base needs to rebuild. |
 | Fundamental quality | Weak | Negative profit margin (-10.13%). |
-| Value attractiveness | Fair-to-demanding | Forward P/E 23.05, EV/Sales 2.74. |
-| Risk level | High | Beta 1.40, ATR 7.0% of price, short float 14.54%. |
+| Value attractiveness | Fair-to-demanding | Forward P/E 23.50, EV/Sales 2.74. |
+| Risk level | High | Beta 1.40, ATR 6.8% of price, short float 14.54%. |
 
 **Bottom line:** Low technical momentum, weak fundamentals, value: fair-to-demanding, risk: high.
 
@@ -36,30 +36,30 @@ AeroVironment, Inc., a defense technology provider, designs, develops, produces,
 
 | Headline | Source | Date |
 |---|---|---|
+| AeroVironment Just Gained 15% in a Week. Is $100 the ‘Final Floor’ for AVAV Stock? | 24/7 Wall St. | 2026-12-02 |
+| AeroVironment Wins $99.8M Air Force Space Contract — Here’s What Investors Need To Know | Stocktwits | 2026-12-02 |
 | Will RDW's Canadian Supplier Status Boost Its Military Drone Business? | Zacks | 2026-12-02 |
 | Unusual Machines Climbs 7% as CEO Buys 100,000 Shares Ahead of Investor Day; Red Cat and Ondas Slide 2% | 24/7 Wall St. | 2026-12-02 |
-| Ondas Has Cratered by 67% in 6 Months: This Pro Analyst Predicts Prices to Quintuple | 24/7 Wall St. | 2026-12-02 |
-| AeroVironment (AVAV) Beats Stock Market Upswing: What Investors Need to Know | Zacks | 2026-12-01 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $101.62; 52w high $392.86 (-74.13%); 52w low $86.79 (+17.09%) |
-| Trend | -38.56% vs SMA200, -16.59% vs SMA50, -3.73% vs SMA20 |
-| Momentum | RSI(14) 43.5 (neutral) |
-| Volatility | ATR(14) 7.08 (~7.0% of price); beta 1.40 |
-| Setup perspective | -74.13% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $103.58; 52w high $392.86 (-73.63%); 52w low $86.79 (+19.34%) |
+| Trend | -37.38% vs SMA200, -15.01% vs SMA50, -1.96% vs SMA20 |
+| Momentum | RSI(14) 45.1 (neutral) |
+| Volatility | ATR(14) 7.09 (~6.8% of price); beta 1.40 |
+| Setup perspective | -73.63% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +13.7% |
-| Month | -17.4% |
-| Quarter | -30.1% |
-| Half Y | -46.9% |
-| 1Y | -60.6% |
-| YTD | -60.3% |
+| Week | +15.9% |
+| Month | -15.8% |
+| Quarter | -28.8% |
+| Half Y | -45.9% |
+| 1Y | -59.8% |
+| YTD | -59.6% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ AeroVironment, Inc., a defense technology provider, designs, develops, produces,
 | Revenue (ttm) | $2.00B | Revenue growth 5.70% y/y |
 | Profitability | Gross 26.47%, operating -0.60%, net -10.13% | ROA -0.13%, ROE -4.60% |
 | Balance sheet | Cash $580.23M, debt $850.82M | Current ratio 4.26, debt/equity 19.35 |
-| Valuation | P/E —, forward P/E 23.05, P/S 2.58, P/B 1.17 | EV/Sales 2.74, EV/EBITDA 25.05 |
+| Valuation | P/E —, forward P/E 23.50, P/S 2.63, P/B 1.19 | EV/Sales 2.74, EV/EBITDA 25.05 |
 | Growth expectations | Earnings growth —, EPS q/q — | Analyst mean target $210.86 (24 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,8 +95,8 @@ AeroVironment, Inc., a defense technology provider, designs, develops, produces,
 | Alyeska Investment Group, L.p. | 639,382 | 1.26% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Valuation risk:** Forward P/E 23.05, EV/Sales 2.74. Multiple compression is the main downside if growth disappoints.
-- **Volatility risk:** Beta 1.40, ATR 7.0% of price, short float 14.54%. Size positions accordingly.
+- **Valuation risk:** Forward P/E 23.50, EV/Sales 2.74. Multiple compression is the main downside if growth disappoints.
+- **Volatility risk:** Beta 1.40, ATR 6.8% of price, short float 14.54%. Size positions accordingly.
 - **Short interest risk:** short float 14.54% can fuel squeezes both ways around news.
 - **Profitability risk:** trailing margins are negative; not yet a proven compounding earnings story.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
@@ -114,21 +114,21 @@ AeroVironment, Inc., a defense technology provider, designs, develops, produces,
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $101.62 | EV/Sales | 2.74 |
-| Market cap | $5.16B | EV/EBITDA | 25.05 |
+| Price | $103.58 | EV/Sales | 2.74 |
+| Market cap | $5.26B | EV/EBITDA | 25.05 |
 | Beta | 1.40 | Gross margin | 26.47% |
-| RSI(14) | 43.5 | Operating margin | -0.60% |
-| ATR(14) | 7.08 | Profit margin | -10.13% |
-| SMA20 dist | -3.73% | ROA | -0.13% |
-| SMA50 dist | -16.59% | ROE | -4.60% |
-| SMA200 dist | -38.56% | Revenue (ttm) | $2.00B |
+| RSI(14) | 45.1 | Operating margin | -0.60% |
+| ATR(14) | 7.09 | Profit margin | -10.13% |
+| SMA20 dist | -1.96% | ROA | -0.13% |
+| SMA50 dist | -15.01% | ROE | -4.60% |
+| SMA200 dist | -37.38% | Revenue (ttm) | $2.00B |
 | 52W high | $392.86 | Revenue growth y/y | 5.70% |
 | 52W low | $86.79 | Inst. ownership | 91.68% |
 | P/E (ttm) | — | Insider ownership | 0.90% |
-| Forward P/E | 23.05 | Short float | 14.54% |
+| Forward P/E | 23.50 | Short float | 14.54% |
 | PEG (trailing) | 0.75 | Avg volume | 1,697,603 |
-| P/S | 2.58 | Employees | 3,991 |
-| P/B | 1.17 | Analyst rec (1=buy..5=sell) | 1.6 |
+| P/S | 2.63 | Employees | 3,991 |
+| P/B | 1.19 | Analyst rec (1=buy..5=sell) | 1.6 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

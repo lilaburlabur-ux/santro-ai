@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-02T21:53:18+00:00",
-  "as_of_local": "2026-12-02 21:53:18 UTC",
+  "as_of_utc": "2026-12-02T21:58:19+00:00",
+  "as_of_local": "2026-12-02 21:58:19 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "TSM"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -35,6 +33,34 @@
       ]
     },
     {
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor (TSMC)",
+      "price": 370.61,
+      "previous_close": 378.32,
+      "change_pct": -2.04,
+      "market_cap": 1922158680332.6145,
+      "headlines": [
+        {
+          "title": "Berkshire could drop 99% and still beat the S&P: Buffett's lesson",
+          "url": "https://finance.yahoo.com/video/berkshire-could-drop-99-and-still-beat-the-sp-buffetts-lesson-192922885.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-02T19:29:22Z"
+        },
+        {
+          "title": "Warren Buffett dies at 96: What the greatest investor taught us",
+          "url": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-02T15:30:56Z"
+        },
+        {
+          "title": "Qualcomm vs. Taiwan Semiconductor Manufacturing: Which Chip Stock Is a Better Buy for 2027?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-vs-taiwan-semiconductor-manufacturing-205002426.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-02T20:50:02Z"
+        }
+      ]
+    },
+    {
       "symbol": "AVGO",
       "name": "Broadcom",
       "price": 340.36,
@@ -49,16 +75,16 @@
           "published": "2026-12-02T19:29:22Z"
         },
         {
+          "title": "Tech stock rebound stalls after US lawmakers grill Nvidia execs",
+          "url": "https://finance.yahoo.com/technology/ai/articles/tech-firms-extend-rally-ai-024809317.html",
+          "publisher": "AFP",
+          "published": "2026-12-02T21:42:39Z"
+        },
+        {
           "title": "Broadcom Poised for Quarterly Beat Amid Robust AI Demand, Oppenheimer Says",
           "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-poised-quarterly-beat-amid-204343383.html",
           "publisher": "MT Newswires",
           "published": "2026-12-02T20:43:43Z"
-        },
-        {
-          "title": "Google Overtook Anthropic in AI Model Spending on OpenRouter \u201cfor the First Time in 2026.\u201d That\u2019s Great News for Alphabet",
-          "url": "https://finance.yahoo.com/technology/ai/articles/google-overtook-anthropic-ai-model-201617821.html",
-          "publisher": "TIKR",
-          "published": "2026-12-02T20:16:17Z"
         }
       ]
     },
@@ -111,10 +137,10 @@
           "published": "2026-12-02T15:48:19Z"
         },
         {
-          "title": "Super Micro Computer (SMCI) On AI Server Ramp Up Has Investors Asking If It Is Undervalued",
-          "url": "https://finance.yahoo.com/technology/ai/articles/super-micro-computer-smci-ai-212052960.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-02T21:20:52Z"
+          "title": "Tech stock rebound stalls after US lawmakers grill Nvidia execs",
+          "url": "https://finance.yahoo.com/technology/ai/articles/tech-firms-extend-rally-ai-024809317.html",
+          "publisher": "AFP",
+          "published": "2026-12-02T21:42:39Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 59029.63,
-      "change_pct": -0.99
+      "price": 59144.81,
+      "change_pct": -0.8
     },
     {
       "label": "Gold",
-      "price": 3686.4,
-      "change_pct": 1.62
+      "price": 3685.5,
+      "change_pct": 1.59
     },
     {
       "label": "Nasdaq100",

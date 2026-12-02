@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-02T12:32:15+00:00",
-  "as_of_local": "2026-12-02 12:32:15 UTC",
+  "as_of_utc": "2026-12-02T12:37:25+00:00",
+  "as_of_local": "2026-12-02 12:37:25 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "CEVA"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -99,6 +97,12 @@
       "market_cap": 830295264100.3901,
       "headlines": [
         {
+          "title": "One S&P 500 Stock Dominated 2026 \u2014 And It's Not Sandisk Or Micron",
+          "url": "https://www.investors.com/etfs-and-funds/sectors/sp-500-stock-dominated-2026-and-its-not-sandisk-or-micron/?src=A00220&yptr=yahoo",
+          "publisher": "Investor's Business Daily",
+          "published": "2026-12-02T12:27:48Z"
+        },
+        {
           "title": "AI Chips Today - AI-Driven Market Boom Expected in Data Center Growth",
           "url": "https://finance.yahoo.com/technology/ai/articles/ai-chips-today-ai-driven-113727590.html",
           "publisher": "Simply Wall St.",
@@ -109,12 +113,6 @@
           "url": "https://www.barrons.com/articles/gitlab-earnings-stock-price-9116f365?siteid=yhoof2&yptr=yahoo",
           "publisher": "Barrons.com",
           "published": "2026-12-02T10:50:00Z"
-        },
-        {
-          "title": "Stock Futures Turn Mixed As AI Stocks Retreat \u2014 MU, MRVL, NVDA, AMD In Focus",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-turn-mixed-ai-100111831.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-02T10:01:11Z"
         }
       ]
     },
@@ -245,16 +243,16 @@
           "published": "2026-12-01T21:24:17Z"
         },
         {
+          "title": "Dow Jones Futures Rise, Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-bloom-energy-lead-ai-rebound-okta/?src=A00220&yptr=yahoo",
+          "publisher": "Investor's Business Daily",
+          "published": "2026-12-02T12:24:42Z"
+        },
+        {
           "title": "Marvell Stock Slides Despite Forecasting Data Center Sales to Double",
           "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-stock-slides-despite-forecasting-121303366.html",
           "publisher": "GuruFocus.com",
           "published": "2026-12-02T12:13:03Z"
-        },
-        {
-          "title": "Lumentum (LITE) Stock Gets Fair Value Trim As Marvell Deal Splits Analyst Views",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-stock-gets-fair-121023532.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-02T12:10:23Z"
         }
       ]
     },
@@ -367,6 +365,34 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/top-3-ai-infrastructure-stocks-091108294.html",
           "publisher": "Simply Wall St.",
           "published": "2026-11-19T09:11:08Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CEVA",
+      "name": "CEVA",
+      "price": 26.22,
+      "previous_close": 24.79,
+      "change_pct": 5.77,
+      "market_cap": 747985104.6918755,
+      "headlines": [
+        {
+          "title": "CEVA: 3 Key Takeaways for Long-Term Investors",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ceva-3-key-takeaways-long-223124392.html",
+          "publisher": "Motley Fool",
+          "published": "2026-11-29T22:31:24Z"
+        },
+        {
+          "title": "Why Is CEVA (CEVA) Stock Down Today? AI Chip Selloff Drags Shares",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-ceva-ceva-stock-down-204653822.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-11-24T20:46:53Z"
+        },
+        {
+          "title": "Nvidia News Has Investors Rethinking These U.S. AI Chip Stocks",
+          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-news-investors-rethinking-u-070751605.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-11-23T07:07:51Z"
         }
       ]
     }
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 60019.47,
-      "change_pct": 0.67
+      "price": 59941.71,
+      "change_pct": 0.54
     },
     {
       "label": "Gold",
-      "price": 3665.2,
-      "change_pct": 1.03
+      "price": 3663.3,
+      "change_pct": 0.98
     },
     {
       "label": "Nasdaq100",

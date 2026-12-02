@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-02T09:34:28+00:00",
-  "as_of_local": "2026-12-02 09:34:28 UTC",
+  "as_of_utc": "2026-12-02T09:39:34+00:00",
+  "as_of_local": "2026-12-02 09:39:34 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -103,16 +103,16 @@
           "published": "2026-12-02T08:47:01Z"
         },
         {
-          "title": "NVDA, AMD, MU, SMCI Slide Overnight: Retail Weighs DOJ\u2019s Move To Subpoena Nvidia In China Chip-Smuggling Probes",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-amd-mu-smci-slide-075411911.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-02T07:54:11Z"
-        },
-        {
           "title": "MU, SNDK, SKHY Start December Hot \u2014 Micron Inks Deals Past 2031, Says Even Minimum Prices Can Beat Past Margin Highs",
           "url": "https://finance.yahoo.com/markets/stocks/articles/mu-sndk-skhy-start-december-031037103.html",
           "publisher": "Stocktwits",
           "published": "2026-12-02T03:10:37Z"
+        },
+        {
+          "title": "Micron (MU) Stock Gets Fair Value Trim As Analysts Split On AI Memory Demand",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-mu-stock-gets-fair-011143214.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-02T01:11:43Z"
         }
       ]
     },
@@ -153,6 +153,12 @@
       "market_cap": 332400104866.02783,
       "headlines": [
         {
+          "title": "Trump Says He \u201cStopped A Market Collapse\u201d By Stepping In For Jensen Huang. Now The White House Is Reportedly Serious About A U.S. Government Stake In Nvidia",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/trump-says-stopped-market-collapse-092723032.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-02T09:27:23Z"
+        },
+        {
           "title": "Intel\u2019s Custom Chip Run Rate Tops $5B Under CEO Lip-Bu Tan \u2014 Now It\u2019s Coming For Arm\u2019s Server Chip Designs",
           "url": "https://finance.yahoo.com/technology/articles/intel-custom-chip-run-rate-051210407.html",
           "publisher": "Stocktwits",
@@ -163,12 +169,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-buy-white-house-050701663.html",
           "publisher": "Motley Fool",
           "published": "2026-12-02T05:07:01Z"
-        },
-        {
-          "title": "Intel Sees Data Center Chip Shortage Lasting Into 2027 Despite Capacity Push",
-          "url": "https://finance.yahoo.com/technology/articles/intel-sees-data-center-chip-001406412.html",
-          "publisher": "MarketBeat",
-          "published": "2026-12-02T00:14:06Z"
         }
       ]
     },
@@ -445,8 +445,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 4.5,
+          "price": 93.87,
           "currency": "USD"
         },
         {
@@ -535,8 +535,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 4.5,
+        "price": 93.87,
         "currency": "USD"
       },
       {
@@ -585,8 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 59810.4,
-      "change_pct": 0.32
+      "price": 59678.45,
+      "change_pct": 0.1
+    },
+    {
+      "label": "Gold",
+      "price": 3650.0,
+      "change_pct": 0.61
     },
     {
       "label": "Nasdaq100",

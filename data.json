@@ -1,11 +1,37 @@
 {
-  "as_of_utc": "2026-12-02T22:13:31+00:00",
-  "as_of_local": "2026-12-02 22:13:31 UTC",
+  "as_of_utc": "2026-12-02T22:18:39+00:00",
+  "as_of_local": "2026-12-02 22:18:39 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "NVDA"
-  ],
+  "errors": [],
   "stocks": [
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "price": 151.72,
+      "previous_close": 156.67,
+      "change_pct": -3.16,
+      "market_cap": 3663582869476.3184,
+      "headlines": [
+        {
+          "title": "Rental prices for Nvidia H100 and B200 chips are spiking this year, data shows",
+          "url": "https://finance.yahoo.com/video/rental-prices-for-nvidia-h100-and-b200-chips-are-spiking-this-year-data-shows-220754419.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-02T22:07:54Z"
+        },
+        {
+          "title": "Jensen Huang gets his swagger back at Nvidia's GTC",
+          "url": "https://finance.yahoo.com/video/jensen-huang-gets-his-swagger-back-at-nvidias-gtc-213647600.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-02T21:36:47Z"
+        },
+        {
+          "title": "Wall Street would rather own Uncrustables than Nvidia right now",
+          "url": "https://finance.yahoo.com/markets/article/wall-street-would-rather-own-uncrustables-than-nvidia-right-now-204152071.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-02T20:41:52Z"
+        }
+      ]
+    },
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 59319.5,
-      "change_pct": -0.51
+      "price": 59324.24,
+      "change_pct": -0.5
     },
     {
       "label": "Gold",

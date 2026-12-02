@@ -1,37 +1,11 @@
 {
-  "as_of_utc": "2026-12-02T08:02:48+00:00",
-  "as_of_local": "2026-12-02 08:02:48 UTC",
+  "as_of_utc": "2026-12-02T08:07:50+00:00",
+  "as_of_local": "2026-12-02 08:07:50 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "NVDA"
+  ],
   "stocks": [
-    {
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "price": 156.67,
-      "previous_close": 152.55,
-      "change_pct": 2.7,
-      "market_cap": 3783110445785.5225,
-      "headlines": [
-        {
-          "title": "Nvidia wants to shake up its board. Replacing Jensen Huang's inner circle won't be easy.",
-          "url": "https://finance.yahoo.com/markets/article/nvidia-wants-to-shake-up-its-board-replacing-jensen-huangs-inner-circle-wont-be-easy-230000375.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-01T23:00:00Z"
-        },
-        {
-          "title": "Nvidia is playing nice with Washington: Microsoft shows the risk",
-          "url": "https://finance.yahoo.com/video/nvidia-is-playing-nice-with-washington-microsoft-shows-the-risk-222250211.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-01T22:22:50Z"
-        },
-        {
-          "title": "Nvidia can't have it both ways: Fmr. Trump official weighs in on Jensen Huang hearing",
-          "url": "https://finance.yahoo.com/video/nvidia-cant-have-it-both-ways-fmr-trump-official-weighs-in-on-jensen-huang-hearing-220826795.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-01T22:08:26Z"
-        }
-      ]
-    },
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 60605.49,
-      "change_pct": 1.65
+      "price": 60349.89,
+      "change_pct": 1.22
     },
     {
       "label": "Gold",
-      "price": 3634.2,
-      "change_pct": 0.18
+      "price": 3634.9,
+      "change_pct": 0.2
     },
     {
       "label": "Nasdaq100",

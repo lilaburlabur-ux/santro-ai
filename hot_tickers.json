@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-02T13:44:19+00:00",
+  "as_of": "2026-12-02T16:42:53+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -11,33 +11,17 @@
    "rank": 1,
    "ticker": "MDB",
    "company": "MongoDB Inc",
-   "move_pct": -10.36,
-   "price": 301.2,
-   "volume": 2645200,
-   "volume_vs_avg": "~2x",
-   "heat_score": 71,
+   "move_pct": -16.56,
+   "price": 280.36,
+   "volume": 3629781,
+   "volume_vs_avg": "~3x",
+   "heat_score": 91,
    "direction": "down",
-   "why": "Morgan Stanley Adjusts MongoDB Price Target to $420 From $430, Maintains Overweight Rating",
+   "why": "Oppenheimer Adjusts Price Target on MongoDB to $430 From $475, Keeps Outperform Rating",
    "catalyst_type": "analyst_action",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-adjusts-mongodb-price-132127184.html",
-   "published": "2026-12-02T13:21:27+00:00",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/oppenheimer-adjusts-price-target-mongodb-132130055.html",
+   "published": "2026-12-02T13:21:30+00:00",
    "sector": "AI Software & Cloud Infrastructure"
-  },
-  {
-   "rank": 2,
-   "ticker": "MRVL",
-   "company": "Marvell Technology Inc",
-   "move_pct": -5.47,
-   "price": 145.26,
-   "volume": 52612000,
-   "volume_vs_avg": "~2x",
-   "heat_score": 43,
-   "direction": "down",
-   "why": "MRVL Stock Draws Multiple Price-Target Cuts Despite Raised Revenue Outlook \u2013 Wall Street Analyzes Lumentum Deal",
-   "catalyst_type": "earnings",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/mrvl-stock-draws-multiple-price-125927128.html",
-   "published": "2026-12-02T12:59:27+00:00",
-   "sector": "AI Chips & Compute"
   }
  ]
 }

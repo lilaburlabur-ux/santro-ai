@@ -15,7 +15,7 @@ Signed file: `SYNA.research.02.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | High | 1Y +73.55%; price +10.08% vs SMA200. |
+| Technical momentum | High | 1Y +73.56%; price +10.08% vs SMA200. |
 | Fresh setup quality | Moderate / wait | -20.86% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Weak | Negative profit margin (-40.70%). |
 | Value attractiveness | Reasonable | Forward P/E 17.95, EV/Sales 4.30. |
@@ -44,8 +44,8 @@ Synaptics Incorporated develops, markets, and sells semiconductor products world
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $116.79; 52w high $147.57 (-20.86%); 52w low $65.08 (+79.45%) |
-| Trend | +10.08% vs SMA200, +1.22% vs SMA50, -0.29% vs SMA20 |
+| Price vs 52-week range | Close $116.79; 52w high $147.57 (-20.86%); 52w low $65.08 (+79.46%) |
+| Trend | +10.08% vs SMA200, +1.22% vs SMA50, -0.28% vs SMA20 |
 | Momentum | RSI(14) 52.1 (neutral) |
 | Volatility | ATR(14) 1.32 (~1.1% of price); beta 2.02 |
 | Setup perspective | -20.86% from 52w high; no clean fresh pivot by default. |
@@ -117,7 +117,7 @@ Synaptics Incorporated develops, markets, and sells semiconductor products world
 | Beta | 2.02 | Gross margin | 45.98% |
 | RSI(14) | 52.1 | Operating margin | -2.90% |
 | ATR(14) | 1.32 | Profit margin | -40.70% |
-| SMA20 dist | -0.29% | ROA | -0.94% |
+| SMA20 dist | -0.28% | ROA | -0.94% |
 | SMA50 dist | +1.22% | ROE | -42.09% |
 | SMA200 dist | +10.08% | Revenue (ttm) | $1.20B |
 | 52W high | $147.57 | Revenue growth y/y | 0.50% |

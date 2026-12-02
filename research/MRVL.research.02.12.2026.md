@@ -4,8 +4,8 @@ Signed file: `MRVL.research.02.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $154.12 (2026-12-02, ~15-min delayed) |
-| Market cap | $138.67B |
+| Current price | $154.11 (2026-12-02, ~15-min delayed) |
+| Market cap | $138.66B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | High technical momentum, strong fundamentals, value: fair-to-demanding, risk: high. |
@@ -15,7 +15,7 @@ Signed file: `MRVL.research.02.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | High | 1Y +69.46%; price -19.20% vs SMA200. |
+| Technical momentum | High | 1Y +69.45%; price -19.20% vs SMA200. |
 | Fresh setup quality | Poor / broken | -51.27% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 27.93%, revenue growth 36.50%. |
 | Value attractiveness | Fair-to-demanding | Forward P/E 20.84, EV/Sales 14.40. |
@@ -44,7 +44,7 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $154.12; 52w high $316.28 (-51.27%); 52w low $73.66 (+109.23%) |
+| Price vs 52-week range | Close $154.11; 52w high $316.28 (-51.27%); 52w low $73.66 (+109.22%) |
 | Trend | -19.20% vs SMA200, -25.47% vs SMA50, +5.04% vs SMA20 |
 | Momentum | RSI(14) 45.4 (neutral) |
 | Volatility | ATR(14) 14.98 (~9.7% of price); beta 2.33 |
@@ -68,7 +68,7 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 | Revenue (ttm) | $9.45B | Revenue growth 36.50% y/y |
 | Profitability | Gross 52.22%, operating 16.81%, net 27.93% | ROA 4.12%, ROE 16.52% |
 | Balance sheet | Cash $3.93B, debt $5.29B | Current ratio 3.17, debt/equity 28.52 |
-| Valuation | P/E 50.70, forward P/E 20.84, P/S 14.67, P/B 7.29 | EV/Sales 14.40, EV/EBITDA 47.75 |
+| Valuation | P/E 50.69, forward P/E 20.84, P/S 14.67, P/B 7.29 | EV/Sales 14.40, EV/EBITDA 47.75 |
 | Growth expectations | Earnings growth 50.00%, EPS q/q 58.10% | Analyst mean target $257.49 (38 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -112,8 +112,8 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $154.12 | EV/Sales | 14.40 |
-| Market cap | $138.67B | EV/EBITDA | 47.75 |
+| Price | $154.11 | EV/Sales | 14.40 |
+| Market cap | $138.66B | EV/EBITDA | 47.75 |
 | Beta | 2.33 | Gross margin | 52.22% |
 | RSI(14) | 45.4 | Operating margin | 16.81% |
 | ATR(14) | 14.98 | Profit margin | 27.93% |
@@ -122,7 +122,7 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 | SMA200 dist | -19.20% | Revenue (ttm) | $9.45B |
 | 52W high | $316.28 | Revenue growth y/y | 36.50% |
 | 52W low | $73.66 | Inst. ownership | 80.90% |
-| P/E (ttm) | 50.70 | Insider ownership | 0.53% |
+| P/E (ttm) | 50.69 | Insider ownership | 0.53% |
 | Forward P/E | 20.84 | Short float | 4.36% |
 | PEG (trailing) | 0.30 | Avg volume | 25,120,990 |
 | P/S | 14.67 | Employees | 7,480 |

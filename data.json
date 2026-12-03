@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-03T11:49:16+00:00",
-  "as_of_local": "2026-12-03 11:49:16 UTC",
+  "as_of_utc": "2026-12-03T11:54:24+00:00",
+  "as_of_local": "2026-12-03 11:54:24 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -41,6 +41,12 @@
       "market_cap": 1922158680332.6145,
       "headlines": [
         {
+          "title": "Prediction: This Will Be Taiwan Semiconductor's Stock Price by the End of 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-taiwan-semiconductors-stock-price-113502388.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-03T11:35:02Z"
+        },
+        {
           "title": "Tesla Stocks Slip 1.15% as Terafab Chip Plant Faces Delays",
           "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-slip-1-15-113009911.html",
           "publisher": "GuruFocus.com",
@@ -51,12 +57,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-slide-2-62-112150655.html",
           "publisher": "GuruFocus.com",
           "published": "2026-12-03T11:21:50Z"
-        },
-        {
-          "title": "Update: Market Chatter: Tesla, SpaceX Joint Venture Terafab Faces Delays to Kickstart Chip Manufacturing",
-          "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-tesla-spacex-joint-090446796.html",
-          "publisher": "MT Newswires",
-          "published": "2026-12-03T09:04:46Z"
         }
       ]
     },
@@ -75,16 +75,16 @@
           "published": "2026-12-02T22:16:27Z"
         },
         {
+          "title": "Prediction: This Will Be Taiwan Semiconductor's Stock Price by the End of 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-taiwan-semiconductors-stock-price-113502388.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-03T11:35:02Z"
+        },
+        {
           "title": "Should Nvidia Owners Worry About Broadcom's Report?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-owners-worry-broadcoms-report-112135651.html",
           "publisher": "Trefis",
           "published": "2026-12-03T11:21:35Z"
-        },
-        {
-          "title": "Opinion: \u201c75%\u201d of Broadcom\u2019s AI Revenue Will be Tied to Frontier Labs by 2028, per Stacy Rasgon. That\u2019s a Huge, Concentrated Risk Tied to Anthropic",
-          "url": "https://finance.yahoo.com/technology/ai/articles/opinion-75-broadcom-ai-revenue-112034403.html",
-          "publisher": "TIKR",
-          "published": "2026-12-03T11:20:34Z"
         }
       ]
     },
@@ -103,16 +103,16 @@
           "published": "2026-12-03T11:36:54Z"
         },
         {
+          "title": "Does SanDisk Stock's Fall Since June Change Anything?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/does-sandisk-stocks-fall-since-113014699.html",
+          "publisher": "Trefis",
+          "published": "2026-12-03T11:30:14Z"
+        },
+        {
           "title": "Musk Says \u201cRAM Is Super Expensive,\u201d So Tesla Cut Its Next Chip\u2019s Memory 25%. What It Means for Micron",
           "url": "https://finance.yahoo.com/markets/stocks/articles/musk-says-ram-super-expensive-112028616.html",
           "publisher": "TIKR",
           "published": "2026-12-03T11:20:28Z"
-        },
-        {
-          "title": "Micron Stock Climbs but Memory Price Rises Are Slowing. When the Crunch Might End.",
-          "url": "https://www.barrons.com/articles/micron-stock-memory-prices-859441c2?siteid=yhoof2&yptr=yahoo",
-          "publisher": "Barrons.com",
-          "published": "2026-12-03T10:38:00Z"
         }
       ]
     },
@@ -137,10 +137,10 @@
           "published": "2026-12-03T11:36:54Z"
         },
         {
-          "title": "Forget Microsoft: AMD Has More to Lose If OpenAI Can\u2019t Pay for 6 Gigawatts",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/forget-microsoft-amd-more-lose-092113269.html",
-          "publisher": "TIKR",
-          "published": "2026-12-03T09:21:13Z"
+          "title": "Prediction: This Will Be Taiwan Semiconductor's Stock Price by the End of 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-taiwan-semiconductors-stock-price-113502388.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-03T11:35:02Z"
         }
       ]
     },
@@ -445,8 +445,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": -4.05,
-          "price": 90.07,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -535,8 +535,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": -4.05,
-        "price": 90.07,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 52732.66,
-      "change_pct": -10.42
+      "price": 52617.78,
+      "change_pct": -10.62
     },
     {
       "label": "Gold",
-      "price": 3747.9,
-      "change_pct": 1.86
+      "price": 3758.9,
+      "change_pct": 2.16
     },
     {
       "label": "Nasdaq100",

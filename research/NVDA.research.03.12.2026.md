@@ -4,8 +4,8 @@ Signed file: `NVDA.research.03.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $149.79 (2026-12-03, ~15-min delayed) |
-| Market cap | $3.62T |
+| Current price | $150.57 (2026-12-03, ~15-min delayed) |
+| Market cap | $3.64T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, strong fundamentals, value: reasonable, risk: high. |
@@ -15,11 +15,11 @@ Signed file: `NVDA.research.03.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-25.65%) with negative half-year (-31.31%). |
-| Fresh setup quality | Poor / broken | -37.29% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-25.26%) with negative half-year (-30.95%). |
+| Fresh setup quality | Poor / broken | -36.96% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 62.53%, revenue growth 103.20%. |
-| Value attractiveness | Reasonable | Forward P/E 9.02, EV/Sales 9.94. |
-| Risk level | High | Beta 2.25, ATR 7.6% of price, short float 1.32%. |
+| Value attractiveness | Reasonable | Forward P/E 9.07, EV/Sales 9.94. |
+| Risk level | High | Beta 2.25, ATR 7.5% of price, short float 1.32%. |
 
 **Bottom line:** Low technical momentum, strong fundamentals, value: reasonable, risk: high.
 
@@ -36,30 +36,30 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 
 | Headline | Source | Date |
 |---|---|---|
+| Nvidia hearing: The most striking things we heard in Jensen Huang's congressional testimony today | Yahoo Finance | 2026-12-03 |
+| Jensen's rough Senate hearing: What it means for Nvidia stock | Yahoo Finance Video | 2026-12-03 |
 | Nvidia CEO Jensen Huang faces bruising questions in chip smuggling testimony | Yahoo Finance | 2026-12-03 |
 | Why Jensen Huang's 2 main defenses don't really add up | Yahoo Finance Video | 2026-12-03 |
-| Senate committee votes to subpoena Commerce Sec. Howard Lutnick if he skips hearing | Yahoo Finance Video | 2026-12-03 |
-| Key takeaways from Nvidia CEO Jensen Huang's day on Capitol Hill | Yahoo Finance Video | 2026-12-03 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $149.79; 52w high $238.86 (-37.29%); 52w low $125.33 (+19.52%) |
-| Trend | -25.65% vs SMA200, -23.62% vs SMA50, -5.76% vs SMA20 |
-| Momentum | RSI(14) 39.0 (neutral) |
-| Volatility | ATR(14) 11.33 (~7.6% of price); beta 2.25 |
-| Setup perspective | -37.29% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $150.57; 52w high $238.86 (-36.96%); 52w low $125.33 (+20.14%) |
+| Trend | -25.26% vs SMA200, -23.23% vs SMA50, -5.30% vs SMA20 |
+| Momentum | RSI(14) 39.3 (neutral) |
+| Volatility | ATR(14) 11.33 (~7.5% of price); beta 2.25 |
+| Setup perspective | -36.96% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +0.5% |
-| Month | -27.4% |
-| Quarter | -34.3% |
-| Half Y | -31.3% |
-| 1Y | -17.1% |
-| YTD | -20.4% |
+| Week | +1.0% |
+| Month | -27.0% |
+| Quarter | -33.9% |
+| Half Y | -31.0% |
+| 1Y | -16.7% |
+| YTD | -20.0% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 | Revenue (ttm) | $361.81B | Revenue growth 103.20% y/y |
 | Profitability | Gross 74.92%, operating 66.08%, net 62.53% | ROA 56.04%, ROE 117.36% |
 | Balance sheet | Cash $97.73B, debt $38.15B | Current ratio 4.08, debt/equity 14.31 |
-| Valuation | P/E 16.09, forward P/E 9.02, P/S 10.00, P/B 13.54 | EV/Sales 9.94, EV/EBITDA 14.79 |
+| Valuation | P/E 16.17, forward P/E 9.07, P/S 10.05, P/B 13.61 | EV/Sales 9.94, EV/EBITDA 14.79 |
 | Growth expectations | Earnings growth 107.70%, EPS q/q 104.60% | Analyst mean target $239.11 (58 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 | NORGES BANK | 325,951,734 | 1.35% | 2026-06-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 2.25, ATR 7.6% of price, short float 1.32%. Size positions accordingly.
+- **Volatility risk:** Beta 2.25, ATR 7.5% of price, short float 1.32%. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
@@ -111,21 +111,21 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $149.79 | EV/Sales | 9.94 |
-| Market cap | $3.62T | EV/EBITDA | 14.79 |
+| Price | $150.57 | EV/Sales | 9.94 |
+| Market cap | $3.64T | EV/EBITDA | 14.79 |
 | Beta | 2.25 | Gross margin | 74.92% |
-| RSI(14) | 39.0 | Operating margin | 66.08% |
+| RSI(14) | 39.3 | Operating margin | 66.08% |
 | ATR(14) | 11.33 | Profit margin | 62.53% |
-| SMA20 dist | -5.76% | ROA | 56.04% |
-| SMA50 dist | -23.62% | ROE | 117.36% |
-| SMA200 dist | -25.65% | Revenue (ttm) | $361.81B |
+| SMA20 dist | -5.30% | ROA | 56.04% |
+| SMA50 dist | -23.23% | ROE | 117.36% |
+| SMA200 dist | -25.26% | Revenue (ttm) | $361.81B |
 | 52W high | $238.86 | Revenue growth y/y | 103.20% |
 | 52W low | $125.33 | Inst. ownership | 71.61% |
-| P/E (ttm) | 16.09 | Insider ownership | 4.04% |
-| Forward P/E | 9.02 | Short float | 1.32% |
-| PEG (trailing) | 0.15 | Avg volume | 191,940,906 |
-| P/S | 10.00 | Employees | 42,000 |
-| P/B | 13.54 | Analyst rec (1=buy..5=sell) | 1.7 |
+| P/E (ttm) | 16.17 | Insider ownership | 4.04% |
+| Forward P/E | 9.07 | Short float | 1.32% |
+| PEG (trailing) | — | Avg volume | 191,940,906 |
+| P/S | 10.05 | Employees | 42,000 |
+| P/B | 13.61 | Analyst rec (1=buy..5=sell) | 1.7 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

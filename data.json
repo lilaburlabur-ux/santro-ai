@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-03T09:16:38+00:00",
-  "as_of_local": "2026-12-03 09:16:38 UTC",
+  "as_of_utc": "2026-12-03T09:21:49+00:00",
+  "as_of_local": "2026-12-03 09:21:49 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -13,6 +13,12 @@
       "market_cap": 3663582869476.3184,
       "headlines": [
         {
+          "title": "Stock market today: Dow futures slip, S&P 500 and Nasdaq futures fall ahead of Nvidia CEO hearing",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-03T09:18:40Z"
+        },
+        {
           "title": "Nvidia CEO Jensen Huang commits to stopping chip smuggling ahead of Senate testimony",
           "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-commits-to-stopping-chip-smuggling-ahead-of-senate-testimony-031114430.html",
           "publisher": "Yahoo Finance",
@@ -23,12 +29,6 @@
           "url": "https://finance.yahoo.com/video/jensen-huang-returns-to-offense-ahead-of-his-senate-testimony-221627119.html",
           "publisher": "Yahoo Finance Video",
           "published": "2026-12-02T22:16:27Z"
-        },
-        {
-          "title": "Rental prices for Nvidia H100 and B200 chips are spiking this year, data shows",
-          "url": "https://finance.yahoo.com/video/rental-prices-for-nvidia-h100-and-b200-chips-are-spiking-this-year-data-shows-220754419.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-02T22:07:54Z"
         }
       ]
     },
@@ -436,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 7.53,
-          "price": 10370.0,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "JPY"
         },
         {
@@ -526,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 7.53,
-        "price": 10370.0,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "JPY"
       },
       {
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 55750.84,
-      "change_pct": -5.3
+      "price": 55474.81,
+      "change_pct": -5.76
     },
     {
       "label": "Gold",
-      "price": 3678.0,
-      "change_pct": -0.04
+      "price": 3681.1,
+      "change_pct": 0.04
     },
     {
       "label": "Nasdaq100",

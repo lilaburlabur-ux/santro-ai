@@ -1,11 +1,37 @@
 {
-  "as_of_utc": "2026-12-03T13:46:23+00:00",
-  "as_of_local": "2026-12-03 13:46:23 UTC",
+  "as_of_utc": "2026-12-03T13:51:58+00:00",
+  "as_of_local": "2026-12-03 13:51:58 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "NVDA"
-  ],
+  "errors": [],
   "stocks": [
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "price": 151.72,
+      "previous_close": 156.42,
+      "change_pct": -3.0,
+      "market_cap": 3663582869476.3184,
+      "headlines": [
+        {
+          "title": "Stock market today: Dow, S&P 500, Nasdaq futures drop amid encryption fears, with Nvidia CEO hearing ahead",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-03T09:18:40Z"
+        },
+        {
+          "title": "Nvidia CEO testimony live: Jensen Huang appears before Senate Banking Committee",
+          "url": "https://finance.yahoo.com/technology/live/nvidia-ceo-testimony-live-jensen-huang-appears-before-senate-banking-committee-120000965.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-03T12:00:00Z"
+        },
+        {
+          "title": "Nvidia stock leads chip sector lower ahead of Jensen Huang's testimony before Congress",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-as-lawmakers-continue-questioning-jensen-huang-questioning-130003922.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-03T13:00:03Z"
+        }
+      ]
+    },
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
@@ -105,16 +131,16 @@
           "published": "2026-12-02T22:16:27Z"
         },
         {
+          "title": "Jensen Huang Promises to Be \u201ca Better CEO the Second Time Around.\u201d A DOJ Subpoena Keeps Nvidia\u2019s Discount in Place",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-promises-better-ceo-133153997.html",
+          "publisher": "TIKR",
+          "published": "2026-12-03T13:31:53Z"
+        },
+        {
           "title": "AWS CEO: Meta\u2019s Muse Runs on \u201cTens of Millions of Graviton Cores.\u201d Amazon Wins Either Way",
           "url": "https://finance.yahoo.com/technology/ai/articles/aws-ceo-meta-muse-runs-132812199.html",
           "publisher": "TIKR",
           "published": "2026-12-03T13:28:12Z"
-        },
-        {
-          "title": "How Much Would You Need to Invest in AMD to Generate $1,000 a Month?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/much-invest-amd-generate-1-130448433.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-03T13:04:48Z"
         }
       ]
     },
@@ -419,8 +445,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": -4.05,
-          "price": 90.07,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -509,8 +535,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": -4.05,
-        "price": 90.07,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 52025.88,
-      "change_pct": -11.62
+      "price": 52630.76,
+      "change_pct": -10.6
     },
     {
       "label": "Gold",
-      "price": 3790.5,
-      "change_pct": 3.02
+      "price": 3794.0,
+      "change_pct": 3.11
     },
     {
       "label": "Nasdaq100",

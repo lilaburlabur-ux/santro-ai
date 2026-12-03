@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-03T11:29:05+00:00",
-  "as_of_local": "2026-12-03 11:29:05 UTC",
+  "as_of_utc": "2026-12-03T11:34:08+00:00",
+  "as_of_local": "2026-12-03 11:34:08 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AVGO"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -41,12 +43,6 @@
       "market_cap": 1922158680332.6145,
       "headlines": [
         {
-          "title": "Berkshire could drop 99% and still beat the S&P: Buffett's lesson",
-          "url": "https://finance.yahoo.com/video/berkshire-could-drop-99-and-still-beat-the-sp-buffetts-lesson-192922885.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-02T19:29:22Z"
-        },
-        {
           "title": "TSMC Stocks Slide 2.62% as China Curbs and Nvidia Scrutiny Rattle Chips",
           "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-slide-2-62-112150655.html",
           "publisher": "GuruFocus.com",
@@ -57,34 +53,12 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-tesla-spacex-joint-090446796.html",
           "publisher": "MT Newswires",
           "published": "2026-12-03T09:04:46Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AVGO",
-      "name": "Broadcom",
-      "price": 340.36,
-      "previous_close": 341.86,
-      "change_pct": -0.44,
-      "market_cap": 1624752590925.1812,
-      "headlines": [
-        {
-          "title": "Jensen Huang returns to offense ahead of his Senate testimony",
-          "url": "https://finance.yahoo.com/video/jensen-huang-returns-to-offense-ahead-of-his-senate-testimony-221627119.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-02T22:16:27Z"
         },
         {
-          "title": "Berkshire could drop 99% and still beat the S&P: Buffett's lesson",
-          "url": "https://finance.yahoo.com/video/berkshire-could-drop-99-and-still-beat-the-sp-buffetts-lesson-192922885.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-02T19:29:22Z"
-        },
-        {
-          "title": "A Decade of Mergers Offer a Troubling Preview for SpaceX and Tesla",
-          "url": "https://www.barrons.com/articles/mergers-stock-spacex-tesla-musk-55fb7d86?siteid=yhoof2&yptr=yahoo",
-          "publisher": "Barrons.com",
-          "published": "2026-12-03T10:15:00Z"
+          "title": "Tencent May Move Up to Half Its Nvidia Budget to Chinese Chips. That\u2019s a Lasting Problem for Nvidia",
+          "url": "https://finance.yahoo.com/technology/articles/tencent-may-move-half-nvidia-063855432.html",
+          "publisher": "TIKR",
+          "published": "2026-12-03T06:38:55Z"
         }
       ]
     },
@@ -131,16 +105,16 @@
           "published": "2026-12-02T22:16:27Z"
         },
         {
-          "title": "Berkshire could drop 99% and still beat the S&P: Buffett's lesson",
-          "url": "https://finance.yahoo.com/video/berkshire-could-drop-99-and-still-beat-the-sp-buffetts-lesson-192922885.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-02T19:29:22Z"
-        },
-        {
           "title": "Why Is Wall Street Suddenly Watching Fermi (FRMI)?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/why-wall-street-suddenly-watching-083555727.html",
           "publisher": "Insider Monkey",
           "published": "2026-12-03T08:35:55Z"
+        },
+        {
+          "title": "AMD\u2019s CFO Expects Revenue to Grow \u201cMore Than 80%\u201d in 2027. Here\u2019s What the Stock Prices In",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/amd-cfo-expects-revenue-grow-054357473.html",
+          "publisher": "TIKR",
+          "published": "2026-12-03T05:43:57Z"
         }
       ]
     },
@@ -153,12 +127,6 @@
       "market_cap": 321557500000.0,
       "headlines": [
         {
-          "title": "Berkshire could drop 99% and still beat the S&P: Buffett's lesson",
-          "url": "https://finance.yahoo.com/video/berkshire-could-drop-99-and-still-beat-the-sp-buffetts-lesson-192922885.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-02T19:29:22Z"
-        },
-        {
           "title": "Nvidia Drops 3% Before Huang's Senate Hearing. Sell Now?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-drops-3-huangs-senate-110312220.html",
           "publisher": "Trefis",
@@ -169,6 +137,12 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-tesla-spacex-joint-090446796.html",
           "publisher": "MT Newswires",
           "published": "2026-12-03T09:04:46Z"
+        },
+        {
+          "title": "Is Intel Stock a Buy After It Said Its Data Center Chip Shortage Will Last Into 2027?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/intel-stock-buy-said-data-043302559.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-03T04:33:02Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 52799.96,
-      "change_pct": -10.31
+      "price": 52793.93,
+      "change_pct": -10.32
     },
     {
       "label": "Gold",
-      "price": 3769.4,
-      "change_pct": 2.44
+      "price": 3766.2,
+      "change_pct": 2.36
     },
     {
       "label": "Nasdaq100",

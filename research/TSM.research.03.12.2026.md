@@ -122,7 +122,7 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 | 52W low | $274.80 | Inst. ownership | 15.42% |
 | P/E (ttm) | 24.37 | Insider ownership | 0.02% |
 | Forward P/E | 16.06 | Short float | 0.69% |
-| PEG (trailing) | — | Avg volume | 13,664,106 |
+| PEG (trailing) | 0.58 | Avg volume | 13,664,106 |
 | P/S | 0.39 | Employees | 76,907 |
 | P/B | 72.23 | Analyst rec (1=buy..5=sell) | 1.4 |
 

@@ -8,7 +8,7 @@ Signed file: `MRVL.research.03.12.2026`
 | Market cap | $145.30B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
-| Current stance | High technical momentum, mixed fundamentals, value: reasonable, risk: high. |
+| Current stance | High technical momentum, mixed fundamentals, value: fair-to-demanding, risk: high. |
 
 > Research journal, not financial advice. For education and decision journaling only — not a recommendation to buy, hold, or sell. Public Yahoo Finance data retrieved 2026-12-03.
 
@@ -18,10 +18,10 @@ Signed file: `MRVL.research.03.12.2026`
 | Technical momentum | High | 1Y +74.10%; price -15.53% vs SMA200. |
 | Fresh setup quality | Poor / broken | -48.95% from 52w high — base needs to rebuild. |
 | Fundamental quality | Mixed | Profit margin 13.59%, revenue growth 52.10%. |
-| Value attractiveness | Reasonable | Forward P/E 18.45, EV/Sales 12.97. |
+| Value attractiveness | Fair-to-demanding | Forward P/E 21.83, EV/Sales 12.97. |
 | Risk level | High | Beta 2.40, ATR 9.1% of price, short float 4.36%. |
 
-**Bottom line:** High technical momentum, mixed fundamentals, value: reasonable, risk: high.
+**Bottom line:** High technical momentum, mixed fundamentals, value: fair-to-demanding, risk: high.
 
 **Key questions before any trade (standard):**
 - Is the stock forming a new tight base, or is it simply extended after news-driven gaps?
@@ -68,7 +68,7 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 | Revenue (ttm) | $10.53B | Revenue growth 52.10% y/y |
 | Profitability | Gross 52.53%, operating 18.00%, net 13.59% | ROA 4.73%, ROE 8.64% |
 | Balance sheet | Cash $3.92B, debt $5.30B | Current ratio 3.02, debt/equity 27.78 |
-| Valuation | P/E 50.14, forward P/E 18.45, P/S 13.80, P/B 9.56 | EV/Sales 12.97, EV/EBITDA 43.29 |
+| Valuation | P/E 53.11, forward P/E 21.83, P/S 13.80, P/B 7.64 | EV/Sales 12.97, EV/EBITDA 43.29 |
 | Growth expectations | Earnings growth -65.90%, EPS q/q -63.50% | Analyst mean target $257.49 (38 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,6 +95,7 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 | Van Eck Associates Corporation | 13,574,478 | 1.55% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
+- **Valuation risk:** Forward P/E 21.83, EV/Sales 12.97. Multiple compression is the main downside if growth disappoints.
 - **Volatility risk:** Beta 2.40, ATR 9.1% of price, short float 4.36%. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
@@ -121,11 +122,11 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 | SMA200 dist | -15.53% | Revenue (ttm) | $10.53B |
 | 52W high | $316.28 | Revenue growth y/y | 52.10% |
 | 52W low | $73.66 | Inst. ownership | 80.89% |
-| P/E (ttm) | 50.14 | Insider ownership | 0.50% |
-| Forward P/E | 18.45 | Short float | 4.36% |
-| PEG (trailing) | — | Avg volume | 25,630,259 |
+| P/E (ttm) | 53.11 | Insider ownership | 0.50% |
+| Forward P/E | 21.83 | Short float | 4.36% |
+| PEG (trailing) | 0.30 | Avg volume | 25,630,259 |
 | P/S | 13.80 | Employees | 7,480 |
-| P/B | 9.56 | Analyst rec (1=buy..5=sell) | 1.5 |
+| P/B | 7.64 | Analyst rec (1=buy..5=sell) | 1.5 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
@@ -140,7 +141,7 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 | 2026-11-03 | main | Cantor Fitzgerald | Neutral → Neutral |
 
 ## 9. Conclusion
-MRVL: High momentum / mixed fundamentals / reasonable value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
+MRVL: High momentum / mixed fundamentals / fair-to-demanding value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
 
 ## Sources
 | Source | URL | Used for |

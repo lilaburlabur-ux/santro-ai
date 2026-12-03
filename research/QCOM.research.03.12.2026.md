@@ -68,7 +68,7 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 | Revenue (ttm) | $43.12B | Revenue growth -8.40% y/y |
 | Profitability | Gross 53.10%, operating 20.85%, net 31.61% | ROA 10.13%, ROE 52.81% |
 | Balance sheet | Cash $7.68B, debt $15.99B | Current ratio 1.86, debt/equity 52.60 |
-| Valuation | P/E 13.31, forward P/E 13.88, P/S 4.19, P/B 5.96 | EV/Sales 4.33, EV/EBITDA 17.57 |
+| Valuation | P/E 13.64, forward P/E 13.88, P/S 4.19, P/B 5.96 | EV/Sales 4.33, EV/EBITDA 17.57 |
 | Growth expectations | Earnings growth —, EPS q/q — | Analyst mean target $185.25 (28 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -121,9 +121,9 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 | SMA200 dist | -1.05% | Revenue (ttm) | $43.12B |
 | 52W high | $248.74 | Revenue growth y/y | -8.40% |
 | 52W low | $122.94 | Inst. ownership | 82.10% |
-| P/E (ttm) | 13.31 | Insider ownership | 0.14% |
+| P/E (ttm) | 13.64 | Insider ownership | 0.14% |
 | Forward P/E | 13.88 | Short float | 3.73% |
-| PEG (trailing) | — | Avg volume | 13,635,635 |
+| PEG (trailing) | 0.89 | Avg volume | 13,635,635 |
 | P/S | 4.19 | Employees | 57,000 |
 | P/B | 5.96 | Analyst rec (1=buy..5=sell) | 2.6 |
 

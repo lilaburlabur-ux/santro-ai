@@ -1,27 +1,27 @@
 # TSM Research Report
-**Taiwan Semiconductor Manufacturing Company Limited** — Technical + Fundamental Analysis, Data Snapshot, Institutional Investors
+**Taiwan Semiconductor (TSMC)** — Technical + Fundamental Analysis, Data Snapshot, Institutional Investors
 Signed file: `TSM.research.03.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $376.11 (2026-12-03, ~15-min delayed) |
-| Market cap | $1.95T |
-| Sector / Industry | Technology / Semiconductors |
+| Current price | $376.19 (2026-12-03, ~15-min delayed) |
+| Market cap | — |
+| Sector / Industry | — / — |
 | Main theme | Semiconductors — see catalysts below |
-| Current stance | Low technical momentum, strong fundamentals, value: reasonable, risk: high. |
+| Current stance | Low technical momentum, mixed fundamentals, value: low (expensive), risk: high. |
 
 > Research journal, not financial advice. For education and decision journaling only — not a recommendation to buy, hold, or sell. Public Yahoo Finance data retrieved 2026-12-03.
 
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-6.52%) with negative half-year (-15.04%). |
-| Fresh setup quality | Moderate / wait | -22.58% from 52w high; no clean fresh pivot by default. |
-| Fundamental quality | Strong | Profit margin 51.12%, revenue growth 50.90%. |
-| Value attractiveness | Reasonable | Forward P/E 16.06, EV/Sales 2.52. |
-| Risk level | High | Beta 1.23, ATR 5.3% of price, short float 0.69%. |
+| Technical momentum | Low | Below SMA200 (-6.50%) with negative half-year (-15.02%). |
+| Fresh setup quality | Moderate / wait | -22.56% from 52w high; no clean fresh pivot by default. |
+| Fundamental quality | Mixed | Profit margin —, revenue growth —. |
+| Value attractiveness | Low (expensive) | Forward P/E —, EV/Sales —. |
+| Risk level | High | Beta —, ATR 5.3% of price, short float —. |
 
-**Bottom line:** Low technical momentum, strong fundamentals, value: reasonable, risk: high.
+**Bottom line:** Low technical momentum, mixed fundamentals, value: low (expensive), risk: high.
 
 **Key questions before any trade (standard):**
 - Is the stock forming a new tight base, or is it simply extended after news-driven gaps?
@@ -30,7 +30,7 @@ Signed file: `TSM.research.03.12.2026`
 - Can earnings convert fast enough to justify the valuation?
 
 ## 2. Company Overview and Recent Catalysts
-Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiaries, manufactures, packages, tests, and sells integrated circuits and other semiconductor devices in Taiwan, China, Europe, the Middle East, Africa, Japan, the United States, and internationally. It provides various wafer fabrication processes, such as processes to manufacture complementary metal- oxide-semiconductor (CMOS) logic, mixed-signal, radio frequency, embedded memory, bipolar CMOS mixed-signal, and others.
+—
 
 **Recent headlines (potential catalysts):**
 
@@ -44,11 +44,11 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $376.11; 52w high $485.80 (-22.58%); 52w low $274.80 (+36.87%) |
-| Trend | -6.52% vs SMA200, -8.48% vs SMA50, +1.70% vs SMA20 |
-| Momentum | RSI(14) 48.7 (neutral) |
-| Volatility | ATR(14) 19.99 (~5.3% of price); beta 1.23 |
-| Setup perspective | -22.58% from 52w high; no clean fresh pivot by default. |
+| Price vs 52-week range | Close $376.19; 52w high $485.80 (-22.56%); 52w low $274.80 (+36.90%) |
+| Trend | -6.50% vs SMA200, -8.46% vs SMA50, +1.72% vs SMA20 |
+| Momentum | RSI(14) 48.8 (neutral) |
+| Volatility | ATR(14) 19.99 (~5.3% of price); beta — |
+| Setup perspective | -22.56% from 52w high; no clean fresh pivot by default. |
 
 **Performance snapshot:**
 
@@ -56,47 +56,33 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 |---|---|
 | Week | +9.9% |
 | Month | -7.1% |
-| Quarter | -9.6% |
+| Quarter | -9.5% |
 | Half Y | -15.0% |
-| 1Y | +30.1% |
+| 1Y | +30.2% |
 | YTD | +18.6% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
 |---|---|---|
-| Next earnings | 2027-01-14 | Next scheduled report (Yahoo estimate) |
-| Revenue (ttm) | $4.94T | Revenue growth 50.90% y/y |
-| Profitability | Gross 65.85%, operating 57.96%, net 51.12% | ROA 20.58%, ROE 41.86% |
-| Balance sheet | Cash $4.02T, debt $1.07T | Current ratio 2.58, debt/equity 15.19 |
-| Valuation | P/E 24.37, forward P/E 16.06, P/S 0.39, P/B 72.24 | EV/Sales 2.52, EV/EBITDA 3.46 |
-| Growth expectations | Earnings growth 68.70%, EPS q/q 68.70% | Analyst mean target $590.09 (20 analysts) |
+| Next earnings | — | Next scheduled report (Yahoo estimate) |
+| Revenue (ttm) | — | Revenue growth — y/y |
+| Profitability | Gross —, operating —, net — | ROA —, ROE — |
+| Balance sheet | Cash —, debt — | Current ratio —, debt/equity — |
+| Valuation | P/E —, forward P/E —, P/S —, P/B — | EV/Sales —, EV/EBITDA — |
+| Growth expectations | Earnings growth —, EPS q/q — | Analyst mean target $— (— analysts) |
 
 ## 5. Institutional Investors and Ownership
 | Metric | Value |
 |---|---|
-| Institutional ownership | 15.42% |
-| Insider ownership | 0.02% |
-| Short float | 0.69% |
-| Short ratio (days to cover) | 2.3 |
-
-**Top institutional holders:**
-
-| Holder | Shares | % Out | Reported |
-|---|---|---|---|
-| FMR, LLC | 65,370,233 | 1.26% | 2026-09-30 |
-| Capital World Investors | 33,796,063 | 0.65% | 2026-09-30 |
-| Sanders Capital, LLC | 24,455,974 | 0.47% | 2026-09-30 |
-| Blackrock Inc. | 19,522,629 | 0.38% | 2026-09-30 |
-| Fisher Asset Management, LLC | 18,932,587 | 0.37% | 2026-09-30 |
-| JPMORGAN CHASE & CO | 17,728,466 | 0.34% | 2026-09-30 |
-| Van Eck Associates Corporation | 17,214,174 | 0.33% | 2026-09-30 |
-| Bank of America Corporation | 16,736,278 | 0.32% | 2026-09-30 |
-| Morgan Stanley | 16,194,256 | 0.31% | 2026-09-30 |
-| Price (T.Rowe) Associates Inc | 12,370,378 | 0.24% | 2026-09-30 |
+| Institutional ownership | — |
+| Insider ownership | — |
+| Short float | — |
+| Short ratio (days to cover) | — |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 1.23, ATR 5.3% of price, short float 0.69%. Size positions accordingly.
-- **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
+- **Valuation risk:** Forward P/E —, EV/Sales —. Multiple compression is the main downside if growth disappoints.
+- **Volatility risk:** Beta —, ATR 5.3% of price, short float —. Size positions accordingly.
+- **Macro/sector risk:** broad sector sentiment, interest rates, and policy headlines can move the whole group regardless of company-specific execution.
 
 ### Setup checklist for your journal
 | Question | Pass condition |
@@ -110,36 +96,27 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $376.11 | EV/Sales | 2.52 |
-| Market cap | $1.95T | EV/EBITDA | 3.46 |
-| Beta | 1.23 | Gross margin | 65.85% |
-| RSI(14) | 48.7 | Operating margin | 57.96% |
-| ATR(14) | 19.99 | Profit margin | 51.12% |
-| SMA20 dist | +1.70% | ROA | 20.58% |
-| SMA50 dist | -8.48% | ROE | 41.86% |
-| SMA200 dist | -6.52% | Revenue (ttm) | $4.94T |
-| 52W high | $485.80 | Revenue growth y/y | 50.90% |
-| 52W low | $274.80 | Inst. ownership | 15.42% |
-| P/E (ttm) | 24.37 | Insider ownership | 0.02% |
-| Forward P/E | 16.06 | Short float | 0.69% |
-| PEG (trailing) | 0.58 | Avg volume | 13,664,106 |
-| P/S | 0.39 | Employees | 76,907 |
-| P/B | 72.24 | Analyst rec (1=buy..5=sell) | 1.4 |
+| Price | $376.19 | EV/Sales | — |
+| Market cap | — | EV/EBITDA | — |
+| Beta | — | Gross margin | — |
+| RSI(14) | 48.8 | Operating margin | — |
+| ATR(14) | 19.99 | Profit margin | — |
+| SMA20 dist | +1.72% | ROA | — |
+| SMA50 dist | -8.46% | ROE | — |
+| SMA200 dist | -6.50% | Revenue (ttm) | — |
+| 52W high | $485.80 | Revenue growth y/y | — |
+| 52W low | $274.80 | Inst. ownership | — |
+| P/E (ttm) | — | Insider ownership | — |
+| Forward P/E | — | Short float | — |
+| PEG (trailing) | — | Avg volume | 0 |
+| P/S | — | Employees | 0 |
+| P/B | — | Analyst rec (1=buy..5=sell) | — |
 
 ## 8. Analyst Actions
-| Date | Action | Firm | Rating change |
-|---|---|---|---|
-| 2026-11-04 | main | Bernstein | Outperform → Outperform |
-| 2026-10-16 | main | Barclays | Overweight → Overweight |
-| 2026-10-16 | main | DA Davidson | Buy → Buy |
-| 2026-10-15 | main | Needham | Buy → Buy |
-| 2026-10-06 | main | Barclays | Overweight → Overweight |
-| 2026-09-02 | init | Stifel | — → Buy |
-| 2026-08-11 | main | Bernstein | Outperform → Outperform |
-| 2026-07-27 | main | Needham | Buy → Buy |
+_No recent analyst actions available from Yahoo._
 
 ## 9. Conclusion
-TSM: Low momentum / strong fundamentals / reasonable value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
+TSM: Low momentum / mixed fundamentals / low (expensive) value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
 
 ## Sources
 | Source | URL | Used for |

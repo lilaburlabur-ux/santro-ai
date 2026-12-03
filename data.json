@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-03T07:20:08+00:00",
-  "as_of_local": "2026-12-03 07:20:08 UTC",
+  "as_of_utc": "2026-12-03T07:35:17+00:00",
+  "as_of_local": "2026-12-03 07:35:17 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -47,16 +47,16 @@
           "published": "2026-12-02T19:29:22Z"
         },
         {
-          "title": "Warren Buffett dies at 96: What the greatest investor taught us",
-          "url": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-02T15:30:56Z"
-        },
-        {
           "title": "Asian stocks are mixed as the Nvidia inquiry widens in the US",
           "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-nvidia-inquiry-052536701.html",
           "publisher": "Associated Press",
           "published": "2026-12-03T05:25:36Z"
+        },
+        {
+          "title": "Why TSMC (TSM) Dipped More Than Broader Market Today",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-tsmc-tsm-dipped-more-214502672.html",
+          "publisher": "Zacks",
+          "published": "2026-12-02T21:45:02Z"
         }
       ]
     },
@@ -237,12 +237,6 @@
       "market_cap": 138491962909.91946,
       "headlines": [
         {
-          "title": "Warren Buffett dies at 96: What the greatest investor taught us",
-          "url": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-02T15:30:56Z"
-        },
-        {
           "title": "Marvell Erases a 6% Premarket Drop as Its Record Quarter Outweighs Doubts About the Lumentum Deal\u2019s Math",
           "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-erases-6-premarket-drop-024057191.html",
           "publisher": "TIKR",
@@ -253,6 +247,12 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-ends-higher-marvell-premarket-024024388.html",
           "publisher": "TIKR",
           "published": "2026-12-03T02:40:24Z"
+        },
+        {
+          "title": "Marvell Technology Defends Lumentum Deal, Sees $60 Billion AI Connectivity Opportunity",
+          "url": "https://finance.yahoo.com/technology/ai/articles/marvell-technology-defends-lumentum-deal-011257423.html",
+          "publisher": "MarketBeat",
+          "published": "2026-12-03T01:12:57Z"
         }
       ]
     },
@@ -445,8 +445,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": -4.05,
-          "price": 90.07,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -535,8 +535,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": -4.05,
-        "price": 90.07,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 56291.3,
-      "change_pct": -4.38
+      "price": 56293.15,
+      "change_pct": -4.37
     },
     {
       "label": "Gold",
-      "price": 3698.0,
-      "change_pct": 0.5
+      "price": 3692.8,
+      "change_pct": 0.36
     },
     {
       "label": "Nasdaq100",

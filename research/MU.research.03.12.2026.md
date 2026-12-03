@@ -36,8 +36,8 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 
 | Headline | Source | Date |
 |---|---|---|
+| Wall Street ends mixed after US senators grill Nvidia CEO | Reuters | 2026-12-03 |
 | Jim Cramer Picks Micron Over SK Hynix as Both Rise 5%; SanDisk Surges 11% | 24/7 Wall St. | 2026-12-03 |
-| Wall Street mixed after senators grill Nvidia CEO | Reuters | 2026-12-03 |
 | Micron Stock Gets an Upgrade From Goldman. Why the Memory Boom Will Roll On. | Barrons.com | 2026-12-03 |
 | Micron Soars 5% on Goldman Upgrade: Analyst Sees Demand Holding “Despite a Reversal in Investor Sentiment” | TIKR | 2026-12-03 |
 

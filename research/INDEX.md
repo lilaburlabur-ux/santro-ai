@@ -4,10 +4,10 @@
 | Ticker | Mkt cap | 1Y | Fwd P/E | Net margin | Momentum | Value | Risk |
 |---|---|---|---|---|---|---|---|
 | NVDA | $3.64T | -17% | 9.1 | 63% | Low | Reasonable | High |
-| TSM | $1.95T | +30% | 16.0 | 51% | Low | Reasonable | High |
+| TSM | $1.95T | +30% | 16.1 | 51% | Low | Reasonable | High |
 | AVGO | $1.64T | -9% | 17.8 | 43% | Low | Reasonable | High |
 | MU | $863.80B | +218% | 3.7 | 64% | High | Reasonable | High |
-| AMD | $811.79B | +128% | 27.9 | 17% | High | Fair-to-demanding | High |
+| AMD | $811.69B | +128% | 27.9 | 17% | High | Fair-to-demanding | High |
 | INTC | $335.16B | +45% | 35.3 | -20% | Low | Low (expensive) | High |
 | ARM | $192.20B | +32% | 58.0 | 17% | Low | Low (expensive) | High |
 | MRVL | $145.30B | +74% | 18.4 | 14% | High | Reasonable | High |

@@ -1,27 +1,27 @@
 # ARM Research Report
-**Arm Holdings** — Technical + Fundamental Analysis, Data Snapshot, Institutional Investors
+**Arm Holdings plc** — Technical + Fundamental Analysis, Data Snapshot, Institutional Investors
 Signed file: `ARM.research.03.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $178.62 (2026-12-03, ~15-min delayed) |
-| Market cap | — |
-| Sector / Industry | — / — |
+| Current price | $179.07 (2026-12-03, ~15-min delayed) |
+| Market cap | $191.60B |
+| Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
-| Current stance | Low technical momentum, mixed fundamentals, value: low (expensive), risk: high. |
+| Current stance | Low technical momentum, strong fundamentals, value: low (expensive), risk: high. |
 
 > Research journal, not financial advice. For education and decision journaling only — not a recommendation to buy, hold, or sell. Public Yahoo Finance data retrieved 2026-12-03.
 
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-24.43%) with negative half-year (-54.60%). |
-| Fresh setup quality | Poor / broken | -59.35% from 52w high — base needs to rebuild. |
-| Fundamental quality | Mixed | Profit margin —, revenue growth —. |
-| Value attractiveness | Low (expensive) | Forward P/E —, EV/Sales —. |
-| Risk level | High | Beta —, ATR 8.5% of price, short float —. |
+| Technical momentum | Low | Below SMA200 (-24.24%) with negative half-year (-54.49%). |
+| Fresh setup quality | Poor / broken | -59.25% from 52w high — base needs to rebuild. |
+| Fundamental quality | Strong | Profit margin 17.13%, revenue growth 27.10%. |
+| Value attractiveness | Low (expensive) | Forward P/E 57.86, EV/Sales 33.47. |
+| Risk level | High | Beta 3.94, ATR 8.5% of price, short float 11.45%. |
 
-**Bottom line:** Low technical momentum, mixed fundamentals, value: low (expensive), risk: high.
+**Bottom line:** Low technical momentum, strong fundamentals, value: low (expensive), risk: high.
 
 **Key questions before any trade (standard):**
 - Is the stock forming a new tight base, or is it simply extended after news-driven gaps?
@@ -30,7 +30,7 @@ Signed file: `ARM.research.03.12.2026`
 - Can earnings convert fast enough to justify the valuation?
 
 ## 2. Company Overview and Recent Catalysts
-—
+Arm Holdings plc researches, develops, licenses, and markets central processing unit (CPU) intellectual property (IP), graphics processing unit IP, systems IP, compute subsystems (CSS), and associated software, tools and related services. The company provides a product portfolio, including CPU IP, GPU and neural processing unit (NPU) accelerators, system IP such as interconnects, compute platform products including pre-integrated CSSs, and development tools and software.
 
 **Recent headlines (potential catalysts):**
 
@@ -44,46 +44,62 @@ Signed file: `ARM.research.03.12.2026`
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $178.62; 52w high $439.46 (-59.35%); 52w low $104.55 (+70.85%) |
-| Trend | -24.43% vs SMA200, -19.55% vs SMA50, +0.69% vs SMA20 |
-| Momentum | RSI(14) 45.7 (neutral) |
-| Volatility | ATR(14) 15.24 (~8.5% of price); beta — |
-| Setup perspective | -59.35% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $179.07; 52w high $439.46 (-59.25%); 52w low $104.55 (+71.28%) |
+| Trend | -24.24% vs SMA200, -19.35% vs SMA50, +0.93% vs SMA20 |
+| Momentum | RSI(14) 45.8 (neutral) |
+| Volatility | ATR(14) 15.24 (~8.5% of price); beta 3.94 |
+| Setup perspective | -59.25% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +10.6% |
-| Month | -11.8% |
-| Quarter | -26.4% |
-| Half Y | -54.6% |
-| 1Y | +30.9% |
-| YTD | +55.7% |
+| Week | +10.9% |
+| Month | -11.6% |
+| Quarter | -26.2% |
+| Half Y | -54.5% |
+| 1Y | +31.2% |
+| YTD | +56.1% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
 |---|---|---|
-| Next earnings | — | Next scheduled report (Yahoo estimate) |
-| Revenue (ttm) | — | Revenue growth — y/y |
-| Profitability | Gross —, operating —, net — | ROA —, ROE — |
-| Balance sheet | Cash —, debt — | Current ratio —, debt/equity — |
-| Valuation | P/E —, forward P/E —, P/S —, P/B — | EV/Sales —, EV/EBITDA — |
-| Growth expectations | Earnings growth —, EPS q/q — | Analyst mean target $— (— analysts) |
+| Next earnings | 2027-02-03 | Next scheduled report (Yahoo estimate) |
+| Revenue (ttm) | $5.46B | Revenue growth 27.10% y/y |
+| Profitability | Gross 97.44%, operating 17.02%, net 17.13% | ROA 5.50%, ROE 11.35% |
+| Balance sheet | Cash $3.62B, debt $500.00M | Current ratio 6.35, debt/equity 5.50 |
+| Valuation | P/E 205.83, forward P/E 57.86, P/S 35.07, P/B 21.08 | EV/Sales 33.47, EV/EBITDA 162.16 |
+| Growth expectations | Earnings growth -45.50%, EPS q/q -45.40% | Analyst mean target $267.42 (41 analysts) |
 
 ## 5. Institutional Investors and Ownership
 | Metric | Value |
 |---|---|
-| Institutional ownership | — |
-| Insider ownership | — |
-| Short float | — |
-| Short ratio (days to cover) | — |
+| Institutional ownership | 95.77% |
+| Insider ownership | 0.08% |
+| Short float | 11.45% |
+| Short ratio (days to cover) | 2.9 |
+
+**Top institutional holders:**
+
+| Holder | Shares | % Out | Reported |
+|---|---|---|---|
+| Invesco Ltd. | 13,201,742 | 1.24% | 2026-09-30 |
+| Dz Bank Ag Deutsche Zentral Genossenschafts Bank, Frankfurt Am Main | 4,910,737 | 0.46% | 2026-09-30 |
+| Morgan Stanley | 3,805,594 | 0.36% | 2026-09-30 |
+| Goldman Sachs Group Inc | 3,545,916 | 0.33% | 2026-09-30 |
+| Capital Research Global Investors | 3,240,443 | 0.30% | 2026-09-30 |
+| Van Eck Associates Corporation | 2,950,976 | 0.28% | 2026-09-30 |
+| Arrowstreet Capital, Limited Partnership | 2,728,126 | 0.26% | 2026-09-30 |
+| Blackrock Inc. | 2,211,935 | 0.21% | 2026-09-30 |
+| FMR, LLC | 2,178,123 | 0.20% | 2026-09-30 |
+| Capital International Investors | 2,048,256 | 0.19% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Valuation risk:** Forward P/E —, EV/Sales —. Multiple compression is the main downside if growth disappoints.
-- **Volatility risk:** Beta —, ATR 8.5% of price, short float —. Size positions accordingly.
+- **Valuation risk:** Forward P/E 57.86, EV/Sales 33.47. Multiple compression is the main downside if growth disappoints.
+- **Volatility risk:** Beta 3.94, ATR 8.5% of price, short float 11.45%. Size positions accordingly.
+- **Short interest risk:** short float 11.45% can fuel squeezes both ways around news.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
-- **Macro/sector risk:** broad sector sentiment, interest rates, and policy headlines can move the whole group regardless of company-specific execution.
+- **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
 ### Setup checklist for your journal
 | Question | Pass condition |
@@ -97,27 +113,36 @@ Signed file: `ARM.research.03.12.2026`
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $178.62 | EV/Sales | — |
-| Market cap | — | EV/EBITDA | — |
-| Beta | — | Gross margin | — |
-| RSI(14) | 45.7 | Operating margin | — |
-| ATR(14) | 15.24 | Profit margin | — |
-| SMA20 dist | +0.69% | ROA | — |
-| SMA50 dist | -19.55% | ROE | — |
-| SMA200 dist | -24.43% | Revenue (ttm) | — |
-| 52W high | $439.46 | Revenue growth y/y | — |
-| 52W low | $104.55 | Inst. ownership | — |
-| P/E (ttm) | — | Insider ownership | — |
-| Forward P/E | — | Short float | — |
-| PEG (trailing) | — | Avg volume | 0 |
-| P/S | — | Employees | 0 |
-| P/B | — | Analyst rec (1=buy..5=sell) | — |
+| Price | $179.07 | EV/Sales | 33.47 |
+| Market cap | $191.60B | EV/EBITDA | 162.16 |
+| Beta | 3.94 | Gross margin | 97.44% |
+| RSI(14) | 45.8 | Operating margin | 17.02% |
+| ATR(14) | 15.24 | Profit margin | 17.13% |
+| SMA20 dist | +0.93% | ROA | 5.50% |
+| SMA50 dist | -19.35% | ROE | 11.35% |
+| SMA200 dist | -24.24% | Revenue (ttm) | $5.46B |
+| 52W high | $439.46 | Revenue growth y/y | 27.10% |
+| 52W low | $104.55 | Inst. ownership | 95.77% |
+| P/E (ttm) | 205.83 | Insider ownership | 0.08% |
+| Forward P/E | 57.86 | Short float | 11.45% |
+| PEG (trailing) | 1.24 | Avg volume | 5,699,464 |
+| P/S | 35.07 | Employees | 9,584 |
+| P/B | 21.08 | Analyst rec (1=buy..5=sell) | — |
 
 ## 8. Analyst Actions
-_No recent analyst actions available from Yahoo._
+| Date | Action | Firm | Rating change |
+|---|---|---|---|
+| 2026-11-06 | main | UBS | Buy → Buy |
+| 2026-11-05 | main | JP Morgan | Overweight → Overweight |
+| 2026-11-05 | main | TD Cowen | Buy → Buy |
+| 2026-11-05 | main | RBC Capital | Outperform → Outperform |
+| 2026-11-05 | main | Barclays | Overweight → Overweight |
+| 2026-11-05 | main | Wells Fargo | Overweight → Overweight |
+| 2026-11-05 | reit | Piper Sandler | Overweight → Overweight |
+| 2026-07-31 | main | Rosenblatt | Buy → Buy |
 
 ## 9. Conclusion
-ARM: Low momentum / mixed fundamentals / low (expensive) value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
+ARM: Low momentum / strong fundamentals / low (expensive) value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
 
 ## Sources
 | Source | URL | Used for |

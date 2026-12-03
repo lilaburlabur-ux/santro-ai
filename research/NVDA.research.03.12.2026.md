@@ -36,10 +36,10 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 
 | Headline | Source | Date |
 |---|---|---|
+| Nvidia says CEO Huang's testimony shows commitment to 'promote national security' | Yahoo Finance | 2026-12-03 |
 | Nvidia hearing: The most striking things we heard in Jensen Huang's congressional testimony today | Yahoo Finance | 2026-12-03 |
 | Jensen's rough Senate hearing: What it means for Nvidia stock | Yahoo Finance Video | 2026-12-03 |
 | Nvidia CEO Jensen Huang faces bruising questions in chip smuggling testimony | Yahoo Finance | 2026-12-03 |
-| Why Jensen Huang's 2 main defenses don't really add up | Yahoo Finance Video | 2026-12-03 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
@@ -123,7 +123,7 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 | 52W low | $125.33 | Inst. ownership | 71.61% |
 | P/E (ttm) | 16.17 | Insider ownership | 4.04% |
 | Forward P/E | 9.07 | Short float | 1.32% |
-| PEG (trailing) | 0.15 | Avg volume | 191,940,906 |
+| PEG (trailing) | — | Avg volume | 191,940,906 |
 | P/S | 10.05 | Employees | 42,000 |
 | P/B | 13.61 | Analyst rec (1=buy..5=sell) | 1.7 |
 

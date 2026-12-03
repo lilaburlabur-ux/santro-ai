@@ -1,17 +1,23 @@
 {
-  "as_of_utc": "2026-12-03T17:20:30+00:00",
-  "as_of_local": "2026-12-03 17:20:30 UTC",
+  "as_of_utc": "2026-12-03T17:25:33+00:00",
+  "as_of_local": "2026-12-03 17:25:33 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
       "name": "NVIDIA",
-      "price": 150.91,
+      "price": 151.04,
       "previous_close": 151.72,
-      "change_pct": -0.53,
-      "market_cap": 3643661668167.1143,
+      "change_pct": -0.45,
+      "market_cap": 3647404423690.796,
       "headlines": [
+        {
+          "title": "Jensen Huang saw 'no red flags' with Alice Huang or Megaspeed: Senate hearing",
+          "url": "https://finance.yahoo.com/video/jensen-huang-saw-no-red-flags-with-alice-huang-or-megaspeed-senate-hearing-171752851.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-03T17:17:52Z"
+        },
         {
           "title": "Nvidia stock trims losses as Jensen Huang appears before Congress, rest of chip sector rallies",
           "url": "https://finance.yahoo.com/markets/article/nvidia-stock-falls-ahead-of-jensen-huangs-testimony-before-congress-143542251.html",
@@ -23,22 +29,16 @@
           "url": "https://finance.yahoo.com/video/jensen-huang-explains-his-and-nvidias-relationship-with-alice-huang-165731917.html",
           "publisher": "Yahoo Finance Video",
           "published": "2026-12-03T16:57:31Z"
-        },
-        {
-          "title": "Nvidia CEO Jensen Huang testifies on his ties to the Trump administration",
-          "url": "https://finance.yahoo.com/video/nvidia-ceo-jensen-huang-testifies-on-his-ties-to-the-trump-administration-163854964.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-03T16:38:54Z"
         }
       ]
     },
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
-      "price": 376.74,
+      "price": 377.21,
       "previous_close": 370.61,
-      "change_pct": 1.66,
-      "market_cap": 1953977742799.9548,
+      "change_pct": 1.78,
+      "market_cap": 1956389433748.7334,
       "headlines": [
         {
           "title": "AMD Rises 6%, Intel Advances 4% as Chip Traders Pick Winners; NVIDIA Dips as Jensen Huang Faces Senate Hearing",
@@ -63,11 +63,17 @@
     {
       "symbol": "AVGO",
       "name": "Broadcom",
-      "price": 343.52,
+      "price": 344.46,
       "previous_close": 340.36,
-      "change_pct": 0.93,
-      "market_cap": 1639312249421.2046,
+      "change_pct": 1.2,
+      "market_cap": 1643930730488.4072,
       "headlines": [
+        {
+          "title": "Chips lift Nasdaq in choppy trade, Nvidia CEO Huang's testimony in focus",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-fall-investors-111841181.html",
+          "publisher": "Reuters",
+          "published": "2026-12-03T17:18:48Z"
+        },
         {
           "title": "Nvidia stock trims losses as Jensen Huang appears before Congress, rest of chip sector rallies",
           "url": "https://finance.yahoo.com/markets/article/nvidia-stock-falls-ahead-of-jensen-huangs-testimony-before-congress-143542251.html",
@@ -79,22 +85,16 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-promised-21-7-billion-162037391.html",
           "publisher": "TIKR",
           "published": "2026-12-03T16:20:37Z"
-        },
-        {
-          "title": "Macron: Data Center Dependency on Nvidia Is \u201cVery, Very High.\u201d That\u2019s Good News for Nvidia, for Now",
-          "url": "https://finance.yahoo.com/technology/ai/articles/macron-data-center-dependency-nvidia-161340927.html",
-          "publisher": "TIKR",
-          "published": "2026-12-03T16:13:40Z"
         }
       ]
     },
     {
       "symbol": "MU",
       "name": "Micron Technology",
-      "price": 765.68,
+      "price": 765.21,
       "previous_close": 719.51,
-      "change_pct": 6.42,
-      "market_cap": 869325602478.5813,
+      "change_pct": 6.35,
+      "market_cap": 868542564302.6687,
       "headlines": [
         {
           "title": "Nvidia stock trims losses as Jensen Huang appears before Congress, rest of chip sector rallies",
@@ -119,11 +119,17 @@
     {
       "symbol": "AMD",
       "name": "AMD",
-      "price": 486.39,
+      "price": 486.97,
       "previous_close": 457.75,
-      "change_pct": 6.26,
-      "market_cap": 805148034726.8936,
+      "change_pct": 6.38,
+      "market_cap": 806463783572.6166,
       "headlines": [
+        {
+          "title": "Chips lift Nasdaq in choppy trade, Nvidia CEO Huang's testimony in focus",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-fall-investors-111841181.html",
+          "publisher": "Reuters",
+          "published": "2026-12-03T17:18:48Z"
+        },
         {
           "title": "Nvidia stock trims losses as Jensen Huang appears before Congress, rest of chip sector rallies",
           "url": "https://finance.yahoo.com/markets/article/nvidia-stock-falls-ahead-of-jensen-huangs-testimony-before-congress-143542251.html",
@@ -135,22 +141,16 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/macron-data-center-dependency-nvidia-161340927.html",
           "publisher": "TIKR",
           "published": "2026-12-03T16:13:40Z"
-        },
-        {
-          "title": "AMD Rises 6%, Intel Advances 4% as Chip Traders Pick Winners; NVIDIA Dips as Jensen Huang Faces Senate Hearing",
-          "url": "https://finance.yahoo.com/technology/articles/amd-rises-6-intel-advances-160559925.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-03T16:05:59Z"
         }
       ]
     },
     {
       "symbol": "INTC",
       "name": "Intel",
-      "price": 62.91,
+      "price": 63.17,
       "previous_close": 60.5,
-      "change_pct": 3.99,
-      "market_cap": 334366649188.99536,
+      "change_pct": 4.4,
+      "market_cap": 335828282299.04175,
       "headlines": [
         {
           "title": "Nvidia stock trims losses as Jensen Huang appears before Congress, rest of chip sector rallies",
@@ -175,10 +175,10 @@
     {
       "symbol": "ARM",
       "name": "Arm Holdings",
-      "price": 179.62,
+      "price": 179.58,
       "previous_close": 173.82,
-      "change_pct": 3.34,
-      "market_cap": 192214799346.92383,
+      "change_pct": 3.31,
+      "market_cap": 192552276458.74023,
       "headlines": [
         {
           "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
@@ -203,10 +203,10 @@
     {
       "symbol": "QCOM",
       "name": "Qualcomm",
-      "price": 166.7,
+      "price": 166.97,
       "previous_close": 166.6,
-      "change_pct": 0.06,
-      "market_cap": 178368996734.61914,
+      "change_pct": 0.22,
+      "market_cap": 178657901306.15234,
       "headlines": [
         {
           "title": "Follow the Smart Money: Billionaire Investor Ray Dalio Piled Into These 5 AI Stocks Last Quarter",
@@ -231,10 +231,10 @@
     {
       "symbol": "MRVL",
       "name": "Marvell Technology",
-      "price": 162.47,
+      "price": 161.98,
       "previous_close": 153.92,
-      "change_pct": 5.55,
-      "market_cap": 146207369558.22754,
+      "change_pct": 5.24,
+      "market_cap": 145967434017.2119,
       "headlines": [
         {
           "title": "Marvell Rallies 6% as Chip Stocks Rebound During Huang\u2019s Senate Testimony; Arm and Applied Materials Gain 5%",
@@ -259,10 +259,10 @@
     {
       "symbol": "NXPI",
       "name": "NXP Semiconductors",
-      "price": 281.37,
+      "price": 281.86,
       "previous_close": 263.51,
-      "change_pct": 6.78,
-      "market_cap": 70920148002.83252,
+      "change_pct": 6.96,
+      "market_cap": 71042397701.87683,
       "headlines": [
         {
           "title": "Goldman shuffles chip ratings: Micron, MKS up; NXP, Onsemi, Camtek down",
@@ -287,10 +287,10 @@
     {
       "symbol": "LSCC",
       "name": "Lattice Semiconductor",
-      "price": 144.0,
+      "price": 144.15,
       "previous_close": 121.92,
-      "change_pct": 18.11,
-      "market_cap": 20462009469.70862,
+      "change_pct": 18.23,
+      "market_cap": 20501832489.573273,
       "headlines": [
         {
           "title": "Why Is Lattice (LSCC) Up 15% Since Last Earnings Report?",
@@ -315,10 +315,10 @@
     {
       "symbol": "AVAV",
       "name": "AeroVironment",
-      "price": 109.21,
+      "price": 109.25,
       "previous_close": 103.71,
-      "change_pct": 5.3,
-      "market_cap": 5565375184.584732,
+      "change_pct": 5.35,
+      "market_cap": 5552335784.802475,
       "headlines": [
         {
           "title": "Can AVAV's $315M Award Strengthen Its Defense Production Business?",
@@ -343,9 +343,9 @@
     {
       "symbol": "SYNA",
       "name": "Synaptics",
-      "price": 116.1,
+      "price": 116.12,
       "previous_close": 116.43,
-      "change_pct": -0.29,
+      "change_pct": -0.27,
       "market_cap": 4613275387.037628,
       "headlines": [
         {
@@ -371,10 +371,10 @@
     {
       "symbol": "CEVA",
       "name": "CEVA",
-      "price": 26.38,
+      "price": 26.53,
       "previous_close": 25.69,
-      "change_pct": 2.67,
-      "market_cap": 752406851.75,
+      "change_pct": 3.27,
+      "market_cap": 756828598.8081245,
       "headlines": [
         {
           "title": "CEVA: 3 Key Takeaways for Long-Term Investors",
@@ -401,16 +401,16 @@
     {
       "symbol": "DRAM",
       "name": "Roundhill Memory ETF",
-      "price": 44.44,
-      "change_pct": 5.92,
+      "price": 44.47,
+      "change_pct": 5.98,
       "holdings": [
         {
           "symbol": "MU",
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": 6.42,
-          "price": 765.68,
+          "change_pct": 6.35,
+          "price": 765.21,
           "currency": "USD"
         },
         {
@@ -418,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 2.46,
+          "price": 1291000.0,
           "currency": "KRW"
         },
         {
@@ -445,8 +445,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 11.71,
-          "price": 100.62,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -454,8 +454,8 @@
           "name": "Seagate Technology Holdings",
           "short": "Seagate",
           "weight_pct": 4.09,
-          "change_pct": 2.19,
-          "price": 590.0,
+          "change_pct": 2.28,
+          "price": 590.53,
           "currency": "USD"
         },
         {
@@ -463,8 +463,8 @@
           "name": "Western Digital",
           "short": "Western",
           "weight_pct": 3.67,
-          "change_pct": 3.83,
-          "price": 335.57,
+          "change_pct": 3.84,
+          "price": 335.6,
           "currency": "USD"
         },
         {
@@ -491,16 +491,16 @@
   "etf": {
     "symbol": "DRAM",
     "name": "Roundhill Memory ETF",
-    "price": 44.44,
-    "change_pct": 5.92,
+    "price": 44.47,
+    "change_pct": 5.98,
     "holdings": [
       {
         "symbol": "MU",
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": 6.42,
-        "price": 765.68,
+        "change_pct": 6.35,
+        "price": 765.21,
         "currency": "USD"
       },
       {
@@ -508,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 2.46,
+        "price": 1291000.0,
         "currency": "KRW"
       },
       {
@@ -535,8 +535,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 11.71,
-        "price": 100.62,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -544,8 +544,8 @@
         "name": "Seagate Technology Holdings",
         "short": "Seagate",
         "weight_pct": 4.09,
-        "change_pct": 2.19,
-        "price": 590.0,
+        "change_pct": 2.28,
+        "price": 590.53,
         "currency": "USD"
       },
       {
@@ -553,8 +553,8 @@
         "name": "Western Digital",
         "short": "Western",
         "weight_pct": 3.67,
-        "change_pct": 3.83,
-        "price": 335.57,
+        "change_pct": 3.84,
+        "price": 335.6,
         "currency": "USD"
       },
       {
@@ -580,23 +580,23 @@
   "tape": [
     {
       "label": "SPX",
-      "price": 7407.55,
-      "change_pct": 0.08
+      "price": 7411.74,
+      "change_pct": 0.14
     },
     {
       "label": "BTC",
-      "price": 53904.32,
-      "change_pct": -8.43
+      "price": 53532.89,
+      "change_pct": -9.06
     },
     {
       "label": "Gold",
-      "price": 3768.4,
-      "change_pct": 2.42
+      "price": 3769.5,
+      "change_pct": 2.45
     },
     {
       "label": "Nasdaq100",
-      "price": 27653.66,
-      "change_pct": 1.05
+      "price": 27668.43,
+      "change_pct": 1.1
     }
   ]
 }

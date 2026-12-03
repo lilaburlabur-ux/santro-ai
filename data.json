@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-03T11:54:24+00:00",
-  "as_of_local": "2026-12-03 11:54:24 UTC",
+  "as_of_utc": "2026-12-03T11:59:26+00:00",
+  "as_of_local": "2026-12-03 11:59:26 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -153,6 +153,12 @@
       "market_cap": 321557500000.0,
       "headlines": [
         {
+          "title": "Why Wealthy Investors Own 500 Individual Stocks Instead of an S&P 500 Fund: The Losers Erase the Tax Bill on the Winners",
+          "url": "https://finance.yahoo.com/markets/options/articles/why-wealthy-investors-own-500-114225243.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-03T11:42:25Z"
+        },
+        {
           "title": "Intel Stocks Fall 3.02% Despite Report of Tesla Chipmaking Talks",
           "url": "https://finance.yahoo.com/markets/stocks/articles/intel-stocks-fall-3-02-113034023.html",
           "publisher": "GuruFocus.com",
@@ -163,12 +169,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-slip-1-15-113009911.html",
           "publisher": "GuruFocus.com",
           "published": "2026-12-03T11:30:09Z"
-        },
-        {
-          "title": "Nvidia Drops 3% Before Huang's Senate Hearing. Sell Now?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-drops-3-huangs-senate-110312220.html",
-          "publisher": "Trefis",
-          "published": "2026-12-03T11:03:12Z"
         }
       ]
     },
@@ -445,8 +445,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": -4.05,
+          "price": 90.07,
           "currency": "USD"
         },
         {
@@ -535,8 +535,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": -4.05,
+        "price": 90.07,
         "currency": "USD"
       },
       {
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 52617.78,
-      "change_pct": -10.62
+      "price": 52426.84,
+      "change_pct": -10.94
     },
     {
       "label": "Gold",
-      "price": 3758.9,
-      "change_pct": 2.16
+      "price": 3766.8,
+      "change_pct": 2.37
     },
     {
       "label": "Nasdaq100",

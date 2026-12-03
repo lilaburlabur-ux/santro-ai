@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-03T03:37:45+00:00",
-  "as_of_local": "2026-12-03 03:37:45 UTC",
+  "as_of_utc": "2026-12-03T03:42:58+00:00",
+  "as_of_local": "2026-12-03 03:42:58 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AMD"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -113,34 +115,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/micron-mu-falls-more-steeply-214501082.html",
           "publisher": "Zacks",
           "published": "2026-12-02T21:45:01Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AMD",
-      "name": "AMD",
-      "price": 457.75,
-      "previous_close": 463.7,
-      "change_pct": -1.28,
-      "market_cap": 757606266040.75,
-      "headlines": [
-        {
-          "title": "Jensen Huang returns to offense ahead of his Senate testimony",
-          "url": "https://finance.yahoo.com/video/jensen-huang-returns-to-offense-ahead-of-his-senate-testimony-221627119.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-02T22:16:27Z"
-        },
-        {
-          "title": "Berkshire could drop 99% and still beat the S&P: Buffett's lesson",
-          "url": "https://finance.yahoo.com/video/berkshire-could-drop-99-and-still-beat-the-sp-buffetts-lesson-192922885.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-02T19:29:22Z"
-        },
-        {
-          "title": "What Warren Buffett knew that Jensen Huang still doesn't",
-          "url": "https://finance.yahoo.com/video/what-warren-buffett-knew-that-jensen-huang-still-doesnt-154819236.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-02T15:48:19Z"
         }
       ]
     },
@@ -418,8 +392,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 2.87,
-          "price": 1328000.0,
+          "change_pct": 3.02,
+          "price": 1330000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +401,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 2.56,
-          "price": 200500.0,
+          "change_pct": 2.81,
+          "price": 201000.0,
           "currency": "KRW"
         },
         {
@@ -445,8 +419,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": -4.05,
-          "price": 90.07,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -472,8 +446,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": 2.52,
-          "price": 366.5,
+          "change_pct": 2.66,
+          "price": 367.0,
           "currency": "TWD"
         },
         {
@@ -508,8 +482,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 2.87,
-        "price": 1328000.0,
+        "change_pct": 3.02,
+        "price": 1330000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +491,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 2.56,
-        "price": 200500.0,
+        "change_pct": 2.81,
+        "price": 201000.0,
         "currency": "KRW"
       },
       {
@@ -535,8 +509,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": -4.05,
-        "price": 90.07,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -562,8 +536,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": 2.52,
-        "price": 366.5,
+        "change_pct": 2.66,
+        "price": 367.0,
         "currency": "TWD"
       },
       {
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 59284.68,
-      "change_pct": -0.57
+      "price": 59323.57,
+      "change_pct": -0.5
     },
     {
       "label": "Gold",
-      "price": 3690.9,
-      "change_pct": 1.74
+      "price": 3694.9,
+      "change_pct": 1.85
     },
     {
       "label": "Nasdaq100",

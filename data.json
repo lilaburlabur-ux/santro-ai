@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-03T07:35:17+00:00",
-  "as_of_local": "2026-12-03 07:35:17 UTC",
+  "as_of_utc": "2026-12-03T07:50:24+00:00",
+  "as_of_local": "2026-12-03 07:50:24 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -97,12 +97,6 @@
       "market_cap": 816596598629.9729,
       "headlines": [
         {
-          "title": "What Warren Buffett knew that Jensen Huang still doesn't",
-          "url": "https://finance.yahoo.com/video/what-warren-buffett-knew-that-jensen-huang-still-doesnt-154819236.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-02T15:48:19Z"
-        },
-        {
           "title": "ASML Holding (NasdaqGS:ASML) After Micron Capex Buzz And The Valuation Debate",
           "url": "https://finance.yahoo.com/markets/stocks/articles/asml-holding-nasdaqgs-asml-micron-061154140.html",
           "publisher": "Simply Wall St.",
@@ -113,6 +107,12 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-picks-micron-over-051450509.html",
           "publisher": "Stocktwits",
           "published": "2026-12-03T05:14:50Z"
+        },
+        {
+          "title": "Can Micron Technology (MU) Trade At A Discount As Cash Flow Holds Up?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-technology-mu-trade-discount-051348379.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-03T05:13:48Z"
         }
       ]
     },
@@ -137,10 +137,10 @@
           "published": "2026-12-02T19:29:22Z"
         },
         {
-          "title": "What Warren Buffett knew that Jensen Huang still doesn't",
-          "url": "https://finance.yahoo.com/video/what-warren-buffett-knew-that-jensen-huang-still-doesnt-154819236.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-02T15:48:19Z"
+          "title": "Advanced Micro Devices And 2 Other High Growth Stocks To Watch",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-2-other-232145317.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-02T23:21:45Z"
         }
       ]
     },
@@ -445,8 +445,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": -4.05,
+          "price": 90.07,
           "currency": "USD"
         },
         {
@@ -535,8 +535,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": -4.05,
+        "price": 90.07,
         "currency": "USD"
       },
       {
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 56293.15,
-      "change_pct": -4.37
+      "price": 56122.0,
+      "change_pct": -4.66
     },
     {
       "label": "Gold",
-      "price": 3692.8,
-      "change_pct": 0.36
+      "price": 3687.5,
+      "change_pct": 0.22
     },
     {
       "label": "Nasdaq100",

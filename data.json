@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-03T10:33:13+00:00",
-  "as_of_local": "2026-12-03 10:33:13 UTC",
+  "as_of_utc": "2026-12-03T10:38:14+00:00",
+  "as_of_local": "2026-12-03 10:38:14 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "NXPI"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -53,10 +55,10 @@
           "published": "2026-12-03T09:04:46Z"
         },
         {
-          "title": "World stocks are mostly higher as the Nvidia inquiry widens in the US",
-          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-nvidia-inquiry-052536701.html",
-          "publisher": "Associated Press",
-          "published": "2026-12-03T05:25:36Z"
+          "title": "Tencent May Move Up to Half Its Nvidia Budget to Chinese Chips. That\u2019s a Lasting Problem for Nvidia",
+          "url": "https://finance.yahoo.com/technology/articles/tencent-may-move-half-nvidia-063855432.html",
+          "publisher": "TIKR",
+          "published": "2026-12-03T06:38:55Z"
         }
       ]
     },
@@ -253,34 +255,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-ends-higher-marvell-premarket-024024388.html",
           "publisher": "TIKR",
           "published": "2026-12-03T02:40:24Z"
-        }
-      ]
-    },
-    {
-      "symbol": "NXPI",
-      "name": "NXP Semiconductors",
-      "price": 263.51,
-      "previous_close": 270.27,
-      "change_pct": -2.5,
-      "market_cap": 66418485329.33496,
-      "headlines": [
-        {
-          "title": "Will AI Accelerator Launch Change NXP Semiconductors' (NXPI) Narrative",
-          "url": "https://finance.yahoo.com/technology/ai/articles/ai-accelerator-launch-change-nxp-231348865.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-01T23:13:48Z"
-        },
-        {
-          "title": "Bernstein Names Its Top Chip Stocks After 37% Semiconductor Sell-Off",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/bernstein-names-top-chip-stocks-204918254.html",
-          "publisher": "TipRanks",
-          "published": "2026-12-01T20:49:18Z"
-        },
-        {
-          "title": "Is Analog Devices Still Worth Owning After Its Drop?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/analog-devices-still-worth-owning-175034320.html",
-          "publisher": "Trefis",
-          "published": "2026-12-01T17:50:34Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 53253.94,
-      "change_pct": -9.54
+      "price": 53143.82,
+      "change_pct": -9.72
     },
     {
       "label": "Gold",
-      "price": 3752.1,
-      "change_pct": 1.97
+      "price": 3741.4,
+      "change_pct": 1.68
     },
     {
       "label": "Nasdaq100",

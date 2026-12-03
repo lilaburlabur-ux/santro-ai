@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-03T08:46:31+00:00",
+  "as_of": "2026-12-03T09:01:48+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -9,35 +9,51 @@
  "hot_tickers": [
   {
    "rank": 1,
-   "ticker": "MDB",
-   "company": "MongoDB Inc",
-   "move_pct": -19.38,
-   "price": 270.88,
-   "volume": 8092800,
-   "volume_vs_avg": "~6x",
-   "heat_score": 93,
+   "ticker": "CRM",
+   "company": "Salesforce Inc",
+   "move_pct": -11.16,
+   "price": 170.9,
+   "volume": 15219900,
+   "volume_vs_avg": "~2x",
+   "heat_score": 75,
    "direction": "down",
-   "why": "Moving down 19.4% on ~6x average volume with no fresh headline this cycle \u2014 attention without a story.",
-   "catalyst_type": "no_news_mover",
-   "source_url": "",
-   "published": "",
-   "sector": "AI Software & Cloud Infrastructure"
+   "why": "'You Pay for the Work': Salesforce CEO Marc Benioff Says Independent AI Agents Will Be Billed By Usage, Not By Seat",
+   "catalyst_type": "momentum_narrative",
+   "source_url": "https://finance.yahoo.com/technology/ai/articles/pay-salesforce-ceo-marc-benioff-073039466.html",
+   "published": "2026-12-03T07:30:39+00:00",
+   "sector": "AI Applications & Data Software"
   },
   {
    "rank": 2,
-   "ticker": "CRNC",
-   "company": "Cerence Inc",
-   "move_pct": 9.08,
-   "price": 7.81,
-   "volume": 1781000,
-   "volume_vs_avg": "~3x",
-   "heat_score": 57,
+   "ticker": "SNOW",
+   "company": "Snowflake Inc",
+   "move_pct": 8.62,
+   "price": 324.5,
+   "volume": 10913900,
+   "volume_vs_avg": "~2x",
+   "heat_score": 67,
    "direction": "up",
-   "why": "Moving up 9.1% on ~3x average volume with no fresh headline this cycle \u2014 attention without a story.",
-   "catalyst_type": "no_news_mover",
-   "source_url": "",
-   "published": "",
+   "why": "SNOW Stock Heads For Second Green Week: Snowflake\u2019s AI Business Takes Off, But Analyst Flags Valuation Concerns",
+   "catalyst_type": "momentum_narrative",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/snow-stock-heads-second-green-080446355.html",
+   "published": "2026-12-03T08:04:46+00:00",
    "sector": "AI Applications & Data Software"
+  },
+  {
+   "rank": 3,
+   "ticker": "NET",
+   "company": "Cloudflare Inc",
+   "move_pct": 7.58,
+   "price": 355.0,
+   "volume": 2671400,
+   "volume_vs_avg": "~0.7x",
+   "heat_score": 45,
+   "direction": "up",
+   "why": "Tech Majors Commit To New Encryption Standard After Govt Push \u2014 Musk Calls It \u2018Very Important\u2019, Cloudflare CEO Says \u2018Do Not Ignore\u2019",
+   "catalyst_type": "momentum_narrative",
+   "source_url": "https://finance.yahoo.com/technology/ai/articles/tech-majors-commit-encryption-standard-083216516.html",
+   "published": "2026-12-03T08:32:16+00:00",
+   "sector": "Cybersecurity"
   }
  ]
 }

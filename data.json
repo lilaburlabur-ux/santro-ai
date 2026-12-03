@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-03T12:55:29+00:00",
-  "as_of_local": "2026-12-03 12:55:29 UTC",
+  "as_of_utc": "2026-12-03T13:00:45+00:00",
+  "as_of_local": "2026-12-03 13:00:45 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "QCOM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -12,6 +14,12 @@
       "change_pct": -3.0,
       "market_cap": 3663582869476.3184,
       "headlines": [
+        {
+          "title": "Nvidia stock leads chip sector lower ahead of Jensen Huang's testimony before Congress",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-as-lawmakers-continue-questioning-jensen-huang-questioning-130003922.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-03T13:00:03Z"
+        },
         {
           "title": "Stock market today: Dow, S&P 500, Nasdaq futures drop amid encryption fears, with Nvidia CEO hearing ahead",
           "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html",
@@ -23,12 +31,6 @@
           "url": "https://finance.yahoo.com/technology/live/nvidia-ceo-testimony-live-jensen-huang-appears-before-senate-banking-committee-120000965.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-03T12:00:00Z"
-        },
-        {
-          "title": "Nvidia CEO Jensen Huang commits to stopping chip smuggling ahead of Senate testimony",
-          "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-commits-to-stopping-chip-smuggling-ahead-of-senate-testimony-031114430.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-03T03:11:14Z"
         }
       ]
     },
@@ -75,16 +77,16 @@
           "published": "2026-12-02T22:16:27Z"
         },
         {
+          "title": "Nvidia stock leads chip sector lower ahead of Jensen Huang's testimony before Congress",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-as-lawmakers-continue-questioning-jensen-huang-questioning-130003922.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-03T13:00:03Z"
+        },
+        {
           "title": "Own Broadcom? What A Repeat Of June Would Cost",
           "url": "https://finance.yahoo.com/markets/stocks/articles/own-broadcom-repeat-june-cost-115351180.html",
           "publisher": "Trefis",
           "published": "2026-12-03T11:53:51Z"
-        },
-        {
-          "title": "Prediction: This Will Be Taiwan Semiconductor's Stock Price by the End of 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-taiwan-semiconductors-stock-price-113502388.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-03T11:35:02Z"
         }
       ]
     },
@@ -201,34 +203,6 @@
       ]
     },
     {
-      "symbol": "QCOM",
-      "name": "Qualcomm",
-      "price": 166.6,
-      "previous_close": 170.67,
-      "change_pct": -2.38,
-      "market_cap": 178262006530.76172,
-      "headlines": [
-        {
-          "title": "Musk Says \u201cRAM Is Super Expensive,\u201d So Tesla Cut Its Next Chip\u2019s Memory 25%. What It Means for Micron",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/musk-says-ram-super-expensive-112028616.html",
-          "publisher": "TIKR",
-          "published": "2026-12-03T11:20:28Z"
-        },
-        {
-          "title": "Qualcomm (QCOM) Stock Looks Near Fair Value On Fresh AI Rally Optimism",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-qcom-stock-looks-near-091440345.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-03T09:14:40Z"
-        },
-        {
-          "title": "Qualcomm vs. Taiwan Semiconductor Manufacturing: Which Chip Stock Is a Better Buy for 2027?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-vs-taiwan-semiconductor-manufacturing-205002426.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-02T20:50:02Z"
-        }
-      ]
-    },
-    {
       "symbol": "MRVL",
       "name": "Marvell Technology",
       "price": 153.92,
@@ -236,6 +210,12 @@
       "change_pct": 0.16,
       "market_cap": 138524612112.09106,
       "headlines": [
+        {
+          "title": "Marvell Stock Has Halved. Too Early To Buy?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-stock-halved-too-early-123552719.html",
+          "publisher": "Trefis",
+          "published": "2026-12-03T12:35:52Z"
+        },
         {
           "title": "Top 3 Growth Stocks To Watch In December 2026",
           "url": "https://finance.yahoo.com/markets/stocks/articles/top-3-growth-stocks-watch-121402968.html",
@@ -247,12 +227,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/own-broadcom-repeat-june-cost-115351180.html",
           "publisher": "Trefis",
           "published": "2026-12-03T11:53:51Z"
-        },
-        {
-          "title": "Opinion: \u201c75%\u201d of Broadcom\u2019s AI Revenue Will be Tied to Frontier Labs by 2028, per Stacy Rasgon. That\u2019s a Huge, Concentrated Risk Tied to Anthropic",
-          "url": "https://finance.yahoo.com/technology/ai/articles/opinion-75-broadcom-ai-revenue-112034403.html",
-          "publisher": "TIKR",
-          "published": "2026-12-03T11:20:34Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 50893.54,
-      "change_pct": -13.55
+      "price": 51471.31,
+      "change_pct": -12.56
     },
     {
       "label": "Gold",
-      "price": 3781.1,
-      "change_pct": 2.76
+      "price": 3781.7,
+      "change_pct": 2.78
     },
     {
       "label": "Nasdaq100",

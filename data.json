@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-03T08:15:43+00:00",
-  "as_of_local": "2026-12-03 08:15:43 UTC",
+  "as_of_utc": "2026-12-03T08:20:51+00:00",
+  "as_of_local": "2026-12-03 08:20:51 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "SYNA"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -341,34 +343,6 @@
       ]
     },
     {
-      "symbol": "SYNA",
-      "name": "Synaptics",
-      "price": 116.43,
-      "previous_close": 116.83,
-      "change_pct": -0.34,
-      "market_cap": 4625591130.004181,
-      "headlines": [
-        {
-          "title": "Oil And Natural Gas (NSEI:ONGC) Stock Fair Value Edges Lower On Mixed Analyst Views",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/oil-natural-gas-nsei-ongc-232246901.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-02T23:22:46Z"
-        },
-        {
-          "title": "ON Semiconductor (ON) Stock Looks Rich Based On Cash Flow",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/semiconductor-stock-looks-rich-based-043032340.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-02T04:30:32Z"
-        },
-        {
-          "title": "3 AI Stocks With Revenue Growth Up To 34%",
-          "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-141014567.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-11-27T14:10:14Z"
-        }
-      ]
-    },
-    {
       "symbol": "CEVA",
       "name": "CEVA",
       "price": 25.69,
@@ -445,8 +419,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": -4.05,
+          "price": 90.07,
           "currency": "USD"
         },
         {
@@ -535,8 +509,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": -4.05,
+        "price": 90.07,
         "currency": "USD"
       },
       {
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 56086.02,
-      "change_pct": -4.73
+      "price": 56179.07,
+      "change_pct": -4.57
     },
     {
       "label": "Gold",
-      "price": 3686.2,
-      "change_pct": 0.18
+      "price": 3685.8,
+      "change_pct": 0.17
     },
     {
       "label": "Nasdaq100",

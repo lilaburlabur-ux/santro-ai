@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-03T22:43:07+00:00",
-  "as_of_local": "2026-12-03 22:43:07 UTC",
+  "as_of_utc": "2026-12-03T22:48:05+00:00",
+  "as_of_local": "2026-12-03 22:48:05 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -97,6 +97,12 @@
       "market_cap": 863798477915.9427,
       "headlines": [
         {
+          "title": "Seagate Soars 23% in a Week on Morgan Stanley\u2019s Buy List. It\u2019s Still Nearly Half Off Its High",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/seagate-soars-23-week-morgan-223640623.html",
+          "publisher": "TIKR",
+          "published": "2026-12-03T22:36:40Z"
+        },
+        {
           "title": "NVDA, MU: Why BofA Sees No Slowdown in Chip Demand",
           "url": "https://finance.yahoo.com/technology/articles/nvda-mu-why-bofa-sees-213633608.html",
           "publisher": "TipRanks",
@@ -107,12 +113,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-fall-investors-111841181.html",
           "publisher": "Reuters",
           "published": "2026-12-03T21:14:10Z"
-        },
-        {
-          "title": "Jim Cramer Picks Micron Over SK Hynix as Both Rise 5%; SanDisk Surges 11%",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-picks-micron-over-201129552.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-03T20:11:29Z"
         }
       ]
     },
@@ -445,8 +445,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 12.27,
-          "price": 101.12,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -535,8 +535,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 12.27,
-        "price": 101.12,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -585,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 53832.75,
-      "change_pct": -8.55
+      "price": 53773.5,
+      "change_pct": -8.65
     },
     {
       "label": "Gold",

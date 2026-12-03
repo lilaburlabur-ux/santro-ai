@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-03T21:21:41+00:00",
-  "as_of_local": "2026-12-03 21:21:41 UTC",
+  "as_of_utc": "2026-12-03T21:26:51+00:00",
+  "as_of_local": "2026-12-03 21:26:51 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "INTC"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -143,6 +141,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/amd-amd-stock-could-trade-190825157.html",
           "publisher": "Simply Wall St.",
           "published": "2026-12-03T19:08:25Z"
+        }
+      ]
+    },
+    {
+      "symbol": "INTC",
+      "name": "Intel",
+      "price": 63.06,
+      "previous_close": 60.5,
+      "change_pct": 4.23,
+      "market_cap": 335163907299.04175,
+      "headlines": [
+        {
+          "title": "Intel (INTC) Stock May Trade At A Discount After Foundry Backup Talks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-stock-may-trade-201405793.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-03T20:14:05Z"
+        },
+        {
+          "title": "George Soros and 4 Other Big Funds Sold Digital Realty Trust Last Quarter, While 6 Bought. Who\u2019s Right?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/george-soros-4-other-big-184533080.html",
+          "publisher": "TIKR",
+          "published": "2026-12-03T18:45:33Z"
+        },
+        {
+          "title": "Nvidia stock trims losses as Jensen Huang appears before Congress, rest of chip sector rallies",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-stock-falls-ahead-of-jensen-huangs-testimony-before-congress-143542251.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-03T13:00:03Z"
         }
       ]
     },
@@ -437,8 +463,8 @@
           "name": "Western Digital",
           "short": "Western",
           "weight_pct": 3.67,
-          "change_pct": 2.04,
-          "price": 329.78,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -527,8 +553,8 @@
         "name": "Western Digital",
         "short": "Western",
         "weight_pct": 3.67,
-        "change_pct": 2.04,
-        "price": 329.78,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 53578.59,
-      "change_pct": -8.99
+      "price": 54107.89,
+      "change_pct": -8.09
     },
     {
       "label": "Gold",
-      "price": 3765.3,
-      "change_pct": 2.33
+      "price": 3763.5,
+      "change_pct": 2.28
     },
     {
       "label": "Nasdaq100",

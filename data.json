@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-03T11:34:08+00:00",
-  "as_of_local": "2026-12-03 11:34:08 UTC",
+  "as_of_utc": "2026-12-03T11:39:11+00:00",
+  "as_of_local": "2026-12-03 11:39:11 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AVGO"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -43,6 +41,12 @@
       "market_cap": 1922158680332.6145,
       "headlines": [
         {
+          "title": "Tesla Stocks Slip 1.15% as Terafab Chip Plant Faces Delays",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-slip-1-15-113009911.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-12-03T11:30:09Z"
+        },
+        {
           "title": "TSMC Stocks Slide 2.62% as China Curbs and Nvidia Scrutiny Rattle Chips",
           "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-slide-2-62-112150655.html",
           "publisher": "GuruFocus.com",
@@ -53,12 +57,34 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-tesla-spacex-joint-090446796.html",
           "publisher": "MT Newswires",
           "published": "2026-12-03T09:04:46Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "price": 340.36,
+      "previous_close": 341.86,
+      "change_pct": -0.44,
+      "market_cap": 1624752590925.1812,
+      "headlines": [
+        {
+          "title": "Jensen Huang returns to offense ahead of his Senate testimony",
+          "url": "https://finance.yahoo.com/video/jensen-huang-returns-to-offense-ahead-of-his-senate-testimony-221627119.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-02T22:16:27Z"
         },
         {
-          "title": "Tencent May Move Up to Half Its Nvidia Budget to Chinese Chips. That\u2019s a Lasting Problem for Nvidia",
-          "url": "https://finance.yahoo.com/technology/articles/tencent-may-move-half-nvidia-063855432.html",
+          "title": "A Decade of Mergers Offer a Troubling Preview for SpaceX and Tesla",
+          "url": "https://www.barrons.com/articles/mergers-stock-spacex-tesla-musk-55fb7d86?siteid=yhoof2&yptr=yahoo",
+          "publisher": "Barrons.com",
+          "published": "2026-12-03T10:15:00Z"
+        },
+        {
+          "title": "40% Upside for Broadcom? Mizuho Thinks So, and Here\u2019s How",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/40-upside-broadcom-mizuho-thinks-064359916.html",
           "publisher": "TIKR",
-          "published": "2026-12-03T06:38:55Z"
+          "published": "2026-12-03T06:43:59Z"
         }
       ]
     },
@@ -127,22 +153,22 @@
       "market_cap": 321557500000.0,
       "headlines": [
         {
+          "title": "Intel Stocks Fall 3.02% Despite Report of Tesla Chipmaking Talks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/intel-stocks-fall-3-02-113034023.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-12-03T11:30:34Z"
+        },
+        {
+          "title": "Tesla Stocks Slip 1.15% as Terafab Chip Plant Faces Delays",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-slip-1-15-113009911.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-12-03T11:30:09Z"
+        },
+        {
           "title": "Nvidia Drops 3% Before Huang's Senate Hearing. Sell Now?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-drops-3-huangs-senate-110312220.html",
           "publisher": "Trefis",
           "published": "2026-12-03T11:03:12Z"
-        },
-        {
-          "title": "Update: Market Chatter: Tesla, SpaceX Joint Venture Terafab Faces Delays to Kickstart Chip Manufacturing",
-          "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-tesla-spacex-joint-090446796.html",
-          "publisher": "MT Newswires",
-          "published": "2026-12-03T09:04:46Z"
-        },
-        {
-          "title": "Is Intel Stock a Buy After It Said Its Data Center Chip Shortage Will Last Into 2027?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/intel-stock-buy-said-data-043302559.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-03T04:33:02Z"
         }
       ]
     },
@@ -553,19 +579,14 @@
   },
   "tape": [
     {
-      "label": "SPX",
-      "price": 7401.26,
-      "change_pct": -0.04
-    },
-    {
       "label": "BTC",
-      "price": 52793.93,
-      "change_pct": -10.32
+      "price": 52640.41,
+      "change_pct": -10.58
     },
     {
       "label": "Gold",
-      "price": 3766.2,
-      "change_pct": 2.36
+      "price": 3764.4,
+      "change_pct": 2.31
     },
     {
       "label": "Nasdaq100",

@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-03T21:42:07+00:00",
-  "as_of_local": "2026-12-03 21:42:07 UTC",
+  "as_of_utc": "2026-12-03T21:47:09+00:00",
+  "as_of_local": "2026-12-03 21:47:09 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "MU"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -85,34 +87,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-vs-nvidia-one-ai-181217578.html",
           "publisher": "Motley Fool",
           "published": "2026-12-03T18:12:17Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "price": 761.1,
-      "previous_close": 719.51,
-      "change_pct": 5.78,
-      "market_cap": 863798477915.9427,
-      "headlines": [
-        {
-          "title": "NVDA, MU: Why BofA Sees No Slowdown in Chip Demand",
-          "url": "https://finance.yahoo.com/technology/articles/nvda-mu-why-bofa-sees-213633608.html",
-          "publisher": "TipRanks",
-          "published": "2026-12-03T21:36:33Z"
-        },
-        {
-          "title": "Wall Street ends mixed after US senators grill Nvidia CEO",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-fall-investors-111841181.html",
-          "publisher": "Reuters",
-          "published": "2026-12-03T21:14:10Z"
-        },
-        {
-          "title": "Jim Cramer Picks Micron Over SK Hynix as Both Rise 5%; SanDisk Surges 11%",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-picks-micron-over-201129552.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-03T20:11:29Z"
         }
       ]
     },
@@ -243,16 +217,16 @@
           "published": "2026-12-03T21:12:07Z"
         },
         {
+          "title": "Want Nvidia Without the Drama? Consider Broadcom.",
+          "url": "https://www.barrons.com/articles/nvidia-without-drama-broadcom-bbf7cca1?siteid=yhoof2&yptr=yahoo",
+          "publisher": "Barrons.com",
+          "published": "2026-12-03T20:05:00Z"
+        },
+        {
           "title": "The Biggest AI Opportunity of 2027 Might Not Be Where You Think",
           "url": "https://finance.yahoo.com/technology/ai/articles/biggest-ai-opportunity-2027-might-183311358.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-03T18:33:11Z"
-        },
-        {
-          "title": "Marvell (MRVL) Stock Fair Value Falls As Analysts Weigh AI Outlook And Lumentum Deal",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-mrvl-stock-fair-value-181101016.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-03T18:11:01Z"
         }
       ]
     },
@@ -409,8 +383,8 @@
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": 5.78,
-          "price": 761.1,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -499,8 +473,8 @@
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": 5.78,
-        "price": 761.1,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 53573.37,
-      "change_pct": -8.99
+      "price": 53733.08,
+      "change_pct": -8.72
     },
     {
       "label": "Gold",
-      "price": 3763.3,
-      "change_pct": 2.28
+      "price": 3759.0,
+      "change_pct": 2.16
     },
     {
       "label": "Nasdaq100",

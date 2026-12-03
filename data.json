@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-03T23:49:33+00:00",
-  "as_of_local": "2026-12-03 23:49:33 UTC",
+  "as_of_utc": "2026-12-03T23:54:31+00:00",
+  "as_of_local": "2026-12-03 23:54:31 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "INTC"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -141,34 +143,6 @@
           "url": "https://finance.yahoo.com/video/nvidia-admits-its-chips-reach-china-what-that-costs-shareholders-221302172.html",
           "publisher": "Yahoo Finance Video",
           "published": "2026-12-03T22:13:02Z"
-        }
-      ]
-    },
-    {
-      "symbol": "INTC",
-      "name": "Intel",
-      "price": 63.06,
-      "previous_close": 60.5,
-      "change_pct": 4.23,
-      "market_cap": 335163907299.04175,
-      "headlines": [
-        {
-          "title": "3 Top Automation Stocks With Up To 82% Earnings Growth",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/3-top-automation-stocks-82-231608832.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-03T23:16:08Z"
-        },
-        {
-          "title": "Nvidia admits its chips reach China: What that costs shareholders",
-          "url": "https://finance.yahoo.com/video/nvidia-admits-its-chips-reach-china-what-that-costs-shareholders-221302172.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-03T22:13:02Z"
-        },
-        {
-          "title": "Intel (INTC) Stock May Trade At A Discount After Foundry Backup Talks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-stock-may-trade-201405793.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-03T20:14:05Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 53026.5,
-      "change_pct": -9.92
+      "price": 53055.5,
+      "change_pct": -9.87
     },
     {
       "label": "Gold",
-      "price": 3751.6,
-      "change_pct": 1.96
+      "price": 3752.4,
+      "change_pct": 1.98
     },
     {
       "label": "Nasdaq100",

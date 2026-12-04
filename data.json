@@ -1,18 +1,16 @@
 {
-  "as_of_utc": "2026-12-04T14:28:49+00:00",
-  "as_of_local": "2026-12-04 14:28:49 UTC",
+  "as_of_utc": "2026-12-04T14:33:54+00:00",
+  "as_of_local": "2026-12-04 14:33:54 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AVGO"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
       "name": "NVIDIA",
-      "price": 150.57,
-      "previous_close": 151.72,
-      "change_pct": -0.76,
-      "market_cap": 3635813966857.91,
+      "price": 140.55,
+      "previous_close": 150.57,
+      "change_pct": -6.65,
+      "market_cap": 3393277661041.26,
       "headlines": [
         {
           "title": "OpenAI revenue worries rattle AI trade, chip and neocloud stocks tumble",
@@ -27,20 +25,20 @@
           "published": "2026-12-04T11:49:49Z"
         },
         {
-          "title": "Nvidia Reportedly Delays 10-Q Filing After Huang's Congressional Grilling",
-          "url": "https://www.investors.com/news/technology/nvidia-stock-delayed-10-q-jensen-huang-congress/?src=A00220&yptr=yahoo",
-          "publisher": "Investor's Business Daily",
-          "published": "2026-12-04T14:23:27Z"
+          "title": "Stock market today: Dow, S&P 500, Nasdaq mixed as OpenAI report revives AI fears, soft jobs report surprises",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-04T09:04:32Z"
         }
       ]
     },
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
-      "price": 376.05,
-      "previous_close": 370.61,
-      "change_pct": 1.47,
-      "market_cap": 1950373106082.2622,
+      "price": 359.33,
+      "previous_close": 376.05,
+      "change_pct": -4.45,
+      "market_cap": 1863577556501.3975,
       "headlines": [
         {
           "title": "Michael Wilson Added Broadcom to Morgan Stanley\u2019s Buy List Monday. Today It\u2019s Down 5% as OpenAI\u2019s Revenue Report Hits AI Chips",
@@ -63,13 +61,47 @@
       ]
     },
     {
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "price": 324.54,
+      "previous_close": 344.08,
+      "change_pct": -5.68,
+      "market_cap": 1547897266642.3792,
+      "headlines": [
+        {
+          "title": "Michael Wilson Added Broadcom to Morgan Stanley\u2019s Buy List Monday. Today It\u2019s Down 5% as OpenAI\u2019s Revenue Report Hits AI Chips",
+          "url": "https://finance.yahoo.com/technology/ai/articles/michael-wilson-added-broadcom-morgan-141811275.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-04T14:18:11Z"
+        },
+        {
+          "title": "Nasdaq Composite Today: Tech Wobbles After OpenAI Swings and Misses on Revenue",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-composite-today-tech-wobbles-141733249.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-04T14:17:33Z"
+        },
+        {
+          "title": "Nasdaq set for lower open as Nvidia falls on report of delayed quarterly filing",
+          "url": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html",
+          "publisher": "Reuters",
+          "published": "2026-12-04T14:15:39Z"
+        }
+      ]
+    },
+    {
       "symbol": "MU",
       "name": "Micron Technology",
-      "price": 761.1,
-      "previous_close": 719.51,
-      "change_pct": 5.78,
-      "market_cap": 863798477915.9427,
+      "price": 722.43,
+      "previous_close": 761.1,
+      "change_pct": -5.08,
+      "market_cap": 818934560543.9172,
       "headlines": [
+        {
+          "title": "Stock market today: Dow, S&P 500, Nasdaq mixed as OpenAI report revives AI fears, soft jobs report surprises",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-04T09:04:32Z"
+        },
         {
           "title": "Should You Buy Micron Stock Before It Reports Earnings on Dec. 17?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/buy-micron-stock-reports-earnings-142002150.html",
@@ -77,32 +109,26 @@
           "published": "2026-12-04T14:20:02Z"
         },
         {
-          "title": "OpenAI revenue worries rattle AI trade, chip and neocloud stocks tumble",
-          "url": "https://finance.yahoo.com/markets/article/openai-revenue-worries-rattles-ai-trade-chips-and-neocloud-stocks-tumble-132809991.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-04T13:28:09Z"
-        },
-        {
-          "title": "Stock market today: Dow, S&P 500, Nasdaq mixed as OpenAI report revives AI fears, soft jobs report surprises",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-04T09:04:32Z"
+          "title": "Micron Stock Falls. A New Memory Rival Is Listing on the U.S. Market.",
+          "url": "https://www.barrons.com/articles/micron-stock-price-memory-kioxia-44aaf2de?siteid=yhoof2&yptr=yahoo",
+          "publisher": "Barrons.com",
+          "published": "2026-12-04T13:16:00Z"
         }
       ]
     },
     {
       "symbol": "AMD",
       "name": "AMD",
-      "price": 490.43,
-      "previous_close": 457.75,
-      "change_pct": 7.14,
-      "market_cap": 811693796844.3276,
+      "price": 455.46,
+      "previous_close": 490.43,
+      "change_pct": -7.13,
+      "market_cap": 753468602108.25,
       "headlines": [
         {
-          "title": "OpenAI revenue worries rattle AI trade, chip and neocloud stocks tumble",
-          "url": "https://finance.yahoo.com/markets/article/openai-revenue-worries-rattles-ai-trade-chips-and-neocloud-stocks-tumble-132809991.html",
+          "title": "Stock market today: Dow, S&P 500, Nasdaq mixed as OpenAI report revives AI fears, soft jobs report surprises",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
           "publisher": "Yahoo Finance",
-          "published": "2026-12-04T13:28:09Z"
+          "published": "2026-12-04T09:04:32Z"
         },
         {
           "title": "Stock Market Today: OpenAI\u2019s Big Whiff Rattles Tech Stocks",
@@ -121,10 +147,10 @@
     {
       "symbol": "INTC",
       "name": "Intel",
-      "price": 63.06,
-      "previous_close": 60.5,
-      "change_pct": 4.23,
-      "market_cap": 335163907299.04175,
+      "price": 58.97,
+      "previous_close": 63.06,
+      "change_pct": -6.49,
+      "market_cap": 313159790267.94434,
       "headlines": [
         {
           "title": "Nasdaq set for lower open as Nvidia falls on report of delayed quarterly filing",
@@ -147,40 +173,12 @@
       ]
     },
     {
-      "symbol": "ARM",
-      "name": "Arm Holdings",
-      "price": 179.63,
-      "previous_close": 173.82,
-      "change_pct": 3.34,
-      "market_cap": 192204105224.60938,
-      "headlines": [
-        {
-          "title": "SNPS to Report Q4 Earnings: Should You Buy, Sell or Hold the Stock?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/snps-report-q4-earnings-buy-124000007.html",
-          "publisher": "Zacks",
-          "published": "2026-12-04T12:40:00Z"
-        },
-        {
-          "title": "3 AI Stocks With Revenue Growth Over 14%",
-          "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-051840083.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-04T05:18:40Z"
-        },
-        {
-          "title": "Hunterbrook and Bear Cave allege SoftBank props up Arm amid AI debt strain",
-          "url": "https://finance.yahoo.com/technology/ai/articles/hunterbrook-bear-cave-allege-softbank-190246951.html",
-          "publisher": "Investing.com",
-          "published": "2026-12-03T19:02:46Z"
-        }
-      ]
-    },
-    {
       "symbol": "QCOM",
       "name": "Qualcomm",
-      "price": 169.03,
-      "previous_close": 165.68,
-      "change_pct": 2.02,
-      "market_cap": 180862098693.84766,
+      "price": 162.74,
+      "previous_close": 169.03,
+      "change_pct": -3.72,
+      "market_cap": 174105046081.54297,
       "headlines": [
         {
           "title": "Is Qualcomm's Next Big Thing Already Shipping?",
@@ -203,12 +201,40 @@
       ]
     },
     {
+      "symbol": "ARM",
+      "name": "Arm Holdings",
+      "price": 162.92,
+      "previous_close": 179.63,
+      "change_pct": -9.3,
+      "market_cap": 173713428955.07812,
+      "headlines": [
+        {
+          "title": "SNPS to Report Q4 Earnings: Should You Buy, Sell or Hold the Stock?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/snps-report-q4-earnings-buy-124000007.html",
+          "publisher": "Zacks",
+          "published": "2026-12-04T12:40:00Z"
+        },
+        {
+          "title": "3 AI Stocks With Revenue Growth Over 14%",
+          "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-051840083.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-04T05:18:40Z"
+        },
+        {
+          "title": "Hunterbrook and Bear Cave allege SoftBank props up Arm amid AI debt strain",
+          "url": "https://finance.yahoo.com/technology/ai/articles/hunterbrook-bear-cave-allege-softbank-190246951.html",
+          "publisher": "Investing.com",
+          "published": "2026-12-03T19:02:46Z"
+        }
+      ]
+    },
+    {
       "symbol": "MRVL",
       "name": "Marvell Technology",
-      "price": 161.45,
-      "previous_close": 153.92,
-      "change_pct": 4.89,
-      "market_cap": 145301445353.4851,
+      "price": 151.49,
+      "previous_close": 161.45,
+      "change_pct": -6.17,
+      "market_cap": 136355661836.2732,
       "headlines": [
         {
           "title": "Nvidia Isn\u2019t the Only AI Chip Stock That Could Make Investors Rich",
@@ -233,10 +259,10 @@
     {
       "symbol": "NXPI",
       "name": "NXP Semiconductors",
-      "price": 286.82,
-      "previous_close": 263.51,
-      "change_pct": 8.85,
-      "market_cap": 72293839864.25122,
+      "price": 280.22,
+      "previous_close": 286.82,
+      "change_pct": -2.3,
+      "market_cap": 70630288605.04187,
       "headlines": [
         {
           "title": "NXP Vs Micron: Which Stock Is The Better Buy?",
@@ -261,10 +287,10 @@
     {
       "symbol": "LSCC",
       "name": "Lattice Semiconductor",
-      "price": 143.97,
-      "previous_close": 121.92,
-      "change_pct": 18.09,
-      "market_cap": 20476232906.885345,
+      "price": 139.73,
+      "previous_close": 143.97,
+      "change_pct": -2.95,
+      "market_cap": 19931493058.5896,
       "headlines": [
         {
           "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
@@ -289,10 +315,10 @@
     {
       "symbol": "AVAV",
       "name": "AeroVironment",
-      "price": 108.66,
-      "previous_close": 103.71,
-      "change_pct": 4.77,
-      "market_cap": 5522177665.430969,
+      "price": 109.93,
+      "previous_close": 108.66,
+      "change_pct": 1.16,
+      "market_cap": 5585957506.857742,
       "headlines": [
         {
           "title": "Ondas Gains 5% as It Unveils Palantir-Backed AI Battle Planning Platform; Red Cat Climbs 7%, Unusual Machines Rises 6%",
@@ -317,10 +343,10 @@
     {
       "symbol": "SYNA",
       "name": "Synaptics",
-      "price": 116.0,
-      "previous_close": 116.43,
-      "change_pct": -0.37,
-      "market_cap": 4608507856.0,
+      "price": 115.83,
+      "previous_close": 116.0,
+      "change_pct": -0.14,
+      "market_cap": 4601952614.487457,
       "headlines": [
         {
           "title": "This Overlooked Technology Stock Could Deliver Surprising Growth Through 2030",
@@ -345,10 +371,10 @@
     {
       "symbol": "CEVA",
       "name": "CEVA",
-      "price": 26.74,
-      "previous_close": 25.69,
-      "change_pct": 4.09,
-      "market_cap": 762819300.2306252,
+      "price": 25.44,
+      "previous_close": 26.74,
+      "change_pct": -4.84,
+      "market_cap": 725875825.2866821,
       "headlines": [
         {
           "title": "CEVA: 3 Key Takeaways for Long-Term Investors",
@@ -375,16 +401,16 @@
     {
       "symbol": "DRAM",
       "name": "Roundhill Memory ETF",
-      "price": 44.57,
-      "change_pct": 6.22,
+      "price": 42.0,
+      "change_pct": -5.77,
       "holdings": [
         {
           "symbol": "MU",
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": 5.78,
-          "price": 761.1,
+          "change_pct": -5.08,
+          "price": 722.43,
           "currency": "USD"
         },
         {
@@ -419,8 +445,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 12.27,
-          "price": 101.12,
+          "change_pct": -2.8,
+          "price": 98.29,
           "currency": "USD"
         },
         {
@@ -428,8 +454,8 @@
           "name": "Seagate Technology Holdings",
           "short": "Seagate",
           "weight_pct": 4.09,
-          "change_pct": 0.75,
-          "price": 581.69,
+          "change_pct": -6.84,
+          "price": 541.88,
           "currency": "USD"
         },
         {
@@ -437,8 +463,8 @@
           "name": "Western Digital",
           "short": "Western",
           "weight_pct": 3.67,
-          "change_pct": 2.04,
-          "price": 329.78,
+          "change_pct": -5.53,
+          "price": 311.53,
           "currency": "USD"
         },
         {
@@ -465,16 +491,16 @@
   "etf": {
     "symbol": "DRAM",
     "name": "Roundhill Memory ETF",
-    "price": 44.57,
-    "change_pct": 6.22,
+    "price": 42.0,
+    "change_pct": -5.77,
     "holdings": [
       {
         "symbol": "MU",
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": 5.78,
-        "price": 761.1,
+        "change_pct": -5.08,
+        "price": 722.43,
         "currency": "USD"
       },
       {
@@ -509,8 +535,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 12.27,
-        "price": 101.12,
+        "change_pct": -2.8,
+        "price": 98.29,
         "currency": "USD"
       },
       {
@@ -518,8 +544,8 @@
         "name": "Seagate Technology Holdings",
         "short": "Seagate",
         "weight_pct": 4.09,
-        "change_pct": 0.75,
-        "price": 581.69,
+        "change_pct": -6.84,
+        "price": 541.88,
         "currency": "USD"
       },
       {
@@ -527,8 +553,8 @@
         "name": "Western Digital",
         "short": "Western",
         "weight_pct": 3.67,
-        "change_pct": 2.04,
-        "price": 329.78,
+        "change_pct": -5.53,
+        "price": 311.53,
         "currency": "USD"
       },
       {
@@ -554,23 +580,23 @@
   "tape": [
     {
       "label": "SPX",
-      "price": 7405.98,
-      "change_pct": 0.06
+      "price": 7368.11,
+      "change_pct": -0.51
     },
     {
       "label": "BTC",
-      "price": 51691.63,
-      "change_pct": -2.03
+      "price": 51742.26,
+      "change_pct": -1.93
     },
     {
       "label": "Gold",
-      "price": 3736.8,
-      "change_pct": -0.9
+      "price": 3732.3,
+      "change_pct": -1.02
     },
     {
       "label": "Nasdaq100",
-      "price": 27610.99,
-      "change_pct": 0.89
+      "price": 27238.53,
+      "change_pct": -1.35
     }
   ]
 }

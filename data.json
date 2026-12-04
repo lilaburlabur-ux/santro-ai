@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-04T21:23:32+00:00",
-  "as_of_local": "2026-12-04 21:23:32 UTC",
+  "as_of_utc": "2026-12-04T21:28:23+00:00",
+  "as_of_local": "2026-12-04 21:28:23 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AVGO"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -63,6 +61,34 @@
       ]
     },
     {
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "price": 317.18,
+      "previous_close": 344.08,
+      "change_pct": -7.82,
+      "market_cap": 1514099885617.5906,
+      "headlines": [
+        {
+          "title": "Wall Street Braces for Wild Swing in Broadcom Stock",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-braces-wild-swing-201444235.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-12-04T20:14:44Z"
+        },
+        {
+          "title": "Broadcom Stocks Drop 6.31% Five Days Before Earnings as OpenAI Doubts Spread",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-stocks-drop-6-31-182442095.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-12-04T18:24:42Z"
+        },
+        {
+          "title": "\u2018There Is No Situation or Explanation That Will Make This Look Good or Normal,\u2019 Says Futurum\u2019s Daniel Newman. NVIDIA Just Tumbled 8% on Another Filing Delay",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/no-situation-explanation-look-good-180243472.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-04T18:02:43Z"
+        }
+      ]
+    },
+    {
       "symbol": "MU",
       "name": "Micron Technology",
       "price": 727.08,
@@ -77,16 +103,16 @@
           "published": "2026-12-04T17:28:56Z"
         },
         {
+          "title": "Microsoft\u2019s (MSFT) Cloud Momentum Appears Priced In for 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-cloud-momentum-appears-211600384.html",
+          "publisher": "TipRanks",
+          "published": "2026-12-04T21:16:00Z"
+        },
+        {
           "title": "Does SanDisk Stock's Big Year Change Anything?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/does-sandisk-stocks-big-change-200734644.html",
           "publisher": "Trefis",
           "published": "2026-12-04T20:07:34Z"
-        },
-        {
-          "title": "Retail Flows Swing Positive Despite a Drop Off in Nvidia Buying",
-          "url": "https://www.barrons.com/livecoverage/stock-market-news-today-120426/card/retail-flows-swing-positive-despite-a-drop-off-in-nvidia-buying-BLG69jcqB0j3UjmL8Cb8?siteid=yhoof2&yptr=yahoo",
-          "publisher": "Barrons.com",
-          "published": "2026-12-04T19:37:01Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 48293.73,
-      "change_pct": -8.47
+      "price": 48004.68,
+      "change_pct": -9.01
     },
     {
       "label": "Gold",
-      "price": 3809.0,
-      "change_pct": 1.01
+      "price": 3809.2,
+      "change_pct": 1.02
     },
     {
       "label": "Nasdaq100",

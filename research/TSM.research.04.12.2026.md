@@ -4,7 +4,7 @@ Signed file: `TSM.research.04.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $358.60 (2026-12-04, ~15-min delayed) |
+| Current price | $358.41 (2026-12-04, ~15-min delayed) |
 | Market cap | $1.86T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
@@ -15,8 +15,8 @@ Signed file: `TSM.research.04.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-10.87%) with negative half-year (-13.19%). |
-| Fresh setup quality | Poor / broken | -26.18% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-10.92%) with negative half-year (-13.24%). |
+| Fresh setup quality | Poor / broken | -26.22% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 51.12%, revenue growth 50.90%. |
 | Value attractiveness | Reasonable | Forward P/E 15.31, EV/Sales 2.57. |
 | Risk level | High | Beta 1.24, ATR 5.6% of price, short float 0.69%. |
@@ -37,29 +37,29 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 | Headline | Source | Date |
 |---|---|---|
 | The US lost 6,000 jobs in November: The Fed will hike anyway | Yahoo Finance Video | 2026-12-04 |
+| TSMC’s Phoenix factory could help North American manufacturing, mayor says | AZCentral | The Arizona Republic | 2026-12-04 |
 | Amazon Stocks Move Lower as AWS Courts Korean Memory for Trainium4 | GuruFocus.com | 2026-12-04 |
 | TSMC Stocks Fall 3.53% as OpenAI Report Drags Asian and U.S. Chipmakers | GuruFocus.com | 2026-12-04 |
-| Trump accused Taiwan of 'stealing' US chip business — now he's breaking ground on Taiwanese giant TSMC's $265B bet | Moneywise | 2026-12-04 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $358.60; 52w high $485.80 (-26.18%); 52w low $274.80 (+30.50%) |
-| Trend | -10.87% vs SMA200, -12.35% vs SMA50, -3.11% vs SMA20 |
+| Price vs 52-week range | Close $358.41; 52w high $485.80 (-26.22%); 52w low $274.80 (+30.43%) |
+| Trend | -10.92% vs SMA200, -12.39% vs SMA50, -3.16% vs SMA20 |
 | Momentum | RSI(14) 44.2 (neutral) |
 | Volatility | ATR(14) 19.97 (~5.6% of price); beta 1.24 |
-| Setup perspective | -26.18% from 52w high — base needs to rebuild. |
+| Setup perspective | -26.22% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +1.5% |
+| Week | +1.4% |
 | Month | -9.4% |
 | Quarter | -16.2% |
 | Half Y | -13.2% |
-| 1Y | +22.7% |
-| YTD | +13.1% |
+| 1Y | +22.6% |
+| YTD | +13.0% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 | Revenue (ttm) | $4.94T | Revenue growth 50.90% y/y |
 | Profitability | Gross 65.85%, operating 57.96%, net 51.12% | ROA 20.58%, ROE 41.86% |
 | Balance sheet | Cash $4.02T, debt $1.07T | Current ratio 2.58, debt/equity 15.19 |
-| Valuation | P/E 23.24, forward P/E 15.31, P/S 0.38, P/B 68.88 | EV/Sales 2.57, EV/EBITDA 3.53 |
+| Valuation | P/E 23.23, forward P/E 15.31, P/S 0.38, P/B 68.84 | EV/Sales 2.57, EV/EBITDA 3.53 |
 | Growth expectations | Earnings growth 68.70%, EPS q/q 68.70% | Analyst mean target $590.09 (20 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -111,21 +111,21 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $358.60 | EV/Sales | 2.57 |
+| Price | $358.41 | EV/Sales | 2.57 |
 | Market cap | $1.86T | EV/EBITDA | 3.53 |
 | Beta | 1.24 | Gross margin | 65.85% |
 | RSI(14) | 44.2 | Operating margin | 57.96% |
 | ATR(14) | 19.97 | Profit margin | 51.12% |
-| SMA20 dist | -3.11% | ROA | 20.58% |
-| SMA50 dist | -12.35% | ROE | 41.86% |
-| SMA200 dist | -10.87% | Revenue (ttm) | $4.94T |
+| SMA20 dist | -3.16% | ROA | 20.58% |
+| SMA50 dist | -12.39% | ROE | 41.86% |
+| SMA200 dist | -10.92% | Revenue (ttm) | $4.94T |
 | 52W high | $485.80 | Revenue growth y/y | 50.90% |
 | 52W low | $274.80 | Inst. ownership | 15.42% |
-| P/E (ttm) | 23.24 | Insider ownership | 0.02% |
+| P/E (ttm) | 23.23 | Insider ownership | 0.02% |
 | Forward P/E | 15.31 | Short float | 0.69% |
 | PEG (trailing) | — | Avg volume | 13,622,235 |
 | P/S | 0.38 | Employees | 76,907 |
-| P/B | 68.88 | Analyst rec (1=buy..5=sell) | — |
+| P/B | 68.84 | Analyst rec (1=buy..5=sell) | — |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

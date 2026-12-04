@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-04T11:25:23+00:00",
-  "as_of_local": "2026-12-04 11:25:23 UTC",
+  "as_of_utc": "2026-12-04T11:30:24+00:00",
+  "as_of_local": "2026-12-04 11:30:24 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AVAV"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -313,34 +315,6 @@
       ]
     },
     {
-      "symbol": "AVAV",
-      "name": "AeroVironment",
-      "price": 108.66,
-      "previous_close": 103.71,
-      "change_pct": 4.77,
-      "market_cap": 5522177665.430969,
-      "headlines": [
-        {
-          "title": "Ondas Gains 5% as It Unveils Palantir-Backed AI Battle Planning Platform; Red Cat Climbs 7%, Unusual Machines Rises 6%",
-          "url": "https://finance.yahoo.com/technology/ai/articles/ondas-gains-5-unveils-palantir-175102889.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-03T17:51:02Z"
-        },
-        {
-          "title": "Can AVAV's $315M Award Strengthen Its Defense Production Business?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/avavs-315m-award-strengthen-defense-144600420.html",
-          "publisher": "Zacks",
-          "published": "2026-12-03T14:46:00Z"
-        },
-        {
-          "title": "AeroVironment (AVAV) Q2 Earnings on the Horizon: Analysts' Insights on Key Performance Measures",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/aerovironment-avav-q2-earnings-horizon-131514781.html",
-          "publisher": "Zacks",
-          "published": "2026-12-03T13:15:14Z"
-        }
-      ]
-    },
-    {
       "symbol": "SYNA",
       "name": "Synaptics",
       "price": 116.0,
@@ -436,8 +410,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": -6.05,
+          "price": 9743.0,
           "currency": "JPY"
         },
         {
@@ -526,8 +500,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": -6.05,
+        "price": 9743.0,
         "currency": "JPY"
       },
       {
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 51207.97,
-      "change_pct": -2.94
+      "price": 50926.39,
+      "change_pct": -3.48
     },
     {
       "label": "Gold",
-      "price": 3672.1,
-      "change_pct": -2.62
+      "price": 3674.0,
+      "change_pct": -2.57
     },
     {
       "label": "Nasdaq100",

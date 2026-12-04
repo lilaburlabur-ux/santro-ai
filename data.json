@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-04T08:21:41+00:00",
-  "as_of_local": "2026-12-04 08:21:41 UTC",
+  "as_of_utc": "2026-12-04T08:24:48+00:00",
+  "as_of_local": "2026-12-04 08:24:48 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "MRVL"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -225,34 +227,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/smart-money-billionaire-investor-ray-144201878.html",
           "publisher": "Motley Fool",
           "published": "2026-12-03T14:42:01Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MRVL",
-      "name": "Marvell Technology",
-      "price": 161.45,
-      "previous_close": 153.92,
-      "change_pct": 4.89,
-      "market_cap": 145301445353.4851,
-      "headlines": [
-        {
-          "title": "The Zacks Analyst Blog Highlights Eli Lilly, Mastercard, Marvell and Spruce Power",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-eli-070500739.html",
-          "publisher": "Zacks",
-          "published": "2026-12-04T07:05:00Z"
-        },
-        {
-          "title": "Credo Technology Is Down 40% in a Year as Revenue Doubles. Time to Buy?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/credo-technology-down-40-revenue-225353299.html",
-          "publisher": "TIKR",
-          "published": "2026-12-03T22:53:53Z"
-        },
-        {
-          "title": "Marvell (MRVL) Makes a Buy Case Even for the Reluctant AI Bull",
-          "url": "https://finance.yahoo.com/technology/ai/articles/marvell-mrvl-makes-buy-case-222802549.html",
-          "publisher": "TipRanks",
-          "published": "2026-12-03T22:28:02Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 50405.57,
-      "change_pct": -4.46
+      "price": 50253.23,
+      "change_pct": -4.75
     },
     {
       "label": "Gold",
-      "price": 3665.1,
-      "change_pct": -2.81
+      "price": 3663.0,
+      "change_pct": -2.86
     },
     {
       "label": "Nasdaq100",

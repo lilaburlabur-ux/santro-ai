@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-04T05:07:49+00:00",
-  "as_of_local": "2026-12-04 05:07:49 UTC",
+  "as_of_utc": "2026-12-04T05:22:58+00:00",
+  "as_of_local": "2026-12-04 05:22:58 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "LSCC"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -287,6 +285,34 @@
       ]
     },
     {
+      "symbol": "LSCC",
+      "name": "Lattice Semiconductor",
+      "price": 143.97,
+      "previous_close": 121.92,
+      "change_pct": 18.09,
+      "market_cap": 20476232906.885345,
+      "headlines": [
+        {
+          "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
+          "url": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-03T20:11:23Z"
+        },
+        {
+          "title": "Lattice Semiconductor Soars 16% on NSA Encryption Warning: Cloudflare CEO Warns \u201cDo Not Ignore This\u201d",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-soars-16-nsa-193605976.html",
+          "publisher": "TIKR",
+          "published": "2026-12-03T19:36:05Z"
+        },
+        {
+          "title": "Why Lattice Semiconductor Could Cash In on a Security Overhaul of AI Data Centers",
+          "url": "https://www.barrons.com/articles/lattice-semiconductor-stock-chips-ai-data-centers-0c9a904b?siteid=yhoof2&yptr=yahoo",
+          "publisher": "Barrons.com",
+          "published": "2026-12-03T17:48:00Z"
+        }
+      ]
+    },
+    {
       "symbol": "AVAV",
       "name": "AeroVironment",
       "price": 108.66,
@@ -392,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": -3.22,
-          "price": 1294000.0,
+          "change_pct": -4.56,
+          "price": 1276000.0,
           "currency": "KRW"
         },
         {
@@ -401,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": -2.84,
-          "price": 195300.0,
+          "change_pct": -3.63,
+          "price": 193700.0,
           "currency": "KRW"
         },
         {
@@ -410,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -3.63,
-          "price": 9994.0,
+          "change_pct": -4.1,
+          "price": 9945.0,
           "currency": "JPY"
         },
         {
@@ -419,8 +445,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 12.27,
+          "price": 101.12,
           "currency": "USD"
         },
         {
@@ -446,8 +472,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": -2.71,
-          "price": 359.0,
+          "change_pct": -2.85,
+          "price": 358.5,
           "currency": "TWD"
         },
         {
@@ -482,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": -3.22,
-        "price": 1294000.0,
+        "change_pct": -4.56,
+        "price": 1276000.0,
         "currency": "KRW"
       },
       {
@@ -491,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": -2.84,
-        "price": 195300.0,
+        "change_pct": -3.63,
+        "price": 193700.0,
         "currency": "KRW"
       },
       {
@@ -500,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -3.63,
-        "price": 9994.0,
+        "change_pct": -4.1,
+        "price": 9945.0,
         "currency": "JPY"
       },
       {
@@ -509,8 +535,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 12.27,
+        "price": 101.12,
         "currency": "USD"
       },
       {
@@ -536,8 +562,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": -2.71,
-        "price": 359.0,
+        "change_pct": -2.85,
+        "price": 358.5,
         "currency": "TWD"
       },
       {
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 51503.48,
-      "change_pct": -12.51
+      "price": 51728.03,
+      "change_pct": -12.13
     },
     {
       "label": "Gold",
-      "price": 3770.9,
-      "change_pct": 2.48
+      "price": 3693.9,
+      "change_pct": -2.04
     },
     {
       "label": "Nasdaq100",

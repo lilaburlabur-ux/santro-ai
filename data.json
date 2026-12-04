@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-04T00:04:30+00:00",
-  "as_of_local": "2026-12-04 00:04:30 UTC",
+  "as_of_utc": "2026-12-04T00:09:34+00:00",
+  "as_of_local": "2026-12-04 00:09:34 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AMD"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -119,6 +117,34 @@
       ]
     },
     {
+      "symbol": "AMD",
+      "name": "AMD",
+      "price": 490.43,
+      "previous_close": 457.75,
+      "change_pct": 7.14,
+      "market_cap": 811693796844.3276,
+      "headlines": [
+        {
+          "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
+          "url": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-03T20:11:23Z"
+        },
+        {
+          "title": "AI Threatens to Swallow the Crypto Trade",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026/card/ai-threatens-to-swallow-the-crypto-trade-1fougY0sfMAnzPdDS0RN?siteid=yhoof2&yptr=yahoo",
+          "publisher": "The Wall Street Journal",
+          "published": "2026-12-03T22:45:43Z"
+        },
+        {
+          "title": "Nvidia admits its chips reach China: What that costs shareholders",
+          "url": "https://finance.yahoo.com/video/nvidia-admits-its-chips-reach-china-what-that-costs-shareholders-221302172.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-03T22:13:02Z"
+        }
+      ]
+    },
+    {
       "symbol": "INTC",
       "name": "Intel",
       "price": 63.06,
@@ -167,10 +193,10 @@
           "published": "2026-12-03T19:02:46Z"
         },
         {
-          "title": "ARM's Annualized Contract Value Hits $1.79B: More Growth Ahead?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/arms-annualized-contract-value-hits-165200912.html",
-          "publisher": "Zacks",
-          "published": "2026-12-03T16:52:00Z"
+          "title": "Marvell Rallies 6% as Chip Stocks Rebound During Huang\u2019s Senate Testimony; Arm and Applied Materials Gain 5%",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-rallies-6-chip-stocks-165311153.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-03T16:53:11Z"
         }
       ]
     },
@@ -419,8 +445,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 12.27,
+          "price": 101.12,
           "currency": "USD"
         },
         {
@@ -509,8 +535,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 12.27,
+        "price": 101.12,
         "currency": "USD"
       },
       {
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 52756.61,
-      "change_pct": -10.38
+      "price": 52708.08,
+      "change_pct": -10.46
     },
     {
       "label": "Gold",
-      "price": 3756.3,
-      "change_pct": 2.09
+      "price": 3752.5,
+      "change_pct": 1.98
     },
     {
       "label": "Nasdaq100",

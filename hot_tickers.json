@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-04T07:01:21+00:00",
+  "as_of": "2026-12-04T08:09:49+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -25,22 +25,6 @@
   },
   {
    "rank": 2,
-   "ticker": "PANW",
-   "company": "Palo Alto Networks Inc",
-   "move_pct": 14.17,
-   "price": 461.91,
-   "volume": 20013300,
-   "volume_vs_avg": "~3x",
-   "heat_score": 88,
-   "direction": "up",
-   "why": "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-fall%2C-techs.html",
-   "published": "2026-12-04T04:08:35+00:00",
-   "sector": "Cybersecurity"
-  },
-  {
-   "rank": 3,
    "ticker": "LSCC",
    "company": "Lattice Semiconductor Corp",
    "move_pct": 18.09,
@@ -56,23 +40,23 @@
    "sector": "AI Chips & Compute"
   },
   {
-   "rank": 4,
-   "ticker": "IBM",
-   "company": "International Business Machines Corp",
-   "move_pct": 8.71,
-   "price": 274.67,
-   "volume": 13605300,
-   "volume_vs_avg": "~3x",
-   "heat_score": 70,
+   "rank": 3,
+   "ticker": "FTNT",
+   "company": "Fortinet Inc",
+   "move_pct": 11.32,
+   "price": 164.58,
+   "volume": 10555400,
+   "volume_vs_avg": "~2x",
+   "heat_score": 74,
    "direction": "up",
-   "why": "IBM Shares Rip As Tech Giants Back Post-Quantum Security Acceleration: Analyst Calls It A \u2018Real Moment For IBM\u2019",
+   "why": "Fortinet (FTNT) Stock Looks Fully Priced On Future Cash Flow",
    "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/technology/ai/articles/ibm-shares-rip-tech-giants-032121295.html",
-   "published": "2026-12-04T03:21:21+00:00",
-   "sector": "Applied AI: Industrial, Defense & Vertical"
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/fortinet-ftnt-stock-looks-fully-071625809.html",
+   "published": "2026-12-04T07:16:25+00:00",
+   "sector": "Cybersecurity"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "ticker": "CSCO",
    "company": "Cisco Systems Inc",
    "move_pct": 7.51,
@@ -88,7 +72,7 @@
    "sector": "Chip Equipment & AI Hardware"
   },
   {
-   "rank": 6,
+   "rank": 5,
    "ticker": "AMD",
    "company": "Advanced Micro Devices Inc",
    "move_pct": 7.14,
@@ -102,6 +86,22 @@
    "source_url": "https://finance.yahoo.com/markets/stocks/articles/nvda-crwv-orcl-amd-avgo-061013471.html",
    "published": "2026-12-04T06:10:13+00:00",
    "sector": "AI Chips & Compute"
+  },
+  {
+   "rank": 6,
+   "ticker": "SKHY",
+   "company": "SK hynix Inc (ADR)",
+   "move_pct": 6.88,
+   "price": 140.42,
+   "volume": 17387500,
+   "volume_vs_avg": "~0.7x",
+   "heat_score": 43,
+   "direction": "up",
+   "why": "Amazon Reportedly Eyes Samsung And SKHY For Trainium4 \u2014 Analyst Sees TSMC Moment In Memory\u2019s Next Downturn",
+   "catalyst_type": "momentum_narrative",
+   "source_url": "https://finance.yahoo.com/technology/ai/articles/amazon-reportedly-eyes-samsung-skhy-073142598.html",
+   "published": "2026-12-04T07:31:42+00:00",
+   "sector": "Chip Equipment & AI Hardware"
   },
   {
    "rank": 7,

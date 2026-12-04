@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-04T08:50:06+00:00",
-  "as_of_local": "2026-12-04 08:50:06 UTC",
+  "as_of_utc": "2026-12-04T08:55:11+00:00",
+  "as_of_local": "2026-12-04 08:55:11 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "NXPI"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -255,6 +253,34 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/marvell-mrvl-makes-buy-case-222802549.html",
           "publisher": "TipRanks",
           "published": "2026-12-03T22:28:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NXPI",
+      "name": "NXP Semiconductors",
+      "price": 286.82,
+      "previous_close": 263.51,
+      "change_pct": 8.85,
+      "market_cap": 72293839864.25122,
+      "headlines": [
+        {
+          "title": "NXP Semiconductors Sees Backlog Grow, Targets $2 Billion in Software-Defined Vehicle Revenue",
+          "url": "https://finance.yahoo.com/technology/articles/nxp-semiconductors-sees-backlog-grow-211227167.html",
+          "publisher": "MarketBeat",
+          "published": "2026-12-03T21:12:27Z"
+        },
+        {
+          "title": "ASE Technology Soars 5%, Amkor Up 5% as Chip Stocks Rebound",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ase-technology-soars-5-amkor-181504371.html",
+          "publisher": "TIKR",
+          "published": "2026-12-03T18:15:04Z"
+        },
+        {
+          "title": "Goldman shuffles chip ratings: Micron, MKS up; NXP, Onsemi, Camtek down",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-shuffles-chip-ratings-micron-135916467.html",
+          "publisher": "Investing.com",
+          "published": "2026-12-03T13:59:16Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 50543.87,
-      "change_pct": -4.2
+      "price": 50705.4,
+      "change_pct": -3.9
     },
     {
       "label": "Gold",
-      "price": 3670.7,
-      "change_pct": -2.66
+      "price": 3671.3,
+      "change_pct": -2.64
     },
     {
       "label": "Nasdaq100",

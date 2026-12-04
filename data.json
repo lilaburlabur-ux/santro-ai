@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-04T13:02:08+00:00",
-  "as_of_local": "2026-12-04 13:02:08 UTC",
+  "as_of_utc": "2026-12-04T13:07:09+00:00",
+  "as_of_local": "2026-12-04 13:07:09 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "LSCC"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -13,7 +15,7 @@
       "market_cap": 3635813966857.91,
       "headlines": [
         {
-          "title": "Goldman loves Nvidia. But don't expect the stock to beat its peers anytime soon",
+          "title": "Goldman loves Nvidia. But don't expect the stock to beat its peers anytime soon.",
           "url": "https://finance.yahoo.com/markets/article/goldman-loves-nvidia-but-dont-expect-the-stock-to-beat-its-peers-anytime-soon-114949292.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-04T11:49:49Z"
@@ -41,6 +43,12 @@
       "market_cap": 1950373106082.2622,
       "headlines": [
         {
+          "title": "Apple and Nvidia Can't Make Their Chips Without This Foundry Company. Here's Why Its Stock Could Soar.",
+          "url": "https://finance.yahoo.com/technology/articles/apple-nvidia-cant-chips-without-125502215.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-04T12:55:02Z"
+        },
+        {
           "title": "Here's how TSMC's expansion is going in north Phoenix",
           "url": "https://finance.yahoo.com/video/heres-tsmcs-expansion-going-north-120229542.html",
           "publisher": "AZCentral | The Arizona Republic",
@@ -51,12 +59,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-taiwan-semiconductor-manufacturing-093507597.html",
           "publisher": "MT Newswires",
           "published": "2026-12-04T09:35:07Z"
-        },
-        {
-          "title": "The Zacks Analyst Blog Highlights Salesforce, Cisco, CrowdStrike, Taiwan Semiconductor, MongoDB and Zscaler",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-salesforce-074600231.html",
-          "publisher": "Zacks",
-          "published": "2026-12-04T07:46:00Z"
         }
       ]
     },
@@ -97,6 +99,12 @@
       "market_cap": 863798477915.9427,
       "headlines": [
         {
+          "title": "What Is Driving The Move In Micron Stock?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/driving-move-micron-stock-124014221.html",
+          "publisher": "Trefis",
+          "published": "2026-12-04T12:40:14Z"
+        },
+        {
           "title": "Should You Buy Micron Stock Before Dec. 17?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/buy-micron-stock-dec-17-122002548.html",
           "publisher": "Motley Fool",
@@ -107,12 +115,6 @@
           "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-04T09:04:32Z"
-        },
-        {
-          "title": "Micron Stock Gets Stunning Upgrade at Goldman Sachs",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-gets-stunning-upgrade-120216717.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-04T12:02:16Z"
         }
       ]
     },
@@ -281,34 +283,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/ase-technology-soars-5-amkor-181504371.html",
           "publisher": "TIKR",
           "published": "2026-12-03T18:15:04Z"
-        }
-      ]
-    },
-    {
-      "symbol": "LSCC",
-      "name": "Lattice Semiconductor",
-      "price": 143.97,
-      "previous_close": 121.92,
-      "change_pct": 18.09,
-      "market_cap": 20476232906.885345,
-      "headlines": [
-        {
-          "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
-          "url": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-03T20:11:23Z"
-        },
-        {
-          "title": "Lattice Semiconductor Soars 16% on NSA Encryption Warning: Cloudflare CEO Warns \u201cDo Not Ignore This\u201d",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-soars-16-nsa-193605976.html",
-          "publisher": "TIKR",
-          "published": "2026-12-03T19:36:05Z"
-        },
-        {
-          "title": "Why Lattice Semiconductor Could Cash In on a Security Overhaul of AI Data Centers",
-          "url": "https://www.barrons.com/articles/lattice-semiconductor-stock-chips-ai-data-centers-0c9a904b?siteid=yhoof2&yptr=yahoo",
-          "publisher": "Barrons.com",
-          "published": "2026-12-03T17:48:00Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 51900.64,
-      "change_pct": -1.63
+      "price": 51825.09,
+      "change_pct": -1.77
     },
     {
       "label": "Gold",
-      "price": 3674.4,
-      "change_pct": -2.56
+      "price": 3671.5,
+      "change_pct": -2.64
     },
     {
       "label": "Nasdaq100",

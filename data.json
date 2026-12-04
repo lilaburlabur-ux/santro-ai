@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-04T09:46:03+00:00",
-  "as_of_local": "2026-12-04 09:46:03 UTC",
+  "as_of_utc": "2026-12-04T09:51:07+00:00",
+  "as_of_local": "2026-12-04 09:51:07 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -13,6 +13,12 @@
       "market_cap": 3635813966857.91,
       "headlines": [
         {
+          "title": "Nvidia says CEO Huang's testimony shows commitment to 'promote national security'",
+          "url": "https://finance.yahoo.com/technology/article/nvidia-says-ceo-huangs-testimony-shows-commitment-to-promote-national-security-211808178.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-03T21:18:08Z"
+        },
+        {
           "title": "Nvidia admits its chips reach China: What that costs shareholders",
           "url": "https://finance.yahoo.com/video/nvidia-admits-its-chips-reach-china-what-that-costs-shareholders-221302172.html",
           "publisher": "Yahoo Finance Video",
@@ -23,12 +29,6 @@
           "url": "https://finance.yahoo.com/video/why-trump-is-backing-away-from-being-jensen-huangs-political-shield-220024450.html",
           "publisher": "Yahoo Finance Video",
           "published": "2026-12-03T22:00:24Z"
-        },
-        {
-          "title": "What to make of Jensen Huang's admission on Chinese smuggling",
-          "url": "https://finance.yahoo.com/video/what-to-make-of-jensen-huangs-admission-on-chinese-smuggling-212531744.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-03T21:25:31Z"
         }
       ]
     },
@@ -445,8 +445,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 12.27,
-          "price": 101.12,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -535,8 +535,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 12.27,
-        "price": 101.12,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 50677.53,
-      "change_pct": -3.95
+      "price": 50626.79,
+      "change_pct": -4.04
     },
     {
       "label": "Gold",
-      "price": 3662.5,
-      "change_pct": -2.87
+      "price": 3662.4,
+      "change_pct": -2.88
     },
     {
       "label": "Nasdaq100",

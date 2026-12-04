@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-04T12:36:43+00:00",
-  "as_of_local": "2026-12-04 12:36:43 UTC",
+  "as_of_utc": "2026-12-04T12:41:44+00:00",
+  "as_of_local": "2026-12-04 12:41:44 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "SYNA"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -341,34 +343,6 @@
       ]
     },
     {
-      "symbol": "SYNA",
-      "name": "Synaptics",
-      "price": 116.0,
-      "previous_close": 116.43,
-      "change_pct": -0.37,
-      "market_cap": 4608507856.0,
-      "headlines": [
-        {
-          "title": "This Overlooked Technology Stock Could Deliver Surprising Growth Through 2030",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/overlooked-technology-stock-could-deliver-180313265.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-03T18:03:13Z"
-        },
-        {
-          "title": "Oil And Natural Gas (NSEI:ONGC) Stock Fair Value Edges Lower On Mixed Analyst Views",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/oil-natural-gas-nsei-ongc-232246901.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-02T23:22:46Z"
-        },
-        {
-          "title": "ON Semiconductor (ON) Stock Looks Rich Based On Cash Flow",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/semiconductor-stock-looks-rich-based-043032340.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-02T04:30:32Z"
-        }
-      ]
-    },
-    {
       "symbol": "CEVA",
       "name": "CEVA",
       "price": 26.74,
@@ -579,14 +553,19 @@
   },
   "tape": [
     {
+      "label": "SPX",
+      "price": 7405.98,
+      "change_pct": 0.06
+    },
+    {
       "label": "BTC",
-      "price": 51961.88,
-      "change_pct": -1.51
+      "price": 51979.45,
+      "change_pct": -1.48
     },
     {
       "label": "Gold",
-      "price": 3667.4,
-      "change_pct": -2.74
+      "price": 3668.7,
+      "change_pct": -2.71
     },
     {
       "label": "Nasdaq100",

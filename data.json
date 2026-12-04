@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-04T23:25:10+00:00",
-  "as_of_local": "2026-12-04 23:25:10 UTC",
+  "as_of_utc": "2026-12-04T23:31:04+00:00",
+  "as_of_local": "2026-12-04 23:31:04 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -13,6 +13,12 @@
       "market_cap": 3351845011047.3633,
       "headlines": [
         {
+          "title": "Nvidia delays 10-Q report after revealing a breakdown in internal safeguards. What else don't investors know?",
+          "url": "https://finance.yahoo.com/technology/article/nvidia-delays-10-q-report-after-revealing-a-breakdown-in-internal-safeguards-what-else-dont-investors-know-232919684.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-04T23:29:19Z"
+        },
+        {
           "title": "Nvidia delays quarterly filing, citing CEO Jensen Huang's affairs with employees",
           "url": "https://finance.yahoo.com/technology/article/nvidia-delays-quarterly-filing-citing-ceo-jensen-huangs-affairs-with-employees-222314847.html",
           "publisher": "Yahoo Finance",
@@ -23,12 +29,6 @@
           "url": "https://finance.yahoo.com/markets/article/nvidia-is-2026s-worst-chip-stock-as-micron-races-ahead-172914824.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-04T17:28:56Z"
-        },
-        {
-          "title": "Three money managers who won't touch crypto, and one who will",
-          "url": "https://finance.yahoo.com/video/three-money-managers-who-wont-touch-crypto-and-one-who-will-185205292.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-04T18:52:05Z"
         }
       ]
     },
@@ -401,8 +401,8 @@
     {
       "symbol": "DRAM",
       "name": "Roundhill Memory ETF",
-      "price": 42.23,
-      "change_pct": -5.25,
+      "price": null,
+      "change_pct": 0.0,
       "holdings": [
         {
           "symbol": "MU",
@@ -491,8 +491,8 @@
   "etf": {
     "symbol": "DRAM",
     "name": "Roundhill Memory ETF",
-    "price": 42.23,
-    "change_pct": -5.25,
+    "price": null,
+    "change_pct": 0.0,
     "holdings": [
       {
         "symbol": "MU",
@@ -585,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 45037.1,
-      "change_pct": -14.64
+      "price": 44797.94,
+      "change_pct": -15.09
     },
     {
       "label": "Gold",

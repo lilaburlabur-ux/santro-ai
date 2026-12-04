@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-04T08:55:11+00:00",
-  "as_of_local": "2026-12-04 08:55:11 UTC",
+  "as_of_utc": "2026-12-04T09:00:09+00:00",
+  "as_of_local": "2026-12-04 09:00:09 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "MU"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -41,6 +43,12 @@
       "market_cap": 1950373106082.2622,
       "headlines": [
         {
+          "title": "The Zacks Analyst Blog Highlights Salesforce, Cisco, CrowdStrike, Taiwan Semiconductor, MongoDB and Zscaler",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-salesforce-074600231.html",
+          "publisher": "Zacks",
+          "published": "2026-12-04T07:46:00Z"
+        },
+        {
           "title": "Amazon Reportedly Eyes Samsung And SKHY For Trainium4 \u2014 Analyst Sees TSMC Moment In Memory\u2019s Next Downturn",
           "url": "https://finance.yahoo.com/technology/ai/articles/amazon-reportedly-eyes-samsung-skhy-073142598.html",
           "publisher": "Stocktwits",
@@ -51,12 +59,6 @@
           "url": "https://finance.yahoo.com/video/nvidia-admits-its-chips-reach-china-what-that-costs-shareholders-221302172.html",
           "publisher": "Yahoo Finance Video",
           "published": "2026-12-03T22:13:02Z"
-        },
-        {
-          "title": "Taiwan Semiconductor Is Up 24% This Year. Can TSM Stock Hit Wall Street\u2019s $590 Target by 2028?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-24-tsm-stock-191244235.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-03T19:12:44Z"
         }
       ]
     },
@@ -85,34 +87,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/worlds-biggest-tech-stocks-down-043120137.html",
           "publisher": "Motley Fool",
           "published": "2026-12-04T04:31:20Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "price": 761.1,
-      "previous_close": 719.51,
-      "change_pct": 5.78,
-      "market_cap": 863798477915.9427,
-      "headlines": [
-        {
-          "title": "This 1 Projection Could Be Why Micron Is the Best-Performing S&P 500 Stock of 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/1-projection-could-why-micron-052002118.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-04T05:20:02Z"
-        },
-        {
-          "title": "Elon Musk\u2019s Tesla chip cut sends major signal on Micron stock",
-          "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-tesla-chip-cut-231700071.html",
-          "publisher": "TheStreet",
-          "published": "2026-12-03T23:17:00Z"
-        },
-        {
-          "title": "Micron (MU): Is Wall Street Underestimating the AI Memory Supercycle?",
-          "url": "https://finance.yahoo.com/technology/ai/articles/micron-mu-wall-street-underestimating-230822562.html",
-          "publisher": "Insider Monkey",
-          "published": "2026-12-03T23:08:22Z"
         }
       ]
     },
@@ -409,8 +383,8 @@
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": 5.78,
-          "price": 761.1,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -445,8 +419,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 12.27,
-          "price": 101.12,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -499,8 +473,8 @@
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": 5.78,
-        "price": 761.1,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -535,8 +509,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 12.27,
-        "price": 101.12,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 50705.4,
-      "change_pct": -3.9
+      "price": 51091.39,
+      "change_pct": -3.16
     },
     {
       "label": "Gold",
-      "price": 3671.3,
-      "change_pct": -2.64
+      "price": 3661.0,
+      "change_pct": -2.91
     },
     {
       "label": "Nasdaq100",

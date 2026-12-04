@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-04T21:43:34+00:00",
-  "as_of_local": "2026-12-04 21:43:34 UTC",
+  "as_of_utc": "2026-12-04T21:48:46+00:00",
+  "as_of_local": "2026-12-04 21:48:46 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -125,6 +125,12 @@
       "market_cap": 746666306847.3446,
       "headlines": [
         {
+          "title": "Why Arm Holdings Stock Was Falling Today",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-arm-holdings-stock-falling-213107369.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-04T21:31:07Z"
+        },
+        {
           "title": "This Is the Year's Top Stock -- and It's Not Even Close",
           "url": "https://finance.yahoo.com/markets/stocks/articles/years-top-stock-not-even-211717755.html",
           "publisher": "Motley Fool",
@@ -135,12 +141,6 @@
           "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-04T09:04:32Z"
-        },
-        {
-          "title": "AMD Stock Is Down Around 30% From Its All-Time High. Is It Time to Buy This Beaten-Down AI Giant?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/amd-stock-down-around-30-205302999.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-04T20:53:02Z"
         }
       ]
     },
@@ -209,6 +209,12 @@
       "market_cap": 172687299346.92383,
       "headlines": [
         {
+          "title": "Why Arm Holdings Stock Was Falling Today",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-arm-holdings-stock-falling-213107369.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-04T21:31:07Z"
+        },
+        {
           "title": "Arm Holdings Stocks Tumble 9.85% as OpenAI Report Hits AI Chip Designers",
           "url": "https://finance.yahoo.com/technology/ai/articles/arm-holdings-stocks-tumble-9-183452347.html",
           "publisher": "GuruFocus.com",
@@ -219,12 +225,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/arm-sinks-9-openai-revenue-171341031.html",
           "publisher": "TIKR",
           "published": "2026-12-04T17:13:41Z"
-        },
-        {
-          "title": "Short Seller Hunterbrook Is Betting Against Arm Stock",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/short-seller-hunterbrook-betting-against-154834540.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-04T15:48:34Z"
         }
       ]
     },
@@ -427,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": -6.07,
+          "price": 188800.0,
           "currency": "KRW"
         },
         {
@@ -517,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": -6.07,
+        "price": 188800.0,
         "currency": "KRW"
       },
       {
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 48126.82,
-      "change_pct": -8.78
+      "price": 48042.07,
+      "change_pct": -8.94
     },
     {
       "label": "Gold",
-      "price": 3812.6,
-      "change_pct": 1.11
+      "price": 3814.5,
+      "change_pct": 1.16
     },
     {
       "label": "Nasdaq100",

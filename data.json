@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-04T14:23:48+00:00",
-  "as_of_local": "2026-12-04 14:23:48 UTC",
+  "as_of_utc": "2026-12-04T14:28:49+00:00",
+  "as_of_local": "2026-12-04 14:28:49 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AVGO"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -25,10 +27,10 @@
           "published": "2026-12-04T11:49:49Z"
         },
         {
-          "title": "How much regulatory risk does Nvidia face after Huang\u2019s Senate testimony?",
-          "url": "https://finance.yahoo.com/technology/ai/articles/much-regulatory-risk-does-nvidia-141905190.html",
-          "publisher": "Investing.com",
-          "published": "2026-12-04T14:19:05Z"
+          "title": "Nvidia Reportedly Delays 10-Q Filing After Huang's Congressional Grilling",
+          "url": "https://www.investors.com/news/technology/nvidia-stock-delayed-10-q-jensen-huang-congress/?src=A00220&yptr=yahoo",
+          "publisher": "Investor's Business Daily",
+          "published": "2026-12-04T14:23:27Z"
         }
       ]
     },
@@ -47,44 +49,16 @@
           "published": "2026-12-04T14:18:11Z"
         },
         {
+          "title": "2 AI Infrastructure Stocks That Could Help Make You a Fortune",
+          "url": "https://finance.yahoo.com/technology/ai/articles/2-ai-infrastructure-stocks-could-141502980.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-04T14:15:02Z"
+        },
+        {
           "title": "Trump Heads to TSMC\u2019s Arizona Plant Today. Taiwan Semiconductor Slides 3% as a Report on OpenAI\u2019s Revenue Rattles Chip Stocks",
           "url": "https://finance.yahoo.com/technology/ai/articles/trump-heads-tsmc-arizona-plant-141358660.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-04T14:13:58Z"
-        },
-        {
-          "title": "Here is What to Know Beyond Why Taiwan Semiconductor Manufacturing Company Ltd. (TSM) is a Trending Stock",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-taiwan-semiconductor-130005002.html",
-          "publisher": "Zacks",
-          "published": "2026-12-04T13:00:05Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AVGO",
-      "name": "Broadcom",
-      "price": 344.08,
-      "previous_close": 340.36,
-      "change_pct": 1.09,
-      "market_cap": 1642510499850.1663,
-      "headlines": [
-        {
-          "title": "Michael Wilson Added Broadcom to Morgan Stanley\u2019s Buy List Monday. Today It\u2019s Down 5% as OpenAI\u2019s Revenue Report Hits AI Chips",
-          "url": "https://finance.yahoo.com/technology/ai/articles/michael-wilson-added-broadcom-morgan-141811275.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-04T14:18:11Z"
-        },
-        {
-          "title": "Nasdaq Composite Today: Tech Wobbles After OpenAI Swings and Misses on Revenue",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-composite-today-tech-wobbles-141733249.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-04T14:17:33Z"
-        },
-        {
-          "title": "OpenAI revenue worries rattle AI trade, chip and neocloud stocks tumble",
-          "url": "https://finance.yahoo.com/markets/article/openai-revenue-worries-rattles-ai-trade-chips-and-neocloud-stocks-tumble-132809991.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-04T13:28:09Z"
         }
       ]
     },
@@ -97,6 +71,12 @@
       "market_cap": 863798477915.9427,
       "headlines": [
         {
+          "title": "Should You Buy Micron Stock Before It Reports Earnings on Dec. 17?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/buy-micron-stock-reports-earnings-142002150.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-04T14:20:02Z"
+        },
+        {
           "title": "OpenAI revenue worries rattle AI trade, chip and neocloud stocks tumble",
           "url": "https://finance.yahoo.com/markets/article/openai-revenue-worries-rattles-ai-trade-chips-and-neocloud-stocks-tumble-132809991.html",
           "publisher": "Yahoo Finance",
@@ -107,12 +87,6 @@
           "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-04T09:04:32Z"
-        },
-        {
-          "title": "Micron Stock Falls. A New Memory Rival Is Listing on the U.S. Market.",
-          "url": "https://www.barrons.com/articles/micron-stock-price-memory-kioxia-44aaf2de?siteid=yhoof2&yptr=yahoo",
-          "publisher": "Barrons.com",
-          "published": "2026-12-04T13:16:00Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 51811.58,
-      "change_pct": -1.8
+      "price": 51691.63,
+      "change_pct": -2.03
     },
     {
       "label": "Gold",
-      "price": 3753.3,
-      "change_pct": -0.47
+      "price": 3736.8,
+      "change_pct": -0.9
     },
     {
       "label": "Nasdaq100",

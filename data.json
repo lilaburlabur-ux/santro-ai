@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-04T05:38:02+00:00",
-  "as_of_local": "2026-12-04 05:38:02 UTC",
+  "as_of_utc": "2026-12-04T05:43:10+00:00",
+  "as_of_local": "2026-12-04 05:43:10 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -153,6 +153,12 @@
       "market_cap": 335163907299.04175,
       "headlines": [
         {
+          "title": "3 AI Stocks With Revenue Growth Over 14%",
+          "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-051840083.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-04T05:18:40Z"
+        },
+        {
           "title": "3 Top Automation Stocks With Up To 82% Earnings Growth",
           "url": "https://finance.yahoo.com/markets/stocks/articles/3-top-automation-stocks-82-231608832.html",
           "publisher": "Simply Wall St.",
@@ -163,12 +169,6 @@
           "url": "https://finance.yahoo.com/video/nvidia-admits-its-chips-reach-china-what-that-costs-shareholders-221302172.html",
           "publisher": "Yahoo Finance Video",
           "published": "2026-12-03T22:13:02Z"
-        },
-        {
-          "title": "Intel (INTC) Stock May Trade At A Discount After Foundry Backup Talks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-stock-may-trade-201405793.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-03T20:14:05Z"
         }
       ]
     },
@@ -187,16 +187,16 @@
           "published": "2026-12-03T16:33:17Z"
         },
         {
+          "title": "3 AI Stocks With Revenue Growth Over 14%",
+          "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-051840083.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-04T05:18:40Z"
+        },
+        {
           "title": "Hunterbrook and Bear Cave allege SoftBank props up Arm amid AI debt strain",
           "url": "https://finance.yahoo.com/technology/ai/articles/hunterbrook-bear-cave-allege-softbank-190246951.html",
           "publisher": "Investing.com",
           "published": "2026-12-03T19:02:46Z"
-        },
-        {
-          "title": "Marvell Rallies 6% as Chip Stocks Rebound During Huang\u2019s Senate Testimony; Arm and Applied Materials Gain 5%",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-rallies-6-chip-stocks-165311153.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-03T16:53:11Z"
         }
       ]
     },
@@ -418,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": -5.2,
-          "price": 1267500.0,
+          "change_pct": -5.16,
+          "price": 1268000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": -4.43,
-          "price": 192100.0,
+          "change_pct": -4.58,
+          "price": 191800.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -5.73,
-          "price": 9776.0,
+          "change_pct": -6.09,
+          "price": 9738.0,
           "currency": "JPY"
         },
         {
@@ -445,8 +445,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 12.27,
+          "price": 101.12,
           "currency": "USD"
         },
         {
@@ -508,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": -5.2,
-        "price": 1267500.0,
+        "change_pct": -5.16,
+        "price": 1268000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": -4.43,
-        "price": 192100.0,
+        "change_pct": -4.58,
+        "price": 191800.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -5.73,
-        "price": 9776.0,
+        "change_pct": -6.09,
+        "price": 9738.0,
         "currency": "JPY"
       },
       {
@@ -535,8 +535,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 12.27,
+        "price": 101.12,
         "currency": "USD"
       },
       {
@@ -585,13 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 51622.63,
-      "change_pct": -12.31
-    },
-    {
-      "label": "Gold",
-      "price": 3689.7,
-      "change_pct": -2.15
+      "price": 51652.06,
+      "change_pct": -12.26
     },
     {
       "label": "Nasdaq100",

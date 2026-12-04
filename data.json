@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-04T11:15:17+00:00",
-  "as_of_local": "2026-12-04 11:15:17 UTC",
+  "as_of_utc": "2026-12-04T11:20:23+00:00",
+  "as_of_local": "2026-12-04 11:20:23 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "INTC"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -141,34 +143,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/why-nvidia-stock-down-today-105300115.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-04T10:53:00Z"
-        }
-      ]
-    },
-    {
-      "symbol": "INTC",
-      "name": "Intel",
-      "price": 63.06,
-      "previous_close": 60.5,
-      "change_pct": 4.23,
-      "market_cap": 335163907299.04175,
-      "headlines": [
-        {
-          "title": "Global AI chip stocks fall on report OpenAI revenue missed internal target",
-          "url": "https://finance.yahoo.com/technology/ai/articles/global-ai-chip-stocks-fall-104210466.html",
-          "publisher": "Investing.com",
-          "published": "2026-12-04T10:42:10Z"
-        },
-        {
-          "title": "Wall St futures retreat as OpenAI report rekindles AI concerns",
-          "url": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html",
-          "publisher": "Reuters",
-          "published": "2026-12-04T10:37:40Z"
-        },
-        {
-          "title": "Stocks to Watch: Nvidia, Sandisk, CoreWeave, Strategy",
-          "url": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026/card/stocks-to-watch-nvidia-sandisk-coreweave-strategy-2yYNOrMOyITZc8bOfuPj?siteid=yhoof2&yptr=yahoo",
-          "publisher": "The Wall Street Journal",
-          "published": "2026-12-04T10:35:49Z"
         }
       ]
     },
@@ -445,8 +419,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 12.27,
+          "price": 101.12,
           "currency": "USD"
         },
         {
@@ -535,8 +509,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 12.27,
+        "price": 101.12,
         "currency": "USD"
       },
       {
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 51198.69,
-      "change_pct": -2.96
+      "price": 51130.89,
+      "change_pct": -3.09
     },
     {
       "label": "Gold",
-      "price": 3668.8,
-      "change_pct": -2.71
+      "price": 3672.6,
+      "change_pct": -2.61
     },
     {
       "label": "Nasdaq100",

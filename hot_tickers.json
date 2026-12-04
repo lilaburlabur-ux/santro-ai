@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-04T11:15:30+00:00",
+  "as_of": "2026-12-04T11:30:54+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -9,26 +9,10 @@
  "hot_tickers": [
   {
    "rank": 1,
-   "ticker": "S",
-   "company": "SentinelOne Inc",
-   "move_pct": 12.57,
-   "price": 29.92,
-   "volume": 25000800,
-   "volume_vs_avg": "~2x",
-   "heat_score": 81,
-   "direction": "up",
-   "why": "SentinelOne (S) Backed Updated Encryption After NSA AI Warning",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/technology/ai/articles/sentinelone-backed-updated-encryption-nsa-071553938.html",
-   "published": "2026-12-04T07:15:53+00:00",
-   "sector": "Cybersecurity"
-  },
-  {
-   "rank": 2,
    "ticker": "PATH",
    "company": "UiPath Inc",
-   "move_pct": -11.65,
-   "price": 10.08,
+   "move_pct": -11.39,
+   "price": 10.11,
    "volume": 63714700,
    "volume_vs_avg": "~3x",
    "heat_score": 78,
@@ -40,7 +24,7 @@
    "sector": "AI Software & Cloud Infrastructure"
   },
   {
-   "rank": 3,
+   "rank": 2,
    "ticker": "MDB",
    "company": "MongoDB Inc",
    "move_pct": -2.87,
@@ -56,7 +40,7 @@
    "sector": "AI Software & Cloud Infrastructure"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "ticker": "LSCC",
    "company": "Lattice Semiconductor Corp",
    "move_pct": -6.18,
@@ -72,11 +56,11 @@
    "sector": "AI Chips & Compute"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "ticker": "AMD",
    "company": "Advanced Micro Devices Inc",
-   "move_pct": -6.2,
-   "price": 460.03,
+   "move_pct": -6.03,
+   "price": 460.85,
    "volume": 28118500,
    "volume_vs_avg": "~0.7x",
    "heat_score": 40,
@@ -88,11 +72,11 @@
    "sector": "AI Chips & Compute"
   },
   {
-   "rank": 6,
+   "rank": 5,
    "ticker": "ORCL",
    "company": "Oracle Corp",
-   "move_pct": -5.95,
-   "price": 101.28,
+   "move_pct": -5.8,
+   "price": 101.44,
    "volume": 26789900,
    "volume_vs_avg": "~0.7x",
    "heat_score": 39,
@@ -104,11 +88,11 @@
    "sector": "AI Software & Cloud Infrastructure"
   },
   {
-   "rank": 7,
+   "rank": 6,
    "ticker": "SKHY",
    "company": "SK hynix Inc (ADR)",
-   "move_pct": -5.92,
-   "price": 132.11,
+   "move_pct": -5.84,
+   "price": 132.22,
    "volume": 17387500,
    "volume_vs_avg": "~0.7x",
    "heat_score": 39,
@@ -120,7 +104,7 @@
    "sector": "Chip Equipment & AI Hardware"
   },
   {
-   "rank": 8,
+   "rank": 7,
    "ticker": "CRM",
    "company": "Salesforce Inc",
    "move_pct": -0.9,
@@ -129,10 +113,10 @@
    "volume_vs_avg": "~3x",
    "heat_score": 35,
    "direction": "down",
-   "why": "Jensen Huang\u2019s Grilling By Congress, AI Encryption Warning And Salesforce Results Kept Investors Busy",
-   "catalyst_type": "earnings",
-   "source_url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-grilling-congress-ai-094208155.html",
-   "published": "2026-12-04T09:42:08+00:00",
+   "why": "Why Salesforce Stock Looks Cheap After The Drop",
+   "catalyst_type": "momentum_narrative",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/why-salesforce-stock-looks-cheap-110246804.html",
+   "published": "2026-12-04T11:02:46+00:00",
    "sector": "AI Applications & Data Software"
   }
  ]

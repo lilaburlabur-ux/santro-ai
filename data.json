@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-04T09:54:11+00:00",
-  "as_of_local": "2026-12-04 09:54:11 UTC",
+  "as_of_utc": "2026-12-04T09:59:11+00:00",
+  "as_of_local": "2026-12-04 09:59:11 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -13,6 +13,12 @@
       "market_cap": 3635813966857.91,
       "headlines": [
         {
+          "title": "Nvidia hearing: The most striking things we heard in Jensen Huang's congressional testimony",
+          "url": "https://finance.yahoo.com/technology/ai/article/nvidia-hearing-the-most-striking-things-we-heard-in-jensen-huangs-congressional-testimony-095357227.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-03T20:53:44Z"
+        },
+        {
           "title": "Nvidia says CEO Huang's testimony shows commitment to 'promote national security'",
           "url": "https://finance.yahoo.com/technology/article/nvidia-says-ceo-huangs-testimony-shows-commitment-to-promote-national-security-211808178.html",
           "publisher": "Yahoo Finance",
@@ -23,12 +29,6 @@
           "url": "https://finance.yahoo.com/video/nvidia-admits-its-chips-reach-china-what-that-costs-shareholders-221302172.html",
           "publisher": "Yahoo Finance Video",
           "published": "2026-12-03T22:13:02Z"
-        },
-        {
-          "title": "Why Trump is backing away from being Jensen Huang's political shield",
-          "url": "https://finance.yahoo.com/video/why-trump-is-backing-away-from-being-jensen-huangs-political-shield-220024450.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-03T22:00:24Z"
         }
       ]
     },
@@ -454,8 +454,8 @@
           "name": "Seagate Technology Holdings",
           "short": "Seagate",
           "weight_pct": 4.09,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 0.75,
+          "price": 581.69,
           "currency": "USD"
         },
         {
@@ -544,8 +544,8 @@
         "name": "Seagate Technology Holdings",
         "short": "Seagate",
         "weight_pct": 4.09,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 0.75,
+        "price": 581.69,
         "currency": "USD"
       },
       {
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 50631.16,
-      "change_pct": -4.04
+      "price": 50356.57,
+      "change_pct": -4.56
     },
     {
       "label": "Gold",
-      "price": 3663.9,
-      "change_pct": -2.84
+      "price": 3664.6,
+      "change_pct": -2.82
     },
     {
       "label": "Nasdaq100",

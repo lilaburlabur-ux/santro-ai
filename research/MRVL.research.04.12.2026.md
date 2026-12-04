@@ -4,8 +4,8 @@ Signed file: `MRVL.research.04.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $152.27 (2026-12-04, ~15-min delayed) |
-| Market cap | $137.04B |
+| Current price | $152.33 (2026-12-04, ~15-min delayed) |
+| Market cap | $137.09B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, mixed fundamentals, value: reasonable, risk: high. |
@@ -15,10 +15,10 @@ Signed file: `MRVL.research.04.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-20.49%) with negative half-year (-42.18%). |
-| Fresh setup quality | Poor / broken | -51.86% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-20.45%) with negative half-year (-42.16%). |
+| Fresh setup quality | Poor / broken | -51.84% from 52w high — base needs to rebuild. |
 | Fundamental quality | Mixed | Profit margin 13.59%, revenue growth 52.10%. |
-| Value attractiveness | Reasonable | Forward P/E 17.60, EV/Sales 13.59. |
+| Value attractiveness | Reasonable | Forward P/E 17.40, EV/Sales 13.59. |
 | Risk level | High | Beta 2.40, ATR 9.6% of price, short float 4.36%. |
 
 **Bottom line:** Low technical momentum, mixed fundamentals, value: reasonable, risk: high.
@@ -44,22 +44,22 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $152.27; 52w high $316.28 (-51.86%); 52w low $73.66 (+106.72%) |
-| Trend | -20.49% vs SMA200, -24.86% vs SMA50, +3.07% vs SMA20 |
+| Price vs 52-week range | Close $152.33; 52w high $316.28 (-51.84%); 52w low $73.66 (+106.80%) |
+| Trend | -20.45% vs SMA200, -24.83% vs SMA50, +3.11% vs SMA20 |
 | Momentum | RSI(14) 45.0 (neutral) |
 | Volatility | ATR(14) 14.67 (~9.6% of price); beta 2.40 |
-| Setup perspective | -51.86% from 52w high — base needs to rebuild. |
+| Setup perspective | -51.84% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +8.3% |
+| Week | +8.4% |
 | Month | -4.7% |
-| Quarter | -31.9% |
+| Quarter | -31.8% |
 | Half Y | -42.2% |
-| 1Y | +52.2% |
-| YTD | +70.6% |
+| 1Y | +52.3% |
+| YTD | +70.7% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 | Revenue (ttm) | $10.53B | Revenue growth 52.10% y/y |
 | Profitability | Gross 52.53%, operating 18.00%, net 13.59% | ROA 4.73%, ROE 8.64% |
 | Balance sheet | Cash $3.92B, debt $5.30B | Current ratio 3.02, debt/equity 27.78 |
-| Valuation | P/E 95.17, forward P/E 17.60, P/S 13.01, P/B 7.01 | EV/Sales 13.59, EV/EBITDA 45.39 |
+| Valuation | P/E 47.31, forward P/E 17.40, P/S 13.02, P/B 9.02 | EV/Sales 13.59, EV/EBITDA 45.39 |
 | Growth expectations | Earnings growth -65.90%, EPS q/q -63.50% | Analyst mean target $257.49 (38 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -111,21 +111,21 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $152.27 | EV/Sales | 13.59 |
-| Market cap | $137.04B | EV/EBITDA | 45.39 |
+| Price | $152.33 | EV/Sales | 13.59 |
+| Market cap | $137.09B | EV/EBITDA | 45.39 |
 | Beta | 2.40 | Gross margin | 52.53% |
 | RSI(14) | 45.0 | Operating margin | 18.00% |
 | ATR(14) | 14.67 | Profit margin | 13.59% |
-| SMA20 dist | +3.07% | ROA | 4.73% |
-| SMA50 dist | -24.86% | ROE | 8.64% |
-| SMA200 dist | -20.49% | Revenue (ttm) | $10.53B |
+| SMA20 dist | +3.11% | ROA | 4.73% |
+| SMA50 dist | -24.83% | ROE | 8.64% |
+| SMA200 dist | -20.45% | Revenue (ttm) | $10.53B |
 | 52W high | $316.28 | Revenue growth y/y | 52.10% |
 | 52W low | $73.66 | Inst. ownership | 80.87% |
-| P/E (ttm) | 95.17 | Insider ownership | 0.50% |
-| Forward P/E | 17.60 | Short float | 4.36% |
-| PEG (trailing) | 0.30 | Avg volume | 25,870,612 |
-| P/S | 13.01 | Employees | 7,480 |
-| P/B | 7.01 | Analyst rec (1=buy..5=sell) | 1.5 |
+| P/E (ttm) | 47.31 | Insider ownership | 0.50% |
+| Forward P/E | 17.40 | Short float | 4.36% |
+| PEG (trailing) | — | Avg volume | 25,870,612 |
+| P/S | 13.02 | Employees | 7,480 |
+| P/B | 9.02 | Analyst rec (1=buy..5=sell) | 1.5 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

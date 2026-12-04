@@ -4,8 +4,8 @@ Signed file: `QCOM.research.04.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $169.03 (2026-12-04, ~15-min delayed) |
-| Market cap | $180.86B |
+| Current price | $164.22 (2026-12-04, ~15-min delayed) |
+| Market cap | $175.72B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, mixed fundamentals, value: reasonable, risk: high. |
@@ -15,11 +15,11 @@ Signed file: `QCOM.research.04.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-0.51%) with negative half-year (-29.55%). |
-| Fresh setup quality | Poor / broken | -31.67% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-3.41%) with negative half-year (-23.11%). |
+| Fresh setup quality | Poor / broken | -33.61% from 52w high — base needs to rebuild. |
 | Fundamental quality | Mixed | Profit margin 31.61%, revenue growth -8.40%. |
-| Value attractiveness | Reasonable | Forward P/E 13.88, EV/Sales 4.39. |
-| Risk level | High | Beta 1.73, ATR 5.3% of price, short float 3.73%. |
+| Value attractiveness | Reasonable | Forward P/E 13.48, EV/Sales 4.39. |
+| Risk level | High | Beta 1.73, ATR 5.4% of price, short float 3.73%. |
 
 **Bottom line:** Low technical momentum, mixed fundamentals, value: reasonable, risk: high.
 
@@ -36,30 +36,30 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 
 | Headline | Source | Date |
 |---|---|---|
-| Is Qualcomm's Next Big Thing Already Shipping? | Trefis | 2026-12-03 |
-| George Soros and 4 Other Big Funds Sold Digital Realty Trust Last Quarter, While 6 Bought. Who’s Right? | TIKR | 2026-12-03 |
-| Follow the Smart Money: Billionaire Investor Ray Dalio Piled Into These 5 AI Stocks Last Quarter | Motley Fool | 2026-12-03 |
-| Musk Says “RAM Is Super Expensive,” So Tesla Cut Its Next Chip’s Memory 25%. What It Means for Micron | TIKR | 2026-12-03 |
+| Tesla Has “1.7 Million Paid FSD Customers,” Musk Says. That’s a Problem for Mobileye | TIKR | 2026-12-04 |
+| Microsoft Raised Its Dividend Nearly 8%. These 3 Tech Stocks Keep Paying More | 24/7 Wall St. | 2026-12-04 |
+| Why Is Qualcomm (QCOM) Up 7.8% Since Last Earnings Report? | Zacks | 2026-12-04 |
+| Can Intel's Latest GPU Portfolio Expansion Boost Its Competitive Edge? | Zacks | 2026-12-04 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $169.03; 52w high $247.37 (-31.67%); 52w low $122.27 (+38.25%) |
-| Trend | -0.51% vs SMA200, -2.46% vs SMA50, +1.28% vs SMA20 |
-| Momentum | RSI(14) 50.1 (neutral) |
-| Volatility | ATR(14) 9.02 (~5.3% of price); beta 1.73 |
-| Setup perspective | -31.67% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $164.22; 52w high $247.37 (-33.61%); 52w low $122.27 (+34.31%) |
+| Trend | -3.41% vs SMA200, -4.92% vs SMA50, -1.85% vs SMA20 |
+| Momentum | RSI(14) 46.8 (neutral) |
+| Volatility | ATR(14) 8.88 (~5.4% of price); beta 1.73 |
+| Setup perspective | -33.61% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +0.8% |
-| Month | +3.4% |
-| Quarter | +0.8% |
-| Half Y | -29.5% |
-| 1Y | +1.6% |
-| YTD | -0.2% |
+| Week | -7.9% |
+| Month | -4.7% |
+| Quarter | -2.1% |
+| Half Y | -23.1% |
+| 1Y | -3.7% |
+| YTD | -3.0% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 | Revenue (ttm) | $43.12B | Revenue growth -8.40% y/y |
 | Profitability | Gross 53.10%, operating 20.85%, net 31.61% | ROA 10.13%, ROE 52.81% |
 | Balance sheet | Cash $7.68B, debt $15.99B | Current ratio 1.86, debt/equity 52.60 |
-| Valuation | P/E 13.11, forward P/E 13.88, P/S 4.19, P/B 5.96 | EV/Sales 4.39, EV/EBITDA 17.81 |
+| Valuation | P/E 12.74, forward P/E 13.48, P/S 4.08, P/B 5.79 | EV/Sales 4.39, EV/EBITDA 17.81 |
 | Growth expectations | Earnings growth —, EPS q/q — | Analyst mean target $185.25 (28 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 | NORGES BANK | 16,209,022 | 1.51% | 2026-06-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 1.73, ATR 5.3% of price, short float 3.73%. Size positions accordingly.
+- **Volatility risk:** Beta 1.73, ATR 5.4% of price, short float 3.73%. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
@@ -111,21 +111,21 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $169.03 | EV/Sales | 4.39 |
-| Market cap | $180.86B | EV/EBITDA | 17.81 |
+| Price | $164.22 | EV/Sales | 4.39 |
+| Market cap | $175.72B | EV/EBITDA | 17.81 |
 | Beta | 1.73 | Gross margin | 53.10% |
-| RSI(14) | 50.1 | Operating margin | 20.85% |
-| ATR(14) | 9.02 | Profit margin | 31.61% |
-| SMA20 dist | +1.28% | ROA | 10.13% |
-| SMA50 dist | -2.46% | ROE | 52.81% |
-| SMA200 dist | -0.51% | Revenue (ttm) | $43.12B |
+| RSI(14) | 46.8 | Operating margin | 20.85% |
+| ATR(14) | 8.88 | Profit margin | 31.61% |
+| SMA20 dist | -1.85% | ROA | 10.13% |
+| SMA50 dist | -4.92% | ROE | 52.81% |
+| SMA200 dist | -3.41% | Revenue (ttm) | $43.12B |
 | 52W high | $247.37 | Revenue growth y/y | -8.40% |
 | 52W low | $122.27 | Inst. ownership | 82.10% |
-| P/E (ttm) | 13.11 | Insider ownership | 0.14% |
-| Forward P/E | 13.88 | Short float | 3.73% |
-| PEG (trailing) | 0.89 | Avg volume | 13,635,635 |
-| P/S | 4.19 | Employees | 57,000 |
-| P/B | 5.96 | Analyst rec (1=buy..5=sell) | 2.6 |
+| P/E (ttm) | 12.74 | Insider ownership | 0.14% |
+| Forward P/E | 13.48 | Short float | 3.73% |
+| PEG (trailing) | 0.89 | Avg volume | 13,637,091 |
+| P/S | 4.08 | Employees | 57,000 |
+| P/B | 5.79 | Analyst rec (1=buy..5=sell) | 2.6 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

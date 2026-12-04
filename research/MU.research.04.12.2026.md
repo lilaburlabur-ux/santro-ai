@@ -4,8 +4,8 @@ Signed file: `MU.research.04.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $761.10 (2026-12-04, ~15-min delayed) |
-| Market cap | $863.80B |
+| Current price | $733.76 (2026-12-04, ~15-min delayed) |
+| Market cap | $832.77B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | High technical momentum, strong fundamentals, value: reasonable, risk: high. |
@@ -15,11 +15,11 @@ Signed file: `MU.research.04.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | High | 1Y +218.16%; price -2.89% vs SMA200. |
-| Fresh setup quality | Poor / broken | -37.26% from 52w high — base needs to rebuild. |
+| Technical momentum | High | 1Y +213.71%; price -6.57% vs SMA200. |
+| Fresh setup quality | Poor / broken | -39.52% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 63.80%, revenue growth 379.30%. |
-| Value attractiveness | Reasonable | Forward P/E 3.73, EV/Sales 6.18. |
-| Risk level | High | Beta 2.46, ATR 8.4% of price, short float 2.12%. |
+| Value attractiveness | Reasonable | Forward P/E 3.60, EV/Sales 6.18. |
+| Risk level | High | Beta 2.46, ATR 8.6% of price, short float 2.12%. |
 
 **Bottom line:** High technical momentum, strong fundamentals, value: reasonable, risk: high.
 
@@ -36,30 +36,30 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 
 | Headline | Source | Date |
 |---|---|---|
-| President Trump's Investment Team Buys 2 Ultra-Popular Artificial Intelligence (AI) Stocks | Motley Fool | 2026-12-04 |
-| Wall Street Wrap: Goldman, Scotiabank See Bargains In MU And META Stocks While TMUS Faces A Starlink Reckoning | Stocktwits | 2026-12-04 |
-| Micron Has Slid Since Its June High: Why Goldman Sachs Finally Sees 45% Upside | TIKR | 2026-12-04 |
-| Stock market today: Dow, S&P 500, Nasdaq fall as OpenAI report revives AI fears, with jobs report on deck | Yahoo Finance | 2026-12-04 |
+| Nvidia is 2026's worst chip stock as Micron races ahead | Yahoo Finance | 2026-12-04 |
+| Retail Flows Swing Positive Despite a Drop Off in Nvidia Buying | Barrons.com | 2026-12-04 |
+| Micron Stocks Drop 5.61% as AI Chip Rout Erases Thursday's Rally | GuruFocus.com | 2026-12-04 |
+| A 64-Year-Old Who Bought 1,000 Micron Shares at $234 Just Watched a Report on OpenAI’s Revenue Send It Down 5%. Here’s What’s Left of His $493,000 Gain | 24/7 Wall St. | 2026-12-04 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $761.10; 52w high $1,213.18 (-37.26%); 52w low $225.26 (+237.87%) |
-| Trend | -2.89% vs SMA200, -11.74% vs SMA50, +7.94% vs SMA20 |
-| Momentum | RSI(14) 50.8 (neutral) |
-| Volatility | ATR(14) 63.78 (~8.4% of price); beta 2.46 |
-| Setup perspective | -37.26% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $733.76; 52w high $1,213.18 (-39.52%); 52w low $225.26 (+225.73%) |
+| Trend | -6.57% vs SMA200, -14.22% vs SMA50, +3.49% vs SMA20 |
+| Momentum | RSI(14) 48.4 (neutral) |
+| Volatility | ATR(14) 63.18 (~8.6% of price); beta 2.46 |
+| Setup perspective | -39.52% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +26.6% |
-| Month | -11.0% |
-| Quarter | -20.6% |
-| Half Y | -23.6% |
-| 1Y | +218.2% |
-| YTD | +141.5% |
+| Week | +13.4% |
+| Month | -7.7% |
+| Quarter | -27.8% |
+| Half Y | -15.0% |
+| 1Y | +213.7% |
+| YTD | +132.8% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 | Revenue (ttm) | $133.19B | Revenue growth 379.30% y/y |
 | Profitability | Gross 80.72%, operating 74.59%, net 63.80% | ROA 44.56%, ROE 88.26% |
 | Balance sheet | Cash $43.43B, debt $5.18B | Current ratio 3.31, debt/equity 3.74 |
-| Valuation | P/E 9.68, forward P/E 3.73, P/S 6.49, P/B 6.22 | EV/Sales 6.18, EV/EBITDA 7.56 |
+| Valuation | P/E 9.87, forward P/E 3.60, P/S 6.25, P/B 6.00 | EV/Sales 6.18, EV/EBITDA 7.56 |
 | Growth expectations | Earnings growth 1059.50%, EPS q/q 1077.80% | Analyst mean target $1,499.69 (45 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 | Primecap Management Company | 18,621,420 | 1.65% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 2.46, ATR 8.4% of price, short float 2.12%. Size positions accordingly.
+- **Volatility risk:** Beta 2.46, ATR 8.6% of price, short float 2.12%. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
@@ -111,21 +111,21 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $761.10 | EV/Sales | 6.18 |
-| Market cap | $863.80B | EV/EBITDA | 7.56 |
+| Price | $733.76 | EV/Sales | 6.18 |
+| Market cap | $832.77B | EV/EBITDA | 7.56 |
 | Beta | 2.46 | Gross margin | 80.72% |
-| RSI(14) | 50.8 | Operating margin | 74.59% |
-| ATR(14) | 63.78 | Profit margin | 63.80% |
-| SMA20 dist | +7.94% | ROA | 44.56% |
-| SMA50 dist | -11.74% | ROE | 88.26% |
-| SMA200 dist | -2.89% | Revenue (ttm) | $133.19B |
+| RSI(14) | 48.4 | Operating margin | 74.59% |
+| ATR(14) | 63.18 | Profit margin | 63.80% |
+| SMA20 dist | +3.49% | ROA | 44.56% |
+| SMA50 dist | -14.22% | ROE | 88.26% |
+| SMA200 dist | -6.57% | Revenue (ttm) | $133.19B |
 | 52W high | $1,213.18 | Revenue growth y/y | 379.30% |
 | 52W low | $225.26 | Inst. ownership | 70.50% |
-| P/E (ttm) | 9.68 | Insider ownership | 0.24% |
-| Forward P/E | 3.73 | Short float | 2.12% |
-| PEG (trailing) | 0.16 | Avg volume | 30,253,709 |
-| P/S | 6.49 | Employees | 61,000 |
-| P/B | 6.22 | Analyst rec (1=buy..5=sell) | 1.3 |
+| P/E (ttm) | 9.87 | Insider ownership | 0.24% |
+| Forward P/E | 3.60 | Short float | 2.12% |
+| PEG (trailing) | 0.16 | Avg volume | 30,242,791 |
+| P/S | 6.25 | Employees | 61,000 |
+| P/B | 6.00 | Analyst rec (1=buy..5=sell) | 1.3 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

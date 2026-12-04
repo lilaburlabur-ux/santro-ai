@@ -4,24 +4,24 @@ Signed file: `SYNA.research.04.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $116.00 (2026-12-04, ~15-min delayed) |
-| Market cap | $4.61B |
+| Current price | $115.72 (2026-12-04, ~15-min delayed) |
+| Market cap | $4.60B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
-| Current stance | High technical momentum, weak fundamentals, value: reasonable, risk: high. |
+| Current stance | Moderate technical momentum, weak fundamentals, value: reasonable, risk: high. |
 
 > Research journal, not financial advice. For education and decision journaling only — not a recommendation to buy, hold, or sell. Public Yahoo Finance data retrieved 2026-12-04.
 
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | High | 1Y +63.59%; price +9.18% vs SMA200. |
-| Fresh setup quality | Moderate / wait | -21.39% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | Moderate | 1Y +52.42%; price +8.75% vs SMA200. |
+| Fresh setup quality | Moderate / wait | -21.58% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Weak | Negative profit margin (-40.70%). |
-| Value attractiveness | Reasonable | Forward P/E 17.83, EV/Sales 4.27. |
+| Value attractiveness | Reasonable | Forward P/E 17.79, EV/Sales 4.27. |
 | Risk level | High | Beta 2.00, ATR 1.1% of price, short float 10.38%. |
 
-**Bottom line:** High technical momentum, weak fundamentals, value: reasonable, risk: high.
+**Bottom line:** Moderate technical momentum, weak fundamentals, value: reasonable, risk: high.
 
 **Key questions before any trade (standard):**
 - Is the stock forming a new tight base, or is it simply extended after news-driven gaps?
@@ -44,22 +44,22 @@ Synaptics Incorporated develops, markets, and sells semiconductor products world
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $116.00; 52w high $147.57 (-21.39%); 52w low $65.08 (+78.24%) |
-| Trend | +9.18% vs SMA200, +0.23% vs SMA50, -0.88% vs SMA20 |
-| Momentum | RSI(14) 47.5 (neutral) |
-| Volatility | ATR(14) 1.32 (~1.1% of price); beta 2.00 |
-| Setup perspective | -21.39% from 52w high; no clean fresh pivot by default. |
+| Price vs 52-week range | Close $115.72; 52w high $147.57 (-21.58%); 52w low $65.08 (+77.81%) |
+| Trend | +8.75% vs SMA200, -0.34% vs SMA50, -1.09% vs SMA20 |
+| Momentum | RSI(14) 45.9 (neutral) |
+| Volatility | ATR(14) 1.26 (~1.1% of price); beta 2.00 |
+| Setup perspective | -21.58% from 52w high; no clean fresh pivot by default. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | -0.5% |
-| Month | -1.2% |
-| Quarter | +18.8% |
-| Half Y | -17.8% |
-| 1Y | +63.6% |
-| YTD | +53.2% |
+| Week | -1.3% |
+| Month | -1.5% |
+| Quarter | +16.9% |
+| Half Y | -5.8% |
+| 1Y | +52.4% |
+| YTD | +52.8% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Synaptics Incorporated develops, markets, and sells semiconductor products world
 | Revenue (ttm) | $1.20B | Revenue growth 0.50% y/y |
 | Profitability | Gross 45.98%, operating -2.90%, net -40.70% | ROA -0.94%, ROE -42.09% |
 | Balance sheet | Cash $367.70M, debt $877.00M | Current ratio 1.15, debt/equity 95.54 |
-| Valuation | P/E —, forward P/E 17.83, P/S 3.84, P/B 5.02 | EV/Sales 4.27, EV/EBITDA 51.18 |
+| Valuation | P/E —, forward P/E 17.79, P/S 3.84, P/B 5.01 | EV/Sales 4.27, EV/EBITDA 51.18 |
 | Growth expectations | Earnings growth —, EPS q/q — | Analyst mean target $130.12 (8 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -112,21 +112,21 @@ Synaptics Incorporated develops, markets, and sells semiconductor products world
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $116.00 | EV/Sales | 4.27 |
-| Market cap | $4.61B | EV/EBITDA | 51.18 |
+| Price | $115.72 | EV/Sales | 4.27 |
+| Market cap | $4.60B | EV/EBITDA | 51.18 |
 | Beta | 2.00 | Gross margin | 45.98% |
-| RSI(14) | 47.5 | Operating margin | -2.90% |
-| ATR(14) | 1.32 | Profit margin | -40.70% |
-| SMA20 dist | -0.88% | ROA | -0.94% |
-| SMA50 dist | +0.23% | ROE | -42.09% |
-| SMA200 dist | +9.18% | Revenue (ttm) | $1.20B |
+| RSI(14) | 45.9 | Operating margin | -2.90% |
+| ATR(14) | 1.26 | Profit margin | -40.70% |
+| SMA20 dist | -1.09% | ROA | -0.94% |
+| SMA50 dist | -0.34% | ROE | -42.09% |
+| SMA200 dist | +8.75% | Revenue (ttm) | $1.20B |
 | 52W high | $147.57 | Revenue growth y/y | 0.50% |
 | 52W low | $65.08 | Inst. ownership | 100.39% |
 | P/E (ttm) | — | Insider ownership | 0.97% |
-| Forward P/E | 17.83 | Short float | 10.38% |
-| PEG (trailing) | — | Avg volume | 1,210,145 |
+| Forward P/E | 17.79 | Short float | 10.38% |
+| PEG (trailing) | — | Avg volume | 1,235,788 |
 | P/S | 3.84 | Employees | 1,700 |
-| P/B | 5.02 | Analyst rec (1=buy..5=sell) | — |
+| P/B | 5.01 | Analyst rec (1=buy..5=sell) | — |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
@@ -141,7 +141,7 @@ Synaptics Incorporated develops, markets, and sells semiconductor products world
 | 2026-06-29 | down | Barclays | Overweight → Equal-Weight |
 
 ## 9. Conclusion
-SYNA: High momentum / weak fundamentals / reasonable value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
+SYNA: Moderate momentum / weak fundamentals / reasonable value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
 
 ## Sources
 | Source | URL | Used for |

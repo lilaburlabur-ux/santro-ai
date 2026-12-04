@@ -1,7 +1,7 @@
 {
  "meta": {
   "source": "Finviz theme:artificialintelligence",
-  "as_of": "2026-12-04 23:36 UTC",
+  "as_of": "2026-12-04 23:38 UTC",
   "total_tickers": 111,
   "min_bubble_size": 7,
   "render_spec": {
@@ -18,7 +18,7 @@
    "label": "AI Chips & Compute",
    "color": "#4F8EF7",
    "count": 14,
-   "total_market_cap_b": 8814.89,
+   "total_market_cap_b": 8814.9,
    "avg_change_pct": -8.94,
    "industries_included": [
     "Semiconductors"
@@ -734,7 +734,7 @@
    "label": "AI Software & Cloud Infrastructure",
    "color": "#9B6BF7",
    "count": 6,
-   "total_market_cap_b": 4057.48,
+   "total_market_cap_b": 4057.5,
    "avg_change_pct": -4.39,
    "industries_included": [
     "Software - Infrastructure"
@@ -1049,7 +1049,7 @@
    "label": "AI Applications & Data Software",
    "color": "#F7A14F",
    "count": 11,
-   "total_market_cap_b": 854.38,
+   "total_market_cap_b": 854.4,
    "avg_change_pct": -0.44,
    "industries_included": [
     "Software - Application"
@@ -1206,56 +1206,6 @@
      "fwd_eps": 3.14
     },
     {
-     "ticker": "NOW",
-     "company": "ServiceNow Inc",
-     "sector": "Technology",
-     "industry": "Software - Application",
-     "country": "USA",
-     "market_cap_b": 85.77,
-     "pe": 60.76,
-     "price": 83.55,
-     "change_pct": -4.79,
-     "volume": 17011772,
-     "perf": {
-      "1W": -10.0,
-      "1M": -23.2,
-      "1Y": -51.1
-     },
-     "spark": [
-      142.35,
-      139.82,
-      135.47,
-      137.0,
-      137.78,
-      131.45,
-      134.01,
-      134.38,
-      137.97,
-      139.75,
-      140.32,
-      139.98,
-      141.97,
-      149.54,
-      157.0,
-      158.18,
-      150.13,
-      105.12,
-      109.16,
-      102.36,
-      102.76,
-      102.76,
-      102.25,
-      92.9,
-      88.87,
-      91.72,
-      92.16,
-      90.68,
-      90.04,
-      84.46
-     ],
-     "fwd_eps": 4.81
-    },
-    {
      "ticker": "ADBE",
      "company": "Adobe Inc",
      "sector": "Technology",
@@ -1304,6 +1254,56 @@
       218.6
      ],
      "fwd_eps": 27.48
+    },
+    {
+     "ticker": "NOW",
+     "company": "ServiceNow Inc",
+     "sector": "Technology",
+     "industry": "Software - Application",
+     "country": "USA",
+     "market_cap_b": 85.77,
+     "pe": 60.76,
+     "price": 83.55,
+     "change_pct": -4.79,
+     "volume": 17011772,
+     "perf": {
+      "1W": -10.0,
+      "1M": -23.2,
+      "1Y": -51.1
+     },
+     "spark": [
+      142.35,
+      139.82,
+      135.47,
+      137.0,
+      137.78,
+      131.45,
+      134.01,
+      134.38,
+      137.97,
+      139.75,
+      140.32,
+      139.98,
+      141.97,
+      149.54,
+      157.0,
+      158.18,
+      150.13,
+      105.12,
+      109.16,
+      102.36,
+      102.76,
+      102.76,
+      102.25,
+      92.9,
+      88.87,
+      91.72,
+      92.16,
+      90.68,
+      90.04,
+      84.46
+     ],
+     "fwd_eps": 4.81
     },
     {
      "ticker": "INTU",
@@ -1614,7 +1614,7 @@
    "label": "Chip Equipment & AI Hardware",
    "color": "#4FC3D9",
    "count": 13,
-   "total_market_cap_b": 3111.94,
+   "total_market_cap_b": 3111.9,
    "avg_change_pct": -5.71,
    "industries_included": [
     "Communication Equipment",
@@ -2284,7 +2284,7 @@
    "label": "AI Platforms, Internet & AdTech",
    "color": "#F75F8E",
    "count": 12,
-   "total_market_cap_b": 13204.47,
+   "total_market_cap_b": 13204.5,
    "avg_change_pct": -1.66,
    "industries_included": [
     "Advertising Agencies",
@@ -2902,7 +2902,7 @@
    "label": "Data Center, Power & Energy",
    "color": "#5FD97A",
    "count": 8,
-   "total_market_cap_b": 417.81,
+   "total_market_cap_b": 417.8,
    "avg_change_pct": -3.11,
    "industries_included": [
     "Electrical Equipment & Parts",
@@ -3322,7 +3322,7 @@
    "label": "Applied AI: Industrial, Defense & Vertical",
    "color": "#D9C84F",
    "count": 14,
-   "total_market_cap_b": 3777.32,
+   "total_market_cap_b": 3777.3,
    "avg_change_pct": -4.76,
    "industries_included": [
     "Aerospace & Defense",
@@ -3749,9 +3749,9 @@
      "change_pct": -4.66,
      "volume": 1332933,
      "perf": {
-      "1W": -0.0,
-      "1M": 3.2,
-      "1Y": -35.2
+      "1W": 1.6,
+      "1M": 4.8,
+      "1Y": -34.2
      },
      "spark": [
       41.6,
@@ -4046,7 +4046,7 @@
    "label": "Powering AI",
    "color": "#3BE08F",
    "count": 15,
-   "total_market_cap_b": 654.82,
+   "total_market_cap_b": 654.8,
    "avg_change_pct": -4.2,
    "industries_included": [
     "Electrical Equipment & Parts",
@@ -4643,9 +4643,9 @@
      "sub_theme": "uranium_fuel",
      "seed": true,
      "perf": {
-      "1W": -0.0,
-      "1M": -8.3,
-      "1Y": -22.0
+      "1W": 1.0,
+      "1M": -7.4,
+      "1Y": -21.3
      },
      "spark": [
       9.47,
@@ -5759,7 +5759,7 @@
    ],
    "count": 18,
    "avg_change_pct": 0.6,
-   "total_market_cap_b": 1130.21,
+   "total_market_cap_b": 1130.2,
    "pe_harmonic": 148.1,
    "pe_excluded": 6,
    "industries_included": [

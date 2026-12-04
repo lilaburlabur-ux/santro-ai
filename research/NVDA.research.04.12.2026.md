@@ -36,10 +36,10 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 
 | Headline | Source | Date |
 |---|---|---|
+| Nvidia is 2026's worst chip stock as Micron races ahead | Yahoo Finance | 2026-12-04 |
 | Three money managers who won't touch crypto, and one who will | Yahoo Finance Video | 2026-12-04 |
 | Why Jensen Huang will always be a 'lingering threat' to Nvidia | Yahoo Finance Video | 2026-12-04 |
 | Nvidia CEO Jensen Huang's rockstar swagger evaporated during brutal Senate hearing | Yahoo Finance | 2026-12-04 |
-| Nvidia is 2026's worst chip stock as Micron races ahead | Yahoo Finance | 2026-12-04 |
 
 ## 3. Technical Analysis
 | Technical item | Read |

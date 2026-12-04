@@ -1,9 +1,9 @@
 {
-  "as_of_utc": "2026-12-04T10:14:22+00:00",
-  "as_of_local": "2026-12-04 10:14:22 UTC",
+  "as_of_utc": "2026-12-04T10:19:23+00:00",
+  "as_of_local": "2026-12-04 10:19:23 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [
-    "NXPI"
+    "AVAV"
   ],
   "stocks": [
     {
@@ -259,6 +259,34 @@
       ]
     },
     {
+      "symbol": "NXPI",
+      "name": "NXP Semiconductors",
+      "price": 286.82,
+      "previous_close": 263.51,
+      "change_pct": 8.85,
+      "market_cap": 72293839864.25122,
+      "headlines": [
+        {
+          "title": "NXP Semiconductors Sees Backlog Grow, Targets $2 Billion in Software-Defined Vehicle Revenue",
+          "url": "https://finance.yahoo.com/technology/articles/nxp-semiconductors-sees-backlog-grow-211227167.html",
+          "publisher": "MarketBeat",
+          "published": "2026-12-03T21:12:27Z"
+        },
+        {
+          "title": "ASE Technology Soars 5%, Amkor Up 5% as Chip Stocks Rebound",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ase-technology-soars-5-amkor-181504371.html",
+          "publisher": "TIKR",
+          "published": "2026-12-03T18:15:04Z"
+        },
+        {
+          "title": "Goldman shuffles chip ratings: Micron, MKS up; NXP, Onsemi, Camtek down",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-shuffles-chip-ratings-micron-135916467.html",
+          "publisher": "Investing.com",
+          "published": "2026-12-03T13:59:16Z"
+        }
+      ]
+    },
+    {
       "symbol": "LSCC",
       "name": "Lattice Semiconductor",
       "price": 143.97,
@@ -283,34 +311,6 @@
           "url": "https://www.barrons.com/articles/lattice-semiconductor-stock-chips-ai-data-centers-0c9a904b?siteid=yhoof2&yptr=yahoo",
           "publisher": "Barrons.com",
           "published": "2026-12-03T17:48:00Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AVAV",
-      "name": "AeroVironment",
-      "price": 108.66,
-      "previous_close": 103.71,
-      "change_pct": 4.77,
-      "market_cap": 5522177665.430969,
-      "headlines": [
-        {
-          "title": "Ondas Gains 5% as It Unveils Palantir-Backed AI Battle Planning Platform; Red Cat Climbs 7%, Unusual Machines Rises 6%",
-          "url": "https://finance.yahoo.com/technology/ai/articles/ondas-gains-5-unveils-palantir-175102889.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-03T17:51:02Z"
-        },
-        {
-          "title": "Can AVAV's $315M Award Strengthen Its Defense Production Business?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/avavs-315m-award-strengthen-defense-144600420.html",
-          "publisher": "Zacks",
-          "published": "2026-12-03T14:46:00Z"
-        },
-        {
-          "title": "AeroVironment (AVAV) Q2 Earnings on the Horizon: Analysts' Insights on Key Performance Measures",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/aerovironment-avav-q2-earnings-horizon-131514781.html",
-          "publisher": "Zacks",
-          "published": "2026-12-03T13:15:14Z"
         }
       ]
     },
@@ -559,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 50359.85,
-      "change_pct": -4.55
+      "price": 50608.48,
+      "change_pct": -4.08
     },
     {
       "label": "Gold",
-      "price": 3661.2,
-      "change_pct": -2.91
+      "price": 3660.8,
+      "change_pct": -2.92
     },
     {
       "label": "Nasdaq100",

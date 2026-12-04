@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-04T21:17:55+00:00",
-  "as_of_local": "2026-12-04 21:17:55 UTC",
+  "as_of_utc": "2026-12-04T21:22:54+00:00",
+  "as_of_local": "2026-12-04 21:22:54 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AVGO"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -12,6 +14,12 @@
       "change_pct": -7.81,
       "market_cap": 3351845011047.3633,
       "headlines": [
+        {
+          "title": "Nvidia is 2026's worst chip stock as Micron races ahead",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-is-2026s-worst-chip-stock-as-micron-races-ahead-172914824.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-04T17:28:56Z"
+        },
         {
           "title": "Three money managers who won't touch crypto, and one who will",
           "url": "https://finance.yahoo.com/video/three-money-managers-who-wont-touch-crypto-and-one-who-will-185205292.html",
@@ -23,12 +31,6 @@
           "url": "https://finance.yahoo.com/video/why-jensen-huang-will-always-be-a-lingering-threat-to-nvidia-184242463.html",
           "publisher": "Yahoo Finance Video",
           "published": "2026-12-04T18:42:42Z"
-        },
-        {
-          "title": "Nvidia CEO Jensen Huang's rockstar swagger evaporated during brutal Senate hearing",
-          "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huangs-rockstar-swagger-evaporated-during-brutal-senate-hearing-182142881.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-04T18:21:42Z"
         }
       ]
     },
@@ -57,34 +59,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-stocks-move-lower-aws-190646301.html",
           "publisher": "GuruFocus.com",
           "published": "2026-12-04T19:06:46Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AVGO",
-      "name": "Broadcom",
-      "price": 317.18,
-      "previous_close": 344.08,
-      "change_pct": -7.82,
-      "market_cap": 1514099885617.5906,
-      "headlines": [
-        {
-          "title": "Wall Street Braces for Wild Swing in Broadcom Stock",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-braces-wild-swing-201444235.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-04T20:14:44Z"
-        },
-        {
-          "title": "Broadcom Stocks Drop 6.31% Five Days Before Earnings as OpenAI Doubts Spread",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-stocks-drop-6-31-182442095.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-04T18:24:42Z"
-        },
-        {
-          "title": "\u2018There Is No Situation or Explanation That Will Make This Look Good or Normal,\u2019 Says Futurum\u2019s Daniel Newman. NVIDIA Just Tumbled 8% on Another Filing Delay",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/no-situation-explanation-look-good-180243472.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-04T18:02:43Z"
         }
       ]
     },
@@ -585,8 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 48287.39,
-      "change_pct": -8.48
+      "price": 48334.67,
+      "change_pct": -8.39
+    },
+    {
+      "label": "Gold",
+      "price": 3808.6,
+      "change_pct": 1.0
     },
     {
       "label": "Nasdaq100",

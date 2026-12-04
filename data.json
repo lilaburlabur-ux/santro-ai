@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-04T10:09:16+00:00",
-  "as_of_local": "2026-12-04 10:09:16 UTC",
+  "as_of_utc": "2026-12-04T10:14:22+00:00",
+  "as_of_local": "2026-12-04 10:14:22 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "NXPI"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -257,34 +259,6 @@
       ]
     },
     {
-      "symbol": "NXPI",
-      "name": "NXP Semiconductors",
-      "price": 286.82,
-      "previous_close": 263.51,
-      "change_pct": 8.85,
-      "market_cap": 72293839864.25122,
-      "headlines": [
-        {
-          "title": "NXP Semiconductors Sees Backlog Grow, Targets $2 Billion in Software-Defined Vehicle Revenue",
-          "url": "https://finance.yahoo.com/technology/articles/nxp-semiconductors-sees-backlog-grow-211227167.html",
-          "publisher": "MarketBeat",
-          "published": "2026-12-03T21:12:27Z"
-        },
-        {
-          "title": "ASE Technology Soars 5%, Amkor Up 5% as Chip Stocks Rebound",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ase-technology-soars-5-amkor-181504371.html",
-          "publisher": "TIKR",
-          "published": "2026-12-03T18:15:04Z"
-        },
-        {
-          "title": "Goldman shuffles chip ratings: Micron, MKS up; NXP, Onsemi, Camtek down",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-shuffles-chip-ratings-micron-135916467.html",
-          "publisher": "Investing.com",
-          "published": "2026-12-03T13:59:16Z"
-        }
-      ]
-    },
-    {
       "symbol": "LSCC",
       "name": "Lattice Semiconductor",
       "price": 143.97,
@@ -445,8 +419,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 12.27,
+          "price": 101.12,
           "currency": "USD"
         },
         {
@@ -535,8 +509,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 12.27,
+        "price": 101.12,
         "currency": "USD"
       },
       {
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 50389.57,
-      "change_pct": -4.49
+      "price": 50359.85,
+      "change_pct": -4.55
     },
     {
       "label": "Gold",
-      "price": 3662.2,
-      "change_pct": -2.88
+      "price": 3661.2,
+      "change_pct": -2.91
     },
     {
       "label": "Nasdaq100",

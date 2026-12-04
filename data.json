@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-04T21:38:32+00:00",
-  "as_of_local": "2026-12-04 21:38:32 UTC",
+  "as_of_utc": "2026-12-04T21:43:34+00:00",
+  "as_of_local": "2026-12-04 21:43:34 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -47,16 +47,16 @@
           "published": "2026-12-04T15:17:28Z"
         },
         {
+          "title": "Trump wants to bring chipmaking back to America",
+          "url": "https://finance.yahoo.com/video/trump-wants-bring-chipmaking-back-213914264.html",
+          "publisher": "AZCentral | The Arizona Republic",
+          "published": "2026-12-04T21:39:14Z"
+        },
+        {
           "title": "Stock Market Today: Nasdaq Sinks As S&P 500 Breaks A Key Level; Nvidia, Taiwan Semi Tumble (Live Coverage)",
           "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-openai-anthropic-nvidia-jobs-report/?src=A00220&yptr=yahoo",
           "publisher": "Investor's Business Daily",
           "published": "2026-12-04T21:28:19Z"
-        },
-        {
-          "title": "TSMC\u2019s Phoenix factory could help North American manufacturing, mayor says",
-          "url": "https://finance.yahoo.com/video/tsmc-phoenix-factory-could-help-204851977.html",
-          "publisher": "AZCentral | The Arizona Republic",
-          "published": "2026-12-04T20:48:51Z"
         }
       ]
     },
@@ -418,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 3.56,
-          "price": 1337000.0,
+          "change_pct": -6.28,
+          "price": 1253000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 2.81,
-          "price": 201000.0,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "KRW"
         },
         {
@@ -436,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 7.53,
-          "price": 10370.0,
+          "change_pct": -6.05,
+          "price": 9743.0,
           "currency": "JPY"
         },
         {
@@ -472,8 +472,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": 3.22,
-          "price": 369.0,
+          "change_pct": -2.85,
+          "price": 358.5,
           "currency": "TWD"
         },
         {
@@ -481,8 +481,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": 5.26,
-          "price": 120.0,
+          "change_pct": -1.67,
+          "price": 118.0,
           "currency": "TWD"
         }
       ]
@@ -508,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 3.56,
-        "price": 1337000.0,
+        "change_pct": -6.28,
+        "price": 1253000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 2.81,
-        "price": 201000.0,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "KRW"
       },
       {
@@ -526,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 7.53,
-        "price": 10370.0,
+        "change_pct": -6.05,
+        "price": 9743.0,
         "currency": "JPY"
       },
       {
@@ -562,8 +562,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": 3.22,
-        "price": 369.0,
+        "change_pct": -2.85,
+        "price": 358.5,
         "currency": "TWD"
       },
       {
@@ -571,8 +571,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": 5.26,
-        "price": 120.0,
+        "change_pct": -1.67,
+        "price": 118.0,
         "currency": "TWD"
       }
     ]
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 48080.29,
-      "change_pct": -8.87
+      "price": 48126.82,
+      "change_pct": -8.78
     },
     {
       "label": "Gold",
-      "price": 3809.0,
-      "change_pct": 1.01
+      "price": 3812.6,
+      "change_pct": 1.11
     },
     {
       "label": "Nasdaq100",

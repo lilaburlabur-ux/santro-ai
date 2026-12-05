@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-05T08:20:06+00:00",
-  "as_of_local": "2026-12-05 08:20:06 UTC",
+  "as_of_utc": "2026-12-05T08:25:20+00:00",
+  "as_of_local": "2026-12-05 08:25:20 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AMD"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -115,6 +113,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/nand-warning-hit-micron-president-005017616.html",
           "publisher": "TIKR",
           "published": "2026-12-05T00:50:17Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AMD",
+      "name": "AMD",
+      "price": 451.14,
+      "previous_close": 490.43,
+      "change_pct": -8.01,
+      "market_cap": 746666306847.3446,
+      "headlines": [
+        {
+          "title": "OpenAI's miss exposes the AI trade's concentration problem",
+          "url": "https://finance.yahoo.com/video/openais-miss-exposes-the-ai-trades-concentration-problem-221148274.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-04T22:11:48Z"
+        },
+        {
+          "title": "Nvidia Stock (NVDA) Dives over 7% Despite Praise from Goldman Sachs",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-nvda-dives-over-225209736.html",
+          "publisher": "TipRanks",
+          "published": "2026-12-04T22:52:09Z"
+        },
+        {
+          "title": "OpenAI Is Reportedly 20% Behind Its Revenue Target. Here's the Stock With the Most to Lose.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/openai-reportedly-20-behind-revenue-221746894.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-04T22:17:46Z"
         }
       ]
     },
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 44925.79,
-      "change_pct": -0.95
+      "price": 44776.56,
+      "change_pct": -1.28
     },
     {
       "label": "Gold",

@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-05T23:21:19+00:00",
-  "as_of_local": "2026-12-05 23:21:19 UTC",
+  "as_of_utc": "2026-12-05T23:36:26+00:00",
+  "as_of_local": "2026-12-05 23:36:26 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -125,6 +125,12 @@
       "market_cap": 746666306847.3446,
       "headlines": [
         {
+          "title": "AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here\u2019s the One I\u2019d Invest in Today",
+          "url": "https://finance.yahoo.com/technology/ai/articles/amd-nvidia-2-leading-ai-231502511.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-05T23:15:02Z"
+        },
+        {
           "title": "Intel Is Up 45% in a Year. Doubling Its Server Chip Capacity Is \u201cStill Not Enough.\u201d Time to Buy?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/intel-45-doubling-server-chip-202204035.html",
           "publisher": "TIKR",
@@ -135,12 +141,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/intel-lost-39-three-months-202135041.html",
           "publisher": "TIKR",
           "published": "2026-12-05T20:21:35Z"
-        },
-        {
-          "title": "Advanced Micro Devices (AMD) Grapples With AI Demand Questions After A Major Customer Misses By 20%",
-          "url": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-grapples-180852048.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-05T18:08:52Z"
         }
       ]
     },
@@ -582,6 +582,11 @@
       "label": "SPX",
       "price": 7297.07,
       "change_pct": -1.47
+    },
+    {
+      "label": "BTC",
+      "price": 42631.35,
+      "change_pct": -6.01
     },
     {
       "label": "Gold",

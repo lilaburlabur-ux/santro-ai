@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-05T12:26:38+00:00",
-  "as_of_local": "2026-12-05 12:26:38 UTC",
+  "as_of_utc": "2026-12-05T12:41:40+00:00",
+  "as_of_local": "2026-12-05 12:41:40 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AMD"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -12,6 +14,12 @@
       "change_pct": -7.81,
       "market_cap": 3351845011047.3633,
       "headlines": [
+        {
+          "title": "Nvidia stock erases most of Jensen Huang return gains as Polymarket exit odds hit 40%",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-stock-erases-most-of-jensen-huang-return-gains-as-polymarket-exit-odds-hit-40-122745137.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-05T12:27:45Z"
+        },
         {
           "title": "Jensen Huang said 'I do not recall' 138 times in Nvidia spy-probe testimony",
           "url": "https://finance.yahoo.com/markets/article/jensen-huang-said-i-do-not-recall-138-times-in-nvidia-spy-probe-testimony-002608945.html",
@@ -23,12 +31,6 @@
           "url": "https://finance.yahoo.com/technology/article/nvidia-delays-10-q-report-after-revealing-a-breakdown-in-internal-safeguards-what-else-dont-investors-know-232919684.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-04T23:29:19Z"
-        },
-        {
-          "title": "Nvidia delays quarterly filing, citing CEO Jensen Huang's affairs with employees",
-          "url": "https://finance.yahoo.com/technology/article/nvidia-delays-quarterly-filing-citing-ceo-jensen-huangs-affairs-with-employees-222314847.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-04T22:23:14Z"
         }
       ]
     },
@@ -117,34 +119,6 @@
       ]
     },
     {
-      "symbol": "AMD",
-      "name": "AMD",
-      "price": 451.14,
-      "previous_close": 490.43,
-      "change_pct": -8.01,
-      "market_cap": 746666306847.3446,
-      "headlines": [
-        {
-          "title": "OpenAI's miss exposes the AI trade's concentration problem",
-          "url": "https://finance.yahoo.com/video/openais-miss-exposes-the-ai-trades-concentration-problem-221148274.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-04T22:11:48Z"
-        },
-        {
-          "title": "Senator Mark Warner Calls Nvidia \u201cthe Central Bank of AI Finance.\u201d Here\u2019s What It Has Guaranteed",
-          "url": "https://finance.yahoo.com/technology/ai/articles/senator-mark-warner-calls-nvidia-100527963.html",
-          "publisher": "TIKR",
-          "published": "2026-12-05T10:05:27Z"
-        },
-        {
-          "title": "Nvidia Stock (NVDA) Dives over 7% Despite Praise from Goldman Sachs",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-nvda-dives-over-225209736.html",
-          "publisher": "TipRanks",
-          "published": "2026-12-04T22:52:09Z"
-        }
-      ]
-    },
-    {
       "symbol": "INTC",
       "name": "Intel",
       "price": 58.51,
@@ -181,12 +155,6 @@
       "market_cap": 173307901306.15234,
       "headlines": [
         {
-          "title": "Jensen Huang Got a Brutal Bipartisan Grilling This Week. AMD CEO Lisa Su Joined President Trump at Taiwan Semiconductor's Groundbreaking.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-got-brutal-bipartisan-205657371.html",
-          "publisher": "Barchart",
-          "published": "2026-12-04T20:56:57Z"
-        },
-        {
           "title": "Tesla Has \u201c1.7 Million Paid FSD Customers,\u201d Musk Says. That\u2019s a Problem for Mobileye",
           "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-1-7-million-paid-173539966.html",
           "publisher": "TIKR",
@@ -197,6 +165,12 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-raised-dividend-nearly-8-161734791.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-04T16:17:34Z"
+        },
+        {
+          "title": "Why Is Qualcomm (QCOM) Up 7.8% Since Last Earnings Report?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-qualcomm-qcom-7-8-153011801.html",
+          "publisher": "Zacks",
+          "published": "2026-12-04T15:30:11Z"
         }
       ]
     },
@@ -454,8 +428,8 @@
           "name": "Seagate Technology Holdings",
           "short": "Seagate",
           "weight_pct": 4.09,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": -6.63,
+          "price": 543.12,
           "currency": "USD"
         },
         {
@@ -544,8 +518,8 @@
         "name": "Seagate Technology Holdings",
         "short": "Seagate",
         "weight_pct": 4.09,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": -6.63,
+        "price": 543.12,
         "currency": "USD"
       },
       {
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 41988.38,
-      "change_pct": -7.43
+      "price": 42341.81,
+      "change_pct": -6.65
     },
     {
       "label": "Gold",

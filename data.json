@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-05T21:05:11+00:00",
-  "as_of_local": "2026-12-05 21:05:11 UTC",
+  "as_of_utc": "2026-12-05T21:20:15+00:00",
+  "as_of_local": "2026-12-05 21:20:15 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "INTC"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -141,34 +143,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-grapples-180852048.html",
           "publisher": "Simply Wall St.",
           "published": "2026-12-05T18:08:52Z"
-        }
-      ]
-    },
-    {
-      "symbol": "INTC",
-      "name": "Intel",
-      "price": 58.51,
-      "previous_close": 63.06,
-      "change_pct": -7.22,
-      "market_cap": 310980641078.949,
-      "headlines": [
-        {
-          "title": "A US government stake in Nvidia would cost more than $300 billion: Chart of the Day",
-          "url": "https://finance.yahoo.com/markets/article/a-us-government-stake-in-nvidia-would-cost-more-than-300-billion-chart-of-the-day-162754505.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-05T16:27:54Z"
-        },
-        {
-          "title": "Intel Is Up 45% in a Year. Doubling Its Server Chip Capacity Is \u201cStill Not Enough.\u201d Time to Buy?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/intel-45-doubling-server-chip-202204035.html",
-          "publisher": "TIKR",
-          "published": "2026-12-05T20:22:04Z"
-        },
-        {
-          "title": "Intel Lost 39% in Three Months. Its Data Center Sales Just Grew 78%",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/intel-lost-39-three-months-202135041.html",
-          "publisher": "TIKR",
-          "published": "2026-12-05T20:21:35Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 43346.38,
-      "change_pct": -4.44
+      "price": 43364.6,
+      "change_pct": -4.4
     },
     {
       "label": "Gold",

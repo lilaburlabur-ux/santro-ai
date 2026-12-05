@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-05T06:09:05+00:00",
-  "as_of_local": "2026-12-05 06:09:05 UTC",
+  "as_of_utc": "2026-12-05T06:24:18+00:00",
+  "as_of_local": "2026-12-05 06:24:18 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "MRVL"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -227,6 +225,34 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/arm-holdings-stocks-tumble-9-183452347.html",
           "publisher": "GuruFocus.com",
           "published": "2026-12-04T18:34:52Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MRVL",
+      "name": "Marvell Technology",
+      "price": 151.91,
+      "previous_close": 161.45,
+      "change_pct": -5.91,
+      "market_cap": 136715661275.81787,
+      "headlines": [
+        {
+          "title": "Nvidia Stock (NVDA) Dives over 7% Despite Praise from Goldman Sachs",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-nvda-dives-over-225209736.html",
+          "publisher": "TipRanks",
+          "published": "2026-12-04T22:52:09Z"
+        },
+        {
+          "title": "Earnings week recap: guidance drives reactions as beats alone fall short",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/earnings-week-recap-guidance-drives-205531653.html",
+          "publisher": "Investing.com",
+          "published": "2026-12-04T20:55:31Z"
+        },
+        {
+          "title": "Marvell Stocks Fall 4.85% Despite Data Center Revenue Up 75%",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-stocks-fall-4-85-182809941.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-12-04T18:28:09Z"
         }
       ]
     },
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 44555.59,
-      "change_pct": -15.55
+      "price": 44868.45,
+      "change_pct": -14.96
     },
     {
       "label": "Gold",

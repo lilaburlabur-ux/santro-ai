@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-05T13:47:11+00:00",
-  "as_of_local": "2026-12-05 13:47:11 UTC",
+  "as_of_utc": "2026-12-05T13:52:27+00:00",
+  "as_of_local": "2026-12-05 13:52:27 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AMD"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -21,16 +19,16 @@
           "published": "2026-12-05T00:26:08Z"
         },
         {
-          "title": "Nvidia stock erases most of Jensen Huang return gains as Polymarket exit odds hit 40%",
-          "url": "https://finance.yahoo.com/markets/article/nvidia-stock-erases-most-of-jensen-huang-return-gains-as-polymarket-exit-odds-hit-40-122745137.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-05T12:27:45Z"
-        },
-        {
           "title": "Nvidia delays 10-Q report after revealing a breakdown in internal safeguards. What else don't investors know?",
           "url": "https://finance.yahoo.com/technology/article/nvidia-delays-10-q-report-after-revealing-a-breakdown-in-internal-safeguards-what-else-dont-investors-know-232919684.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-04T23:29:19Z"
+        },
+        {
+          "title": "Nvidia delays quarterly filing, citing CEO Jensen Huang's affairs with employees",
+          "url": "https://finance.yahoo.com/technology/article/nvidia-delays-quarterly-filing-citing-ceo-jensen-huangs-affairs-with-employees-222314847.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-04T22:23:14Z"
         }
       ]
     },
@@ -115,6 +113,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/micron-sandisk-cant-ai-memory-095702992.html",
           "publisher": "Motley Fool",
           "published": "2026-12-05T09:57:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AMD",
+      "name": "AMD",
+      "price": 451.14,
+      "previous_close": 490.43,
+      "change_pct": -8.01,
+      "market_cap": 746666306847.3446,
+      "headlines": [
+        {
+          "title": "OpenAI's miss exposes the AI trade's concentration problem",
+          "url": "https://finance.yahoo.com/video/openais-miss-exposes-the-ai-trades-concentration-problem-221148274.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-04T22:11:48Z"
+        },
+        {
+          "title": "Even Scott Galloway Says Nvidia\u2019s \u201cUnderlying Business Is as Strong as It\u2019s Ever Been.\u201d It Trades Near 10x Earnings",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/even-scott-galloway-says-nvidia-130700223.html",
+          "publisher": "TIKR",
+          "published": "2026-12-05T13:07:00Z"
+        },
+        {
+          "title": "Trump Said $365 Billion. TSMC Says Its Arizona Investment Is Still $265 Billion",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/trump-said-365-billion-tsmc-125703796.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-05T12:57:03Z"
         }
       ]
     },
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 42346.59,
-      "change_pct": -6.64
+      "price": 41912.52,
+      "change_pct": -7.6
     },
     {
       "label": "Gold",

@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-05T13:32:08+00:00",
-  "as_of_local": "2026-12-05 13:32:08 UTC",
+  "as_of_utc": "2026-12-05T13:47:11+00:00",
+  "as_of_local": "2026-12-05 13:47:11 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AMD"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -41,6 +43,12 @@
       "market_cap": 1858883804772.9714,
       "headlines": [
         {
+          "title": "Taiwan Semiconductor Has No Real Rival, and That's Why It's a No-Brainer Buy",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-no-real-rival-133502005.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-05T13:35:02Z"
+        },
+        {
           "title": "Even Scott Galloway Says Nvidia\u2019s \u201cUnderlying Business Is as Strong as It\u2019s Ever Been.\u201d It Trades Near 10x Earnings",
           "url": "https://finance.yahoo.com/markets/stocks/articles/even-scott-galloway-says-nvidia-130700223.html",
           "publisher": "TIKR",
@@ -51,12 +59,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-says-terafab-produce-1-130226764.html",
           "publisher": "TIKR",
           "published": "2026-12-05T13:02:26Z"
-        },
-        {
-          "title": "Trump Said $365 Billion. TSMC Says Its Arizona Investment Is Still $265 Billion",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/trump-said-365-billion-tsmc-125703796.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-05T12:57:03Z"
         }
       ]
     },
@@ -113,34 +115,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/micron-sandisk-cant-ai-memory-095702992.html",
           "publisher": "Motley Fool",
           "published": "2026-12-05T09:57:02Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AMD",
-      "name": "AMD",
-      "price": 451.14,
-      "previous_close": 490.43,
-      "change_pct": -8.01,
-      "market_cap": 746666306847.3446,
-      "headlines": [
-        {
-          "title": "OpenAI's miss exposes the AI trade's concentration problem",
-          "url": "https://finance.yahoo.com/video/openais-miss-exposes-the-ai-trades-concentration-problem-221148274.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-04T22:11:48Z"
-        },
-        {
-          "title": "Even Scott Galloway Says Nvidia\u2019s \u201cUnderlying Business Is as Strong as It\u2019s Ever Been.\u201d It Trades Near 10x Earnings",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/even-scott-galloway-says-nvidia-130700223.html",
-          "publisher": "TIKR",
-          "published": "2026-12-05T13:07:00Z"
-        },
-        {
-          "title": "Trump Said $365 Billion. TSMC Says Its Arizona Investment Is Still $265 Billion",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/trump-said-365-billion-tsmc-125703796.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-05T12:57:03Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 41752.53,
-      "change_pct": -7.95
+      "price": 42346.59,
+      "change_pct": -6.64
     },
     {
       "label": "Gold",

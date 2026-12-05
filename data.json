@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-05T03:37:58+00:00",
-  "as_of_local": "2026-12-05 03:37:58 UTC",
+  "as_of_utc": "2026-12-05T03:53:06+00:00",
+  "as_of_local": "2026-12-05 03:53:06 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AVGO"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -59,6 +57,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/micron-vs-taiwan-semiconductor-capex-012002073.html",
           "publisher": "Motley Fool",
           "published": "2026-12-05T01:20:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "price": 317.18,
+      "previous_close": 344.08,
+      "change_pct": -7.82,
+      "market_cap": 1514099885617.5906,
+      "headlines": [
+        {
+          "title": "Nvidia Stock (NVDA) Dives over 7% Despite Praise from Goldman Sachs",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-nvda-dives-over-225209736.html",
+          "publisher": "TipRanks",
+          "published": "2026-12-04T22:52:09Z"
+        },
+        {
+          "title": "Here's Why Broadcom Inc. (AVGO) Fell More Than Broader Market",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-broadcom-inc-avgo-214503218.html",
+          "publisher": "Zacks",
+          "published": "2026-12-04T21:45:03Z"
+        },
+        {
+          "title": "Jensen Huang Got a Brutal Bipartisan Grilling This Week. AMD CEO Lisa Su Joined President Trump at Taiwan Semiconductor's Groundbreaking.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-got-brutal-bipartisan-205657371.html",
+          "publisher": "Barchart",
+          "published": "2026-12-04T20:56:57Z"
         }
       ]
     },
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 44097.77,
-      "change_pct": -16.42
+      "price": 44128.44,
+      "change_pct": -16.36
     },
     {
       "label": "Gold",

@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-05T00:15:45+00:00",
-  "as_of_local": "2026-12-05 00:15:45 UTC",
+  "as_of_utc": "2026-12-05T00:30:52+00:00",
+  "as_of_local": "2026-12-05 00:30:52 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AVGO"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -12,6 +14,12 @@
       "change_pct": -7.81,
       "market_cap": 3351845011047.3633,
       "headlines": [
+        {
+          "title": "Jensen Huang said 'I do not recall' 138 times in Nvidia spy-probe testimony",
+          "url": "https://finance.yahoo.com/markets/article/jensen-huang-said-i-do-not-recall-138-times-in-nvidia-spy-probe-testimony-002608945.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-05T00:26:08Z"
+        },
         {
           "title": "Nvidia delays 10-Q report after revealing a breakdown in internal safeguards. What else don't investors know?",
           "url": "https://finance.yahoo.com/technology/article/nvidia-delays-10-q-report-after-revealing-a-breakdown-in-internal-safeguards-what-else-dont-investors-know-232919684.html",
@@ -23,12 +31,6 @@
           "url": "https://finance.yahoo.com/technology/article/nvidia-delays-quarterly-filing-citing-ceo-jensen-huangs-affairs-with-employees-222314847.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-04T22:23:14Z"
-        },
-        {
-          "title": "Nvidia is 2026's worst chip stock as Micron races ahead",
-          "url": "https://finance.yahoo.com/markets/article/nvidia-is-2026s-worst-chip-stock-as-micron-races-ahead-172914824.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-04T17:28:56Z"
         }
       ]
     },
@@ -57,34 +59,6 @@
           "url": "https://finance.yahoo.com/technology/articles/tsmc-adds-100b-arizona-factory-220735407.html",
           "publisher": "TechCrunch",
           "published": "2026-12-04T22:07:35Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AVGO",
-      "name": "Broadcom",
-      "price": 317.18,
-      "previous_close": 344.08,
-      "change_pct": -7.82,
-      "market_cap": 1514099885617.5906,
-      "headlines": [
-        {
-          "title": "Nvidia Stock (NVDA) Dives over 7% Despite Praise from Goldman Sachs",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-nvda-dives-over-225209736.html",
-          "publisher": "TipRanks",
-          "published": "2026-12-04T22:52:09Z"
-        },
-        {
-          "title": "Here's Why Broadcom Inc. (AVGO) Fell More Than Broader Market",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-broadcom-inc-avgo-214503218.html",
-          "publisher": "Zacks",
-          "published": "2026-12-04T21:45:03Z"
-        },
-        {
-          "title": "Wall Street Braces for Wild Swing in Broadcom Stock",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-braces-wild-swing-201444235.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-04T20:14:44Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 44610.62,
-      "change_pct": -15.45
+      "price": 45160.55,
+      "change_pct": -14.41
     },
     {
       "label": "Gold",

@@ -1,9 +1,9 @@
 {
-  "as_of_utc": "2026-12-05T08:05:06+00:00",
-  "as_of_local": "2026-12-05 08:05:06 UTC",
+  "as_of_utc": "2026-12-05T08:20:06+00:00",
+  "as_of_local": "2026-12-05 08:20:06 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [
-    "ARM"
+    "AMD"
   ],
   "stocks": [
     {
@@ -119,34 +119,6 @@
       ]
     },
     {
-      "symbol": "AMD",
-      "name": "AMD",
-      "price": 451.14,
-      "previous_close": 490.43,
-      "change_pct": -8.01,
-      "market_cap": 746666306847.3446,
-      "headlines": [
-        {
-          "title": "OpenAI's miss exposes the AI trade's concentration problem",
-          "url": "https://finance.yahoo.com/video/openais-miss-exposes-the-ai-trades-concentration-problem-221148274.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-04T22:11:48Z"
-        },
-        {
-          "title": "Nvidia Stock (NVDA) Dives over 7% Despite Praise from Goldman Sachs",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-nvda-dives-over-225209736.html",
-          "publisher": "TipRanks",
-          "published": "2026-12-04T22:52:09Z"
-        },
-        {
-          "title": "OpenAI Is Reportedly 20% Behind Its Revenue Target. Here's the Stock With the Most to Lose.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/openai-reportedly-20-behind-revenue-221746894.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-04T22:17:46Z"
-        }
-      ]
-    },
-    {
       "symbol": "INTC",
       "name": "Intel",
       "price": 58.51,
@@ -199,6 +171,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-raised-dividend-nearly-8-161734791.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-04T16:17:34Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ARM",
+      "name": "Arm Holdings",
+      "price": 161.39,
+      "previous_close": 179.63,
+      "change_pct": -10.15,
+      "market_cap": 172687299346.92383,
+      "headlines": [
+        {
+          "title": "Nvidia Stock (NVDA) Dives over 7% Despite Praise from Goldman Sachs",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-nvda-dives-over-225209736.html",
+          "publisher": "TipRanks",
+          "published": "2026-12-04T22:52:09Z"
+        },
+        {
+          "title": "Why Arm Holdings Stock Was Falling Today",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-arm-holdings-stock-falling-213107369.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-04T21:31:07Z"
+        },
+        {
+          "title": "Arm Holdings Stocks Tumble 9.85% as OpenAI Report Hits AI Chip Designers",
+          "url": "https://finance.yahoo.com/technology/ai/articles/arm-holdings-stocks-tumble-9-183452347.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-12-04T18:34:52Z"
         }
       ]
     },
@@ -559,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 44664.09,
-      "change_pct": -1.53
+      "price": 44925.79,
+      "change_pct": -0.95
     },
     {
       "label": "Gold",

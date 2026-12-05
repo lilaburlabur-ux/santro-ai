@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-05T20:14:50+00:00",
-  "as_of_local": "2026-12-05 20:14:50 UTC",
+  "as_of_utc": "2026-12-05T20:29:51+00:00",
+  "as_of_local": "2026-12-05 20:29:51 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -209,6 +209,12 @@
       "market_cap": 172687299346.92383,
       "headlines": [
         {
+          "title": "Arm Holdings (ARM) Draws Fresh SoftBank Scrutiny After AI Revenue Miss",
+          "url": "https://finance.yahoo.com/technology/ai/articles/arm-holdings-arm-draws-fresh-200833394.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-05T20:08:33Z"
+        },
+        {
           "title": "Is Arm Holdings (ARM) Stock Rich Or Reasonable On Sales?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-arm-stock-rich-190723899.html",
           "publisher": "Simply Wall St.",
@@ -219,12 +225,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/10-high-flying-stocks-t-180456363.html",
           "publisher": "Insider Monkey",
           "published": "2026-12-05T18:04:56Z"
-        },
-        {
-          "title": "Arm Is the Real Loser in OpenAI\u2019s Revenue Stall. SoftBank Has Pledged 72% of Arm",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/arm-real-loser-openai-revenue-053242701.html",
-          "publisher": "TIKR",
-          "published": "2026-12-05T05:32:42Z"
         }
       ]
     },
@@ -481,8 +481,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": -1.67,
-          "price": 118.0,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "TWD"
         }
       ]
@@ -571,8 +571,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": -1.67,
-        "price": 118.0,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "TWD"
       }
     ]
@@ -585,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 43242.86,
-      "change_pct": -4.66
+      "price": 43235.2,
+      "change_pct": -4.68
     },
     {
       "label": "Gold",

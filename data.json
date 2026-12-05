@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-05T07:52:00+00:00",
-  "as_of_local": "2026-12-05 07:52:00 UTC",
+  "as_of_utc": "2026-12-05T08:05:06+00:00",
+  "as_of_local": "2026-12-05 08:05:06 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "ARM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -197,34 +199,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-raised-dividend-nearly-8-161734791.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-04T16:17:34Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ARM",
-      "name": "Arm Holdings",
-      "price": 161.39,
-      "previous_close": 179.63,
-      "change_pct": -10.15,
-      "market_cap": 172687299346.92383,
-      "headlines": [
-        {
-          "title": "Nvidia Stock (NVDA) Dives over 7% Despite Praise from Goldman Sachs",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-nvda-dives-over-225209736.html",
-          "publisher": "TipRanks",
-          "published": "2026-12-04T22:52:09Z"
-        },
-        {
-          "title": "Why Arm Holdings Stock Was Falling Today",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/why-arm-holdings-stock-falling-213107369.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-04T21:31:07Z"
-        },
-        {
-          "title": "Arm Holdings Stocks Tumble 9.85% as OpenAI Report Hits AI Chip Designers",
-          "url": "https://finance.yahoo.com/technology/ai/articles/arm-holdings-stocks-tumble-9-183452347.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-04T18:34:52Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 44807.5,
-      "change_pct": -1.21
+      "price": 44664.09,
+      "change_pct": -1.53
     },
     {
       "label": "Gold",

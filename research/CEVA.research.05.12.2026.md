@@ -126,7 +126,7 @@ CEVA, Inc. provides silicon and software intellectual property (IP) solutions to
 | 52W low | $17.21 | Inst. ownership | 97.12% |
 | P/E (ttm) | — | Insider ownership | 3.46% |
 | Forward P/E | 33.52 | Short float | 9.26% |
-| PEG (trailing) | — | Avg volume | 550,590 |
+| PEG (trailing) | 1.67 | Avg volume | 550,590 |
 | P/S | 6.17 | Employees | 394 |
 | P/B | 2.10 | Analyst rec (1=buy..5=sell) | — |
 

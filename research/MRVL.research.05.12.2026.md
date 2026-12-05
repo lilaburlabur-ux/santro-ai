@@ -18,7 +18,7 @@ Signed file: `MRVL.research.05.12.2026`
 | Technical momentum | Low | Below SMA200 (-20.67%) with negative half-year (-42.32%). |
 | Fresh setup quality | Poor / broken | -51.97% from 52w high — base needs to rebuild. |
 | Fundamental quality | Mixed | Profit margin 13.59%, revenue growth 52.10%. |
-| Value attractiveness | Reasonable | Forward P/E 17.36, EV/Sales 12.80. |
+| Value attractiveness | Reasonable | Forward P/E 17.56, EV/Sales 12.80. |
 | Risk level | High | Beta 2.40, ATR 9.7% of price, short float 4.36%. |
 
 **Bottom line:** Low technical momentum, mixed fundamentals, value: reasonable, risk: high.
@@ -68,7 +68,7 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 | Revenue (ttm) | $10.53B | Revenue growth 52.10% y/y |
 | Profitability | Gross 52.53%, operating 18.00%, net 13.59% | ROA 4.73%, ROE 8.64% |
 | Balance sheet | Cash $3.92B, debt $5.30B | Current ratio 3.02, debt/equity 27.78 |
-| Valuation | P/E 47.18, forward P/E 17.36, P/S 12.98, P/B 9.00 | EV/Sales 12.80, EV/EBITDA 42.73 |
+| Valuation | P/E 94.94, forward P/E 17.56, P/S 12.98, P/B 7.00 | EV/Sales 12.80, EV/EBITDA 42.73 |
 | Growth expectations | Earnings growth -65.90%, EPS q/q -63.50% | Analyst mean target $257.49 (38 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -121,11 +121,11 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 | SMA200 dist | -20.67% | Revenue (ttm) | $10.53B |
 | 52W high | $316.28 | Revenue growth y/y | 52.10% |
 | 52W low | $73.66 | Inst. ownership | 80.87% |
-| P/E (ttm) | 47.18 | Insider ownership | 0.50% |
-| Forward P/E | 17.36 | Short float | 4.36% |
-| PEG (trailing) | — | Avg volume | 25,872,580 |
+| P/E (ttm) | 94.94 | Insider ownership | 0.50% |
+| Forward P/E | 17.56 | Short float | 4.36% |
+| PEG (trailing) | 0.30 | Avg volume | 25,872,580 |
 | P/S | 12.98 | Employees | 7,480 |
-| P/B | 9.00 | Analyst rec (1=buy..5=sell) | 1.5 |
+| P/B | 7.00 | Analyst rec (1=buy..5=sell) | 1.5 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

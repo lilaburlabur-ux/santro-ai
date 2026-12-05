@@ -68,7 +68,7 @@ Arm Holdings plc researches, develops, licenses, and markets central processing 
 | Revenue (ttm) | $5.46B | Revenue growth 27.10% y/y |
 | Profitability | Gross 97.44%, operating 17.02%, net 17.13% | ROA 5.50%, ROE 11.35% |
 | Balance sheet | Cash $3.62B, debt $500.00M | Current ratio 6.35, debt/equity 5.50 |
-| Valuation | P/E 175.42, forward P/E 52.15, P/S 31.60, P/B 19.00 | EV/Sales 31.03, EV/EBITDA 150.37 |
+| Valuation | P/E 185.51, forward P/E 52.15, P/S 31.60, P/B 19.00 | EV/Sales 31.03, EV/EBITDA 150.37 |
 | Growth expectations | Earnings growth -45.50%, EPS q/q -45.40% | Analyst mean target $267.42 (41 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -123,9 +123,9 @@ Arm Holdings plc researches, develops, licenses, and markets central processing 
 | SMA200 dist | -31.77% | Revenue (ttm) | $5.46B |
 | 52W high | $439.46 | Revenue growth y/y | 27.10% |
 | 52W low | $104.55 | Inst. ownership | 95.77% |
-| P/E (ttm) | 175.42 | Insider ownership | 0.08% |
+| P/E (ttm) | 185.51 | Insider ownership | 0.08% |
 | Forward P/E | 52.15 | Short float | 11.45% |
-| PEG (trailing) | — | Avg volume | 5,765,877 |
+| PEG (trailing) | 1.24 | Avg volume | 5,765,877 |
 | P/S | 31.60 | Employees | 9,584 |
 | P/B | 19.00 | Analyst rec (1=buy..5=sell) | — |
 

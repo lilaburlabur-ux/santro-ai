@@ -18,7 +18,7 @@ Signed file: `AVGO.research.05.12.2026`
 | Technical momentum | Low | Below SMA200 (-13.43%) with negative half-year (-17.49%). |
 | Fresh setup quality | Poor / broken | -33.91% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 42.94%, revenue growth 85.50%. |
-| Value attractiveness | Reasonable | Forward P/E 16.41, EV/Sales 17.39. |
+| Value attractiveness | Reasonable | Forward P/E 16.43, EV/Sales 17.39. |
 | Risk level | High | Beta 1.50, ATR 6.0% of price, short float 1.23%. |
 
 **Bottom line:** Low technical momentum, strong fundamentals, value: reasonable, risk: high.
@@ -38,8 +38,8 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 |---|---|---|
 | Nvidia Stock (NVDA) Dives over 7% Despite Praise from Goldman Sachs | TipRanks | 2026-12-04 |
 | Here's Why Broadcom Inc. (AVGO) Fell More Than Broader Market | Zacks | 2026-12-04 |
+| Why Broadcom Is Morgan Stanley’s New Top AI Chip Stock | Barchart | 2026-12-04 |
 | Wall Street Braces for Wild Swing in Broadcom Stock | GuruFocus.com | 2026-12-04 |
-| Broadcom Stocks Drop 6.31% Five Days Before Earnings as OpenAI Doubts Spread | GuruFocus.com | 2026-12-04 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
@@ -68,7 +68,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Revenue (ttm) | $89.10B | Revenue growth 85.50% y/y |
 | Profitability | Gross 75.52%, operating 48.81%, net 42.94% | ROA 15.37%, ROE 44.25% |
 | Balance sheet | Cash $23.98B, debt $59.42B | Current ratio 2.50, debt/equity 59.60 |
-| Valuation | P/E 40.51, forward P/E 16.41, P/S 16.99, P/B 15.19 | EV/Sales 17.39, EV/EBITDA 29.65 |
+| Valuation | P/E 38.45, forward P/E 16.43, P/S 16.99, P/B 15.19 | EV/Sales 17.39, EV/EBITDA 29.65 |
 | Growth expectations | Earnings growth 215.30%, EPS q/q 216.10% | Analyst mean target $519.17 (47 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -121,9 +121,9 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | SMA200 dist | -13.43% | Revenue (ttm) | $89.10B |
 | 52W high | $479.94 | Revenue growth y/y | 85.50% |
 | 52W low | $291.53 | Inst. ownership | 79.68% |
-| P/E (ttm) | 40.51 | Insider ownership | 1.96% |
-| Forward P/E | 16.41 | Short float | 1.23% |
-| PEG (trailing) | — | Avg volume | 26,128,414 |
+| P/E (ttm) | 38.45 | Insider ownership | 1.96% |
+| Forward P/E | 16.43 | Short float | 1.23% |
+| PEG (trailing) | 0.30 | Avg volume | 26,128,414 |
 | P/S | 16.99 | Employees | 33,000 |
 | P/B | 15.19 | Analyst rec (1=buy..5=sell) | 1.3 |
 

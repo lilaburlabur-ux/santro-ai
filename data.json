@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-05T12:41:40+00:00",
-  "as_of_local": "2026-12-05 12:41:40 UTC",
+  "as_of_utc": "2026-12-05T12:56:44+00:00",
+  "as_of_local": "2026-12-05 12:56:44 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AMD"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -105,16 +103,44 @@
           "published": "2026-12-04T17:28:56Z"
         },
         {
+          "title": "Musk Says \u201cMemory Bandwidth Is a Constraint\u201d for Tesla\u2019s Next AI Chip. That\u2019s Good News for Micron",
+          "url": "https://finance.yahoo.com/technology/ai/articles/musk-says-memory-bandwidth-constraint-124409833.html",
+          "publisher": "TIKR",
+          "published": "2026-12-05T12:44:09Z"
+        },
+        {
           "title": "Kioxia Files for a U.S. Listing as Micron Stock Sits 42% Below Its High",
           "url": "https://finance.yahoo.com/markets/stocks/articles/kioxia-files-u-listing-micron-120755525.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-05T12:07:55Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AMD",
+      "name": "AMD",
+      "price": 451.14,
+      "previous_close": 490.43,
+      "change_pct": -8.01,
+      "market_cap": 746666306847.3446,
+      "headlines": [
+        {
+          "title": "OpenAI's miss exposes the AI trade's concentration problem",
+          "url": "https://finance.yahoo.com/video/openais-miss-exposes-the-ai-trades-concentration-problem-221148274.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-04T22:11:48Z"
         },
         {
-          "title": "Micron and Sandisk Can't Make AI Memory Chips Without This Equipment Company. Here's Why Its Stock Could Soar.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-sandisk-cant-ai-memory-095702992.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-05T09:57:02Z"
+          "title": "Senator Mark Warner Calls Nvidia \u201cthe Central Bank of AI Finance.\u201d Here\u2019s What It Has Guaranteed",
+          "url": "https://finance.yahoo.com/technology/ai/articles/senator-mark-warner-calls-nvidia-100527963.html",
+          "publisher": "TIKR",
+          "published": "2026-12-05T10:05:27Z"
+        },
+        {
+          "title": "Nvidia Stock (NVDA) Dives over 7% Despite Praise from Goldman Sachs",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-nvda-dives-over-225209736.html",
+          "publisher": "TipRanks",
+          "published": "2026-12-04T22:52:09Z"
         }
       ]
     },
@@ -155,6 +181,12 @@
       "market_cap": 173307901306.15234,
       "headlines": [
         {
+          "title": "Jensen Huang Got a Brutal Bipartisan Grilling This Week. AMD CEO Lisa Su Joined President Trump at Taiwan Semiconductor's Groundbreaking.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-got-brutal-bipartisan-205657371.html",
+          "publisher": "Barchart",
+          "published": "2026-12-04T20:56:57Z"
+        },
+        {
           "title": "Tesla Has \u201c1.7 Million Paid FSD Customers,\u201d Musk Says. That\u2019s a Problem for Mobileye",
           "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-1-7-million-paid-173539966.html",
           "publisher": "TIKR",
@@ -165,12 +197,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-raised-dividend-nearly-8-161734791.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-04T16:17:34Z"
-        },
-        {
-          "title": "Why Is Qualcomm (QCOM) Up 7.8% Since Last Earnings Report?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/why-qualcomm-qcom-7-8-153011801.html",
-          "publisher": "Zacks",
-          "published": "2026-12-04T15:30:11Z"
         }
       ]
     },
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 42341.81,
-      "change_pct": -6.65
+      "price": 41555.07,
+      "change_pct": -8.38
     },
     {
       "label": "Gold",

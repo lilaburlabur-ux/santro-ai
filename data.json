@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-06T23:05:01+00:00",
-  "as_of_local": "2026-12-06 23:05:01 UTC",
+  "as_of_utc": "2026-12-06T23:20:00+00:00",
+  "as_of_local": "2026-12-06 23:20:00 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -25,10 +25,10 @@
           "published": "2026-12-06T11:08:00Z"
         },
         {
-          "title": "Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight.",
+          "title": "Dow Jones Futures Rise With Nvidia In Focus. 23-Hour Trading Begins.",
           "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp-500-breaks-openai-nvidia-fed-rate-hike-23-hour-trading/?src=A00220&yptr=yahoo",
           "publisher": "Investor's Business Daily",
-          "published": "2026-12-06T22:40:50Z"
+          "published": "2026-12-06T23:09:06Z"
         }
       ]
     },
@@ -579,14 +579,19 @@
   },
   "tape": [
     {
+      "label": "SPX",
+      "price": 7297.07,
+      "change_pct": -1.47
+    },
+    {
       "label": "BTC",
-      "price": 46039.45,
-      "change_pct": 7.02
+      "price": 46266.66,
+      "change_pct": 7.55
     },
     {
       "label": "Gold",
       "price": 3783.3,
-      "change_pct": 0.33
+      "change_pct": 0.0
     },
     {
       "label": "Nasdaq100",

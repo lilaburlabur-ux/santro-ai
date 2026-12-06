@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-06T03:55:01+00:00",
-  "as_of_local": "2026-12-06 03:55:01 UTC",
+  "as_of_utc": "2026-12-06T04:09:59+00:00",
+  "as_of_local": "2026-12-06 04:09:59 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AMD"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -113,34 +115,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-breaks-micron-ceo-180700471.html",
           "publisher": "TheStreet",
           "published": "2026-12-05T18:07:00Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AMD",
-      "name": "AMD",
-      "price": 451.14,
-      "previous_close": 490.43,
-      "change_pct": -8.01,
-      "market_cap": 746666306847.3446,
-      "headlines": [
-        {
-          "title": "AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here\u2019s the One I\u2019d Invest in Today",
-          "url": "https://finance.yahoo.com/technology/ai/articles/amd-nvidia-2-leading-ai-231502511.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-05T23:15:02Z"
-        },
-        {
-          "title": "Intel Is Up 45% in a Year. Doubling Its Server Chip Capacity Is \u201cStill Not Enough.\u201d Time to Buy?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/intel-45-doubling-server-chip-202204035.html",
-          "publisher": "TIKR",
-          "published": "2026-12-05T20:22:04Z"
-        },
-        {
-          "title": "Intel Lost 39% in Three Months. Its Data Center Sales Just Grew 78%",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/intel-lost-39-three-months-202135041.html",
-          "publisher": "TIKR",
-          "published": "2026-12-05T20:21:35Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 44061.2,
-      "change_pct": -2.86
+      "price": 44195.47,
+      "change_pct": -2.56
     },
     {
       "label": "Gold",

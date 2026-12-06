@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-06T12:55:56+00:00",
-  "as_of_local": "2026-12-06 12:55:56 UTC",
+  "as_of_utc": "2026-12-06T13:03:21+00:00",
+  "as_of_local": "2026-12-06 13:03:21 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -13,6 +13,12 @@
       "market_cap": 3351845011047.3633,
       "headlines": [
         {
+          "title": "Jensen Huang's Washington disaster could become Nvidia investors' nightmare",
+          "url": "https://finance.yahoo.com/technology/article/jensen-huangs-washington-disaster-could-become-nvidia-investors-nightmare-130000605.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-06T13:00:00Z"
+        },
+        {
           "title": "A higher-stakes Fed meeting, chip earnings, and more Nvidia fallout: What to watch this week",
           "url": "https://finance.yahoo.com/markets/article/a-higher-stakes-fed-meeting-chip-earnings-and-more-nvidia-fallout-what-to-watch-this-week-110800588.html",
           "publisher": "Yahoo Finance",
@@ -23,12 +29,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/smart-money-billionaire-investor-george-124002323.html",
           "publisher": "Motley Fool",
           "published": "2026-12-06T12:40:02Z"
-        },
-        {
-          "title": "Should You Buy Anthropic Stock Before 2027? Here's What I'm Doing.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/buy-anthropic-stock-2027-heres-123502914.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-06T12:35:02Z"
         }
       ]
     },
@@ -481,8 +481,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": -1.67,
-          "price": 118.0,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "TWD"
         }
       ]
@@ -571,8 +571,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": -1.67,
-        "price": 118.0,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "TWD"
       }
     ]
@@ -585,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 46744.12,
-      "change_pct": 8.66
+      "price": 46526.4,
+      "change_pct": 8.15
     },
     {
       "label": "Gold",

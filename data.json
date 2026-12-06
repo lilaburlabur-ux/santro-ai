@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-06T14:36:46+00:00",
-  "as_of_local": "2026-12-06 14:36:46 UTC",
+  "as_of_utc": "2026-12-06T14:51:51+00:00",
+  "as_of_local": "2026-12-06 14:51:51 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -97,6 +97,12 @@
       "market_cap": 825188059691.8901,
       "headlines": [
         {
+          "title": "Micron Technology Has Incredible News for Investors. Is This a Signal to Buy the Stock Hand Over Fist?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-technology-incredible-news-investors-144402098.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-06T14:44:02Z"
+        },
+        {
           "title": "Market Sell-Off: 2 AI Memory Stocks to Buy Hand Over Fist",
           "url": "https://finance.yahoo.com/markets/stocks/articles/market-sell-off-2-ai-141502118.html",
           "publisher": "Motley Fool",
@@ -107,12 +113,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/micron-pretty-much-mobile-nand-130525592.html",
           "publisher": "TIKR",
           "published": "2026-12-06T13:05:25Z"
-        },
-        {
-          "title": "Street calls weekly: hottest analyst rating changes, Nov. 30 to Dec. 4, 2026",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/street-calls-weekly-hottest-analyst-103002419.html",
-          "publisher": "Investing.com",
-          "published": "2026-12-06T10:30:02Z"
         }
       ]
     },
@@ -401,8 +401,8 @@
     {
       "symbol": "DRAM",
       "name": "Roundhill Memory ETF",
-      "price": 42.23,
-      "change_pct": -5.25,
+      "price": null,
+      "change_pct": 0.0,
       "holdings": [
         {
           "symbol": "MU",
@@ -491,8 +491,8 @@
   "etf": {
     "symbol": "DRAM",
     "name": "Roundhill Memory ETF",
-    "price": 42.23,
-    "change_pct": -5.25,
+    "price": null,
+    "change_pct": 0.0,
     "holdings": [
       {
         "symbol": "MU",
@@ -585,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 46384.73,
-      "change_pct": 7.83
+      "price": 45885.26,
+      "change_pct": 6.66
     },
     {
       "label": "Gold",

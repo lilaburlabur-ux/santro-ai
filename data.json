@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-06T17:23:09+00:00",
-  "as_of_local": "2026-12-06 17:23:09 UTC",
+  "as_of_utc": "2026-12-06T17:38:16+00:00",
+  "as_of_local": "2026-12-06 17:38:16 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -25,10 +25,10 @@
           "published": "2026-12-06T11:08:00Z"
         },
         {
-          "title": "Hyperscalers Are \u201cMost Likely to Be Surprised on the Upside,\u201d per Paul Kedrosky. OpenAI Isn\u2019t.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/hyperscalers-most-likely-surprised-upside-165109111.html",
-          "publisher": "TIKR",
-          "published": "2026-12-06T16:51:09Z"
+          "title": "Meta, Reddit, or AppLovin? Why Investors May Want to Pounce on 2 of These Ad Stocks Right Now but Wait on the Third.",
+          "url": "https://finance.yahoo.com/media-advertising/articles/meta-reddit-applovin-why-investors-172002274.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-06T17:20:02Z"
         }
       ]
     },
@@ -97,6 +97,12 @@
       "market_cap": 825188059691.8901,
       "headlines": [
         {
+          "title": "Micron Technology (MU) Leaves Mobile NAND To Focus On AI Data Center SSDs",
+          "url": "https://finance.yahoo.com/technology/ai/articles/micron-technology-mu-leaves-mobile-171124866.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-06T17:11:24Z"
+        },
+        {
           "title": "Anthropic Just Overtook Meta in Market Value. One Posted an Operating Loss. Time to Buy Meta?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-just-overtook-meta-market-160532003.html",
           "publisher": "TIKR",
@@ -107,12 +113,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/micron-most-divisive-stock-p-150501624.html",
           "publisher": "Motley Fool",
           "published": "2026-12-06T15:05:01Z"
-        },
-        {
-          "title": "Micron Technology Has Incredible News for Investors. Is This a Signal to Buy the Stock Hand Over Fist?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-technology-incredible-news-investors-144402098.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-06T14:44:02Z"
         }
       ]
     },
@@ -125,6 +125,12 @@
       "market_cap": 746666306847.3446,
       "headlines": [
         {
+          "title": "Gavin Baker Warns Huawei \u201cMay Catch Nvidia\u201d in AI Hardware. That\u2019s a Bigger Threat Than Lost China Sales",
+          "url": "https://finance.yahoo.com/technology/ai/articles/gavin-baker-warns-huawei-may-165202005.html",
+          "publisher": "TIKR",
+          "published": "2026-12-06T16:52:02Z"
+        },
+        {
           "title": "Not Good: TSMC\u2019s C.C. Wei Told Broadcom\u2019s Hock Tan He Has \u201cOther Good Friends.\u201d Broadcom Needs More Wafers",
           "url": "https://finance.yahoo.com/markets/stocks/articles/not-good-tsmc-c-c-141709435.html",
           "publisher": "TIKR",
@@ -135,12 +141,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/amd-nvidia-2-leading-ai-231502511.html",
           "publisher": "Motley Fool",
           "published": "2026-12-05T23:15:02Z"
-        },
-        {
-          "title": "Arm Sank 10% as a Short Seller Targeted Its SoftBank Revenue. The Filing Tells a Different Story",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/arm-sank-10-short-seller-213031257.html",
-          "publisher": "TIKR",
-          "published": "2026-12-05T21:30:31Z"
         }
       ]
     },
@@ -579,9 +579,14 @@
   },
   "tape": [
     {
+      "label": "SPX",
+      "price": 7297.07,
+      "change_pct": -1.47
+    },
+    {
       "label": "BTC",
-      "price": 46603.12,
-      "change_pct": 8.33
+      "price": 46524.56,
+      "change_pct": 8.15
     },
     {
       "label": "Gold",

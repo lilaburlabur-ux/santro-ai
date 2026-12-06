@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-06T08:58:51+00:00",
-  "as_of_local": "2026-12-06 08:58:51 UTC",
+  "as_of_utc": "2026-12-06T09:13:51+00:00",
+  "as_of_local": "2026-12-06 09:13:51 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "MU"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -85,34 +87,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/investing-com-stocks-watch-week-162944338.html",
           "publisher": "Investing.com",
           "published": "2026-12-05T16:29:44Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "price": 727.08,
-      "previous_close": 761.1,
-      "change_pct": -4.47,
-      "market_cap": 825188059691.8901,
-      "headlines": [
-        {
-          "title": "Cameron Dawson Says Micron\u2019s Margins \u201cFall a Lot\u201d in a Downturn. Analysts Already Pencil In a 22-Point Drop",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cameron-dawson-says-micron-margins-225017488.html",
-          "publisher": "TIKR",
-          "published": "2026-12-05T22:50:17Z"
-        },
-        {
-          "title": "Is Micron Stock a Buy Right Now?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-buy-now-182002011.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-05T18:20:02Z"
-        },
-        {
-          "title": "Goldman Sachs breaks from Micron\u2019s CEO with a blunt 2028 verdict",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-breaks-micron-ceo-180700471.html",
-          "publisher": "TheStreet",
-          "published": "2026-12-05T18:07:00Z"
         }
       ]
     },
@@ -409,8 +383,8 @@
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": -4.47,
-          "price": 727.08,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -499,8 +473,8 @@
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": -4.47,
-        "price": 727.08,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 43958.76,
-      "change_pct": 2.19
+      "price": 43982.71,
+      "change_pct": 2.24
     },
     {
       "label": "Gold",

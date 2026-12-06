@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-06T09:13:51+00:00",
-  "as_of_local": "2026-12-06 09:13:51 UTC",
+  "as_of_utc": "2026-12-06T09:28:52+00:00",
+  "as_of_local": "2026-12-06 09:28:52 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "MU"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -14,6 +12,12 @@
       "change_pct": -7.81,
       "market_cap": 3351845011047.3633,
       "headlines": [
+        {
+          "title": "MU, SNDK Valuations Sink As Analysts Bet On Memory Bust \u2014 Beth Kindig Explains Why Wall Street Could Be Wrong",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/mu-sndk-valuations-sink-analysts-091716328.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-06T09:17:16Z"
+        },
         {
           "title": "2 Artificial Intelligence (AI) Chip Stocks That Could Help Set You Up for Life",
           "url": "https://finance.yahoo.com/technology/ai/articles/2-artificial-intelligence-ai-chip-085002138.html",
@@ -25,12 +29,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/altria-raised-dividend-57-straight-083502941.html",
           "publisher": "Motley Fool",
           "published": "2026-12-06T08:35:02Z"
-        },
-        {
-          "title": "Why Is Nobody Talking About the Hidden Risk in a SpaceX and Tesla Merger?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/why-nobody-talking-hidden-risk-075002736.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-06T07:50:02Z"
         }
       ]
     },
@@ -87,6 +85,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/investing-com-stocks-watch-week-162944338.html",
           "publisher": "Investing.com",
           "published": "2026-12-05T16:29:44Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "price": 727.08,
+      "previous_close": 761.1,
+      "change_pct": -4.47,
+      "market_cap": 825188059691.8901,
+      "headlines": [
+        {
+          "title": "MU, SNDK Valuations Sink As Analysts Bet On Memory Bust \u2014 Beth Kindig Explains Why Wall Street Could Be Wrong",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/mu-sndk-valuations-sink-analysts-091716328.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-06T09:17:16Z"
+        },
+        {
+          "title": "Prediction: This Is What Will Happen to Micron's Stock Price in 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-happen-microns-stock-price-090502010.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-06T09:05:02Z"
+        },
+        {
+          "title": "Cameron Dawson Says Micron\u2019s Margins \u201cFall a Lot\u201d in a Downturn. Analysts Already Pencil In a 22-Point Drop",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cameron-dawson-says-micron-margins-225017488.html",
+          "publisher": "TIKR",
+          "published": "2026-12-05T22:50:17Z"
         }
       ]
     },
@@ -383,8 +409,8 @@
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": -4.47,
+          "price": 727.08,
           "currency": "USD"
         },
         {
@@ -473,8 +499,8 @@
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": -4.47,
+        "price": 727.08,
         "currency": "USD"
       },
       {
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 43982.71,
-      "change_pct": 2.24
+      "price": 44017.76,
+      "change_pct": 2.32
     },
     {
       "label": "Gold",

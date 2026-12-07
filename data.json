@@ -1,18 +1,16 @@
 {
-  "as_of_utc": "2026-12-07T19:44:27+00:00",
-  "as_of_local": "2026-12-07 19:44:27 UTC",
+  "as_of_utc": "2026-12-07T19:49:26+00:00",
+  "as_of_local": "2026-12-07 19:49:26 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "INTC"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
       "name": "NVIDIA",
-      "price": 129.29,
+      "price": 129.22,
       "previous_close": 138.81,
-      "change_pct": -6.86,
-      "market_cap": 3121724130523.6816,
+      "change_pct": -6.91,
+      "market_cap": 3120263210494.995,
       "headlines": [
         {
           "title": "Where investors should be looking for opportunity beyond AI",
@@ -37,10 +35,10 @@
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
-      "price": 340.63,
+      "price": 340.13,
       "previous_close": 358.41,
-      "change_pct": -4.96,
-      "market_cap": 1766616405891.7048,
+      "change_pct": -5.1,
+      "market_cap": 1764136338589.978,
       "headlines": [
         {
           "title": "23/5 trading's first night: Nvidia's overnight traders won back nearly $80 billion",
@@ -65,10 +63,10 @@
     {
       "symbol": "AVGO",
       "name": "Broadcom",
-      "price": 308.61,
+      "price": 308.45,
       "previous_close": 317.18,
-      "change_pct": -2.7,
-      "market_cap": 1473142205474.9246,
+      "change_pct": -2.75,
+      "market_cap": 1472593138978.3062,
       "headlines": [
         {
           "title": "A higher-stakes Fed meeting, chip earnings, and more Nvidia fallout: What to watch this week",
@@ -93,11 +91,17 @@
     {
       "symbol": "MU",
       "name": "Micron Technology",
-      "price": 669.73,
+      "price": 668.6,
       "previous_close": 727.08,
-      "change_pct": -7.89,
-      "market_cap": 760156337411.1687,
+      "change_pct": -8.04,
+      "market_cap": 758828691473.4882,
       "headlines": [
+        {
+          "title": "Nvidia stock leads chip sector lower as Micron gets a downgrade",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-07T13:28:23Z"
+        },
         {
           "title": "Why Micron Stock Just Dropped",
           "url": "https://finance.yahoo.com/markets/stocks/articles/why-micron-stock-just-dropped-192922562.html",
@@ -109,22 +113,16 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analyst-makes-stunning-192015734.html",
           "publisher": "GuruFocus.com",
           "published": "2026-12-07T19:20:15Z"
-        },
-        {
-          "title": "SK hynix Stocks Fall 1.52% After Scrapping $45 Billion New York Plant",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stocks-fall-1-191537632.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-07T19:15:37Z"
         }
       ]
     },
     {
       "symbol": "AMD",
       "name": "AMD",
-      "price": 427.45,
+      "price": 426.39,
       "previous_close": 451.14,
-      "change_pct": -5.25,
-      "market_cap": 707432949154.5676,
+      "change_pct": -5.49,
+      "market_cap": 705687018622.8937,
       "headlines": [
         {
           "title": "Nvidia stock leads chip sector lower as Micron gets a downgrade",
@@ -147,12 +145,40 @@
       ]
     },
     {
+      "symbol": "INTC",
+      "name": "Intel",
+      "price": 55.24,
+      "previous_close": 58.51,
+      "change_pct": -5.6,
+      "market_cap": 293601136074.06616,
+      "headlines": [
+        {
+          "title": "Ex-Intel CEO learned after resignation that leaders need 'time to reflect'",
+          "url": "https://finance.yahoo.com/video/ex-intel-ceo-learned-after-resignation-that-leaders-need-time-to-reflect-162029522.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-07T16:20:29Z"
+        },
+        {
+          "title": "Former Intel CEO Brian Krzanich has a message for Nvidia's Jensen Huang after his own scandal",
+          "url": "https://finance.yahoo.com/markets/article/former-intel-ceo-brian-krzanich-has-a-message-for-nvidias-jensen-huang-after-his-own-scandal-160450371.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-07T16:04:50Z"
+        },
+        {
+          "title": "Nvidia stock leads chip sector lower as Micron gets a downgrade",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-07T13:28:23Z"
+        }
+      ]
+    },
+    {
       "symbol": "QCOM",
       "name": "Qualcomm",
-      "price": 155.87,
+      "price": 155.65,
       "previous_close": 161.97,
-      "change_pct": -3.77,
-      "market_cap": 166877207183.8379,
+      "change_pct": -3.91,
+      "market_cap": 166524105224.60938,
       "headlines": [
         {
           "title": "SK Hynix Is Ending 24GB Phone Memory Chips in 2027 to Make More for AI",
@@ -177,11 +203,17 @@
     {
       "symbol": "ARM",
       "name": "Arm Holdings",
-      "price": 152.67,
+      "price": 152.41,
       "previous_close": 161.39,
-      "change_pct": -5.4,
-      "market_cap": 163356898040.77148,
+      "change_pct": -5.56,
+      "market_cap": 163089398040.77148,
       "headlines": [
+        {
+          "title": "Why Arm Stock Was Falling Today",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-arm-stock-falling-today-194415366.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-07T19:44:15Z"
+        },
         {
           "title": "ARM Stock Declines 53% in 6 Months: Is This a Buying Opportunity?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/arm-stock-declines-53-6-163000234.html",
@@ -193,22 +225,16 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/arm-stock-could-another-big-150412966.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-07T15:04:12Z"
-        },
-        {
-          "title": "Arm Stock Is Down 64% From Its High. Is It Time to Buy the Dip?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/arm-stock-down-64-high-141318686.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-07T14:13:18Z"
         }
       ]
     },
     {
       "symbol": "MRVL",
       "name": "Marvell Technology",
-      "price": 146.48,
+      "price": 145.96,
       "previous_close": 151.91,
-      "change_pct": -3.57,
-      "market_cap": 131855771836.2732,
+      "change_pct": -3.91,
+      "market_cap": 131378880722.90039,
       "headlines": [
         {
           "title": "Marvell Stocks Fall 5.48% as Chip Rout Overrides $22 Billion Outlook",
@@ -233,10 +259,10 @@
     {
       "symbol": "NXPI",
       "name": "NXP Semiconductors",
-      "price": 259.04,
+      "price": 259.02,
       "previous_close": 268.6,
-      "change_pct": -3.56,
-      "market_cap": 65291808165.29309,
+      "change_pct": -3.57,
+      "market_cap": 65286762182.62317,
       "headlines": [
         {
           "title": "Is NXP Semiconductors Stock Outperforming the Nasdaq?",
@@ -261,10 +287,10 @@
     {
       "symbol": "LSCC",
       "name": "Lattice Semiconductor",
-      "price": 139.06,
+      "price": 138.6,
       "previous_close": 144.03,
-      "change_pct": -3.45,
-      "market_cap": 19777904243.22931,
+      "change_pct": -3.77,
+      "market_cap": 19713191293.40129,
       "headlines": [
         {
           "title": "Unveiling December 2026s Premier AI Infrastructure Stocks",
@@ -289,10 +315,10 @@
     {
       "symbol": "AVAV",
       "name": "AeroVironment",
-      "price": 100.16,
+      "price": 100.15,
       "previous_close": 104.06,
       "change_pct": -3.75,
-      "market_cap": 5090206738.936386,
+      "market_cap": 5089947346.77301,
       "headlines": [
         {
           "title": "AeroVironment Recent Bookings Could Drive Revenue Guidance Increase, RBC Says",
@@ -317,10 +343,10 @@
     {
       "symbol": "SYNA",
       "name": "Synaptics",
-      "price": 114.86,
+      "price": 114.85,
       "previous_close": 115.25,
-      "change_pct": -0.33,
-      "market_cap": 4563415905.470734,
+      "change_pct": -0.35,
+      "market_cap": 4562621468.516724,
       "headlines": [
         {
           "title": "This Overlooked Technology Stock Could Deliver Surprising Growth Through 2030",
@@ -347,8 +373,8 @@
       "name": "CEVA",
       "price": 24.44,
       "previous_close": 25.19,
-      "change_pct": -2.96,
-      "market_cap": 697349204.2241669,
+      "change_pct": -2.98,
+      "market_cap": 697206591.795208,
       "headlines": [
         {
           "title": "CEVA: 3 Key Takeaways for Long-Term Investors",
@@ -375,16 +401,16 @@
     {
       "symbol": "DRAM",
       "name": "Roundhill Memory ETF",
-      "price": 39.47,
-      "change_pct": -6.54,
+      "price": 39.37,
+      "change_pct": -6.77,
       "holdings": [
         {
           "symbol": "MU",
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": -7.89,
-          "price": 669.73,
+          "change_pct": -8.04,
+          "price": 668.6,
           "currency": "USD"
         },
         {
@@ -419,8 +445,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": -11.4,
-          "price": 90.78,
+          "change_pct": -11.81,
+          "price": 90.36,
           "currency": "USD"
         },
         {
@@ -428,8 +454,8 @@
           "name": "Seagate Technology Holdings",
           "short": "Seagate",
           "weight_pct": 4.09,
-          "change_pct": -6.78,
-          "price": 506.32,
+          "change_pct": -6.99,
+          "price": 505.16,
           "currency": "USD"
         },
         {
@@ -437,8 +463,8 @@
           "name": "Western Digital",
           "short": "Western",
           "weight_pct": 3.67,
-          "change_pct": -6.2,
-          "price": 296.06,
+          "change_pct": -6.33,
+          "price": 295.65,
           "currency": "USD"
         },
         {
@@ -465,16 +491,16 @@
   "etf": {
     "symbol": "DRAM",
     "name": "Roundhill Memory ETF",
-    "price": 39.47,
-    "change_pct": -6.54,
+    "price": 39.37,
+    "change_pct": -6.77,
     "holdings": [
       {
         "symbol": "MU",
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": -7.89,
-        "price": 669.73,
+        "change_pct": -8.04,
+        "price": 668.6,
         "currency": "USD"
       },
       {
@@ -509,8 +535,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": -11.4,
-        "price": 90.78,
+        "change_pct": -11.81,
+        "price": 90.36,
         "currency": "USD"
       },
       {
@@ -518,8 +544,8 @@
         "name": "Seagate Technology Holdings",
         "short": "Seagate",
         "weight_pct": 4.09,
-        "change_pct": -6.78,
-        "price": 506.32,
+        "change_pct": -6.99,
+        "price": 505.16,
         "currency": "USD"
       },
       {
@@ -527,8 +553,8 @@
         "name": "Western Digital",
         "short": "Western",
         "weight_pct": 3.67,
-        "change_pct": -6.2,
-        "price": 296.06,
+        "change_pct": -6.33,
+        "price": 295.65,
         "currency": "USD"
       },
       {
@@ -554,23 +580,23 @@
   "tape": [
     {
       "label": "SPX",
-      "price": 7207.59,
-      "change_pct": -1.23
+      "price": 7204.78,
+      "change_pct": -1.26
     },
     {
       "label": "BTC",
-      "price": 47757.24,
-      "change_pct": 2.91
+      "price": 47752.01,
+      "change_pct": 2.89
     },
     {
       "label": "Gold",
-      "price": 3788.8,
-      "change_pct": 0.15
+      "price": 3787.3,
+      "change_pct": 0.11
     },
     {
       "label": "Nasdaq100",
-      "price": 26377.28,
-      "change_pct": -1.93
+      "price": 26362.56,
+      "change_pct": -1.98
     }
   ]
 }

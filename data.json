@@ -1,37 +1,11 @@
 {
-  "as_of_utc": "2026-12-07T00:04:55+00:00",
-  "as_of_local": "2026-12-07 00:04:55 UTC",
+  "as_of_utc": "2026-12-07T00:10:06+00:00",
+  "as_of_local": "2026-12-07 00:10:06 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "NVDA"
+  ],
   "stocks": [
-    {
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "price": 138.81,
-      "previous_close": 150.57,
-      "change_pct": -7.81,
-      "market_cap": 3351845011047.3633,
-      "headlines": [
-        {
-          "title": "Jensen Huang's Washington disaster could become Nvidia investors' nightmare",
-          "url": "https://finance.yahoo.com/technology/article/jensen-huangs-washington-disaster-could-become-nvidia-investors-nightmare-130000605.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-06T13:00:00Z"
-        },
-        {
-          "title": "A higher-stakes Fed meeting, chip earnings, and more Nvidia fallout: What to watch this week",
-          "url": "https://finance.yahoo.com/markets/article/a-higher-stakes-fed-meeting-chip-earnings-and-more-nvidia-fallout-what-to-watch-this-week-110800588.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-06T11:08:00Z"
-        },
-        {
-          "title": "Dow Jones Futures Rise With Nvidia In Focus. 23-Hour Trading Begins Tonight.",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp-500-breaks-openai-nvidia-fed-rate-hike-23-hour-trading/?src=A00220&yptr=yahoo",
-          "publisher": "Investor's Business Daily",
-          "published": "2026-12-06T23:39:26Z"
-        }
-      ]
-    },
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
@@ -97,6 +71,12 @@
       "market_cap": 825188059691.8901,
       "headlines": [
         {
+          "title": "Goldman Warns of \u201cNot Enough Data Center Shells\u201d by 2028. Micron Has 75% of 2027 Sold",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-warns-not-enough-data-233515116.html",
+          "publisher": "TIKR",
+          "published": "2026-12-06T23:35:15Z"
+        },
+        {
           "title": "Walmart and Costco Trade at 40-50x, Micron at 4x. D.A. Wallach Sees \u201cTremendous Undervaluation\u201d",
           "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-costco-trade-40-50x-195058464.html",
           "publisher": "TIKR",
@@ -107,12 +87,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/intel-micron-stock-lost-least-191302321.html",
           "publisher": "Motley Fool",
           "published": "2026-12-06T19:13:02Z"
-        },
-        {
-          "title": "Micron Technology (MU) Leaves Mobile NAND To Focus On AI Data Center SSDs",
-          "url": "https://finance.yahoo.com/technology/ai/articles/micron-technology-mu-leaves-mobile-171124866.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-06T17:11:24Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 46381.73,
-      "change_pct": 7.82
+      "price": 46600.03,
+      "change_pct": 8.33
     },
     {
       "label": "Gold",
-      "price": 3840.9,
-      "change_pct": 1.52
+      "price": 3834.9,
+      "change_pct": 1.36
     },
     {
       "label": "Nasdaq100",

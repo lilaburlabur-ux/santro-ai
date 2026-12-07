@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-07T01:25:55+00:00",
-  "as_of_local": "2026-12-07 01:25:55 UTC",
+  "as_of_utc": "2026-12-07T01:40:57+00:00",
+  "as_of_local": "2026-12-07 01:40:57 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -25,10 +25,10 @@
           "published": "2026-12-06T11:08:00Z"
         },
         {
-          "title": "Dow Jones Futures Fall With Nvidia In Focus. 23-Hour Trading Begins Tonight.",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp-500-breaks-openai-nvidia-fed-rate-hike-23-hour-trading/?src=A00220&yptr=yahoo",
-          "publisher": "Investor's Business Daily",
-          "published": "2026-12-07T01:14:09Z"
+          "title": "The Best 3 ETFs to Buy for 2027 That Don't Lean on AI Stocks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/best-3-etfs-buy-2027-013302751.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-07T01:33:02Z"
         }
       ]
     },
@@ -69,6 +69,12 @@
       "market_cap": 1514099885617.5906,
       "headlines": [
         {
+          "title": "The Best 3 ETFs to Buy for 2027 That Don't Lean on AI Stocks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/best-3-etfs-buy-2027-013302751.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-07T01:33:02Z"
+        },
+        {
           "title": "Why Are Broadcom (AVGO) Shares Falling On AI Demand And Regulatory Worries?",
           "url": "https://finance.yahoo.com/technology/ai/articles/why-broadcom-avgo-shares-falling-231315731.html",
           "publisher": "Simply Wall St.",
@@ -79,12 +85,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-turned-1-000-62-220625597.html",
           "publisher": "TIKR",
           "published": "2026-12-06T22:06:25Z"
-        },
-        {
-          "title": "Broadcom's $115B AI promise faces its biggest test yet",
-          "url": "https://finance.yahoo.com/technology/ai/articles/broadcoms-115b-ai-promise-faces-213300203.html",
-          "publisher": "TheStreet",
-          "published": "2026-12-06T21:33:00Z"
         }
       ]
     },
@@ -418,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": -3.51,
-          "price": 1209000.0,
+          "change_pct": -2.71,
+          "price": 1219000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": -2.81,
-          "price": 183500.0,
+          "change_pct": -2.22,
+          "price": 184600.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 3.51,
-          "price": 10085.0,
+          "change_pct": 3.82,
+          "price": 10115.0,
           "currency": "JPY"
         },
         {
@@ -472,8 +472,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": -5.72,
-          "price": 338.0,
+          "change_pct": -8.65,
+          "price": 327.5,
           "currency": "TWD"
         },
         {
@@ -481,8 +481,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": -6.78,
-          "price": 110.0,
+          "change_pct": -8.47,
+          "price": 108.0,
           "currency": "TWD"
         }
       ]
@@ -508,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": -3.51,
-        "price": 1209000.0,
+        "change_pct": -2.71,
+        "price": 1219000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": -2.81,
-        "price": 183500.0,
+        "change_pct": -2.22,
+        "price": 184600.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 3.51,
-        "price": 10085.0,
+        "change_pct": 3.82,
+        "price": 10115.0,
         "currency": "JPY"
       },
       {
@@ -562,8 +562,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": -5.72,
-        "price": 338.0,
+        "change_pct": -8.65,
+        "price": 327.5,
         "currency": "TWD"
       },
       {
@@ -571,8 +571,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": -6.78,
-        "price": 110.0,
+        "change_pct": -8.47,
+        "price": 108.0,
         "currency": "TWD"
       }
     ]
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 45998.43,
-      "change_pct": 6.93
+      "price": 46220.95,
+      "change_pct": 7.44
     },
     {
       "label": "Gold",
-      "price": 3792.1,
-      "change_pct": 0.23
+      "price": 3804.3,
+      "change_pct": 0.56
     },
     {
       "label": "Nasdaq100",

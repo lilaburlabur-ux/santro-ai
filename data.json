@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-07T21:43:14+00:00",
-  "as_of_local": "2026-12-07 21:43:14 UTC",
+  "as_of_utc": "2026-12-07T21:48:25+00:00",
+  "as_of_local": "2026-12-07 21:48:25 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AVGO"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -14,6 +12,12 @@
       "change_pct": -5.72,
       "market_cap": 3160117772094.7266,
       "headlines": [
+        {
+          "title": "What Vance's call for stronger export controls could mean for open source AI",
+          "url": "https://finance.yahoo.com/video/what-vances-call-for-stronger-export-controls-could-mean-for-open-source-ai-214054553.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-07T21:40:54Z"
+        },
         {
           "title": "Wall Street is getting pickier about the AI build-out. Here's how.",
           "url": "https://finance.yahoo.com/video/wall-street-is-getting-pickier-about-the-ai-build-out-heres-how-213821210.html",
@@ -25,12 +29,6 @@
           "url": "https://finance.yahoo.com/video/why-cerebras-is-partnering-with-nvidia-212915662.html",
           "publisher": "Yahoo Finance Video",
           "published": "2026-12-07T21:29:15Z"
-        },
-        {
-          "title": "Nvidia's 'secret agreement,' shareholder lawsuit send stock lower",
-          "url": "https://finance.yahoo.com/technology/article/nvidias-secret-agreement-shareholder-lawsuit-send-stock-lower-211322549.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-07T21:13:22Z"
         }
       ]
     },
@@ -59,6 +57,34 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/tsmc-tsm-keep-ai-growth-202425468.html",
           "publisher": "Insider Monkey",
           "published": "2026-12-07T20:24:25Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "price": 310.22,
+      "previous_close": 317.18,
+      "change_pct": -2.19,
+      "market_cap": 1480875462547.4849,
+      "headlines": [
+        {
+          "title": "A higher-stakes Fed meeting, chip earnings, and more Nvidia fallout: What to watch this week",
+          "url": "https://finance.yahoo.com/markets/article/a-higher-stakes-fed-meeting-chip-earnings-and-more-nvidia-fallout-what-to-watch-this-week-110800588.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-06T11:08:00Z"
+        },
+        {
+          "title": "Key earnings reports to watch this week: Broadcom, Adobe and more",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/key-earnings-reports-watch-week-212238792.html",
+          "publisher": "Investing.com",
+          "published": "2026-12-07T21:22:38Z"
+        },
+        {
+          "title": "Nvidia stock leads chip sector lower as Micron gets a downgrade",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-07T13:28:23Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 47487.2,
-      "change_pct": 2.32
+      "price": 47533.35,
+      "change_pct": 2.42
     },
     {
       "label": "Gold",
-      "price": 3803.6,
-      "change_pct": 0.54
+      "price": 3803.3,
+      "change_pct": 0.53
     },
     {
       "label": "Nasdaq100",

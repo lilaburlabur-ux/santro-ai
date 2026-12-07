@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-07T01:10:53+00:00",
-  "as_of_local": "2026-12-07 01:10:53 UTC",
+  "as_of_utc": "2026-12-07T01:25:55+00:00",
+  "as_of_local": "2026-12-07 01:25:55 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AVAV"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -30,7 +28,7 @@
           "title": "Dow Jones Futures Fall With Nvidia In Focus. 23-Hour Trading Begins Tonight.",
           "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp-500-breaks-openai-nvidia-fed-rate-hike-23-hour-trading/?src=A00220&yptr=yahoo",
           "publisher": "Investor's Business Daily",
-          "published": "2026-12-07T01:05:22Z"
+          "published": "2026-12-07T01:14:09Z"
         }
       ]
     },
@@ -127,6 +125,12 @@
       "market_cap": 746666306847.3446,
       "headlines": [
         {
+          "title": "$1,000 in AMD 10 Years Ago Is Worth $52,889 Today. $1,000 in the S&P 500? Just $3,329",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/1-000-amd-10-years-005016960.html",
+          "publisher": "TIKR",
+          "published": "2026-12-07T00:50:16Z"
+        },
+        {
           "title": "Musk Says Anthropic\u2019s Founders Left OpenAI Because They \u201cDidn\u2019t Trust Sam Altman for Good Reason.\u201d Microsoft Backs OpenAI",
           "url": "https://finance.yahoo.com/technology/ai/articles/musk-says-anthropic-founders-left-210518473.html",
           "publisher": "TIKR",
@@ -137,12 +141,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/gavin-baker-warns-huawei-may-165202005.html",
           "publisher": "TIKR",
           "published": "2026-12-06T16:52:02Z"
-        },
-        {
-          "title": "Not Good: TSMC\u2019s C.C. Wei Told Broadcom\u2019s Hock Tan He Has \u201cOther Good Friends.\u201d Broadcom Needs More Wafers",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/not-good-tsmc-c-c-141709435.html",
-          "publisher": "TIKR",
-          "published": "2026-12-06T14:17:09Z"
         }
       ]
     },
@@ -155,22 +153,22 @@
       "market_cap": 310980641078.949,
       "headlines": [
         {
+          "title": "An AI Hedge Fund Took Profits on Intel (INTC). Is the Comeback Over?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ai-hedge-fund-took-profits-010502429.html",
+          "publisher": "Insider Monkey",
+          "published": "2026-12-07T01:05:02Z"
+        },
+        {
+          "title": "$1,000 in AMD 10 Years Ago Is Worth $52,889 Today. $1,000 in the S&P 500? Just $3,329",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/1-000-amd-10-years-005016960.html",
+          "publisher": "TIKR",
+          "published": "2026-12-07T00:50:16Z"
+        },
+        {
           "title": "5 Stocks That Will Make You Rich in 2027",
           "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-rich-2027-004851597.html",
           "publisher": "Insider Monkey",
           "published": "2026-12-07T00:48:51Z"
-        },
-        {
-          "title": "Intel Stock Faces Softer AI Demand Questions What's Changed",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/intel-stock-faces-softer-ai-211013194.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-06T21:10:13Z"
-        },
-        {
-          "title": "Intel and Micron Stock Have Each Lost at Least 40% Since June. Only 1 Looks Better Set Up for 2027 to Me.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/intel-micron-stock-lost-least-191302321.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-06T19:13:02Z"
         }
       ]
     },
@@ -315,6 +313,34 @@
       ]
     },
     {
+      "symbol": "AVAV",
+      "name": "AeroVironment",
+      "price": 104.06,
+      "previous_close": 108.66,
+      "change_pct": -4.23,
+      "market_cap": 5288402126.0460205,
+      "headlines": [
+        {
+          "title": "Ondas Lost 18% in a Month Despite Record Revenue. Now Its CEO Won\u2019t Pursue \u201cGrowth for Its Own Sake\u201d",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ondas-lost-18-month-despite-082855246.html",
+          "publisher": "TIKR",
+          "published": "2026-12-05T08:28:55Z"
+        },
+        {
+          "title": "Lockheed Martin, Amentum Landed Multi-Billion-Dollar Contracts This Week, But One Stock Outshone Them \u2013 A Look At The Latest Defense Deals",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/lockheed-martin-amentum-landed-multi-020000646.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-05T02:00:00Z"
+        },
+        {
+          "title": "How $99.8 Million Air Force Contract At AeroVironment Stock Has Changed Its Investment Story",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/99-8-million-air-force-221025133.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-04T22:10:25Z"
+        }
+      ]
+    },
+    {
       "symbol": "SYNA",
       "name": "Synaptics",
       "price": 115.25,
@@ -392,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": -1.92,
-          "price": 1229000.0,
+          "change_pct": -3.51,
+          "price": 1209000.0,
           "currency": "KRW"
         },
         {
@@ -401,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": -1.27,
-          "price": 186400.0,
+          "change_pct": -2.81,
+          "price": 183500.0,
           "currency": "KRW"
         },
         {
@@ -410,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 6.85,
-          "price": 10410.0,
+          "change_pct": 3.51,
+          "price": 10085.0,
           "currency": "JPY"
         },
         {
@@ -446,8 +472,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": -2.85,
-          "price": 358.5,
+          "change_pct": -5.72,
+          "price": 338.0,
           "currency": "TWD"
         },
         {
@@ -455,8 +481,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": -1.67,
-          "price": 118.0,
+          "change_pct": -6.78,
+          "price": 110.0,
           "currency": "TWD"
         }
       ]
@@ -482,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": -1.92,
-        "price": 1229000.0,
+        "change_pct": -3.51,
+        "price": 1209000.0,
         "currency": "KRW"
       },
       {
@@ -491,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": -1.27,
-        "price": 186400.0,
+        "change_pct": -2.81,
+        "price": 183500.0,
         "currency": "KRW"
       },
       {
@@ -500,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 6.85,
-        "price": 10410.0,
+        "change_pct": 3.51,
+        "price": 10085.0,
         "currency": "JPY"
       },
       {
@@ -536,8 +562,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": -2.85,
-        "price": 358.5,
+        "change_pct": -5.72,
+        "price": 338.0,
         "currency": "TWD"
       },
       {
@@ -545,8 +571,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": -1.67,
-        "price": 118.0,
+        "change_pct": -6.78,
+        "price": 110.0,
         "currency": "TWD"
       }
     ]
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 45969.79,
-      "change_pct": 6.86
+      "price": 45998.43,
+      "change_pct": 6.93
     },
     {
       "label": "Gold",
-      "price": 3821.3,
-      "change_pct": 1.0
+      "price": 3792.1,
+      "change_pct": 0.23
     },
     {
       "label": "Nasdaq100",

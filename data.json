@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-07T02:01:21+00:00",
-  "as_of_local": "2026-12-07 02:01:21 UTC",
+  "as_of_utc": "2026-12-07T02:16:24+00:00",
+  "as_of_local": "2026-12-07 02:16:24 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -25,10 +25,10 @@
           "published": "2026-12-06T11:08:00Z"
         },
         {
-          "title": "Dow Jones Futures Fall With Nvidia In Focus. 23-Hour Trading About To Start.",
+          "title": "Dow Jones Futures Fall As 23-Hour Stock Market Trading Begins; Nvidia In Focus",
           "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp-500-breaks-openai-nvidia-fed-rate-hike-23-hour-trading/?src=A00220&yptr=yahoo",
           "publisher": "Investor's Business Daily",
-          "published": "2026-12-07T01:49:24Z"
+          "published": "2026-12-07T02:06:48Z"
         }
       ]
     },
@@ -41,6 +41,12 @@
       "market_cap": 1858883804772.9714,
       "headlines": [
         {
+          "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-tumble-5-nvidia-013108846.html",
+          "publisher": "Bloomberg",
+          "published": "2026-12-07T01:31:08Z"
+        },
+        {
           "title": "Over Half of ASML\u2019s Low-NA EUV Orders \u201cNow Come From DRAM,\u201d per SemiAnalysis. That Ties ASML to Memory",
           "url": "https://finance.yahoo.com/markets/stocks/articles/over-half-asml-low-na-163607969.html",
           "publisher": "TIKR",
@@ -51,12 +57,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-manufacturing-company-limited-155121656.html",
           "publisher": "Insider Monkey",
           "published": "2026-12-06T15:51:21Z"
-        },
-        {
-          "title": "Not Good: TSMC\u2019s C.C. Wei Told Broadcom\u2019s Hock Tan He Has \u201cOther Good Friends.\u201d Broadcom Needs More Wafers",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/not-good-tsmc-c-c-141709435.html",
-          "publisher": "TIKR",
-          "published": "2026-12-06T14:17:09Z"
         }
       ]
     },
@@ -418,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": -0.88,
-          "price": 1242000.0,
+          "change_pct": -1.04,
+          "price": 1240000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": -0.32,
-          "price": 188200.0,
+          "change_pct": -0.16,
+          "price": 188500.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 4.54,
-          "price": 10185.0,
+          "change_pct": 6.18,
+          "price": 10345.0,
           "currency": "JPY"
         },
         {
@@ -472,8 +472,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": -6.97,
-          "price": 333.5,
+          "change_pct": -7.25,
+          "price": 332.5,
           "currency": "TWD"
         },
         {
@@ -508,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": -0.88,
-        "price": 1242000.0,
+        "change_pct": -1.04,
+        "price": 1240000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": -0.32,
-        "price": 188200.0,
+        "change_pct": -0.16,
+        "price": 188500.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 4.54,
-        "price": 10185.0,
+        "change_pct": 6.18,
+        "price": 10345.0,
         "currency": "JPY"
       },
       {
@@ -562,8 +562,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": -6.97,
-        "price": 333.5,
+        "change_pct": -7.25,
+        "price": 332.5,
         "currency": "TWD"
       },
       {
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 47157.61,
-      "change_pct": 9.62
+      "price": 46959.8,
+      "change_pct": 9.16
     },
     {
       "label": "Gold",
-      "price": 3786.7,
-      "change_pct": 0.09
+      "price": 3799.1,
+      "change_pct": 0.42
     },
     {
       "label": "Nasdaq100",

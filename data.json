@@ -1,11 +1,8 @@
 {
-  "as_of_utc": "2026-12-07T08:43:00+00:00",
-  "as_of_local": "2026-12-07 08:43:00 UTC",
+  "as_of_utc": "2026-12-07T08:48:05+00:00",
+  "as_of_local": "2026-12-07 08:48:05 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "QCOM",
-    "SYNA"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -176,6 +173,34 @@
       ]
     },
     {
+      "symbol": "QCOM",
+      "name": "Qualcomm",
+      "price": 161.97,
+      "previous_close": 169.03,
+      "change_pct": -4.18,
+      "market_cap": 173307901306.15234,
+      "headlines": [
+        {
+          "title": "A $3.2 Billion Fund Bought These 3 Dividend Stocks Last Quarter",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/3-2-billion-fund-bought-205026760.html",
+          "publisher": "TIKR",
+          "published": "2026-12-06T20:50:26Z"
+        },
+        {
+          "title": "Short Seller Says Arm Grew 9% Without SoftBank, Not the 23% It Reported. Here\u2019s the Test",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/short-seller-says-arm-grew-141813511.html",
+          "publisher": "TIKR",
+          "published": "2026-12-06T14:18:13Z"
+        },
+        {
+          "title": "QUALCOMM: 3 Key Takeaways for Long-Term Investors",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-3-key-takeaways-long-070423532.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-06T07:04:23Z"
+        }
+      ]
+    },
+    {
       "symbol": "ARM",
       "name": "Arm Holdings",
       "price": 161.39,
@@ -312,6 +337,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/99-8-million-air-force-221025133.html",
           "publisher": "Simply Wall St.",
           "published": "2026-12-04T22:10:25Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SYNA",
+      "name": "Synaptics",
+      "price": 115.25,
+      "previous_close": 116.0,
+      "change_pct": -0.65,
+      "market_cap": 4578711469.0,
+      "headlines": [
+        {
+          "title": "This Overlooked Technology Stock Could Deliver Surprising Growth Through 2030",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/overlooked-technology-stock-could-deliver-180313265.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-03T18:03:13Z"
+        },
+        {
+          "title": "Oil And Natural Gas (NSEI:ONGC) Stock Fair Value Edges Lower On Mixed Analyst Views",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/oil-natural-gas-nsei-ongc-232246901.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-02T23:22:46Z"
+        },
+        {
+          "title": "ON Semiconductor (ON) Stock Looks Rich Based On Cash Flow",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/semiconductor-stock-looks-rich-based-043032340.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-02T04:30:32Z"
         }
       ]
     },
@@ -532,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 48310.72,
-      "change_pct": 4.1
+      "price": 48395.42,
+      "change_pct": 4.28
     },
     {
       "label": "Gold",
-      "price": 3817.0,
-      "change_pct": 0.89
+      "price": 3811.2,
+      "change_pct": 0.74
     },
     {
       "label": "Nasdaq100",

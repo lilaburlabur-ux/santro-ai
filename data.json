@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-07T12:55:31+00:00",
-  "as_of_local": "2026-12-07 12:55:31 UTC",
+  "as_of_utc": "2026-12-07T12:57:24+00:00",
+  "as_of_local": "2026-12-07 12:57:24 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "QCOM"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -43,6 +41,12 @@
       "market_cap": 1858883804772.9714,
       "headlines": [
         {
+          "title": "23/5 trading's first night: Nvidia's overnight traders won back nearly $80 billion",
+          "url": "https://finance.yahoo.com/markets/article/235-tradings-first-night-nvidias-overnight-traders-won-back-nearly-80-billion-125448042.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-07T12:54:48Z"
+        },
+        {
           "title": "Stocks to Watch: Nvidia, TSMC, IonQ",
           "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/stocks-to-watch-nvidia-tsmc-ionq-KQ9ZHJhRTYCysn16FdBv?siteid=yhoof2&yptr=yahoo",
           "publisher": "The Wall Street Journal",
@@ -53,12 +57,6 @@
           "url": "https://finance.yahoo.com/news/mediatek-denso-automotive-chip-project-094726010.html",
           "publisher": "Just Auto",
           "published": "2026-12-07T09:47:26Z"
-        },
-        {
-          "title": "Taiwan stocks slide as Nvidia reviews shipments, AI outlook weakens",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-slide-nvidia-reviews-062338674.html",
-          "publisher": "Investing.com",
-          "published": "2026-12-07T06:23:38Z"
         }
       ]
     },
@@ -171,6 +169,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-breaks-even-just-25-041724085.html",
           "publisher": "TIKR",
           "published": "2026-12-07T04:17:24Z"
+        }
+      ]
+    },
+    {
+      "symbol": "QCOM",
+      "name": "Qualcomm",
+      "price": 161.97,
+      "previous_close": 169.03,
+      "change_pct": -4.18,
+      "market_cap": 173307901306.15234,
+      "headlines": [
+        {
+          "title": "A $3.2 Billion Fund Bought These 3 Dividend Stocks Last Quarter",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/3-2-billion-fund-bought-205026760.html",
+          "publisher": "TIKR",
+          "published": "2026-12-06T20:50:26Z"
+        },
+        {
+          "title": "Short Seller Says Arm Grew 9% Without SoftBank, Not the 23% It Reported. Here\u2019s the Test",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/short-seller-says-arm-grew-141813511.html",
+          "publisher": "TIKR",
+          "published": "2026-12-06T14:18:13Z"
+        },
+        {
+          "title": "QUALCOMM: 3 Key Takeaways for Long-Term Investors",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-3-key-takeaways-long-070423532.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-06T07:04:23Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 46934.41,
-      "change_pct": 1.13
+      "price": 46887.75,
+      "change_pct": 1.03
     },
     {
       "label": "Gold",
-      "price": 3782.3,
-      "change_pct": -0.03
+      "price": 3783.6,
+      "change_pct": 0.01
     },
     {
       "label": "Nasdaq100",

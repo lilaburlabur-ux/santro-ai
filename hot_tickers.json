@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-07T12:22:04+00:00",
+  "as_of": "2026-12-07T12:37:12+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -11,17 +11,33 @@
    "rank": 1,
    "ticker": "TSLA",
    "company": "Tesla Inc",
-   "move_pct": -8.35,
-   "price": 376.38,
+   "move_pct": -7.21,
+   "price": 381.05,
    "volume": 31163200,
    "volume_vs_avg": "~0.9x",
-   "heat_score": 58,
+   "heat_score": 45,
    "direction": "down",
-   "why": "Key Tesla and GM supplier makes a major comeback after cyberattack",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/technology/articles/key-tesla-gm-supplier-makes-112252540.html",
-   "published": "2026-12-07T11:22:52+00:00",
+   "why": "Tesla and SpaceX call off merger talks after failing to agree to terms",
+   "catalyst_type": "mna",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-call-off-merger-121838226.html",
+   "published": "2026-12-07T12:18:38+00:00",
    "sector": "Applied AI: Industrial, Defense & Vertical"
+  },
+  {
+   "rank": 2,
+   "ticker": "NVDA",
+   "company": "NVIDIA Corp",
+   "move_pct": -5.07,
+   "price": 131.77,
+   "volume": 341870600,
+   "volume_vs_avg": "~1.2x",
+   "heat_score": 39,
+   "direction": "down",
+   "why": "Nvidia, Sandisk, Palo Alto, Modexus, and More Stocks That Explain Today\u2019s Market",
+   "catalyst_type": "momentum_narrative",
+   "source_url": "https://finance.yahoo.com/m/2b11f5a6-2627-3129-a462-e31846d2811d/nvidia%2C-sandisk%2C-palo-alto%2C.html",
+   "published": "2026-12-07T11:59:00+00:00",
+   "sector": "AI Chips & Compute"
   }
  ]
 }

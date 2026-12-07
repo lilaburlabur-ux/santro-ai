@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-07T12:06:55+00:00",
+  "as_of": "2026-12-07T12:22:04+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -11,33 +11,17 @@
    "rank": 1,
    "ticker": "TSLA",
    "company": "Tesla Inc",
-   "move_pct": -7.97,
-   "price": 377.9,
+   "move_pct": -8.35,
+   "price": 376.38,
    "volume": 31163200,
    "volume_vs_avg": "~0.9x",
-   "heat_score": 47,
+   "heat_score": 58,
    "direction": "down",
    "why": "Key Tesla and GM supplier makes a major comeback after cyberattack",
    "catalyst_type": "momentum_narrative",
    "source_url": "https://finance.yahoo.com/technology/articles/key-tesla-gm-supplier-makes-112252540.html",
    "published": "2026-12-07T11:22:52+00:00",
    "sector": "Applied AI: Industrial, Defense & Vertical"
-  },
-  {
-   "rank": 2,
-   "ticker": "S",
-   "company": "SentinelOne Inc",
-   "move_pct": 2.51,
-   "price": 32.69,
-   "volume": 41937400,
-   "volume_vs_avg": "~4x",
-   "heat_score": 43,
-   "direction": "up",
-   "why": "SentinelOne (S) Brings Prompt Security Guardrails To Enterprise AI Across AWS",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/technology/ai/articles/sentinelone-brings-prompt-security-guardrails-080914439.html",
-   "published": "2026-12-07T08:09:14+00:00",
-   "sector": "Cybersecurity"
   }
  ]
 }

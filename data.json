@@ -1,11 +1,37 @@
 {
-  "as_of_utc": "2026-12-07T00:10:06+00:00",
-  "as_of_local": "2026-12-07 00:10:06 UTC",
+  "as_of_utc": "2026-12-07T00:15:04+00:00",
+  "as_of_local": "2026-12-07 00:15:04 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "NVDA"
-  ],
+  "errors": [],
   "stocks": [
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "price": 138.81,
+      "previous_close": 150.57,
+      "change_pct": -7.81,
+      "market_cap": 3351845011047.3633,
+      "headlines": [
+        {
+          "title": "Jensen Huang's Washington disaster could become Nvidia investors' nightmare",
+          "url": "https://finance.yahoo.com/technology/article/jensen-huangs-washington-disaster-could-become-nvidia-investors-nightmare-130000605.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-06T13:00:00Z"
+        },
+        {
+          "title": "A higher-stakes Fed meeting, chip earnings, and more Nvidia fallout: What to watch this week",
+          "url": "https://finance.yahoo.com/markets/article/a-higher-stakes-fed-meeting-chip-earnings-and-more-nvidia-fallout-what-to-watch-this-week-110800588.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-06T11:08:00Z"
+        },
+        {
+          "title": "Dow Jones Futures Rise With Nvidia In Focus. 23-Hour Trading Begins Tonight.",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp-500-breaks-openai-nvidia-fed-rate-hike-23-hour-trading/?src=A00220&yptr=yahoo",
+          "publisher": "Investor's Business Daily",
+          "published": "2026-12-07T00:07:12Z"
+        }
+      ]
+    },
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 46600.03,
-      "change_pct": 8.33
+      "price": 46553.01,
+      "change_pct": 8.22
     },
     {
       "label": "Gold",
-      "price": 3834.9,
-      "change_pct": 1.36
+      "price": 3841.9,
+      "change_pct": 1.55
     },
     {
       "label": "Nasdaq100",

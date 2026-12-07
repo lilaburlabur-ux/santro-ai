@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-07T22:49:10+00:00",
-  "as_of_local": "2026-12-07 22:49:10 UTC",
+  "as_of_utc": "2026-12-07T22:54:21+00:00",
+  "as_of_local": "2026-12-07 22:54:21 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AVGO"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -55,10 +53,38 @@
           "published": "2026-12-07T22:20:02Z"
         },
         {
-          "title": "Semiconductor Stocks in Focus: Keep an Eye on How Far This ETF Could Drop",
-          "url": "https://www.barrons.com/articles/semiconductor-stocks-vaneck-etf-770ba7cc?siteid=yhoof2&yptr=yahoo",
-          "publisher": "Barrons.com",
-          "published": "2026-12-07T21:10:00Z"
+          "title": "Stocks to Watch Recap: Nvidia, Micron, TSMC",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/stocks-to-watch-nvidia-tsmc-ionq-KQ9ZHJhRTYCysn16FdBv?siteid=yhoof2&yptr=yahoo",
+          "publisher": "The Wall Street Journal",
+          "published": "2026-12-07T21:42:27Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "price": 310.22,
+      "previous_close": 317.18,
+      "change_pct": -2.19,
+      "market_cap": 1480875462547.4849,
+      "headlines": [
+        {
+          "title": "A higher-stakes Fed meeting, chip earnings, and more Nvidia fallout: What to watch this week",
+          "url": "https://finance.yahoo.com/markets/article/a-higher-stakes-fed-meeting-chip-earnings-and-more-nvidia-fallout-what-to-watch-this-week-110800588.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-06T11:08:00Z"
+        },
+        {
+          "title": "Not Nvidia. Not Broadcom. This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027.",
+          "url": "https://finance.yahoo.com/technology/ai/articles/not-nvidia-not-broadcom-artificial-222002792.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-07T22:20:02Z"
+        },
+        {
+          "title": "Claude Stock Portfolio: Top 5 Stock Picks and Performance Six Months Later",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/claude-stock-portfolio-top-5-221840513.html",
+          "publisher": "Insider Monkey",
+          "published": "2026-12-07T22:18:40Z"
         }
       ]
     },
@@ -375,8 +401,8 @@
     {
       "symbol": "DRAM",
       "name": "Roundhill Memory ETF",
-      "price": 39.56,
-      "change_pct": -6.32,
+      "price": null,
+      "change_pct": 0.0,
       "holdings": [
         {
           "symbol": "MU",
@@ -465,8 +491,8 @@
   "etf": {
     "symbol": "DRAM",
     "name": "Roundhill Memory ETF",
-    "price": 39.56,
-    "change_pct": -6.32,
+    "price": null,
+    "change_pct": 0.0,
     "holdings": [
       {
         "symbol": "MU",
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 47866.41,
-      "change_pct": 3.14
+      "price": 47857.51,
+      "change_pct": 3.12
     },
     {
       "label": "Gold",

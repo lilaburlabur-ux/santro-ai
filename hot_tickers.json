@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-07T08:43:07+00:00",
+  "as_of": "2026-12-07T08:58:23+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -65,10 +65,10 @@
    "volume_vs_avg": "~1.2x",
    "heat_score": 48,
    "direction": "down",
-   "why": "Advantest Introduces ACS Edge 4.0 to Power the AI-Driven Test Cell Built on NVIDIA Grace Blackwell",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/technology/ai/articles/advantest-introduces-acs-edge-4-081000704.html",
-   "published": "2026-12-07T08:10:00+00:00",
+   "why": "European shares slip as Nvidia jitters, central bank rate-hike week weigh",
+   "catalyst_type": "regulatory",
+   "source_url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-slip-nvidia-jitters-083500716.html",
+   "published": "2026-12-07T08:35:00+00:00",
    "sector": "AI Chips & Compute"
   },
   {
@@ -81,10 +81,10 @@
    "volume_vs_avg": "~1.0x",
    "heat_score": 47,
    "direction": "down",
-   "why": "Jensen Huang Returns To Washington As Nvidia Risks Loom; Adobe And Broadcom Earnings To Keep Investors Clued In",
-   "catalyst_type": "earnings",
-   "source_url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-returns-washington-nvidia-080717039.html",
-   "published": "2026-12-07T08:07:17+00:00",
+   "why": "Broadcom And 2 More Top Value Stocks To Watch",
+   "catalyst_type": "momentum_narrative",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-2-more-top-value-081057469.html",
+   "published": "2026-12-07T08:10:57+00:00",
    "sector": "AI Chips & Compute"
   },
   {

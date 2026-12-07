@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-07T00:56:02+00:00",
+  "as_of": "2026-12-07T08:07:57+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -25,19 +25,19 @@
   },
   {
    "rank": 2,
-   "ticker": "SMR",
-   "company": "NuScale Power Corp",
-   "move_pct": -8.95,
-   "price": 3.56,
-   "volume": 39989600,
-   "volume_vs_avg": "~1.3x",
-   "heat_score": 63,
+   "ticker": "AMD",
+   "company": "Advanced Micro Devices Inc",
+   "move_pct": -8.01,
+   "price": 451.14,
+   "volume": 34571500,
+   "volume_vs_avg": "~0.9x",
+   "heat_score": 57,
    "direction": "down",
-   "why": "NuScale Power (SMR) Could Be 96% Below Fair Value On Missouri S&T Partnership",
+   "why": "NVDA Vs. AMD: Why This Analyst Sees Nvidia Maintaining Its AI Chip Dominance Over AMD",
    "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/energy/articles/nuscale-power-smr-could-96-231312558.html",
-   "published": "2026-12-06T23:13:12+00:00",
-   "sector": "Applied AI: Industrial, Defense & Vertical"
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/nvda-vs-amd-why-analyst-051549110.html",
+   "published": "2026-12-07T05:15:49+00:00",
+   "sector": "AI Chips & Compute"
   },
   {
    "rank": 3,
@@ -65,10 +65,10 @@
    "volume_vs_avg": "~1.2x",
    "heat_score": 48,
    "direction": "down",
-   "why": "Dow Jones Futures Waver With Nvidia In Focus. 23-Hour Trading Begins Tonight.",
+   "why": "NVDA Slips After South Korean Cloud Hack Linked To GPU Flaw \u2014 CEO Jensen Huang Faces Another Congressional Hearing",
    "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-waver-with.html",
-   "published": "2026-12-07T00:37:20+00:00",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/nvda-slips-south-korean-cloud-070515900.html",
+   "published": "2026-12-07T07:05:15+00:00",
    "sector": "AI Chips & Compute"
   },
   {
@@ -81,30 +81,14 @@
    "volume_vs_avg": "~1.0x",
    "heat_score": 47,
    "direction": "down",
-   "why": "Why Are Broadcom (AVGO) Shares Falling On AI Demand And Regulatory Worries?",
-   "catalyst_type": "regulatory",
-   "source_url": "https://finance.yahoo.com/technology/ai/articles/why-broadcom-avgo-shares-falling-231315731.html",
-   "published": "2026-12-06T23:13:15+00:00",
+   "why": "Broadcom Reports Dec. 9. History Says What the Stock Usually Does the Month After Its December Report.",
+   "catalyst_type": "momentum_narrative",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-reports-dec-9-history-045602798.html",
+   "published": "2026-12-07T04:56:02+00:00",
    "sector": "AI Chips & Compute"
   },
   {
    "rank": 6,
-   "ticker": "INTC",
-   "company": "Intel Corp",
-   "move_pct": -7.22,
-   "price": 58.51,
-   "volume": 109880400,
-   "volume_vs_avg": "~0.8x",
-   "heat_score": 44,
-   "direction": "down",
-   "why": "Intel Stock Faces Softer AI Demand Questions What's Changed",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/intel-stock-faces-softer-ai-211013194.html",
-   "published": "2026-12-06T21:10:13+00:00",
-   "sector": "AI Chips & Compute"
-  },
-  {
-   "rank": 7,
    "ticker": "AI",
    "company": "C3.ai Inc",
    "move_pct": -6.4,
@@ -118,22 +102,6 @@
    "source_url": "",
    "published": "",
    "sector": "AI Software & Cloud Infrastructure"
-  },
-  {
-   "rank": 8,
-   "ticker": "DELL",
-   "company": "Dell Technologies Inc",
-   "move_pct": -5.59,
-   "price": 355.17,
-   "volume": 6856900,
-   "volume_vs_avg": "~0.7x",
-   "heat_score": 38,
-   "direction": "down",
-   "why": "Dell Technologies (DELL) Built Colossus In 122 Days And Put AI Hardware In Focus",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/technology/ai/articles/dell-technologies-dell-built-colossus-231457326.html",
-   "published": "2026-12-06T23:14:57+00:00",
-   "sector": "Chip Equipment & AI Hardware"
   }
  ]
 }

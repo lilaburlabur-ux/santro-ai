@@ -4,7 +4,7 @@ Signed file: `AVAV.research.07.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $99.19 (2026-12-07, ~15-min delayed) |
+| Current price | $99.17 (2026-12-07, ~15-min delayed) |
 | Market cap | $5.04B |
 | Sector / Industry | Industrials / Aerospace & Defense |
 | Main theme | Aerospace & Defense — see catalysts below |
@@ -15,8 +15,8 @@ Signed file: `AVAV.research.07.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-39.11%) with negative half-year (-46.29%). |
-| Fresh setup quality | Poor / broken | -74.75% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-39.12%) with negative half-year (-46.30%). |
+| Fresh setup quality | Poor / broken | -74.76% from 52w high — base needs to rebuild. |
 | Fundamental quality | Weak | Negative profit margin (-10.13%). |
 | Value attractiveness | Fair-to-demanding | Forward P/E 22.42, EV/Sales 2.77. |
 | Risk level | High | Beta 1.46, ATR 7.2% of price, short float 14.54%. |
@@ -44,18 +44,18 @@ AeroVironment, Inc., a defense technology provider, designs, develops, produces,
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $99.19; 52w high $392.86 (-74.75%); 52w low $86.79 (+14.29%) |
-| Trend | -39.11% vs SMA200, -16.49% vs SMA50, -5.39% vs SMA20 |
+| Price vs 52-week range | Close $99.17; 52w high $392.86 (-74.76%); 52w low $86.79 (+14.26%) |
+| Trend | -39.12% vs SMA200, -16.51% vs SMA50, -5.42% vs SMA20 |
 | Momentum | RSI(14) 42.2 (neutral) |
 | Volatility | ATR(14) 7.15 (~7.2% of price); beta 1.46 |
-| Setup perspective | -74.75% from 52w high — base needs to rebuild. |
+| Setup perspective | -74.76% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
 | Week | -1.1% |
-| Month | -2.8% |
+| Month | -2.9% |
 | Quarter | -33.3% |
 | Half Y | -46.3% |
 | 1Y | -65.5% |
@@ -114,14 +114,14 @@ AeroVironment, Inc., a defense technology provider, designs, develops, produces,
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $99.19 | EV/Sales | 2.77 |
+| Price | $99.17 | EV/Sales | 2.77 |
 | Market cap | $5.04B | EV/EBITDA | 25.32 |
 | Beta | 1.46 | Gross margin | 26.47% |
 | RSI(14) | 42.2 | Operating margin | -0.60% |
 | ATR(14) | 7.15 | Profit margin | -10.13% |
-| SMA20 dist | -5.39% | ROA | -0.13% |
-| SMA50 dist | -16.49% | ROE | -4.60% |
-| SMA200 dist | -39.11% | Revenue (ttm) | $2.00B |
+| SMA20 dist | -5.42% | ROA | -0.13% |
+| SMA50 dist | -16.51% | ROE | -4.60% |
+| SMA200 dist | -39.12% | Revenue (ttm) | $2.00B |
 | 52W high | $392.86 | Revenue growth y/y | 5.70% |
 | 52W low | $86.79 | Inst. ownership | 91.71% |
 | P/E (ttm) | — | Insider ownership | 0.90% |

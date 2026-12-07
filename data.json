@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-07T10:50:01+00:00",
-  "as_of_local": "2026-12-07 10:50:01 UTC",
+  "as_of_utc": "2026-12-07T10:55:06+00:00",
+  "as_of_local": "2026-12-07 10:55:06 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "INTC"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -143,6 +141,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/chamath-says-nvidia-king-kings-032602156.html",
           "publisher": "TIKR",
           "published": "2026-12-07T03:26:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "INTC",
+      "name": "Intel",
+      "price": 58.51,
+      "previous_close": 63.06,
+      "change_pct": -7.22,
+      "market_cap": 310980641078.949,
+      "headlines": [
+        {
+          "title": "TSMC Breaks Even at Just 25% Utilization and Has an \u201cEnormous Advantage,\u201d per SemiAnalysis. Time to Buy?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-breaks-even-just-25-041724085.html",
+          "publisher": "TIKR",
+          "published": "2026-12-07T04:17:24Z"
+        },
+        {
+          "title": "An AI Hedge Fund Took Profits on Intel (INTC). Is the Comeback Over?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ai-hedge-fund-took-profits-010502429.html",
+          "publisher": "Insider Monkey",
+          "published": "2026-12-07T01:05:02Z"
+        },
+        {
+          "title": "$1,000 in AMD 10 Years Ago Is Worth $52,889 Today. $1,000 in the S&P 500? Just $3,329",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/1-000-amd-10-years-005016960.html",
+          "publisher": "TIKR",
+          "published": "2026-12-07T00:50:16Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 47596.15,
-      "change_pct": 2.56
+      "price": 47630.15,
+      "change_pct": 2.63
     },
     {
       "label": "Gold",
-      "price": 3796.2,
-      "change_pct": 0.34
+      "price": 3794.7,
+      "change_pct": 0.3
     },
     {
       "label": "Nasdaq100",

@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-07T21:10:51+00:00",
-  "as_of_local": "2026-12-07 21:10:51 UTC",
+  "as_of_utc": "2026-12-07T21:16:26+00:00",
+  "as_of_local": "2026-12-07 21:16:26 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AVAV"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -14,6 +12,12 @@
       "change_pct": -5.72,
       "market_cap": 3160117772094.7266,
       "headlines": [
+        {
+          "title": "Nvidia's 'secret agreement,' shareholder lawsuit send stock lower",
+          "url": "https://finance.yahoo.com/technology/article/nvidias-secret-agreement-shareholder-lawsuit-send-stock-lower-211322549.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-07T21:13:22Z"
+        },
         {
           "title": "Where investors should be looking for opportunity beyond AI",
           "url": "https://finance.yahoo.com/video/where-investors-should-be-looking-for-opportunity-beyond-ai-184559962.html",
@@ -25,22 +29,16 @@
           "url": "https://finance.yahoo.com/markets/article/jensen-huangs-odds-of-exiting-nvidia-again-are-nearly-a-coin-flip-as-a-key-nvidia-filing-deadline-looms-175647763.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-07T17:56:47Z"
-        },
-        {
-          "title": "23 hours a day trading, Musk merger off the table, Nvidia's long and rocky road ahead",
-          "url": "https://finance.yahoo.com/video/23-hours-a-day-trading-musk-merger-off-the-table-nvidias-long-and-rocky-road-ahead-183745761.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-07T18:37:45Z"
         }
       ]
     },
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
-      "price": 340.73,
+      "price": 340.8,
       "previous_close": 358.41,
-      "change_pct": -4.93,
-      "market_cap": 1767176553838.6582,
+      "change_pct": -4.91,
+      "market_cap": 1767549933043.7622,
       "headlines": [
         {
           "title": "23/5 trading's first night: Nvidia's overnight traders won back nearly $80 billion",
@@ -49,16 +47,16 @@
           "published": "2026-12-07T12:54:48Z"
         },
         {
+          "title": "TSMC announces $265B investment plan, breaks ground on fifth Arizona fab",
+          "url": "https://finance.yahoo.com/technology/articles/tsmc-announces-265b-investment-plan-210847799.html",
+          "publisher": "Construction Dive",
+          "published": "2026-12-07T21:08:47Z"
+        },
+        {
           "title": "Can TSMC (TSM) Keep AI Growth Ahead of Its Rising Investment Bill?",
           "url": "https://finance.yahoo.com/technology/ai/articles/tsmc-tsm-keep-ai-growth-202425468.html",
           "publisher": "Insider Monkey",
           "published": "2026-12-07T20:24:25Z"
-        },
-        {
-          "title": "5 Most Popular Semiconductor Stocks Among Hedge Funds Heading Into 2027",
-          "url": "https://finance.yahoo.com/technology/articles/5-most-popular-semiconductor-stocks-201322921.html",
-          "publisher": "Insider Monkey",
-          "published": "2026-12-07T20:13:22Z"
         }
       ]
     },
@@ -315,6 +313,34 @@
       ]
     },
     {
+      "symbol": "AVAV",
+      "name": "AeroVironment",
+      "price": 99.59,
+      "previous_close": 104.06,
+      "change_pct": -4.3,
+      "market_cap": 5061233526.069031,
+      "headlines": [
+        {
+          "title": "AeroVironment Recent Bookings Could Drive Revenue Guidance Increase, RBC Says",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/aerovironment-recent-bookings-could-drive-155703659.html",
+          "publisher": "MT Newswires",
+          "published": "2026-12-07T15:57:03Z"
+        },
+        {
+          "title": "KTOS Stock Underperforms the Industry: What Should Be the Next Move?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ktos-stock-underperforms-industry-next-124800075.html",
+          "publisher": "Zacks",
+          "published": "2026-12-07T12:48:00Z"
+        },
+        {
+          "title": "Ondas Lost 18% in a Month Despite Record Revenue. Now Its CEO Won\u2019t Pursue \u201cGrowth for Its Own Sake\u201d",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ondas-lost-18-month-despite-082855246.html",
+          "publisher": "TIKR",
+          "published": "2026-12-05T08:28:55Z"
+        }
+      ]
+    },
+    {
       "symbol": "SYNA",
       "name": "Synaptics",
       "price": 115.36,
@@ -375,8 +401,8 @@
     {
       "symbol": "DRAM",
       "name": "Roundhill Memory ETF",
-      "price": 39.58,
-      "change_pct": -6.28,
+      "price": 39.56,
+      "change_pct": -6.32,
       "holdings": [
         {
           "symbol": "MU",
@@ -465,8 +491,8 @@
   "etf": {
     "symbol": "DRAM",
     "name": "Roundhill Memory ETF",
-    "price": 39.58,
-    "change_pct": -6.28,
+    "price": 39.56,
+    "change_pct": -6.32,
     "holdings": [
       {
         "symbol": "MU",
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 47690.96,
-      "change_pct": 2.76
+      "price": 47572.11,
+      "change_pct": 2.51
     },
     {
       "label": "Gold",
-      "price": 3806.0,
-      "change_pct": 0.6
+      "price": 3803.7,
+      "change_pct": 0.54
     },
     {
       "label": "Nasdaq100",

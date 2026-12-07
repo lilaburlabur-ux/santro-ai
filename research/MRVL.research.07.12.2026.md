@@ -4,8 +4,8 @@ Signed file: `MRVL.research.07.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $146.62 (2026-12-07, ~15-min delayed) |
-| Market cap | $131.95B |
+| Current price | $146.71 (2026-12-07, ~15-min delayed) |
+| Market cap | $132.04B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, mixed fundamentals, value: reasonable, risk: high. |
@@ -15,10 +15,10 @@ Signed file: `MRVL.research.07.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-23.57%) with negative half-year (-49.22%). |
-| Fresh setup quality | Poor / broken | -53.64% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-23.52%) with negative half-year (-49.19%). |
+| Fresh setup quality | Poor / broken | -53.61% from 52w high — base needs to rebuild. |
 | Fundamental quality | Mixed | Profit margin 13.59%, revenue growth 52.10%. |
-| Value attractiveness | Reasonable | Forward P/E 16.75, EV/Sales 12.80. |
+| Value attractiveness | Reasonable | Forward P/E 16.95, EV/Sales 12.80. |
 | Risk level | High | Beta 2.40, ATR 9.9% of price, short float 4.36%. |
 
 **Bottom line:** Low technical momentum, mixed fundamentals, value: reasonable, risk: high.
@@ -36,30 +36,30 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 
 | Headline | Source | Date |
 |---|---|---|
+| Lumentum (LITE) Reports Rapid Sales Growth as Marvell Agrees to Buy It | Insider Monkey | 2026-12-07 |
 | Can Marvell (MRVL) Turn Custom AI Demand Into Sustained Growth? | Insider Monkey | 2026-12-07 |
+| Lumentum Holdings (LITE) Dropped, So What Is Driving Attention Now? | Simply Wall St. | 2026-12-07 |
 | Marvell Stocks Fall 5.48% as Chip Rout Overrides $22 Billion Outlook | GuruFocus.com | 2026-12-07 |
-| Tesla, SpaceX, Nvidia, Oracle, CoreWeave, Coinbase, and More Stocks That Explain Today’s Market | Barrons.com | 2026-12-07 |
-| This Overlooked AI Chipmaker Could Become a Wall Street Favorite by 2028 | 24/7 Wall St. | 2026-12-07 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $146.62; 52w high $316.28 (-53.64%); 52w low $73.66 (+99.05%) |
-| Trend | -23.57% vs SMA200, -26.81% vs SMA50, -0.92% vs SMA20 |
-| Momentum | RSI(14) 42.9 (neutral) |
+| Price vs 52-week range | Close $146.71; 52w high $316.28 (-53.61%); 52w low $73.66 (+99.18%) |
+| Trend | -23.52% vs SMA200, -26.77% vs SMA50, -0.86% vs SMA20 |
+| Momentum | RSI(14) 43.0 (neutral) |
 | Volatility | ATR(14) 14.55 (~9.9% of price); beta 2.40 |
-| Setup perspective | -53.64% from 52w high — base needs to rebuild. |
+| Setup perspective | -53.61% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
 | Week | +1.2% |
-| Month | +9.8% |
+| Month | +9.9% |
 | Quarter | -34.9% |
 | Half Y | -49.2% |
-| 1Y | +49.6% |
-| YTD | +64.3% |
+| 1Y | +49.7% |
+| YTD | +64.4% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 | Revenue (ttm) | $10.53B | Revenue growth 52.10% y/y |
 | Profitability | Gross 52.53%, operating 18.00%, net 13.59% | ROA 4.73%, ROE 8.64% |
 | Balance sheet | Cash $3.92B, debt $5.30B | Current ratio 3.02, debt/equity 27.78 |
-| Valuation | P/E 45.53, forward P/E 16.75, P/S 12.53, P/B 8.68 | EV/Sales 12.80, EV/EBITDA 42.73 |
+| Valuation | P/E 91.69, forward P/E 16.95, P/S 12.54, P/B 6.76 | EV/Sales 12.80, EV/EBITDA 42.73 |
 | Growth expectations | Earnings growth -65.90%, EPS q/q -63.50% | Analyst mean target $256.05 (38 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -111,21 +111,21 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $146.62 | EV/Sales | 12.80 |
-| Market cap | $131.95B | EV/EBITDA | 42.73 |
+| Price | $146.71 | EV/Sales | 12.80 |
+| Market cap | $132.04B | EV/EBITDA | 42.73 |
 | Beta | 2.40 | Gross margin | 52.53% |
-| RSI(14) | 42.9 | Operating margin | 18.00% |
+| RSI(14) | 43.0 | Operating margin | 18.00% |
 | ATR(14) | 14.55 | Profit margin | 13.59% |
-| SMA20 dist | -0.92% | ROA | 4.73% |
-| SMA50 dist | -26.81% | ROE | 8.64% |
-| SMA200 dist | -23.57% | Revenue (ttm) | $10.53B |
+| SMA20 dist | -0.86% | ROA | 4.73% |
+| SMA50 dist | -26.77% | ROE | 8.64% |
+| SMA200 dist | -23.52% | Revenue (ttm) | $10.53B |
 | 52W high | $316.28 | Revenue growth y/y | 52.10% |
 | 52W low | $73.66 | Inst. ownership | 80.87% |
-| P/E (ttm) | 45.53 | Insider ownership | 0.50% |
-| Forward P/E | 16.75 | Short float | 4.36% |
-| PEG (trailing) | — | Avg volume | 25,921,763 |
-| P/S | 12.53 | Employees | 7,480 |
-| P/B | 8.68 | Analyst rec (1=buy..5=sell) | 1.5 |
+| P/E (ttm) | 91.69 | Insider ownership | 0.50% |
+| Forward P/E | 16.95 | Short float | 4.36% |
+| PEG (trailing) | 0.30 | Avg volume | 25,921,763 |
+| P/S | 12.54 | Employees | 7,480 |
+| P/B | 6.76 | Analyst rec (1=buy..5=sell) | 1.5 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

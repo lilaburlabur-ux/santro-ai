@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-07T22:54:21+00:00",
-  "as_of_local": "2026-12-07 22:54:21 UTC",
+  "as_of_utc": "2026-12-07T22:59:21+00:00",
+  "as_of_local": "2026-12-07 22:59:21 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -13,6 +13,12 @@
       "market_cap": 3160117772094.7266,
       "headlines": [
         {
+          "title": "Wall Street is sorting the AI trade by who can pay for it",
+          "url": "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-07T22:22:10Z"
+        },
+        {
           "title": "What Vance's call for stronger export controls could mean for open source AI",
           "url": "https://finance.yahoo.com/video/what-vances-call-for-stronger-export-controls-could-mean-for-open-source-ai-214054553.html",
           "publisher": "Yahoo Finance Video",
@@ -23,12 +29,6 @@
           "url": "https://finance.yahoo.com/video/wall-street-is-getting-pickier-about-the-ai-build-out-heres-how-213821210.html",
           "publisher": "Yahoo Finance Video",
           "published": "2026-12-07T21:38:21Z"
-        },
-        {
-          "title": "Why Cerebras is partnering with Nvidia",
-          "url": "https://finance.yahoo.com/video/why-cerebras-is-partnering-with-nvidia-212915662.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-07T21:29:15Z"
         }
       ]
     },
@@ -106,13 +106,13 @@
           "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
           "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-bearish-signal-tesla-nvidia-anthropic-crowdstrike-big-losers/?src=A00220&yptr=yahoo",
           "publisher": "Investor's Business Daily",
-          "published": "2026-12-07T22:35:03Z"
+          "published": "2026-12-07T22:45:13Z"
         },
         {
-          "title": "Here's Why Micron Stock Fell Today",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-micron-stock-fell-222138154.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-07T22:21:38Z"
+          "title": "Wall Street is sorting the AI trade by who can pay for it",
+          "url": "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-07T22:22:10Z"
         }
       ]
     },
@@ -131,16 +131,16 @@
           "published": "2026-12-07T21:29:15Z"
         },
         {
+          "title": "Wall Street is sorting the AI trade by who can pay for it",
+          "url": "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-07T22:22:10Z"
+        },
+        {
           "title": "These Undervalued Chip Equipment Makers Are a Buy, Analyst Says",
           "url": "https://www.barrons.com/articles/chip-equipment-makers-stock-839c6bd9?siteid=yhoof2&yptr=yahoo",
           "publisher": "Barrons.com",
           "published": "2026-12-07T21:27:00Z"
-        },
-        {
-          "title": "Semiconductor Stocks in Focus: Keep an Eye on How Far This ETF Could Drop",
-          "url": "https://www.barrons.com/articles/semiconductor-stocks-vaneck-etf-770ba7cc?siteid=yhoof2&yptr=yahoo",
-          "publisher": "Barrons.com",
-          "published": "2026-12-07T21:10:00Z"
         }
       ]
     },
@@ -401,8 +401,8 @@
     {
       "symbol": "DRAM",
       "name": "Roundhill Memory ETF",
-      "price": null,
-      "change_pct": 0.0,
+      "price": 39.56,
+      "change_pct": -6.32,
       "holdings": [
         {
           "symbol": "MU",
@@ -491,8 +491,8 @@
   "etf": {
     "symbol": "DRAM",
     "name": "Roundhill Memory ETF",
-    "price": null,
-    "change_pct": 0.0,
+    "price": 39.56,
+    "change_pct": -6.32,
     "holdings": [
       {
         "symbol": "MU",
@@ -585,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 47857.51,
-      "change_pct": 3.12
+      "price": 47671.83,
+      "change_pct": 2.72
     },
     {
       "label": "Gold",

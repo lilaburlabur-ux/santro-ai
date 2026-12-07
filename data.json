@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-07T11:30:40+00:00",
-  "as_of_local": "2026-12-07 11:30:40 UTC",
+  "as_of_utc": "2026-12-07T11:35:45+00:00",
+  "as_of_local": "2026-12-07 11:35:45 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AVAV"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -237,6 +239,12 @@
       "market_cap": 136715661275.81787,
       "headlines": [
         {
+          "title": "Why Did Marvell Stock Fall On Friday?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-did-marvell-stock-fall-111009558.html",
+          "publisher": "Trefis",
+          "published": "2026-12-07T11:10:09Z"
+        },
+        {
           "title": "Chamath Says Nvidia\u2019s \u201cKing of the Kings\u201d Era Won\u2019t Come Back. That\u2019s Good News for AMD",
           "url": "https://finance.yahoo.com/markets/stocks/articles/chamath-says-nvidia-king-kings-032602156.html",
           "publisher": "TIKR",
@@ -247,12 +255,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-rich-2027-004851597.html",
           "publisher": "Insider Monkey",
           "published": "2026-12-07T00:48:51Z"
-        },
-        {
-          "title": "5 Jim Cramer Stock Picks With the Most Upside Heading Into 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/5-jim-cramer-stock-picks-155709971.html",
-          "publisher": "Insider Monkey",
-          "published": "2026-12-06T15:57:09Z"
         }
       ]
     },
@@ -309,34 +311,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-soars-16-nsa-193605976.html",
           "publisher": "TIKR",
           "published": "2026-12-03T19:36:05Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AVAV",
-      "name": "AeroVironment",
-      "price": 104.06,
-      "previous_close": 108.66,
-      "change_pct": -4.23,
-      "market_cap": 5288402126.0460205,
-      "headlines": [
-        {
-          "title": "Ondas Lost 18% in a Month Despite Record Revenue. Now Its CEO Won\u2019t Pursue \u201cGrowth for Its Own Sake\u201d",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ondas-lost-18-month-despite-082855246.html",
-          "publisher": "TIKR",
-          "published": "2026-12-05T08:28:55Z"
-        },
-        {
-          "title": "Lockheed Martin, Amentum Landed Multi-Billion-Dollar Contracts This Week, But One Stock Outshone Them \u2013 A Look At The Latest Defense Deals",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/lockheed-martin-amentum-landed-multi-020000646.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-05T02:00:00Z"
-        },
-        {
-          "title": "How $99.8 Million Air Force Contract At AeroVironment Stock Has Changed Its Investment Story",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/99-8-million-air-force-221025133.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-04T22:10:25Z"
         }
       ]
     },
@@ -585,13 +559,18 @@
     },
     {
       "label": "BTC",
-      "price": 47677.51,
-      "change_pct": 2.73
+      "price": 47617.0,
+      "change_pct": 2.6
     },
     {
       "label": "Gold",
-      "price": 3795.7,
-      "change_pct": 0.33
+      "price": 3794.0,
+      "change_pct": 0.28
+    },
+    {
+      "label": "Nasdaq100",
+      "price": 26895.39,
+      "change_pct": -2.59
     }
   ]
 }

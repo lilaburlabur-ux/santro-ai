@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-07T13:48:17+00:00",
-  "as_of_local": "2026-12-07 13:48:17 UTC",
+  "as_of_utc": "2026-12-07T13:53:15+00:00",
+  "as_of_local": "2026-12-07 13:53:15 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AMD"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -77,8 +75,8 @@
           "published": "2026-12-06T11:08:00Z"
         },
         {
-          "title": "Stock market today: Dow, S&P 500, Nasdaq futures trade mixed ahead of busy week, bitcoin stabilizes",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html",
+          "title": "Stock market today: Nasdaq, S&P 500 futures slide, Dow wavers as chip stocks fall, bitcoin stabilizes",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-07T09:28:20Z"
         },
@@ -105,16 +103,44 @@
           "published": "2026-12-07T13:28:23Z"
         },
         {
+          "title": "Micron Technology Stock: Should You Buy It Before Dec. 17?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-technology-stock-buy-dec-134602152.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-07T13:46:02Z"
+        },
+        {
           "title": "Why Bernstein is downgrading only Micron among memory stocks",
           "url": "https://finance.yahoo.com/markets/stocks/articles/why-bernstein-downgrading-only-micron-131156876.html",
           "publisher": "Investing.com",
           "published": "2026-12-07T13:11:56Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AMD",
+      "name": "AMD",
+      "price": 451.14,
+      "previous_close": 490.43,
+      "change_pct": -8.01,
+      "market_cap": 746666306847.3446,
+      "headlines": [
+        {
+          "title": "Nvidia leads chip stocks lower as Micron gets a downgrade",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-07T13:28:23Z"
         },
         {
-          "title": "23/5 trading's first night: Nvidia's overnight traders won back nearly $80 billion",
-          "url": "https://finance.yahoo.com/markets/article/235-tradings-first-night-nvidias-overnight-traders-won-back-nearly-80-billion-125448042.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-07T12:54:48Z"
+          "title": "Jim Cramer Says Sell Nvidia Stock and Calls AMD \u201cSuch a Buy Here\u201d",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-says-sell-nvidia-131333239.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-07T13:13:33Z"
+        },
+        {
+          "title": "NVIDIA's Gross Margin Slips as Rubin Ramps Up: Should Investors Worry?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidias-gross-margin-slips-rubin-124200078.html",
+          "publisher": "Zacks",
+          "published": "2026-12-07T12:42:00Z"
         }
       ]
     },
@@ -295,6 +321,12 @@
       "market_cap": 5288402126.0460205,
       "headlines": [
         {
+          "title": "KTOS Stock Underperforms the Industry: What Should Be the Next Move?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ktos-stock-underperforms-industry-next-124800075.html",
+          "publisher": "Zacks",
+          "published": "2026-12-07T12:48:00Z"
+        },
+        {
           "title": "Ondas Lost 18% in a Month Despite Record Revenue. Now Its CEO Won\u2019t Pursue \u201cGrowth for Its Own Sake\u201d",
           "url": "https://finance.yahoo.com/markets/stocks/articles/ondas-lost-18-month-despite-082855246.html",
           "publisher": "TIKR",
@@ -305,12 +337,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/lockheed-martin-amentum-landed-multi-020000646.html",
           "publisher": "Stocktwits",
           "published": "2026-12-05T02:00:00Z"
-        },
-        {
-          "title": "How $99.8 Million Air Force Contract At AeroVironment Stock Has Changed Its Investment Story",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/99-8-million-air-force-221025133.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-04T22:10:25Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 46686.94,
-      "change_pct": 0.6
+      "price": 46574.91,
+      "change_pct": 0.36
     },
     {
       "label": "Gold",
-      "price": 3780.3,
-      "change_pct": -0.08
+      "price": 3787.0,
+      "change_pct": 0.1
     },
     {
       "label": "Nasdaq100",

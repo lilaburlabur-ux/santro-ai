@@ -1,37 +1,11 @@
 {
-  "as_of_utc": "2026-12-07T11:45:54+00:00",
-  "as_of_local": "2026-12-07 11:45:54 UTC",
+  "as_of_utc": "2026-12-07T11:50:55+00:00",
+  "as_of_local": "2026-12-07 11:50:55 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "NVDA"
+  ],
   "stocks": [
-    {
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "price": 138.81,
-      "previous_close": 150.57,
-      "change_pct": -7.81,
-      "market_cap": 3351845011047.3633,
-      "headlines": [
-        {
-          "title": "Jensen Huang's Washington disaster could become Nvidia investors' nightmare",
-          "url": "https://finance.yahoo.com/technology/article/jensen-huangs-washington-disaster-could-become-nvidia-investors-nightmare-130000605.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-06T13:00:00Z"
-        },
-        {
-          "title": "A higher-stakes Fed meeting, chip earnings, and more Nvidia fallout: What to watch this week",
-          "url": "https://finance.yahoo.com/markets/article/a-higher-stakes-fed-meeting-chip-earnings-and-more-nvidia-fallout-what-to-watch-this-week-110800588.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-06T11:08:00Z"
-        },
-        {
-          "title": "Nvidia stock warning: Citi cuts price target 20% on governance worries and AI chip curbs",
-          "url": "https://finance.yahoo.com/markets/stocks/article/nvidia-stock-warning-citi-cuts-price-target-20-on-governance-worries-and-ai-chip-curbs-095636674.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-07T09:56:12Z"
-        }
-      ]
-    },
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
@@ -463,8 +437,8 @@
           "name": "Western Digital",
           "short": "Western",
           "weight_pct": 3.67,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": -4.24,
+          "price": 315.64,
           "currency": "USD"
         },
         {
@@ -553,8 +527,8 @@
         "name": "Western Digital",
         "short": "Western",
         "weight_pct": 3.67,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": -4.24,
+        "price": 315.64,
         "currency": "USD"
       },
       {
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 47762.97,
-      "change_pct": 2.92
+      "price": 47476.56,
+      "change_pct": 2.3
     },
     {
       "label": "Gold",
-      "price": 3797.6,
-      "change_pct": 0.38
+      "price": 3798.1,
+      "change_pct": 0.39
     },
     {
       "label": "Nasdaq100",

@@ -1,37 +1,11 @@
 {
-  "as_of_utc": "2026-12-07T21:48:25+00:00",
-  "as_of_local": "2026-12-07 21:48:25 UTC",
+  "as_of_utc": "2026-12-07T21:53:25+00:00",
+  "as_of_local": "2026-12-07 21:53:25 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "NVDA"
+  ],
   "stocks": [
-    {
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "price": 130.87,
-      "previous_close": 138.81,
-      "change_pct": -5.72,
-      "market_cap": 3160117772094.7266,
-      "headlines": [
-        {
-          "title": "What Vance's call for stronger export controls could mean for open source AI",
-          "url": "https://finance.yahoo.com/video/what-vances-call-for-stronger-export-controls-could-mean-for-open-source-ai-214054553.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-07T21:40:54Z"
-        },
-        {
-          "title": "Wall Street is getting pickier about the AI build-out. Here's how.",
-          "url": "https://finance.yahoo.com/video/wall-street-is-getting-pickier-about-the-ai-build-out-heres-how-213821210.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-07T21:38:21Z"
-        },
-        {
-          "title": "Why Cerebras is partnering with Nvidia",
-          "url": "https://finance.yahoo.com/video/why-cerebras-is-partnering-with-nvidia-212915662.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-07T21:29:15Z"
-        }
-      ]
-    },
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 47533.35,
-      "change_pct": 2.42
+      "price": 47745.83,
+      "change_pct": 2.88
     },
     {
       "label": "Gold",
-      "price": 3803.3,
-      "change_pct": 0.53
+      "price": 3803.8,
+      "change_pct": 0.54
     },
     {
       "label": "Nasdaq100",

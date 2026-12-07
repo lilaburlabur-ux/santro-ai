@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-07T10:19:24+00:00",
-  "as_of_local": "2026-12-07 10:19:24 UTC",
+  "as_of_utc": "2026-12-07T10:24:43+00:00",
+  "as_of_local": "2026-12-07 10:24:43 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -97,6 +97,12 @@
       "market_cap": 825188059691.8901,
       "headlines": [
         {
+          "title": "Micron's CEO Just Delivered Great News to Investors. Should You Buy The Stock Before Dec. 9?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/microns-ceo-just-delivered-great-101502521.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-07T10:15:02Z"
+        },
+        {
           "title": "Bernstein Slashes Micron Rating, Sees Limited Upside From New Buybacks, Pricing",
           "url": "https://finance.yahoo.com/markets/stocks/articles/bernstein-slashes-micron-rating-sees-090754028.html",
           "publisher": "Stocktwits",
@@ -107,12 +113,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/fantastic-news-micron-stock-investors-084702239.html",
           "publisher": "Motley Fool",
           "published": "2026-12-07T08:47:02Z"
-        },
-        {
-          "title": "Samsung And SK Hynix Reportedly Face Pricier Parts \u2014 China\u2019s Micron Rival Tops AI Memory Yield Estimates",
-          "url": "https://finance.yahoo.com/technology/articles/samsung-sk-hynix-reportedly-face-080605765.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-07T08:06:05Z"
         }
       ]
     },
@@ -481,8 +481,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": -1.69,
+          "price": 116.0,
           "currency": "TWD"
         }
       ]
@@ -571,8 +571,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": -1.69,
+        "price": 116.0,
         "currency": "TWD"
       }
     ]
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 47925.31,
-      "change_pct": 3.27
+      "price": 47980.0,
+      "change_pct": 3.39
     },
     {
       "label": "Gold",
-      "price": 3804.8,
-      "change_pct": 0.57
+      "price": 3805.6,
+      "change_pct": 0.59
     },
     {
       "label": "Nasdaq100",

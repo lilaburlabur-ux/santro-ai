@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-07T02:51:40+00:00",
-  "as_of_local": "2026-12-07 02:51:40 UTC",
+  "as_of_utc": "2026-12-07T03:06:53+00:00",
+  "as_of_local": "2026-12-07 03:06:53 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "MRVL"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -28,7 +30,7 @@
           "title": "Dow Jones Futures Fall As 23-Hour Stock Market Trading Begins; Nvidia In Focus",
           "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp-500-breaks-openai-nvidia-fed-rate-hike-23-hour-trading/?src=A00220&yptr=yahoo",
           "publisher": "Investor's Business Daily",
-          "published": "2026-12-07T02:37:32Z"
+          "published": "2026-12-07T02:53:42Z"
         }
       ]
     },
@@ -229,34 +231,6 @@
       ]
     },
     {
-      "symbol": "MRVL",
-      "name": "Marvell Technology",
-      "price": 151.91,
-      "previous_close": 161.45,
-      "change_pct": -5.91,
-      "market_cap": 136715661275.81787,
-      "headlines": [
-        {
-          "title": "5 Stocks That Will Make You Rich in 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-rich-2027-004851597.html",
-          "publisher": "Insider Monkey",
-          "published": "2026-12-07T00:48:51Z"
-        },
-        {
-          "title": "5 Jim Cramer Stock Picks With the Most Upside Heading Into 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/5-jim-cramer-stock-picks-155709971.html",
-          "publisher": "Insider Monkey",
-          "published": "2026-12-06T15:57:09Z"
-        },
-        {
-          "title": "Prediction: This Will Be Marvell's Stock Price by the End of 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-marvells-stock-price-end-144802282.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-06T14:48:02Z"
-        }
-      ]
-    },
-    {
       "symbol": "NXPI",
       "name": "NXP Semiconductors",
       "price": 268.6,
@@ -418,8 +392,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": -0.96,
-          "price": 1241000.0,
+          "change_pct": -1.36,
+          "price": 1236000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +401,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": -0.85,
-          "price": 187200.0,
+          "change_pct": -1.32,
+          "price": 186300.0,
           "currency": "KRW"
         },
         {
@@ -472,8 +446,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": -5.02,
-          "price": 340.5,
+          "change_pct": -6.14,
+          "price": 336.5,
           "currency": "TWD"
         },
         {
@@ -481,8 +455,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": -4.66,
-          "price": 112.5,
+          "change_pct": -5.51,
+          "price": 111.5,
           "currency": "TWD"
         }
       ]
@@ -508,8 +482,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": -0.96,
-        "price": 1241000.0,
+        "change_pct": -1.36,
+        "price": 1236000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +491,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": -0.85,
-        "price": 187200.0,
+        "change_pct": -1.32,
+        "price": 186300.0,
         "currency": "KRW"
       },
       {
@@ -562,8 +536,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": -5.02,
-        "price": 340.5,
+        "change_pct": -6.14,
+        "price": 336.5,
         "currency": "TWD"
       },
       {
@@ -571,8 +545,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": -4.66,
-        "price": 112.5,
+        "change_pct": -5.51,
+        "price": 111.5,
         "currency": "TWD"
       }
     ]
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 47097.7,
-      "change_pct": 9.48
+      "price": 47112.59,
+      "change_pct": 9.52
     },
     {
       "label": "Gold",
-      "price": 3796.1,
-      "change_pct": 0.34
+      "price": 3791.8,
+      "change_pct": 0.22
     },
     {
       "label": "Nasdaq100",

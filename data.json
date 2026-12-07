@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-07T14:03:19+00:00",
-  "as_of_local": "2026-12-07 14:03:19 UTC",
+  "as_of_utc": "2026-12-07T14:08:25+00:00",
+  "as_of_local": "2026-12-07 14:08:25 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "TSM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -29,34 +31,6 @@
           "url": "https://finance.yahoo.com/technology/article/jensen-huangs-washington-disaster-could-become-nvidia-investors-nightmare-130000605.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-06T13:00:00Z"
-        }
-      ]
-    },
-    {
-      "symbol": "TSM",
-      "name": "Taiwan Semiconductor (TSMC)",
-      "price": 358.41,
-      "previous_close": 376.05,
-      "change_pct": -4.69,
-      "market_cap": 1858883804772.9714,
-      "headlines": [
-        {
-          "title": "23/5 trading's first night: Nvidia's overnight traders won back nearly $80 billion",
-          "url": "https://finance.yahoo.com/markets/article/235-tradings-first-night-nvidias-overnight-traders-won-back-nearly-80-billion-125448042.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-07T12:54:48Z"
-        },
-        {
-          "title": "Stocks to Watch: Nvidia, TSMC, IonQ",
-          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/stocks-to-watch-nvidia-tsmc-ionq-KQ9ZHJhRTYCysn16FdBv?siteid=yhoof2&yptr=yahoo",
-          "publisher": "The Wall Street Journal",
-          "published": "2026-12-07T10:32:35Z"
-        },
-        {
-          "title": "MediaTek-Denso automotive chip project put on hold \u2013 report",
-          "url": "https://finance.yahoo.com/news/mediatek-denso-automotive-chip-project-094726010.html",
-          "publisher": "Just Auto",
-          "published": "2026-12-07T09:47:26Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 46689.05,
-      "change_pct": 0.6
+      "price": 46558.65,
+      "change_pct": 0.32
     },
     {
       "label": "Gold",
-      "price": 3785.5,
-      "change_pct": 0.06
+      "price": 3786.9,
+      "change_pct": 0.1
     },
     {
       "label": "Nasdaq100",

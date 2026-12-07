@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-07T21:41:30+00:00",
-  "as_of_local": "2026-12-07 21:41:30 UTC",
+  "as_of_utc": "2026-12-07T21:43:14+00:00",
+  "as_of_local": "2026-12-07 21:43:14 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AVGO"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -12,6 +14,12 @@
       "change_pct": -5.72,
       "market_cap": 3160117772094.7266,
       "headlines": [
+        {
+          "title": "Wall Street is getting pickier about the AI build-out. Here's how.",
+          "url": "https://finance.yahoo.com/video/wall-street-is-getting-pickier-about-the-ai-build-out-heres-how-213821210.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-07T21:38:21Z"
+        },
         {
           "title": "Why Cerebras is partnering with Nvidia",
           "url": "https://finance.yahoo.com/video/why-cerebras-is-partnering-with-nvidia-212915662.html",
@@ -23,12 +31,6 @@
           "url": "https://finance.yahoo.com/technology/article/nvidias-secret-agreement-shareholder-lawsuit-send-stock-lower-211322549.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-07T21:13:22Z"
-        },
-        {
-          "title": "Where investors should be looking for opportunity beyond AI",
-          "url": "https://finance.yahoo.com/video/where-investors-should-be-looking-for-opportunity-beyond-ai-184559962.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-07T18:45:59Z"
         }
       ]
     },
@@ -57,34 +59,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/tsmc-tsm-keep-ai-growth-202425468.html",
           "publisher": "Insider Monkey",
           "published": "2026-12-07T20:24:25Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AVGO",
-      "name": "Broadcom",
-      "price": 310.22,
-      "previous_close": 317.18,
-      "change_pct": -2.19,
-      "market_cap": 1480875462547.4849,
-      "headlines": [
-        {
-          "title": "A higher-stakes Fed meeting, chip earnings, and more Nvidia fallout: What to watch this week",
-          "url": "https://finance.yahoo.com/markets/article/a-higher-stakes-fed-meeting-chip-earnings-and-more-nvidia-fallout-what-to-watch-this-week-110800588.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-06T11:08:00Z"
-        },
-        {
-          "title": "Key earnings reports to watch this week: Broadcom, Adobe and more",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/key-earnings-reports-watch-week-212238792.html",
-          "publisher": "Investing.com",
-          "published": "2026-12-07T21:22:38Z"
-        },
-        {
-          "title": "Nvidia stock leads chip sector lower as Micron gets a downgrade",
-          "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-07T13:28:23Z"
         }
       ]
     },
@@ -418,8 +392,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": -6.28,
-          "price": 1253000.0,
+          "change_pct": -1.52,
+          "price": 1234000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +401,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": -6.07,
-          "price": 188800.0,
+          "change_pct": -1.75,
+          "price": 185500.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +410,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -6.05,
-          "price": 9743.0,
+          "change_pct": 4.07,
+          "price": 10140.0,
           "currency": "JPY"
         },
         {
@@ -472,8 +446,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": -2.85,
-          "price": 358.5,
+          "change_pct": -6.83,
+          "price": 334.0,
           "currency": "TWD"
         },
         {
@@ -481,8 +455,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": -1.67,
-          "price": 118.0,
+          "change_pct": -1.69,
+          "price": 116.0,
           "currency": "TWD"
         }
       ]
@@ -508,8 +482,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": -6.28,
-        "price": 1253000.0,
+        "change_pct": -1.52,
+        "price": 1234000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +491,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": -6.07,
-        "price": 188800.0,
+        "change_pct": -1.75,
+        "price": 185500.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +500,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -6.05,
-        "price": 9743.0,
+        "change_pct": 4.07,
+        "price": 10140.0,
         "currency": "JPY"
       },
       {
@@ -562,8 +536,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": -2.85,
-        "price": 358.5,
+        "change_pct": -6.83,
+        "price": 334.0,
         "currency": "TWD"
       },
       {
@@ -571,8 +545,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": -1.67,
-        "price": 118.0,
+        "change_pct": -1.69,
+        "price": 116.0,
         "currency": "TWD"
       }
     ]
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 47573.74,
-      "change_pct": 2.51
+      "price": 47487.2,
+      "change_pct": 2.32
     },
     {
       "label": "Gold",
-      "price": 3801.5,
-      "change_pct": 0.48
+      "price": 3803.6,
+      "change_pct": 0.54
     },
     {
       "label": "Nasdaq100",

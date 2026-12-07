@@ -1,9 +1,9 @@
 {
-  "as_of_utc": "2026-12-07T09:43:55+00:00",
-  "as_of_local": "2026-12-07 09:43:55 UTC",
+  "as_of_utc": "2026-12-07T09:48:54+00:00",
+  "as_of_local": "2026-12-07 09:48:54 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [
-    "ARM"
+    "AVGO"
   ],
   "stocks": [
     {
@@ -59,34 +59,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-tumble-5-nvidia-013108846.html",
           "publisher": "Bloomberg",
           "published": "2026-12-07T01:31:08Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AVGO",
-      "name": "Broadcom",
-      "price": 317.18,
-      "previous_close": 344.08,
-      "change_pct": -7.82,
-      "market_cap": 1514099885617.5906,
-      "headlines": [
-        {
-          "title": "Stock market today: Dow, S&P 500, Nasdaq futures dip ahead of busy week, bitcoin stabilizes",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-07T09:28:20Z"
-        },
-        {
-          "title": "Broadcom And 2 More Top Value Stocks To Watch",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-2-more-top-value-081057469.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-07T08:10:57Z"
-        },
-        {
-          "title": "Jensen Huang Returns To Washington As Nvidia Risks Loom; Adobe And Broadcom Earnings To Keep Investors Clued In",
-          "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-returns-washington-nvidia-080717039.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-07T08:07:17Z"
         }
       ]
     },
@@ -199,6 +171,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-3-key-takeaways-long-070423532.html",
           "publisher": "Motley Fool",
           "published": "2026-12-06T07:04:23Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ARM",
+      "name": "Arm Holdings",
+      "price": 161.39,
+      "previous_close": 179.63,
+      "change_pct": -10.15,
+      "market_cap": 172687299346.92383,
+      "headlines": [
+        {
+          "title": "Arm Holdings\u2019 New AI Chip Brings a Margin Test for Jim Cramer\u2019s Pick",
+          "url": "https://finance.yahoo.com/technology/ai/articles/arm-holdings-ai-chip-brings-155625974.html",
+          "publisher": "Insider Monkey",
+          "published": "2026-12-06T15:56:25Z"
+        },
+        {
+          "title": "Short Seller Says Arm Grew 9% Without SoftBank, Not the 23% It Reported. Here\u2019s the Test",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/short-seller-says-arm-grew-141813511.html",
+          "publisher": "TIKR",
+          "published": "2026-12-06T14:18:13Z"
+        },
+        {
+          "title": "Arm Holdings Gets Hit by a Short Seller. Here's What I'm Doing With My Arm Stock",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-gets-hit-short-134501272.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-06T13:45:01Z"
         }
       ]
     },
@@ -559,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 48195.32,
-      "change_pct": 3.85
+      "price": 48149.36,
+      "change_pct": 3.75
     },
     {
       "label": "Gold",
-      "price": 3813.2,
-      "change_pct": 0.79
+      "price": 3810.0,
+      "change_pct": 0.71
     },
     {
       "label": "Nasdaq100",

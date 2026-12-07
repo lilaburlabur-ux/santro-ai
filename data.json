@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-07T21:58:25+00:00",
-  "as_of_local": "2026-12-07 21:58:25 UTC",
+  "as_of_utc": "2026-12-07T22:03:26+00:00",
+  "as_of_local": "2026-12-07 22:03:26 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "MRVL"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -225,34 +227,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/arm-stock-declines-53-6-163000234.html",
           "publisher": "Zacks",
           "published": "2026-12-07T16:30:00Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MRVL",
-      "name": "Marvell Technology",
-      "price": 146.71,
-      "previous_close": 151.91,
-      "change_pct": -3.42,
-      "market_cap": 132035778422.33276,
-      "headlines": [
-        {
-          "title": "Lumentum (LITE) Reports Rapid Sales Growth as Marvell Agrees to Buy It",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-reports-rapid-sales-202736795.html",
-          "publisher": "Insider Monkey",
-          "published": "2026-12-07T20:27:36Z"
-        },
-        {
-          "title": "Can Marvell (MRVL) Turn Custom AI Demand Into Sustained Growth?",
-          "url": "https://finance.yahoo.com/technology/ai/articles/marvell-mrvl-turn-custom-ai-202032821.html",
-          "publisher": "Insider Monkey",
-          "published": "2026-12-07T20:20:32Z"
-        },
-        {
-          "title": "Lumentum Holdings (LITE) Dropped, So What Is Driving Attention Now?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-holdings-lite-dropped-driving-201216343.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-07T20:12:16Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 47674.71,
-      "change_pct": 2.73
+      "price": 47648.48,
+      "change_pct": 2.67
     },
     {
       "label": "Gold",
-      "price": 3802.7,
-      "change_pct": 0.51
+      "price": 3803.6,
+      "change_pct": 0.54
     },
     {
       "label": "Nasdaq100",

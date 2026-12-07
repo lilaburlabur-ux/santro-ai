@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-07T21:26:17+00:00",
-  "as_of_local": "2026-12-07 21:26:17 UTC",
+  "as_of_utc": "2026-12-07T21:31:25+00:00",
+  "as_of_local": "2026-12-07 21:31:25 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -125,6 +125,12 @@
       "market_cap": 709510064530.0574,
       "headlines": [
         {
+          "title": "Why Cerebras is partnering with Nvidia",
+          "url": "https://finance.yahoo.com/video/why-cerebras-is-partnering-with-nvidia-212915662.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-07T21:29:15Z"
+        },
+        {
           "title": "Nvidia stock leads chip sector lower as Micron gets a downgrade",
           "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html",
           "publisher": "Yahoo Finance",
@@ -135,12 +141,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-turn-202247878.html",
           "publisher": "Insider Monkey",
           "published": "2026-12-07T20:22:47Z"
-        },
-        {
-          "title": "Hewlett Packard Enterprise Unveils AI Expansion, Led by $1.2 Billion Vultr Order",
-          "url": "https://finance.yahoo.com/technology/ai/articles/hewlett-packard-enterprise-unveils-ai-201217436.html",
-          "publisher": "MarketBeat",
-          "published": "2026-12-07T20:12:17Z"
         }
       ]
     },
@@ -481,8 +481,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": -1.67,
+          "price": 118.0,
           "currency": "TWD"
         }
       ]
@@ -571,8 +571,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": -1.67,
+        "price": 118.0,
         "currency": "TWD"
       }
     ]
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 47568.44,
-      "change_pct": 2.5
+      "price": 47618.06,
+      "change_pct": 2.61
     },
     {
       "label": "Gold",
-      "price": 3805.0,
-      "change_pct": 0.57
+      "price": 3802.8,
+      "change_pct": 0.52
     },
     {
       "label": "Nasdaq100",

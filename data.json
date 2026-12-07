@@ -1,37 +1,11 @@
 {
-  "as_of_utc": "2026-12-07T05:23:06+00:00",
-  "as_of_local": "2026-12-07 05:23:06 UTC",
+  "as_of_utc": "2026-12-07T05:38:11+00:00",
+  "as_of_local": "2026-12-07 05:38:11 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "NVDA"
+  ],
   "stocks": [
-    {
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "price": 138.81,
-      "previous_close": 150.57,
-      "change_pct": -7.81,
-      "market_cap": 3351845011047.3633,
-      "headlines": [
-        {
-          "title": "NVDA Vs. AMD: Why This Analyst Sees Nvidia Maintaining Its AI Chip Dominance Over AMD",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-vs-amd-why-analyst-051549110.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-07T05:15:49Z"
-        },
-        {
-          "title": "Asian shares trade mixed as caution sets in over AI-related shares",
-          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-trade-mixed-caution-050217810.html",
-          "publisher": "Associated Press",
-          "published": "2026-12-07T05:02:17Z"
-        },
-        {
-          "title": "Broadcom Reports Dec. 9. History Says What the Stock Usually Does the Month After Its December Report.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-reports-dec-9-history-045602798.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-07T04:56:02Z"
-        }
-      ]
-    },
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
@@ -125,6 +99,12 @@
       "market_cap": 746666306847.3446,
       "headlines": [
         {
+          "title": "NVDA Vs. AMD: Why This Analyst Sees Nvidia Maintaining Its AI Chip Dominance Over AMD",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-vs-amd-why-analyst-051549110.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-07T05:15:49Z"
+        },
+        {
           "title": "$1,000 in AMD 10 Years Ago Is Worth $52,889 Today. $1,000 in the S&P 500? Just $3,329",
           "url": "https://finance.yahoo.com/markets/stocks/articles/1-000-amd-10-years-005016960.html",
           "publisher": "TIKR",
@@ -135,12 +115,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/musk-says-anthropic-founders-left-210518473.html",
           "publisher": "TIKR",
           "published": "2026-12-06T21:05:18Z"
-        },
-        {
-          "title": "Gavin Baker Warns Huawei \u201cMay Catch Nvidia\u201d in AI Hardware. That\u2019s a Bigger Threat Than Lost China Sales",
-          "url": "https://finance.yahoo.com/technology/ai/articles/gavin-baker-warns-huawei-may-165202005.html",
-          "publisher": "TIKR",
-          "published": "2026-12-06T16:52:02Z"
         }
       ]
     },
@@ -418,8 +392,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": -0.88,
-          "price": 1242000.0,
+          "change_pct": -0.96,
+          "price": 1241000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +401,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": -1.06,
-          "price": 186800.0,
+          "change_pct": -1.22,
+          "price": 186500.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +410,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 7.15,
-          "price": 10440.0,
+          "change_pct": 6.02,
+          "price": 10330.0,
           "currency": "JPY"
         },
         {
@@ -481,8 +455,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": -5.08,
-          "price": 112.0,
+          "change_pct": -4.66,
+          "price": 112.5,
           "currency": "TWD"
         }
       ]
@@ -508,8 +482,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": -0.88,
-        "price": 1242000.0,
+        "change_pct": -0.96,
+        "price": 1241000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +491,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": -1.06,
-        "price": 186800.0,
+        "change_pct": -1.22,
+        "price": 186500.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +500,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 7.15,
-        "price": 10440.0,
+        "change_pct": 6.02,
+        "price": 10330.0,
         "currency": "JPY"
       },
       {
@@ -571,8 +545,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": -5.08,
-        "price": 112.0,
+        "change_pct": -4.66,
+        "price": 112.5,
         "currency": "TWD"
       }
     ]
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 47686.85,
-      "change_pct": 10.85
+      "price": 47675.08,
+      "change_pct": 10.83
     },
     {
       "label": "Gold",
-      "price": 3793.1,
-      "change_pct": 0.26
+      "price": 3790.5,
+      "change_pct": 0.19
     },
     {
       "label": "Nasdaq100",

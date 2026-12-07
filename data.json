@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-07T11:35:45+00:00",
-  "as_of_local": "2026-12-07 11:35:45 UTC",
+  "as_of_utc": "2026-12-07T11:40:51+00:00",
+  "as_of_local": "2026-12-07 11:40:51 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AVAV"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -99,6 +97,12 @@
       "market_cap": 825188059691.8901,
       "headlines": [
         {
+          "title": "1 Stock-Split Candidate to Buy Before 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/1-stock-split-candidate-buy-113302134.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-07T11:33:02Z"
+        },
+        {
           "title": "Micron's CEO Just Delivered Great News to Investors. Should You Buy The Stock Before Dec. 9?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/microns-ceo-just-delivered-great-101502521.html",
           "publisher": "Motley Fool",
@@ -109,12 +113,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/bernstein-slashes-micron-rating-sees-090754028.html",
           "publisher": "Stocktwits",
           "published": "2026-12-07T09:07:54Z"
-        },
-        {
-          "title": "Fantastic News for Micron Stock Investors!",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/fantastic-news-micron-stock-investors-084702239.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-07T08:47:02Z"
         }
       ]
     },
@@ -311,6 +309,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-soars-16-nsa-193605976.html",
           "publisher": "TIKR",
           "published": "2026-12-03T19:36:05Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AVAV",
+      "name": "AeroVironment",
+      "price": 104.06,
+      "previous_close": 108.66,
+      "change_pct": -4.23,
+      "market_cap": 5288402126.0460205,
+      "headlines": [
+        {
+          "title": "Ondas Lost 18% in a Month Despite Record Revenue. Now Its CEO Won\u2019t Pursue \u201cGrowth for Its Own Sake\u201d",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ondas-lost-18-month-despite-082855246.html",
+          "publisher": "TIKR",
+          "published": "2026-12-05T08:28:55Z"
+        },
+        {
+          "title": "Lockheed Martin, Amentum Landed Multi-Billion-Dollar Contracts This Week, But One Stock Outshone Them \u2013 A Look At The Latest Defense Deals",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/lockheed-martin-amentum-landed-multi-020000646.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-05T02:00:00Z"
+        },
+        {
+          "title": "How $99.8 Million Air Force Contract At AeroVironment Stock Has Changed Its Investment Story",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/99-8-million-air-force-221025133.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-04T22:10:25Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 47617.0,
-      "change_pct": 2.6
+      "price": 47710.02,
+      "change_pct": 2.8
     },
     {
       "label": "Gold",
-      "price": 3794.0,
-      "change_pct": 0.28
+      "price": 3796.4,
+      "change_pct": 0.35
     },
     {
       "label": "Nasdaq100",

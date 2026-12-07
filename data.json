@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-07T13:42:56+00:00",
-  "as_of_local": "2026-12-07 13:42:56 UTC",
+  "as_of_utc": "2026-12-07T13:48:17+00:00",
+  "as_of_local": "2026-12-07 13:48:17 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AMD"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -113,34 +115,6 @@
           "url": "https://finance.yahoo.com/markets/article/235-tradings-first-night-nvidias-overnight-traders-won-back-nearly-80-billion-125448042.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-07T12:54:48Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AMD",
-      "name": "AMD",
-      "price": 451.14,
-      "previous_close": 490.43,
-      "change_pct": -8.01,
-      "market_cap": 746666306847.3446,
-      "headlines": [
-        {
-          "title": "Nvidia leads chip stocks lower as Micron gets a downgrade",
-          "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-07T13:28:23Z"
-        },
-        {
-          "title": "Jim Cramer Says Sell Nvidia Stock and Calls AMD \u201cSuch a Buy Here\u201d",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-says-sell-nvidia-131333239.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-07T13:13:33Z"
-        },
-        {
-          "title": "Nasdaq, S&P 500 futures fall on AI concerns before Fed meet; Tesla slides",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/p-dow-futures-drift-investors-110354057.html",
-          "publisher": "Reuters",
-          "published": "2026-12-07T12:49:01Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 46697.53,
-      "change_pct": 0.62
+      "price": 46686.94,
+      "change_pct": 0.6
     },
     {
       "label": "Gold",
-      "price": 3776.8,
-      "change_pct": -0.17
+      "price": 3780.3,
+      "change_pct": -0.08
     },
     {
       "label": "Nasdaq100",

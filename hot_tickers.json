@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-07T08:22:41+00:00",
+  "as_of": "2026-12-07T08:38:14+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -15,12 +15,12 @@
    "price": 31.89,
    "volume": 41937400,
    "volume_vs_avg": "~4x",
-   "heat_score": 82,
+   "heat_score": 97,
    "direction": "up",
-   "why": "Moving up 20.0% on ~4x average volume with no fresh headline this cycle \u2014 attention without a story.",
-   "catalyst_type": "no_news_mover",
-   "source_url": "",
-   "published": "",
+   "why": "SentinelOne (S) Brings Prompt Security Guardrails To Enterprise AI Across AWS",
+   "catalyst_type": "momentum_narrative",
+   "source_url": "https://finance.yahoo.com/technology/ai/articles/sentinelone-brings-prompt-security-guardrails-080914439.html",
+   "published": "2026-12-07T08:09:14+00:00",
    "sector": "Cybersecurity"
   },
   {
@@ -65,10 +65,10 @@
    "volume_vs_avg": "~1.2x",
    "heat_score": 48,
    "direction": "down",
-   "why": "NVDA Slips After South Korean Cloud Hack Linked To GPU Flaw \u2014 CEO Jensen Huang Faces Another Congressional Hearing",
+   "why": "Advantest Introduces ACS Edge 4.0 to Power the AI-Driven Test Cell Built on NVIDIA Grace Blackwell",
    "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/nvda-slips-south-korean-cloud-070515900.html",
-   "published": "2026-12-07T07:05:15+00:00",
+   "source_url": "https://finance.yahoo.com/technology/ai/articles/advantest-introduces-acs-edge-4-081000704.html",
+   "published": "2026-12-07T08:10:00+00:00",
    "sector": "AI Chips & Compute"
   },
   {
@@ -81,10 +81,10 @@
    "volume_vs_avg": "~1.0x",
    "heat_score": 47,
    "direction": "down",
-   "why": "Broadcom Reports Dec. 9. History Says What the Stock Usually Does the Month After Its December Report.",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-reports-dec-9-history-045602798.html",
-   "published": "2026-12-07T04:56:02+00:00",
+   "why": "Jensen Huang Returns To Washington As Nvidia Risks Loom; Adobe And Broadcom Earnings To Keep Investors Clued In",
+   "catalyst_type": "earnings",
+   "source_url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-returns-washington-nvidia-080717039.html",
+   "published": "2026-12-07T08:07:17+00:00",
    "sector": "AI Chips & Compute"
   },
   {
@@ -102,6 +102,22 @@
    "source_url": "",
    "published": "",
    "sector": "AI Software & Cloud Infrastructure"
+  },
+  {
+   "rank": 7,
+   "ticker": "DELL",
+   "company": "Dell Technologies Inc",
+   "move_pct": -5.59,
+   "price": 355.17,
+   "volume": 6856900,
+   "volume_vs_avg": "~0.7x",
+   "heat_score": 38,
+   "direction": "down",
+   "why": "Zacks Industry Outlook Highlights Dell and Apple",
+   "catalyst_type": "earnings",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/zacks-industry-outlook-highlights-dell-072000974.html",
+   "published": "2026-12-07T07:20:00+00:00",
+   "sector": "Chip Equipment & AI Hardware"
   }
  ]
 }

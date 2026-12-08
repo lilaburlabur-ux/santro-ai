@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-08T14:20:18+00:00",
+  "as_of": "2026-12-08T14:35:39+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -11,16 +11,16 @@
    "rank": 1,
    "ticker": "SAIL",
    "company": "SailPoint, Inc.",
-   "move_pct": 6.07,
-   "price": 25.0,
-   "volume": 12071500,
-   "volume_vs_avg": "~2x",
-   "heat_score": 49,
+   "move_pct": 6.71,
+   "price": 25.15,
+   "volume": 2027768,
+   "volume_vs_avg": "~0.4x",
+   "heat_score": 40,
    "direction": "up",
-   "why": "SailPoint Earnings In Line But Stock Jumps On Key AI Metric",
+   "why": "SailPoint beats revenue forecasts as AI-driven ARR tops $120 million",
    "catalyst_type": "earnings",
-   "source_url": "https://finance.yahoo.com/m/d94cea8f-cb1e-3546-995e-46215bb1d48d/sailpoint-earnings-in-line.html",
-   "published": "2026-12-08T13:16:53+00:00",
+   "source_url": "https://finance.yahoo.com/technology/ai/articles/sailpoint-beats-revenue-forecasts-ai-134500625.html",
+   "published": "2026-12-08T13:45:00+00:00",
    "sector": "Cybersecurity"
   }
  ]

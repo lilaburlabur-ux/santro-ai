@@ -4,8 +4,8 @@ Signed file: `QCOM.research.08.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $157.11 (2026-12-08, ~15-min delayed) |
-| Market cap | $168.11B |
+| Current price | $156.70 (2026-12-08, ~15-min delayed) |
+| Market cap | $167.67B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, mixed fundamentals, value: reasonable, risk: high. |
@@ -15,11 +15,11 @@ Signed file: `QCOM.research.08.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-7.69%) with negative half-year (-22.67%). |
-| Fresh setup quality | Poor / broken | -36.49% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-7.92%) with negative half-year (-22.88%). |
+| Fresh setup quality | Poor / broken | -36.65% from 52w high — base needs to rebuild. |
 | Fundamental quality | Mixed | Profit margin 31.61%, revenue growth -8.40%. |
-| Value attractiveness | Reasonable | Forward P/E 12.94, EV/Sales 4.06. |
-| Risk level | High | Beta 1.73, ATR 5.3% of price, short float 3.73%. |
+| Value attractiveness | Reasonable | Forward P/E 12.90, EV/Sales 4.06. |
+| Risk level | High | Beta 1.73, ATR 5.4% of price, short float 3.73%. |
 
 **Bottom line:** Low technical momentum, mixed fundamentals, value: reasonable, risk: high.
 
@@ -37,29 +37,29 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 | Headline | Source | Date |
 |---|---|---|
 | The smartphone and PC market will continue to collapse in 2027 | Yahoo Finance | 2026-12-08 |
+| QUALCOMM (QCOM) Could Be 16% Undervalued As AI Data Center Hopes Build | Simply Wall St. | 2026-12-08 |
 | 5 Stocks Billionaires Are Dumping | Insider Monkey | 2026-12-08 |
 | Citi sees 77% upside in TSMC after Arizona milestone | TheStreet | 2026-12-08 |
-| What Will Decide Qualcomm Stock Over The Next Six Months? | Trefis | 2026-12-08 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $157.11; 52w high $247.37 (-36.49%); 52w low $122.27 (+28.50%) |
-| Trend | -7.69% vs SMA200, -8.22% vs SMA50, -5.42% vs SMA20 |
-| Momentum | RSI(14) 42.8 (neutral) |
-| Volatility | ATR(14) 8.39 (~5.3% of price); beta 1.73 |
-| Setup perspective | -36.49% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $156.70; 52w high $247.37 (-36.65%); 52w low $122.27 (+28.16%) |
+| Trend | -7.92% vs SMA200, -8.46% vs SMA50, -5.65% vs SMA20 |
+| Momentum | RSI(14) 42.4 (neutral) |
+| Volatility | ATR(14) 8.39 (~5.4% of price); beta 1.73 |
+| Setup perspective | -36.65% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | -7.4% |
-| Month | -4.5% |
-| Quarter | -10.4% |
-| Half Y | -22.7% |
-| 1Y | -8.2% |
-| YTD | -7.2% |
+| Week | -7.7% |
+| Month | -4.7% |
+| Quarter | -10.7% |
+| Half Y | -22.9% |
+| 1Y | -8.5% |
+| YTD | -7.5% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 | Revenue (ttm) | $43.12B | Revenue growth -8.40% y/y |
 | Profitability | Gross 53.10%, operating 20.85%, net 31.61% | ROA 10.13%, ROE 52.81% |
 | Balance sheet | Cash $7.68B, debt $15.99B | Current ratio 1.86, debt/equity 52.60 |
-| Valuation | P/E 12.37, forward P/E 12.94, P/S 3.90, P/B 5.54 | EV/Sales 4.06, EV/EBITDA 16.49 |
+| Valuation | P/E 12.34, forward P/E 12.90, P/S 3.89, P/B 5.53 | EV/Sales 4.06, EV/EBITDA 16.49 |
 | Growth expectations | Earnings growth —, EPS q/q — | Analyst mean target $185.43 (28 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 | NORGES BANK | 16,209,022 | 1.51% | 2026-06-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 1.73, ATR 5.3% of price, short float 3.73%. Size positions accordingly.
+- **Volatility risk:** Beta 1.73, ATR 5.4% of price, short float 3.73%. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
@@ -111,21 +111,21 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $157.11 | EV/Sales | 4.06 |
-| Market cap | $168.11B | EV/EBITDA | 16.49 |
+| Price | $156.70 | EV/Sales | 4.06 |
+| Market cap | $167.67B | EV/EBITDA | 16.49 |
 | Beta | 1.73 | Gross margin | 53.10% |
-| RSI(14) | 42.8 | Operating margin | 20.85% |
+| RSI(14) | 42.4 | Operating margin | 20.85% |
 | ATR(14) | 8.39 | Profit margin | 31.61% |
-| SMA20 dist | -5.42% | ROA | 10.13% |
-| SMA50 dist | -8.22% | ROE | 52.81% |
-| SMA200 dist | -7.69% | Revenue (ttm) | $43.12B |
+| SMA20 dist | -5.65% | ROA | 10.13% |
+| SMA50 dist | -8.46% | ROE | 52.81% |
+| SMA200 dist | -7.92% | Revenue (ttm) | $43.12B |
 | 52W high | $247.37 | Revenue growth y/y | -8.40% |
 | 52W low | $122.27 | Inst. ownership | 82.09% |
-| P/E (ttm) | 12.37 | Insider ownership | 0.14% |
-| Forward P/E | 12.94 | Short float | 3.73% |
+| P/E (ttm) | 12.34 | Insider ownership | 0.14% |
+| Forward P/E | 12.90 | Short float | 3.73% |
 | PEG (trailing) | — | Avg volume | 13,353,873 |
-| P/S | 3.90 | Employees | 57,000 |
-| P/B | 5.54 | Analyst rec (1=buy..5=sell) | 2.6 |
+| P/S | 3.89 | Employees | 57,000 |
+| P/B | 5.53 | Analyst rec (1=buy..5=sell) | 2.6 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

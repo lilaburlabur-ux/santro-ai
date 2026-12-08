@@ -4,8 +4,8 @@ Signed file: `AMD.research.08.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $417.92 (2026-12-08, ~15-min delayed) |
-| Market cap | $691.69B |
+| Current price | $418.96 (2026-12-08, ~15-min delayed) |
+| Market cap | $693.41B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | High technical momentum, strong fundamentals, value: fair-to-demanding, risk: high. |
@@ -15,10 +15,10 @@ Signed file: `AMD.research.08.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | High | 1Y +91.73%; price -5.58% vs SMA200. |
-| Fresh setup quality | Poor / broken | -35.65% from 52w high — base needs to rebuild. |
+| Technical momentum | High | 1Y +92.21%; price -5.35% vs SMA200. |
+| Fresh setup quality | Poor / broken | -35.49% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 16.77%, revenue growth 44.70%. |
-| Value attractiveness | Fair-to-demanding | Forward P/E 23.74, EV/Sales 15.33. |
+| Value attractiveness | Fair-to-demanding | Forward P/E 23.80, EV/Sales 15.33. |
 | Risk level | High | Beta 2.57, ATR 9.3% of price, short float 2.97%. |
 
 **Bottom line:** High technical momentum, strong fundamentals, value: fair-to-demanding, risk: high.
@@ -36,30 +36,30 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 
 | Headline | Source | Date |
 |---|---|---|
-| Wall Street Highlights 3 Chip Stocks Despite AI Fears | GuruFocus.com | 2026-12-08 |
-| Long-Term Signal Flashing For Struggling AMD Stock | Schaeffer's Investment Research | 2026-12-08 |
-| Nvidia stock wavers after 4-day losing streak as Trump defends company, chip sector attempts rebound | Yahoo Finance | 2026-12-08 |
-| Advanced Micro Devices (AMD) Is Highlighted In A New Terminal AI Chip Report | Simply Wall St. | 2026-12-08 |
+| Nvidia stock posts 5th day of losses as Trump defends company, chip sector rebound fades | Yahoo Finance | 2026-12-08 |
+| Billionaires Are Quietly Buying These 10 AI Stocks With a Little-Known Options Trick | Insider Monkey | 2026-12-08 |
+| Advanced Micro Devices vs. Arm: Which Stock Is the Better Buy for 2027? | Motley Fool | 2026-12-08 |
+| The Call Advanced Micro Devices Bulls Got Right Before A 94% Rally | Simply Wall St. | 2026-12-08 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $417.92; 52w high $649.42 (-35.65%); 52w low $190.95 (+118.86%) |
-| Trend | -5.58% vs SMA200, -20.10% vs SMA50, -11.77% vs SMA20 |
-| Momentum | RSI(14) 41.6 (neutral) |
+| Price vs 52-week range | Close $418.96; 52w high $649.42 (-35.49%); 52w low $190.95 (+119.41%) |
+| Trend | -5.35% vs SMA200, -19.91% vs SMA50, -11.56% vs SMA20 |
+| Momentum | RSI(14) 41.7 (neutral) |
 | Volatility | ATR(14) 38.99 (~9.3% of price); beta 2.57 |
-| Setup perspective | -35.65% from 52w high — base needs to rebuild. |
+| Setup perspective | -35.49% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | -9.9% |
-| Month | -6.9% |
-| Quarter | -19.8% |
-| Half Y | -12.1% |
-| 1Y | +91.7% |
-| YTD | +87.0% |
+| Week | -9.6% |
+| Month | -6.7% |
+| Quarter | -19.6% |
+| Half Y | -11.9% |
+| 1Y | +92.2% |
+| YTD | +87.5% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 | Revenue (ttm) | $45.44B | Revenue growth 44.70% y/y |
 | Profitability | Gross 56.00%, operating 17.82%, net 16.77% | ROA 5.90%, ROE 11.96% |
 | Balance sheet | Cash $15.78B, debt $9.21B | Current ratio 2.73, debt/equity 13.47 |
-| Valuation | P/E 89.30, forward P/E 23.74, P/S 15.22, P/B 10.02 | EV/Sales 15.33, EV/EBITDA 62.51 |
+| Valuation | P/E 89.52, forward P/E 23.80, P/S 15.26, P/B 10.05 | EV/Sales 15.33, EV/EBITDA 62.51 |
 | Growth expectations | Earnings growth 93.80%, EPS q/q 95.30% | Analyst mean target $646.82 (49 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 | Morgan Stanley | 24,001,499 | 1.45% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Valuation risk:** Forward P/E 23.74, EV/Sales 15.33. Multiple compression is the main downside if growth disappoints.
+- **Valuation risk:** Forward P/E 23.80, EV/Sales 15.33. Multiple compression is the main downside if growth disappoints.
 - **Volatility risk:** Beta 2.57, ATR 9.3% of price, short float 2.97%. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
@@ -112,21 +112,21 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $417.92 | EV/Sales | 15.33 |
-| Market cap | $691.69B | EV/EBITDA | 62.51 |
+| Price | $418.96 | EV/Sales | 15.33 |
+| Market cap | $693.41B | EV/EBITDA | 62.51 |
 | Beta | 2.57 | Gross margin | 56.00% |
-| RSI(14) | 41.6 | Operating margin | 17.82% |
+| RSI(14) | 41.7 | Operating margin | 17.82% |
 | ATR(14) | 38.99 | Profit margin | 16.77% |
-| SMA20 dist | -11.77% | ROA | 5.90% |
-| SMA50 dist | -20.10% | ROE | 11.96% |
-| SMA200 dist | -5.58% | Revenue (ttm) | $45.44B |
+| SMA20 dist | -11.56% | ROA | 5.90% |
+| SMA50 dist | -19.91% | ROE | 11.96% |
+| SMA200 dist | -5.35% | Revenue (ttm) | $45.44B |
 | 52W high | $649.42 | Revenue growth y/y | 44.70% |
 | 52W low | $190.95 | Inst. ownership | 75.35% |
-| P/E (ttm) | 89.30 | Insider ownership | 0.45% |
-| Forward P/E | 23.74 | Short float | 2.97% |
+| P/E (ttm) | 89.52 | Insider ownership | 0.45% |
+| Forward P/E | 23.80 | Short float | 2.97% |
 | PEG (trailing) | — | Avg volume | 30,015,801 |
-| P/S | 15.22 | Employees | 31,000 |
-| P/B | 10.02 | Analyst rec (1=buy..5=sell) | 1.4 |
+| P/S | 15.26 | Employees | 31,000 |
+| P/B | 10.05 | Analyst rec (1=buy..5=sell) | 1.4 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

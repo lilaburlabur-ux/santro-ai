@@ -4,8 +4,8 @@ Signed file: `AVGO.research.08.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $311.00 (2026-12-08, ~15-min delayed) |
-| Market cap | $1.48T |
+| Current price | $312.04 (2026-12-08, ~15-min delayed) |
+| Market cap | $1.49T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, strong fundamentals, value: reasonable, risk: high. |
@@ -15,10 +15,10 @@ Signed file: `AVGO.research.08.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-15.07%) with negative half-year (-20.43%). |
-| Fresh setup quality | Poor / broken | -35.20% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-14.79%) with negative half-year (-20.16%). |
+| Fresh setup quality | Poor / broken | -34.98% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 42.94%, revenue growth 85.50%. |
-| Value attractiveness | Reasonable | Forward P/E 16.11, EV/Sales 17.02. |
+| Value attractiveness | Reasonable | Forward P/E 16.16, EV/Sales 17.02. |
 | Risk level | High | Beta 1.50, ATR 5.8% of price, short float 1.23%. |
 
 **Bottom line:** Low technical momentum, strong fundamentals, value: reasonable, risk: high.
@@ -36,30 +36,30 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 
 | Headline | Source | Date |
 |---|---|---|
+| Nvidia stock posts 5th day of losses as Trump defends company, chip sector rebound fades | Yahoo Finance | 2026-12-08 |
 | President Trump's stocks are up in 2026, but crypto and Truth Social cost him $3 billion | Yahoo Finance | 2026-12-08 |
-| Nvidia stock wavers after 4-day losing streak as Trump defends company, chip sector attempts rebound | Yahoo Finance | 2026-12-08 |
+| A Tech Stock Rally Is Boosting the Market | Barrons.com | 2026-12-08 |
 | Broadcom vs. Marvell Technology: Which Stock Is a Better Buy for 2027? | Motley Fool | 2026-12-08 |
-| Broadcom Price Target Cut to $425 From $545 Amid AI Funding Concerns | GuruFocus.com | 2026-12-08 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $311.00; 52w high $479.94 (-35.20%); 52w low $291.53 (+6.68%) |
-| Trend | -15.07% vs SMA200, -7.38% vs SMA50, -5.55% vs SMA20 |
-| Momentum | RSI(14) 44.3 (neutral) |
+| Price vs 52-week range | Close $312.04; 52w high $479.94 (-34.98%); 52w low $291.53 (+7.04%) |
+| Trend | -14.79% vs SMA200, -7.08% vs SMA50, -5.25% vs SMA20 |
+| Momentum | RSI(14) 44.6 (neutral) |
 | Volatility | ATR(14) 18.05 (~5.8% of price); beta 1.50 |
-| Setup perspective | -35.20% from 52w high — base needs to rebuild. |
+| Setup perspective | -34.98% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | -9.0% |
-| Month | +5.9% |
-| Quarter | -14.5% |
-| Half Y | -20.4% |
-| 1Y | -19.7% |
-| YTD | -10.0% |
+| Week | -8.7% |
+| Month | +6.2% |
+| Quarter | -14.2% |
+| Half Y | -20.2% |
+| 1Y | -19.4% |
+| YTD | -9.7% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Revenue (ttm) | $89.10B | Revenue growth 85.50% y/y |
 | Profitability | Gross 75.52%, operating 48.81%, net 42.94% | ROA 15.37%, ROE 44.25% |
 | Balance sheet | Cash $23.98B, debt $59.42B | Current ratio 2.50, debt/equity 59.60 |
-| Valuation | P/E 37.69, forward P/E 16.11, P/S 16.66, P/B 14.89 | EV/Sales 17.02, EV/EBITDA 29.02 |
+| Valuation | P/E 37.82, forward P/E 16.16, P/S 16.72, P/B 14.94 | EV/Sales 17.02, EV/EBITDA 29.02 |
 | Growth expectations | Earnings growth 215.30%, EPS q/q 216.10% | Analyst mean target $516.62 (47 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -111,21 +111,21 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $311.00 | EV/Sales | 17.02 |
-| Market cap | $1.48T | EV/EBITDA | 29.02 |
+| Price | $312.04 | EV/Sales | 17.02 |
+| Market cap | $1.49T | EV/EBITDA | 29.02 |
 | Beta | 1.50 | Gross margin | 75.52% |
-| RSI(14) | 44.3 | Operating margin | 48.81% |
+| RSI(14) | 44.6 | Operating margin | 48.81% |
 | ATR(14) | 18.05 | Profit margin | 42.94% |
-| SMA20 dist | -5.55% | ROA | 15.37% |
-| SMA50 dist | -7.38% | ROE | 44.25% |
-| SMA200 dist | -15.07% | Revenue (ttm) | $89.10B |
+| SMA20 dist | -5.25% | ROA | 15.37% |
+| SMA50 dist | -7.08% | ROE | 44.25% |
+| SMA200 dist | -14.79% | Revenue (ttm) | $89.10B |
 | 52W high | $479.94 | Revenue growth y/y | 85.50% |
 | 52W low | $291.53 | Inst. ownership | 79.69% |
-| P/E (ttm) | 37.69 | Insider ownership | 1.96% |
-| Forward P/E | 16.11 | Short float | 1.23% |
+| P/E (ttm) | 37.82 | Insider ownership | 1.96% |
+| Forward P/E | 16.16 | Short float | 1.23% |
 | PEG (trailing) | — | Avg volume | 26,035,676 |
-| P/S | 16.66 | Employees | 33,000 |
-| P/B | 14.89 | Analyst rec (1=buy..5=sell) | 1.3 |
+| P/S | 16.72 | Employees | 33,000 |
+| P/B | 14.94 | Analyst rec (1=buy..5=sell) | 1.3 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

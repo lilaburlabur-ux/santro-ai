@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-08T09:45:10+00:00",
-  "as_of_local": "2026-12-08 09:45:10 UTC",
+  "as_of_utc": "2026-12-08T09:50:19+00:00",
+  "as_of_local": "2026-12-08 09:50:19 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "INTC"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -143,6 +141,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-invest-buys-043551703.html",
           "publisher": "Stocktwits",
           "published": "2026-12-08T04:35:51Z"
+        }
+      ]
+    },
+    {
+      "symbol": "INTC",
+      "name": "Intel",
+      "price": 55.64,
+      "previous_close": 58.51,
+      "change_pct": -4.91,
+      "market_cap": 295726596755.98145,
+      "headlines": [
+        {
+          "title": "These Undervalued Chip Equipment Makers Are a Buy, Analyst Says",
+          "url": "https://www.barrons.com/articles/chip-equipment-makers-stock-839c6bd9?siteid=yhoof2&yptr=yahoo",
+          "publisher": "Barrons.com",
+          "published": "2026-12-07T21:27:00Z"
+        },
+        {
+          "title": "Nvidia stock leads chip sector lower as Micron gets a downgrade",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-07T13:28:23Z"
+        },
+        {
+          "title": "Intel Stock Is Up 48% This Year. Is It Too Late to Buy?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/intel-stock-48-too-buy-205302734.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-07T20:53:02Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 47807.71,
-      "change_pct": 0.85
+      "price": 47657.71,
+      "change_pct": 0.54
     },
     {
       "label": "Gold",
-      "price": 3807.0,
-      "change_pct": 0.59
+      "price": 3803.1,
+      "change_pct": 0.48
     },
     {
       "label": "Nasdaq100",

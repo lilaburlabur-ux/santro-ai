@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-08T23:01:51+00:00",
-  "as_of_local": "2026-12-08 23:01:51 UTC",
+  "as_of_utc": "2026-12-08T23:07:16+00:00",
+  "as_of_local": "2026-12-08 23:07:16 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "TSM"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -31,6 +29,34 @@
           "url": "https://finance.yahoo.com/markets/article/nvidias-legal-headache-may-only-be-beginning-expert-193726679.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-08T19:37:26Z"
+        }
+      ]
+    },
+    {
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor (TSMC)",
+      "price": 337.64,
+      "previous_close": 340.8,
+      "change_pct": -0.93,
+      "market_cap": 1751160817667.8855,
+      "headlines": [
+        {
+          "title": "Nvidia Stock Is \u201cNot Coming Back,\u201d Warns Dan Nathan. Gene Munster Sees 80% Growth. Who\u2019s Right?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-not-coming-back-210533895.html",
+          "publisher": "TIKR",
+          "published": "2026-12-08T21:05:33Z"
+        },
+        {
+          "title": "Prediction: This Is What Nvidia Stock Will Do Over the Next 5 Years Based on Its $390 Billion in Supply Commitments",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-nvidia-stock-over-next-194101811.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-08T19:41:01Z"
+        },
+        {
+          "title": "Citi sees 77% upside in TSMC after Arizona milestone",
+          "url": "https://finance.yahoo.com/technology/articles/citi-sees-77-upside-tsmc-190503644.html",
+          "publisher": "TheStreet",
+          "published": "2026-12-08T19:05:03Z"
         }
       ]
     },
@@ -111,10 +137,10 @@
           "published": "2026-12-08T21:31:00Z"
         },
         {
-          "title": "Billionaires Are Quietly Buying These 10 AI Stocks With a Little-Known Options Trick",
-          "url": "https://finance.yahoo.com/markets/options/articles/billionaires-quietly-buying-10-ai-205940120.html",
-          "publisher": "Insider Monkey",
-          "published": "2026-12-08T20:59:40Z"
+          "title": "Nvidia stock posts 5th day of losses as Trump defends company, chip sector rebound fades",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-4-day-losing-streak-as-trump-defends-company-chip-sector-rises-133924753.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-08T13:38:34Z"
         }
       ]
     },
@@ -295,22 +321,22 @@
       "market_cap": 5317878226.261505,
       "headlines": [
         {
+          "title": "Here's What Key Metrics Tell Us About AeroVironment (AVAV) Q2 Earnings",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/heres-key-metrics-tell-us-220001138.html",
+          "publisher": "Zacks",
+          "published": "2026-12-08T22:00:01Z"
+        },
+        {
           "title": "AeroVironment surges 10% on earnings beat and raised guidance",
           "url": "https://finance.yahoo.com/news/aerovironment-surges-10-earnings-beat-215757124.html",
           "publisher": "Investing.com",
           "published": "2026-12-08T21:57:57Z"
         },
         {
-          "title": "AeroVironment (AVAV) Tops Q2 Earnings and Revenue Estimates",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/aerovironment-avav-tops-q2-earnings-213502283.html",
-          "publisher": "Zacks",
-          "published": "2026-12-08T21:35:02Z"
-        },
-        {
-          "title": "AeroVironment: Fiscal Q2 Earnings Snapshot",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/aerovironment-fiscal-q2-earnings-snapshot-212519007.html",
-          "publisher": "Associated Press",
-          "published": "2026-12-08T21:25:19Z"
+          "title": "AeroVironment Stock Jumps After Earnings. The Military Still Needs New Technology.",
+          "url": "https://www.barrons.com/articles/aerovironment-earnings-stock-price-b49412a4?siteid=yhoof2&yptr=yahoo",
+          "publisher": "Barrons.com",
+          "published": "2026-12-08T21:57:00Z"
         }
       ]
     },
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 47512.47,
-      "change_pct": 0.23
+      "price": 47377.54,
+      "change_pct": -0.05
     },
     {
       "label": "Gold",

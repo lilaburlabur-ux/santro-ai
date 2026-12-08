@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-08T08:59:22+00:00",
-  "as_of_local": "2026-12-08 08:59:22 UTC",
+  "as_of_utc": "2026-12-08T09:04:22+00:00",
+  "as_of_local": "2026-12-08 09:04:22 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "TSM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -29,34 +31,6 @@
           "url": "https://finance.yahoo.com/video/wall-street-is-getting-pickier-about-the-ai-build-out-heres-how-213821210.html",
           "publisher": "Yahoo Finance Video",
           "published": "2026-12-07T21:38:21Z"
-        }
-      ]
-    },
-    {
-      "symbol": "TSM",
-      "name": "Taiwan Semiconductor (TSMC)",
-      "price": 340.8,
-      "previous_close": 358.41,
-      "change_pct": -4.91,
-      "market_cap": 1767549933043.7622,
-      "headlines": [
-        {
-          "title": "9 Big Funds Bought SLB Last Quarter, While 7 Sold. Who\u2019s Right?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/9-big-funds-bought-slb-005019098.html",
-          "publisher": "TIKR",
-          "published": "2026-12-08T00:50:19Z"
-        },
-        {
-          "title": "Citi Just Cut Its Nvidia Target to $190 From $240. It Still Sees 45% Upside",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/citi-just-cut-nvidia-target-224531665.html",
-          "publisher": "TIKR",
-          "published": "2026-12-07T22:45:31Z"
-        },
-        {
-          "title": "Not Nvidia. Not Broadcom. This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027.",
-          "url": "https://finance.yahoo.com/technology/ai/articles/not-nvidia-not-broadcom-artificial-222002792.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-07T22:20:02Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 47762.63,
-      "change_pct": 0.76
+      "price": 47798.04,
+      "change_pct": 0.83
     },
     {
       "label": "Gold",
-      "price": 3802.0,
-      "change_pct": 0.45
+      "price": 3798.3,
+      "change_pct": 0.36
     },
     {
       "label": "Nasdaq100",

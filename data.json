@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-08T08:28:59+00:00",
-  "as_of_local": "2026-12-08 08:28:59 UTC",
+  "as_of_utc": "2026-12-08T08:34:02+00:00",
+  "as_of_local": "2026-12-08 08:34:02 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "ARM"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -199,6 +197,34 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/sk-hynix-ending-24gb-phone-175849727.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-07T17:58:49Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ARM",
+      "name": "Arm Holdings",
+      "price": 153.85,
+      "previous_close": 161.39,
+      "change_pct": -4.67,
+      "market_cap": 164619506530.76172,
+      "headlines": [
+        {
+          "title": "What Arm Holdings Short Seller Report Means For Shareholders",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-short-seller-report-211024261.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-07T21:10:24Z"
+        },
+        {
+          "title": "Why Arm Stock Was Falling Today",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-arm-stock-falling-today-194415366.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-07T19:44:15Z"
+        },
+        {
+          "title": "ARM Stock Declines 53% in 6 Months: Is This a Buying Opportunity?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/arm-stock-declines-53-6-163000234.html",
+          "publisher": "Zacks",
+          "published": "2026-12-07T16:30:00Z"
         }
       ]
     },
@@ -419,8 +445,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": -11.35,
-          "price": 90.83,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -509,8 +535,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": -11.35,
-        "price": 90.83,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 47425.07,
-      "change_pct": 0.05
+      "price": 47402.39,
+      "change_pct": -0.0
     },
     {
       "label": "Gold",
-      "price": 3806.5,
-      "change_pct": 0.57
+      "price": 3804.6,
+      "change_pct": 0.52
     },
     {
       "label": "Nasdaq100",

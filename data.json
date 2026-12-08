@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-08T11:36:56+00:00",
-  "as_of_local": "2026-12-08 11:36:56 UTC",
+  "as_of_utc": "2026-12-08T11:42:07+00:00",
+  "as_of_local": "2026-12-08 11:42:07 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "MRVL"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -225,34 +227,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/arm-stock-declines-53-6-163000234.html",
           "publisher": "Zacks",
           "published": "2026-12-07T16:30:00Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MRVL",
-      "name": "Marvell Technology",
-      "price": 146.71,
-      "previous_close": 151.91,
-      "change_pct": -3.42,
-      "market_cap": 132035778422.33276,
-      "headlines": [
-        {
-          "title": "2 AI Stocks to Buy After Earnings: MRVL, NTAP",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/2-ai-stocks-buy-earnings-225000309.html",
-          "publisher": "Zacks",
-          "published": "2026-12-07T22:50:00Z"
-        },
-        {
-          "title": "Even Elon Musk Can\u2019t Beat the Market: Inside the Collapsed Tesla-SpaceX Merger",
-          "url": "https://www.barrons.com/articles/elon-musk-tesla-spacex-stock-merger-e5dd65a3?siteid=yhoof2&yptr=yahoo",
-          "publisher": "Barrons.com",
-          "published": "2026-12-07T21:40:00Z"
-        },
-        {
-          "title": "Tesla, SpaceX, Nvidia, Oracle, CoreWeave, Coinbase, and More Stocks That Explain Today\u2019s Market",
-          "url": "https://www.barrons.com/articles/stock-movers-f82f4495?siteid=yhoof2&yptr=yahoo",
-          "publisher": "Barrons.com",
-          "published": "2026-12-07T21:26:00Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 47889.28,
+      "price": 47887.8,
       "change_pct": 1.02
     },
     {
       "label": "Gold",
-      "price": 3810.1,
-      "change_pct": 0.67
+      "price": 3807.7,
+      "change_pct": 0.61
     },
     {
       "label": "Nasdaq100",

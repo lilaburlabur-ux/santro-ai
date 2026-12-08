@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-08T13:13:44+00:00",
-  "as_of_local": "2026-12-08 13:13:44 UTC",
+  "as_of_utc": "2026-12-08T13:18:43+00:00",
+  "as_of_local": "2026-12-08 13:18:43 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "QCOM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -103,16 +105,16 @@
           "published": "2026-12-08T11:03:29Z"
         },
         {
+          "title": "SanDisk Stock Is Down 69% From Its High and Trades at 6 Times Earnings. Bargain or Trap?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-stock-down-69-high-131318261.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-08T13:13:18Z"
+        },
+        {
           "title": "Dow Jones Futures Rise After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
           "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-bearish-signal-tesla-nvidia-anthropic-crowdstrike-big-losers/?src=A00220&yptr=yahoo",
           "publisher": "Investor's Business Daily",
           "published": "2026-12-08T13:05:04Z"
-        },
-        {
-          "title": "Micron Looks \u2018Eerily\u2019 Like Apple Before Its Stock Buybacks",
-          "url": "https://www.barrons.com/articles/micron-stock-buybacks-apple-5a68aa1a?siteid=yhoof2&yptr=yahoo",
-          "publisher": "Barrons.com",
-          "published": "2026-12-08T12:29:00Z"
         }
       ]
     },
@@ -169,34 +171,6 @@
           "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-07T13:28:23Z"
-        }
-      ]
-    },
-    {
-      "symbol": "QCOM",
-      "name": "Qualcomm",
-      "price": 155.93,
-      "previous_close": 161.97,
-      "change_pct": -3.73,
-      "market_cap": 166845092163.08594,
-      "headlines": [
-        {
-          "title": "Who Gets Paid When You Buy An iPhone?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/gets-paid-buy-iphone-115051005.html",
-          "publisher": "Trefis",
-          "published": "2026-12-08T11:50:51Z"
-        },
-        {
-          "title": "Micron Stock And Korean AI Chip Leaders Linked To Premium Memory Demand",
-          "url": "https://finance.yahoo.com/technology/ai/articles/micron-stock-korean-ai-chip-011017050.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-08T01:10:17Z"
-        },
-        {
-          "title": "Qualcomm (QCOM) Faces Rising Pressure In Automotive Chips",
-          "url": "https://finance.yahoo.com/technology/articles/qualcomm-qcom-faces-rising-pressure-220640205.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-07T22:06:40Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 47496.26,
-      "change_pct": 0.2
+      "price": 47420.9,
+      "change_pct": 0.04
     },
     {
       "label": "Gold",
-      "price": 3796.3,
-      "change_pct": 0.3
+      "price": 3796.6,
+      "change_pct": 0.31
     },
     {
       "label": "Nasdaq100",

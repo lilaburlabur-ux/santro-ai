@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-08T12:32:55+00:00",
-  "as_of_local": "2026-12-08 12:32:55 UTC",
+  "as_of_utc": "2026-12-08T12:38:15+00:00",
+  "as_of_local": "2026-12-08 12:38:15 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "LSCC"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -131,16 +133,16 @@
           "published": "2026-12-07T21:29:15Z"
         },
         {
-          "title": "Nvidia Is Now 2026\u2019s Worst Chip Stock While Micron Races Ahead. Nvidia\u2019s Earnings Don\u2019t Explain Its Fall",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-now-2026-worst-chip-121753401.html",
-          "publisher": "TIKR",
-          "published": "2026-12-08T12:17:53Z"
-        },
-        {
           "title": "3 Funds With Semiconductor Exposure After China Approves US Gallium Shipment",
           "url": "https://finance.yahoo.com/markets/stocks/articles/3-funds-semiconductor-exposure-china-121126061.html",
           "publisher": "Simply Wall St.",
           "published": "2026-12-08T12:11:26Z"
+        },
+        {
+          "title": "How Juniper Integration At HPE Has Changed Its Investment Story",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/juniper-integration-hpe-changed-investment-111227832.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-08T11:12:27Z"
         }
       ]
     },
@@ -237,6 +239,12 @@
       "market_cap": 132035778422.33276,
       "headlines": [
         {
+          "title": "Will AI Infrastructure Demand Sustain Semtech's Growth Momentum?",
+          "url": "https://finance.yahoo.com/technology/articles/ai-infrastructure-demand-sustain-semtechs-112400453.html",
+          "publisher": "Zacks",
+          "published": "2026-12-08T11:24:00Z"
+        },
+        {
           "title": "Astera Labs Dropped 15% in a Week After Marvell\u2019s UALink Warning. BMO Still Sees $375",
           "url": "https://finance.yahoo.com/markets/stocks/articles/astera-labs-dropped-15-week-052428214.html",
           "publisher": "TIKR",
@@ -247,12 +255,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/2-ai-stocks-buy-earnings-225000309.html",
           "publisher": "Zacks",
           "published": "2026-12-07T22:50:00Z"
-        },
-        {
-          "title": "Even Elon Musk Can\u2019t Beat the Market: Inside the Collapsed Tesla-SpaceX Merger",
-          "url": "https://www.barrons.com/articles/elon-musk-tesla-spacex-stock-merger-e5dd65a3?siteid=yhoof2&yptr=yahoo",
-          "publisher": "Barrons.com",
-          "published": "2026-12-07T21:40:00Z"
         }
       ]
     },
@@ -281,34 +283,6 @@
           "url": "https://finance.yahoo.com/technology/articles/nxp-semiconductors-sees-backlog-grow-211227167.html",
           "publisher": "MarketBeat",
           "published": "2026-12-03T21:12:27Z"
-        }
-      ]
-    },
-    {
-      "symbol": "LSCC",
-      "name": "Lattice Semiconductor",
-      "price": 139.93,
-      "previous_close": 144.03,
-      "change_pct": -2.85,
-      "market_cap": 19901639899.937927,
-      "headlines": [
-        {
-          "title": "Unveiling December 2026s Premier AI Infrastructure Stocks",
-          "url": "https://finance.yahoo.com/technology/ai/articles/unveiling-december-2026s-premier-ai-151432984.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-04T15:14:32Z"
-        },
-        {
-          "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
-          "url": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-03T20:11:23Z"
-        },
-        {
-          "title": "Lattice Semiconductor Soars 16% on NSA Encryption Warning: Cloudflare CEO Warns \u201cDo Not Ignore This\u201d",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-soars-16-nsa-193605976.html",
-          "publisher": "TIKR",
-          "published": "2026-12-03T19:36:05Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 47766.39,
-      "change_pct": 0.77
+      "price": 47823.67,
+      "change_pct": 0.89
     },
     {
       "label": "Gold",
-      "price": 3796.0,
-      "change_pct": 0.3
+      "price": 3798.1,
+      "change_pct": 0.35
     },
     {
       "label": "Nasdaq100",

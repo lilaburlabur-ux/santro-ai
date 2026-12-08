@@ -1,9 +1,9 @@
 {
-  "as_of_utc": "2026-12-08T11:16:44+00:00",
-  "as_of_local": "2026-12-08 11:16:44 UTC",
+  "as_of_utc": "2026-12-08T11:21:51+00:00",
+  "as_of_local": "2026-12-08 11:21:51 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [
-    "NXPI"
+    "AMD"
   ],
   "stocks": [
     {
@@ -119,34 +119,6 @@
       ]
     },
     {
-      "symbol": "AMD",
-      "name": "AMD",
-      "price": 428.69,
-      "previous_close": 451.14,
-      "change_pct": -4.98,
-      "market_cap": 709510064530.0574,
-      "headlines": [
-        {
-          "title": "Why Cerebras is partnering with Nvidia",
-          "url": "https://finance.yahoo.com/video/why-cerebras-is-partnering-with-nvidia-212915662.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-07T21:29:15Z"
-        },
-        {
-          "title": "Is AMD Stock Facing a China Problem Like Nvidia? Analysts Say No",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/amd-stock-facing-china-problem-050400104.html",
-          "publisher": "BeInCrypto",
-          "published": "2026-12-08T05:04:00Z"
-        },
-        {
-          "title": "Cathie Wood\u2019s ARK Invest Buys AMD Shares Worth Over $7M: Advanced Micro Devices Expands Into Physical AI With Robotec Deal",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-invest-buys-043551703.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-08T04:35:51Z"
-        }
-      ]
-    },
-    {
       "symbol": "INTC",
       "name": "Intel",
       "price": 55.64,
@@ -255,6 +227,34 @@
           "url": "https://www.barrons.com/articles/stock-movers-f82f4495?siteid=yhoof2&yptr=yahoo",
           "publisher": "Barrons.com",
           "published": "2026-12-07T21:26:00Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NXPI",
+      "name": "NXP Semiconductors",
+      "price": 258.26,
+      "previous_close": 268.6,
+      "change_pct": -3.85,
+      "market_cap": 65095207142.33496,
+      "headlines": [
+        {
+          "title": "Is NXP Semiconductors Stock Outperforming the Nasdaq?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nxp-semiconductors-stock-outperforming-nasdaq-120355173.html",
+          "publisher": "Barchart",
+          "published": "2026-12-04T12:03:55Z"
+        },
+        {
+          "title": "NXP Vs Micron: Which Stock Is The Better Buy?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nxp-vs-micron-stock-better-114929713.html",
+          "publisher": "Trefis",
+          "published": "2026-12-04T11:49:29Z"
+        },
+        {
+          "title": "NXP Semiconductors Sees Backlog Grow, Targets $2 Billion in Software-Defined Vehicle Revenue",
+          "url": "https://finance.yahoo.com/technology/articles/nxp-semiconductors-sees-backlog-grow-211227167.html",
+          "publisher": "MarketBeat",
+          "published": "2026-12-03T21:12:27Z"
         }
       ]
     },
@@ -559,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 47838.81,
-      "change_pct": 0.92
+      "price": 47869.71,
+      "change_pct": 0.98
     },
     {
       "label": "Gold",
-      "price": 3806.5,
-      "change_pct": 0.57
+      "price": 3810.4,
+      "change_pct": 0.68
     },
     {
       "label": "Nasdaq100",

@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-08T21:09:58+00:00",
-  "as_of_local": "2026-12-08 21:09:58 UTC",
+  "as_of_utc": "2026-12-08T21:15:00+00:00",
+  "as_of_local": "2026-12-08 21:15:00 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "QCOM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -12,6 +14,12 @@
       "change_pct": -0.77,
       "market_cap": 3135729434738.159,
       "headlines": [
+        {
+          "title": "Nvidia stock posts 5th day of losses as Trump defends company, chip sector rebound fades",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-4-day-losing-streak-as-trump-defends-company-chip-sector-rises-133924753.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-08T13:38:34Z"
+        },
         {
           "title": "Justice Department indicts Chinese executive in Nvidia chip smuggling case",
           "url": "https://finance.yahoo.com/technology/article/justice-department-indicts-chinese-executive-in-nvidia-chip-smuggling-case-174533464.html",
@@ -23,12 +31,6 @@
           "url": "https://finance.yahoo.com/markets/article/the-next-big-trade-may-have-nothing-to-do-with-ai-200000807.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-08T20:00:00Z"
-        },
-        {
-          "title": "Nvidia stock posts 5th day of losses as Trump defends company, chip sector rebound fades",
-          "url": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-4-day-losing-streak-as-trump-defends-company-chip-sector-rises-133924753.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-08T13:38:34Z"
         }
       ]
     },
@@ -91,10 +93,10 @@
     {
       "symbol": "MU",
       "name": "Micron Technology",
-      "price": 665.05,
+      "price": 665.15,
       "previous_close": 678.12,
-      "change_pct": -1.93,
-      "market_cap": 754793315594.3491,
+      "change_pct": -1.91,
+      "market_cap": 754901586000.3073,
       "headlines": [
         {
           "title": "The next big trade may have nothing to do with AI",
@@ -125,6 +127,12 @@
       "market_cap": 693406258321.674,
       "headlines": [
         {
+          "title": "Nvidia stock posts 5th day of losses as Trump defends company, chip sector rebound fades",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-4-day-losing-streak-as-trump-defends-company-chip-sector-rises-133924753.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-08T13:38:34Z"
+        },
+        {
           "title": "Billionaires Are Quietly Buying These 10 AI Stocks With a Little-Known Options Trick",
           "url": "https://finance.yahoo.com/markets/options/articles/billionaires-quietly-buying-10-ai-205940120.html",
           "publisher": "Insider Monkey",
@@ -135,12 +143,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-vs-arm-203702397.html",
           "publisher": "Motley Fool",
           "published": "2026-12-08T20:37:02Z"
-        },
-        {
-          "title": "The Call Advanced Micro Devices Bulls Got Right Before A 94% Rally",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/call-advanced-micro-devices-bulls-201039357.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-08T20:10:39Z"
         }
       ]
     },
@@ -169,34 +171,6 @@
           "url": "https://finance.yahoo.com/technology/article/the-smartphone-and-pc-market-will-continue-to-collapse-in-2027-181346779.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-08T18:13:46Z"
-        }
-      ]
-    },
-    {
-      "symbol": "QCOM",
-      "name": "Qualcomm",
-      "price": 156.7,
-      "previous_close": 155.93,
-      "change_pct": 0.49,
-      "market_cap": 167668996734.61914,
-      "headlines": [
-        {
-          "title": "The smartphone and PC market will continue to collapse in 2027",
-          "url": "https://finance.yahoo.com/technology/article/the-smartphone-and-pc-market-will-continue-to-collapse-in-2027-181346779.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-08T18:13:46Z"
-        },
-        {
-          "title": "QUALCOMM (QCOM) Could Be 16% Undervalued As AI Data Center Hopes Build",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-qcom-could-16-undervalued-200913359.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-08T20:09:13Z"
-        },
-        {
-          "title": "5 Stocks Billionaires Are Dumping",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-billionaires-dumping-191103047.html",
-          "publisher": "Insider Monkey",
-          "published": "2026-12-08T19:11:03Z"
         }
       ]
     },
@@ -409,8 +383,8 @@
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": -1.93,
-          "price": 665.05,
+          "change_pct": -1.91,
+          "price": 665.15,
           "currency": "USD"
         },
         {
@@ -499,8 +473,8 @@
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": -1.93,
-        "price": 665.05,
+        "change_pct": -1.91,
+        "price": 665.15,
         "currency": "USD"
       },
       {
@@ -584,9 +558,14 @@
       "change_pct": 0.48
     },
     {
+      "label": "BTC",
+      "price": 47459.73,
+      "change_pct": 0.12
+    },
+    {
       "label": "Gold",
-      "price": 3786.7,
-      "change_pct": 0.05
+      "price": 3783.8,
+      "change_pct": -0.03
     },
     {
       "label": "Nasdaq100",

@@ -1,10 +1,27 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-08T13:29:50+00:00",
+  "as_of": "2026-12-08T13:44:43+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
  },
- "hot_tickers": []
+ "hot_tickers": [
+  {
+   "rank": 1,
+   "ticker": "SAIL",
+   "company": "SailPoint, Inc.",
+   "move_pct": 7.0,
+   "price": 25.22,
+   "volume": 12071500,
+   "volume_vs_avg": "~2x",
+   "heat_score": 52,
+   "direction": "up",
+   "why": "SailPoint Earnings In Line But Stock Jumps On Key AI Metric",
+   "catalyst_type": "earnings",
+   "source_url": "https://finance.yahoo.com/m/d94cea8f-cb1e-3546-995e-46215bb1d48d/sailpoint-earnings-in-line.html",
+   "published": "2026-12-08T13:16:53+00:00",
+   "sector": "Cybersecurity"
+  }
+ ]
 }

@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-08T10:05:43+00:00",
-  "as_of_local": "2026-12-08 10:05:43 UTC",
+  "as_of_utc": "2026-12-08T10:10:42+00:00",
+  "as_of_local": "2026-12-08 10:10:42 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AMD"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -115,6 +113,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/top-3-growth-stocks-revenue-091028151.html",
           "publisher": "Simply Wall St.",
           "published": "2026-12-08T09:10:28Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AMD",
+      "name": "AMD",
+      "price": 428.69,
+      "previous_close": 451.14,
+      "change_pct": -4.98,
+      "market_cap": 709510064530.0574,
+      "headlines": [
+        {
+          "title": "Why Cerebras is partnering with Nvidia",
+          "url": "https://finance.yahoo.com/video/why-cerebras-is-partnering-with-nvidia-212915662.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-07T21:29:15Z"
+        },
+        {
+          "title": "Is AMD Stock Facing a China Problem Like Nvidia? Analysts Say No",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/amd-stock-facing-china-problem-050400104.html",
+          "publisher": "BeInCrypto",
+          "published": "2026-12-08T05:04:00Z"
+        },
+        {
+          "title": "Cathie Wood\u2019s ARK Invest Buys AMD Shares Worth Over $7M: Advanced Micro Devices Expands Into Physical AI With Robotec Deal",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-invest-buys-043551703.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-08T04:35:51Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 47417.73,
-      "change_pct": 0.03
+      "price": 47521.11,
+      "change_pct": 0.25
     },
     {
       "label": "Gold",
-      "price": 3805.2,
-      "change_pct": 0.54
+      "price": 3804.1,
+      "change_pct": 0.51
     },
     {
       "label": "Nasdaq100",

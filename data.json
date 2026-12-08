@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-08T09:35:06+00:00",
-  "as_of_local": "2026-12-08 09:35:06 UTC",
+  "as_of_utc": "2026-12-08T09:40:06+00:00",
+  "as_of_local": "2026-12-08 09:40:06 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AVAV"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -313,34 +315,6 @@
       ]
     },
     {
-      "symbol": "AVAV",
-      "name": "AeroVironment",
-      "price": 99.59,
-      "previous_close": 104.06,
-      "change_pct": -4.3,
-      "market_cap": 5061233526.069031,
-      "headlines": [
-        {
-          "title": "AVAV Stock Edges Higher Overnight: AeroVironment Bulls Call New $13M Air Force Deal A \u2018Bonus\u2019 Ahead Of Earnings",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/avav-stock-edges-higher-overnight-030930876.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-08T03:09:30Z"
-        },
-        {
-          "title": "AeroVironment Recent Bookings Could Drive Revenue Guidance Increase, RBC Says",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/aerovironment-recent-bookings-could-drive-155703659.html",
-          "publisher": "MT Newswires",
-          "published": "2026-12-07T15:57:03Z"
-        },
-        {
-          "title": "KTOS Stock Underperforms the Industry: What Should Be the Next Move?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ktos-stock-underperforms-industry-next-124800075.html",
-          "publisher": "Zacks",
-          "published": "2026-12-07T12:48:00Z"
-        }
-      ]
-    },
-    {
       "symbol": "SYNA",
       "name": "Synaptics",
       "price": 115.36,
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 47841.43,
-      "change_pct": 0.92
+      "price": 47823.56,
+      "change_pct": 0.89
     },
     {
       "label": "Gold",
-      "price": 3806.4,
-      "change_pct": 0.57
+      "price": 3807.4,
+      "change_pct": 0.6
     },
     {
       "label": "Nasdaq100",

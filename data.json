@@ -1,100 +1,74 @@
 {
-  "as_of_utc": "2026-12-08T19:04:50+00:00",
-  "as_of_local": "2026-12-08 19:04:50 UTC",
+  "as_of_utc": "2026-12-08T19:09:54+00:00",
+  "as_of_local": "2026-12-08 19:09:54 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "NVDA"
+  ],
   "stocks": [
-    {
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "price": 131.02,
-      "previous_close": 130.87,
-      "change_pct": 0.11,
-      "market_cap": 3163498337356.5674,
-      "headlines": [
-        {
-          "title": "Does Jensen Huang face a higher standard?",
-          "url": "https://finance.yahoo.com/video/does-jensen-huang-face-a-higher-standard-184505917.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-08T18:45:05Z"
-        },
-        {
-          "title": "Justice Department indicts Chinese executive in Nvidia chip smuggling case",
-          "url": "https://finance.yahoo.com/technology/article/justice-department-indicts-chinese-executive-in-nvidia-chip-smuggling-case-174533464.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-08T17:45:33Z"
-        },
-        {
-          "title": "Nvidia needs to make its valuation look cheap again: 3 charts to watch",
-          "url": "https://finance.yahoo.com/video/nvidia-needs-to-make-its-valuation-look-cheap-again-3-charts-to-watch-164320874.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-08T16:43:20Z"
-        }
-      ]
-    },
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
-      "price": 339.6,
+      "price": 340.02,
       "previous_close": 340.8,
-      "change_pct": -0.35,
-      "market_cap": 1761326260418.119,
+      "change_pct": -0.23,
+      "market_cap": 1763141557621.7378,
       "headlines": [
+        {
+          "title": "Trump\u2019s NVIDIA-Linked Holdings Reportedly Lost Up to $104 Million Before Jensen Huang\u2019s Return. Here\u2019s What It Means for a 65-Year-Old With $100,000 in NVIDIA",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/trump-nvidia-linked-holdings-reportedly-190353445.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-08T19:03:53Z"
+        },
+        {
+          "title": "TSMC Stocks Fall 4.91% as Nvidia's Taiwan Shipment Review Sinks the Taiex 5.07%",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-fall-4-91-184553424.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-12-08T18:45:53Z"
+        },
         {
           "title": "The AI Boom Has a Billion-Dollar Backbone: Taiwan Semiconductor",
           "url": "https://finance.yahoo.com/markets/stocks/articles/ai-boom-billion-dollar-backbone-173324336.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-08T17:33:24Z"
-        },
-        {
-          "title": "Two AI Semiconductor Giants, One Explosive Growth Story: Is SK Hynix or TSMC the Smarter Buy for 2027?",
-          "url": "https://finance.yahoo.com/technology/ai/articles/two-ai-semiconductor-giants-one-171001725.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-08T17:10:01Z"
-        },
-        {
-          "title": "3 Dividend-Paying Tech Stocks to Buy in 2027 and Hold for the Next Decade",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/3-dividend-paying-tech-stocks-165101541.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-08T16:51:01Z"
         }
       ]
     },
     {
       "symbol": "AVGO",
       "name": "Broadcom",
-      "price": 308.33,
+      "price": 309.12,
       "previous_close": 310.22,
-      "change_pct": -0.61,
-      "market_cap": 1472378407214.9697,
+      "change_pct": -0.35,
+      "market_cap": 1475648332018.125,
       "headlines": [
+        {
+          "title": "\u2018It Is Such a Buy Here,\u2019 Says Jim Cramer of AMD as He Tells Investors to Sell NVIDIA. Here\u2019s What It Means for a 65-Year-Old With $100,000 in AMD",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/buy-says-jim-cramer-amd-190447685.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-08T19:04:47Z"
+        },
+        {
+          "title": "Trump\u2019s NVIDIA-Linked Holdings Reportedly Lost Up to $104 Million Before Jensen Huang\u2019s Return. Here\u2019s What It Means for a 65-Year-Old With $100,000 in NVIDIA",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/trump-nvidia-linked-holdings-reportedly-190353445.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-08T19:03:53Z"
+        },
         {
           "title": "Broadcom Stocks Fall 2.19% Two Days Before a $21.7 Billion AI Revenue Test",
           "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-stocks-fall-2-19-184401759.html",
           "publisher": "GuruFocus.com",
           "published": "2026-12-08T18:44:01Z"
-        },
-        {
-          "title": "5 Best Stocks to Buy and Hold For 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-stocks-buy-hold-180533348.html",
-          "publisher": "Insider Monkey",
-          "published": "2026-12-08T18:05:33Z"
-        },
-        {
-          "title": "Dan Ives Says Nvidia Is \u201cThree Years Ahead.\u201d SemiAnalysis Says Amazon\u2019s Trainium3 Beats It on Cost per Performance. Who\u2019s Right?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/dan-ives-says-nvidia-three-180522675.html",
-          "publisher": "TIKR",
-          "published": "2026-12-08T18:05:22Z"
         }
       ]
     },
     {
       "symbol": "MU",
       "name": "Micron Technology",
-      "price": 669.92,
+      "price": 671.24,
       "previous_close": 678.12,
-      "change_pct": -1.21,
-      "market_cap": 760383268857.0542,
+      "change_pct": -1.01,
+      "market_cap": 761811011235.304,
       "headlines": [
         {
           "title": "Fed interest rate looms, Nvidia valuation check-in, and why investors are rethinking AI trade",
@@ -119,38 +93,38 @@
     {
       "symbol": "AMD",
       "name": "AMD",
-      "price": 420.5,
+      "price": 420.66,
       "previous_close": 428.69,
-      "change_pct": -1.91,
-      "market_cap": 696004723393.3463,
+      "change_pct": -1.87,
+      "market_cap": 696269539946.0574,
       "headlines": [
         {
-          "title": "AMD Stocks Fall 4.98% as OpenAI Revenue Doubts Hit Its 6-Gigawatt Order Book",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/amd-stocks-fall-4-98-184502508.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-08T18:45:02Z"
+          "title": "\u2018It Is Such a Buy Here,\u2019 Says Jim Cramer of AMD as He Tells Investors to Sell NVIDIA. Here\u2019s What It Means for a 65-Year-Old With $100,000 in AMD",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/buy-says-jim-cramer-amd-190447685.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-08T19:04:47Z"
         },
         {
-          "title": "Micron Trades Near 10x Earnings. At Its Last Two Bottoms, Its P/E Was Lower. Here\u2019s the Dec. 17 Test",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-trades-near-10x-earnings-183523305.html",
-          "publisher": "TIKR",
-          "published": "2026-12-08T18:35:23Z"
+          "title": "Trump\u2019s NVIDIA-Linked Holdings Reportedly Lost Up to $104 Million Before Jensen Huang\u2019s Return. Here\u2019s What It Means for a 65-Year-Old With $100,000 in NVIDIA",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/trump-nvidia-linked-holdings-reportedly-190353445.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-08T19:03:53Z"
         },
         {
-          "title": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Semiconductor Stock I'd Buy and Hold for a Decade",
-          "url": "https://finance.yahoo.com/technology/ai/articles/not-nvidia-not-amd-artificial-183501786.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-08T18:35:01Z"
+          "title": "Michael Burry\u2019s Revised Model Now Puts Oracle\u2019s Intrinsic Value Below Zero. Here\u2019s What It Means for a 65-Year-Old With $100,000 in Oracle",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-revised-model-now-190335291.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-08T19:03:35Z"
         }
       ]
     },
     {
       "symbol": "INTC",
       "name": "Intel",
-      "price": 55.05,
+      "price": 55.21,
       "previous_close": 55.64,
-      "change_pct": -1.06,
-      "market_cap": 292643907299.04175,
+      "change_pct": -0.78,
+      "market_cap": 293440617980.95703,
       "headlines": [
         {
           "title": "Intel Stocks Fall 4.90% in Chip Rout With No Company News Behind It",
@@ -175,10 +149,10 @@
     {
       "symbol": "QCOM",
       "name": "Qualcomm",
-      "price": 156.4,
+      "price": 156.58,
       "previous_close": 155.93,
-      "change_pct": 0.3,
-      "market_cap": 167353348693.84766,
+      "change_pct": 0.42,
+      "market_cap": 167540601959.22852,
       "headlines": [
         {
           "title": "The smartphone and PC market will continue to collapse in 2027",
@@ -203,10 +177,10 @@
     {
       "symbol": "ARM",
       "name": "Arm Holdings",
-      "price": 152.99,
+      "price": 153.36,
       "previous_close": 153.85,
-      "change_pct": -0.56,
-      "market_cap": 163693950653.07617,
+      "change_pct": -0.32,
+      "market_cap": 164095200653.07617,
       "headlines": [
         {
           "title": "Arm Dropped 10% in a Week as Hunterbrook Claims SoftBank Is \u201cPropping Up\u201d Arm. Time to Sell, or Load Up?",
@@ -231,10 +205,10 @@
     {
       "symbol": "MRVL",
       "name": "Marvell Technology",
-      "price": 147.04,
+      "price": 147.43,
       "previous_close": 146.71,
-      "change_pct": 0.22,
-      "market_cap": 132332759077.66724,
+      "change_pct": 0.49,
+      "market_cap": 132679259396.5149,
       "headlines": [
         {
           "title": "Marvell Takes Aim at Credo's Cable Business",
@@ -259,10 +233,10 @@
     {
       "symbol": "NXPI",
       "name": "NXP Semiconductors",
-      "price": 254.89,
+      "price": 255.52,
       "previous_close": 258.26,
-      "change_pct": -1.3,
-      "market_cap": 64245812879.6427,
+      "change_pct": -1.06,
+      "market_cap": 64404553648.48291,
       "headlines": [
         {
           "title": "Is NXP Semiconductors Stock Outperforming the Nasdaq?",
@@ -287,10 +261,10 @@
     {
       "symbol": "LSCC",
       "name": "Lattice Semiconductor",
-      "price": 137.9,
+      "price": 138.03,
       "previous_close": 139.93,
-      "change_pct": -1.45,
-      "market_cap": 19612921920.823273,
+      "change_pct": -1.36,
+      "market_cap": 19630346390.9319,
       "headlines": [
         {
           "title": "Unveiling December 2026s Premier AI Infrastructure Stocks",
@@ -315,10 +289,10 @@
     {
       "symbol": "AVAV",
       "name": "AeroVironment",
-      "price": 102.47,
+      "price": 102.81,
       "previous_close": 99.59,
-      "change_pct": 2.89,
-      "market_cap": 5215728506.676773,
+      "change_pct": 3.23,
+      "market_cap": 5224876248.5460205,
       "headlines": [
         {
           "title": "AeroVironment Reports December 8 as the War Secretary Calls for \u201cdrone dominance.\u201d Here\u2019s What It Must Prove",
@@ -343,10 +317,10 @@
     {
       "symbol": "SYNA",
       "name": "Synaptics",
-      "price": 115.83,
+      "price": 115.94,
       "previous_close": 115.36,
-      "change_pct": 0.41,
-      "market_cap": 4602747354.54599,
+      "change_pct": 0.5,
+      "market_cap": 4606124242.033447,
       "headlines": [
         {
           "title": "This Overlooked Technology Stock Could Deliver Surprising Growth Through 2030",
@@ -371,10 +345,10 @@
     {
       "symbol": "CEVA",
       "name": "CEVA",
-      "price": 24.81,
+      "price": 24.87,
       "previous_close": 24.66,
-      "change_pct": 0.61,
-      "market_cap": 707761652.704792,
+      "change_pct": 0.85,
+      "market_cap": 709473328.3210411,
       "headlines": [
         {
           "title": "CEVA: 3 Key Takeaways for Long-Term Investors",
@@ -401,16 +375,16 @@
     {
       "symbol": "DRAM",
       "name": "Roundhill Memory ETF",
-      "price": 39.83,
-      "change_pct": 0.68,
+      "price": 39.9,
+      "change_pct": 0.86,
       "holdings": [
         {
           "symbol": "MU",
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": -1.21,
-          "price": 669.92,
+          "change_pct": -1.01,
+          "price": 671.24,
           "currency": "USD"
         },
         {
@@ -445,8 +419,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": -1.19,
-          "price": 89.75,
+          "change_pct": -0.83,
+          "price": 90.08,
           "currency": "USD"
         },
         {
@@ -454,8 +428,8 @@
           "name": "Seagate Technology Holdings",
           "short": "Seagate",
           "weight_pct": 4.09,
-          "change_pct": -0.09,
-          "price": 509.17,
+          "change_pct": 0.08,
+          "price": 510.06,
           "currency": "USD"
         },
         {
@@ -463,8 +437,8 @@
           "name": "Western Digital",
           "short": "Western",
           "weight_pct": 3.67,
-          "change_pct": -0.7,
-          "price": 296.74,
+          "change_pct": -0.83,
+          "price": 296.36,
           "currency": "USD"
         },
         {
@@ -491,16 +465,16 @@
   "etf": {
     "symbol": "DRAM",
     "name": "Roundhill Memory ETF",
-    "price": 39.83,
-    "change_pct": 0.68,
+    "price": 39.9,
+    "change_pct": 0.86,
     "holdings": [
       {
         "symbol": "MU",
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": -1.21,
-        "price": 669.92,
+        "change_pct": -1.01,
+        "price": 671.24,
         "currency": "USD"
       },
       {
@@ -535,8 +509,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": -1.19,
-        "price": 89.75,
+        "change_pct": -0.83,
+        "price": 90.08,
         "currency": "USD"
       },
       {
@@ -544,8 +518,8 @@
         "name": "Seagate Technology Holdings",
         "short": "Seagate",
         "weight_pct": 4.09,
-        "change_pct": -0.09,
-        "price": 509.17,
+        "change_pct": 0.08,
+        "price": 510.06,
         "currency": "USD"
       },
       {
@@ -553,8 +527,8 @@
         "name": "Western Digital",
         "short": "Western",
         "weight_pct": 3.67,
-        "change_pct": -0.7,
-        "price": 296.74,
+        "change_pct": -0.83,
+        "price": 296.36,
         "currency": "USD"
       },
       {
@@ -580,23 +554,23 @@
   "tape": [
     {
       "label": "SPX",
-      "price": 7252.04,
-      "change_pct": 0.41
+      "price": 7255.36,
+      "change_pct": 0.45
     },
     {
       "label": "BTC",
-      "price": 47590.66,
-      "change_pct": 0.39
+      "price": 47609.51,
+      "change_pct": 0.43
     },
     {
       "label": "Gold",
-      "price": 3793.3,
-      "change_pct": 0.22
+      "price": 3792.3,
+      "change_pct": 0.2
     },
     {
       "label": "Nasdaq100",
-      "price": 26660.64,
-      "change_pct": 0.78
+      "price": 26679.74,
+      "change_pct": 0.85
     }
   ]
 }

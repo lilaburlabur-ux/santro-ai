@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-08T11:11:40+00:00",
-  "as_of_local": "2026-12-08 11:11:40 UTC",
+  "as_of_utc": "2026-12-08T11:16:44+00:00",
+  "as_of_local": "2026-12-08 11:16:44 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "NXPI"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -69,6 +71,12 @@
       "market_cap": 1480875462547.4849,
       "headlines": [
         {
+          "title": "Anthropic Will Pay SpaceX \u201cas Much as $3.1 Billion a Month.\u201d That Makes It SpaceX\u2019s Biggest AI Risk",
+          "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-pay-spacex-much-3-103516903.html",
+          "publisher": "TIKR",
+          "published": "2026-12-08T10:35:16Z"
+        },
+        {
           "title": "Broadcom Q4 Preview: Analysts Expect Nearly Double Sales And Profit \u2014 But Will The Stock Shake Off AI Industry Weakness?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-q4-preview-analysts-expect-081223688.html",
           "publisher": "Stocktwits",
@@ -79,12 +87,6 @@
           "url": "https://www.barrons.com/articles/nvidia-spacex-tesla-musk-review-preview-b6a3a187?siteid=yhoof2&yptr=yahoo",
           "publisher": "Barrons.com",
           "published": "2026-12-08T00:55:00Z"
-        },
-        {
-          "title": "Stock Market Today, Dec. 7: Nvidia Falls After Delayed 10-Q Filing Discloses Material Internal-Control Weaknesses",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-7-225328092.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-07T22:53:28Z"
         }
       ]
     },
@@ -253,34 +255,6 @@
           "url": "https://www.barrons.com/articles/stock-movers-f82f4495?siteid=yhoof2&yptr=yahoo",
           "publisher": "Barrons.com",
           "published": "2026-12-07T21:26:00Z"
-        }
-      ]
-    },
-    {
-      "symbol": "NXPI",
-      "name": "NXP Semiconductors",
-      "price": 258.26,
-      "previous_close": 268.6,
-      "change_pct": -3.85,
-      "market_cap": 65095207142.33496,
-      "headlines": [
-        {
-          "title": "Is NXP Semiconductors Stock Outperforming the Nasdaq?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nxp-semiconductors-stock-outperforming-nasdaq-120355173.html",
-          "publisher": "Barchart",
-          "published": "2026-12-04T12:03:55Z"
-        },
-        {
-          "title": "NXP Vs Micron: Which Stock Is The Better Buy?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nxp-vs-micron-stock-better-114929713.html",
-          "publisher": "Trefis",
-          "published": "2026-12-04T11:49:29Z"
-        },
-        {
-          "title": "NXP Semiconductors Sees Backlog Grow, Targets $2 Billion in Software-Defined Vehicle Revenue",
-          "url": "https://finance.yahoo.com/technology/articles/nxp-semiconductors-sees-backlog-grow-211227167.html",
-          "publisher": "MarketBeat",
-          "published": "2026-12-03T21:12:27Z"
         }
       ]
     },
@@ -585,12 +559,12 @@
     },
     {
       "label": "BTC",
-      "price": 47738.83,
-      "change_pct": 0.71
+      "price": 47838.81,
+      "change_pct": 0.92
     },
     {
       "label": "Gold",
-      "price": 3806.4,
+      "price": 3806.5,
       "change_pct": 0.57
     },
     {

@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-07T23:55:10+00:00",
-  "as_of_local": "2026-12-07 23:55:10 UTC",
+  "as_of_utc": "2026-12-08T00:00:15+00:00",
+  "as_of_local": "2026-12-08 00:00:15 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "SYNA"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -341,34 +343,6 @@
       ]
     },
     {
-      "symbol": "SYNA",
-      "name": "Synaptics",
-      "price": 115.36,
-      "previous_close": 115.25,
-      "change_pct": 0.1,
-      "market_cap": 4583081630.008362,
-      "headlines": [
-        {
-          "title": "This Overlooked Technology Stock Could Deliver Surprising Growth Through 2030",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/overlooked-technology-stock-could-deliver-180313265.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-03T18:03:13Z"
-        },
-        {
-          "title": "Oil And Natural Gas (NSEI:ONGC) Stock Fair Value Edges Lower On Mixed Analyst Views",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/oil-natural-gas-nsei-ongc-232246901.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-02T23:22:46Z"
-        },
-        {
-          "title": "ON Semiconductor (ON) Stock Looks Rich Based On Cash Flow",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/semiconductor-stock-looks-rich-based-043032340.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-02T04:30:32Z"
-        }
-      ]
-    },
-    {
       "symbol": "CEVA",
       "name": "CEVA",
       "price": 24.66,
@@ -427,8 +401,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": -1.75,
+          "price": 185500.0,
           "currency": "KRW"
         },
         {
@@ -517,8 +491,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": -1.75,
+        "price": 185500.0,
         "currency": "KRW"
       },
       {
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 47523.83,
-      "change_pct": 2.4
+      "price": 47420.06,
+      "change_pct": 2.18
     },
     {
       "label": "Gold",
-      "price": 3802.2,
-      "change_pct": 0.5
+      "price": 3804.2,
+      "change_pct": 0.55
     },
     {
       "label": "Nasdaq100",

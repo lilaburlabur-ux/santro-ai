@@ -4,8 +4,8 @@ Signed file: `QCOM.research.08.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $155.93 (2026-12-08, ~15-min delayed) |
-| Market cap | $166.85B |
+| Current price | $157.26 (2026-12-08, ~15-min delayed) |
+| Market cap | $168.27B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, mixed fundamentals, value: reasonable, risk: high. |
@@ -15,11 +15,11 @@ Signed file: `QCOM.research.08.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-8.33%) with negative half-year (-27.61%). |
-| Fresh setup quality | Poor / broken | -36.96% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-7.60%) with negative half-year (-22.60%). |
+| Fresh setup quality | Poor / broken | -36.43% from 52w high — base needs to rebuild. |
 | Fundamental quality | Mixed | Profit margin 31.61%, revenue growth -8.40%. |
-| Value attractiveness | Reasonable | Forward P/E 12.84, EV/Sales 4.06. |
-| Risk level | High | Beta 1.73, ATR 5.6% of price, short float 3.73%. |
+| Value attractiveness | Reasonable | Forward P/E 12.95, EV/Sales 4.06. |
+| Risk level | High | Beta 1.73, ATR 5.3% of price, short float 3.73%. |
 
 **Bottom line:** Low technical momentum, mixed fundamentals, value: reasonable, risk: high.
 
@@ -36,30 +36,30 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 
 | Headline | Source | Date |
 |---|---|---|
-| Micron Stock And Korean AI Chip Leaders Linked To Premium Memory Demand | Simply Wall St. | 2026-12-08 |
-| Qualcomm (QCOM) Faces Rising Pressure In Automotive Chips | Simply Wall St. | 2026-12-07 |
-| SK Hynix Is Ending 24GB Phone Memory Chips in 2027 to Make More for AI | 24/7 Wall St. | 2026-12-07 |
-| Arm Stock Could Have Another Big Year After 5 Straight Quarters of 20%+ Growth | 24/7 Wall St. | 2026-12-07 |
+| The smartphone and PC market will continue to collapse in 2027 | Yahoo Finance | 2026-12-08 |
+| 5 Stocks Billionaires Are Dumping | Insider Monkey | 2026-12-08 |
+| Citi sees 77% upside in TSMC after Arizona milestone | TheStreet | 2026-12-08 |
+| What Will Decide Qualcomm Stock Over The Next Six Months? | Trefis | 2026-12-08 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $155.93; 52w high $247.37 (-36.96%); 52w low $122.27 (+27.53%) |
-| Trend | -8.33% vs SMA200, -9.22% vs SMA50, -6.50% vs SMA20 |
-| Momentum | RSI(14) 41.8 (neutral) |
-| Volatility | ATR(14) 8.79 (~5.6% of price); beta 1.73 |
-| Setup perspective | -36.96% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $157.26; 52w high $247.37 (-36.43%); 52w low $122.27 (+28.62%) |
+| Trend | -7.60% vs SMA200, -8.14% vs SMA50, -5.33% vs SMA20 |
+| Momentum | RSI(14) 42.9 (neutral) |
+| Volatility | ATR(14) 8.39 (~5.3% of price); beta 1.73 |
+| Setup perspective | -36.43% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | -8.2% |
-| Month | +0.0% |
-| Quarter | -9.9% |
-| Half Y | -27.6% |
-| 1Y | -8.7% |
-| YTD | -7.9% |
+| Week | -7.3% |
+| Month | -4.4% |
+| Quarter | -10.4% |
+| Half Y | -22.6% |
+| 1Y | -8.1% |
+| YTD | -7.2% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,13 +68,13 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 | Revenue (ttm) | $43.12B | Revenue growth -8.40% y/y |
 | Profitability | Gross 53.10%, operating 20.85%, net 31.61% | ROA 10.13%, ROE 52.81% |
 | Balance sheet | Cash $7.68B, debt $15.99B | Current ratio 1.86, debt/equity 52.60 |
-| Valuation | P/E 12.28, forward P/E 12.84, P/S 3.87, P/B 5.50 | EV/Sales 4.06, EV/EBITDA 16.49 |
+| Valuation | P/E 12.38, forward P/E 12.95, P/S 3.90, P/B 5.55 | EV/Sales 4.06, EV/EBITDA 16.49 |
 | Growth expectations | Earnings growth —, EPS q/q — | Analyst mean target $185.43 (28 analysts) |
 
 ## 5. Institutional Investors and Ownership
 | Metric | Value |
 |---|---|
-| Institutional ownership | 82.10% |
+| Institutional ownership | 82.09% |
 | Insider ownership | 0.14% |
 | Short float | 3.73% |
 | Short ratio (days to cover) | 2.6 |
@@ -95,7 +95,7 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 | NORGES BANK | 16,209,022 | 1.51% | 2026-06-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 1.73, ATR 5.6% of price, short float 3.73%. Size positions accordingly.
+- **Volatility risk:** Beta 1.73, ATR 5.3% of price, short float 3.73%. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
@@ -111,21 +111,21 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $155.93 | EV/Sales | 4.06 |
-| Market cap | $166.85B | EV/EBITDA | 16.49 |
+| Price | $157.26 | EV/Sales | 4.06 |
+| Market cap | $168.27B | EV/EBITDA | 16.49 |
 | Beta | 1.73 | Gross margin | 53.10% |
-| RSI(14) | 41.8 | Operating margin | 20.85% |
-| ATR(14) | 8.79 | Profit margin | 31.61% |
-| SMA20 dist | -6.50% | ROA | 10.13% |
-| SMA50 dist | -9.22% | ROE | 52.81% |
-| SMA200 dist | -8.33% | Revenue (ttm) | $43.12B |
+| RSI(14) | 42.9 | Operating margin | 20.85% |
+| ATR(14) | 8.39 | Profit margin | 31.61% |
+| SMA20 dist | -5.33% | ROA | 10.13% |
+| SMA50 dist | -8.14% | ROE | 52.81% |
+| SMA200 dist | -7.60% | Revenue (ttm) | $43.12B |
 | 52W high | $247.37 | Revenue growth y/y | -8.40% |
-| 52W low | $122.27 | Inst. ownership | 82.10% |
-| P/E (ttm) | 12.28 | Insider ownership | 0.14% |
-| Forward P/E | 12.84 | Short float | 3.73% |
-| PEG (trailing) | — | Avg volume | 13,597,615 |
-| P/S | 3.87 | Employees | 57,000 |
-| P/B | 5.50 | Analyst rec (1=buy..5=sell) | 2.6 |
+| 52W low | $122.27 | Inst. ownership | 82.09% |
+| P/E (ttm) | 12.38 | Insider ownership | 0.14% |
+| Forward P/E | 12.95 | Short float | 3.73% |
+| PEG (trailing) | — | Avg volume | 13,353,873 |
+| P/S | 3.90 | Employees | 57,000 |
+| P/B | 5.55 | Analyst rec (1=buy..5=sell) | 2.6 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

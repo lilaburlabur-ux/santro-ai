@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-08T11:21:51+00:00",
-  "as_of_local": "2026-12-08 11:21:51 UTC",
+  "as_of_utc": "2026-12-08T11:26:47+00:00",
+  "as_of_local": "2026-12-08 11:26:47 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AMD"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -71,6 +69,12 @@
       "market_cap": 1480875462547.4849,
       "headlines": [
         {
+          "title": "HSBC Sees Year-End Stock Market Rally After Nvidia, Broadcom and Micron Sell-Off",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/hsbc-sees-end-stock-market-111902177.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-12-08T11:19:02Z"
+        },
+        {
           "title": "Anthropic Will Pay SpaceX \u201cas Much as $3.1 Billion a Month.\u201d That Makes It SpaceX\u2019s Biggest AI Risk",
           "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-pay-spacex-much-3-103516903.html",
           "publisher": "TIKR",
@@ -81,12 +85,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-q4-preview-analysts-expect-081223688.html",
           "publisher": "Stocktwits",
           "published": "2026-12-08T08:12:23Z"
-        },
-        {
-          "title": "Review & Preview: Tech Turbulence",
-          "url": "https://www.barrons.com/articles/nvidia-spacex-tesla-musk-review-preview-b6a3a187?siteid=yhoof2&yptr=yahoo",
-          "publisher": "Barrons.com",
-          "published": "2026-12-08T00:55:00Z"
         }
       ]
     },
@@ -111,10 +109,38 @@
           "published": "2026-12-07T13:28:23Z"
         },
         {
-          "title": "The Stock Market Is Doing Something Witnessed Only 2 Times in 155 Years -- and History Is Very Clear About What May Happen in 2027.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-doing-something-witnessed-102202811.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-08T10:22:02Z"
+          "title": "HSBC Sees Year-End Stock Market Rally After Nvidia, Broadcom and Micron Sell-Off",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/hsbc-sees-end-stock-market-111902177.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-12-08T11:19:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AMD",
+      "name": "AMD",
+      "price": 428.69,
+      "previous_close": 451.14,
+      "change_pct": -4.98,
+      "market_cap": 709510064530.0574,
+      "headlines": [
+        {
+          "title": "Why Cerebras is partnering with Nvidia",
+          "url": "https://finance.yahoo.com/video/why-cerebras-is-partnering-with-nvidia-212915662.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-07T21:29:15Z"
+        },
+        {
+          "title": "Is AMD Stock's Slide A Bargain Or A Warning?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/amd-stocks-slide-bargain-warning-110100372.html",
+          "publisher": "Trefis",
+          "published": "2026-12-08T11:01:00Z"
+        },
+        {
+          "title": "Is AMD Stock Facing a China Problem Like Nvidia? Analysts Say No",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/amd-stock-facing-china-problem-050400104.html",
+          "publisher": "BeInCrypto",
+          "published": "2026-12-08T05:04:00Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 47869.71,
-      "change_pct": 0.98
+      "price": 47865.12,
+      "change_pct": 0.97
     },
     {
       "label": "Gold",
-      "price": 3810.4,
-      "change_pct": 0.68
+      "price": 3811.3,
+      "change_pct": 0.7
     },
     {
       "label": "Nasdaq100",

@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-08T12:12:35+00:00",
-  "as_of_local": "2026-12-08 12:12:35 UTC",
+  "as_of_utc": "2026-12-08T12:17:35+00:00",
+  "as_of_local": "2026-12-08 12:17:35 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -41,6 +41,12 @@
       "market_cap": 1767549933043.7622,
       "headlines": [
         {
+          "title": "Who Gets Paid When You Buy An iPhone?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/gets-paid-buy-iphone-115051005.html",
+          "publisher": "Trefis",
+          "published": "2026-12-08T11:50:51Z"
+        },
+        {
           "title": "Lutnick Says \u201c50% of Our Demand\u201d Will Be Built in America. TSMC Still Says $265 Billion, Not $365 Billion",
           "url": "https://finance.yahoo.com/technology/articles/lutnick-says-50-demand-built-050858714.html",
           "publisher": "TIKR",
@@ -51,12 +57,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/9-big-funds-bought-slb-005019098.html",
           "publisher": "TIKR",
           "published": "2026-12-08T00:50:19Z"
-        },
-        {
-          "title": "Citi Just Cut Its Nvidia Target to $190 From $240. It Still Sees 45% Upside",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/citi-just-cut-nvidia-target-224531665.html",
-          "publisher": "TIKR",
-          "published": "2026-12-07T22:45:31Z"
         }
       ]
     },
@@ -181,6 +181,12 @@
       "market_cap": 166845092163.08594,
       "headlines": [
         {
+          "title": "Who Gets Paid When You Buy An iPhone?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/gets-paid-buy-iphone-115051005.html",
+          "publisher": "Trefis",
+          "published": "2026-12-08T11:50:51Z"
+        },
+        {
           "title": "Micron Stock And Korean AI Chip Leaders Linked To Premium Memory Demand",
           "url": "https://finance.yahoo.com/technology/ai/articles/micron-stock-korean-ai-chip-011017050.html",
           "publisher": "Simply Wall St.",
@@ -191,12 +197,6 @@
           "url": "https://finance.yahoo.com/technology/articles/qualcomm-qcom-faces-rising-pressure-220640205.html",
           "publisher": "Simply Wall St.",
           "published": "2026-12-07T22:06:40Z"
-        },
-        {
-          "title": "SK Hynix Is Ending 24GB Phone Memory Chips in 2027 to Make More for AI",
-          "url": "https://finance.yahoo.com/technology/ai/articles/sk-hynix-ending-24gb-phone-175849727.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-07T17:58:49Z"
         }
       ]
     },
@@ -463,8 +463,8 @@
           "name": "Western Digital",
           "short": "Western",
           "weight_pct": 3.67,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": -5.33,
+          "price": 298.83,
           "currency": "USD"
         },
         {
@@ -553,8 +553,8 @@
         "name": "Western Digital",
         "short": "Western",
         "weight_pct": 3.67,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": -5.33,
+        "price": 298.83,
         "currency": "USD"
       },
       {
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 47837.62,
-      "change_pct": 0.92
+      "price": 47919.16,
+      "change_pct": 1.09
     },
     {
       "label": "Gold",
-      "price": 3807.1,
-      "change_pct": 0.59
+      "price": 3804.0,
+      "change_pct": 0.51
     },
     {
       "label": "Nasdaq100",

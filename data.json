@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-08T01:51:44+00:00",
-  "as_of_local": "2026-12-08 01:51:44 UTC",
+  "as_of_utc": "2026-12-08T01:56:58+00:00",
+  "as_of_local": "2026-12-08 01:56:58 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -418,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": -1.78,
-          "price": 1212000.0,
+          "change_pct": -2.19,
+          "price": 1207000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": -1.35,
-          "price": 183000.0,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "KRW"
         },
         {
@@ -436,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -5.36,
-          "price": 9596.0,
+          "change_pct": -4.66,
+          "price": 9667.0,
           "currency": "JPY"
         },
         {
@@ -472,8 +472,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": -0.15,
-          "price": 333.5,
+          "change_pct": -0.75,
+          "price": 331.5,
           "currency": "TWD"
         },
         {
@@ -481,8 +481,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": -3.02,
-          "price": 112.5,
+          "change_pct": -3.88,
+          "price": 111.5,
           "currency": "TWD"
         }
       ]
@@ -508,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": -1.78,
-        "price": 1212000.0,
+        "change_pct": -2.19,
+        "price": 1207000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": -1.35,
-        "price": 183000.0,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "KRW"
       },
       {
@@ -526,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -5.36,
-        "price": 9596.0,
+        "change_pct": -4.66,
+        "price": 9667.0,
         "currency": "JPY"
       },
       {
@@ -562,8 +562,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": -0.15,
-        "price": 333.5,
+        "change_pct": -0.75,
+        "price": 331.5,
         "currency": "TWD"
       },
       {
@@ -571,8 +571,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": -3.02,
-        "price": 112.5,
+        "change_pct": -3.88,
+        "price": 111.5,
         "currency": "TWD"
       }
     ]
@@ -584,9 +584,14 @@
       "change_pct": -1.02
     },
     {
+      "label": "BTC",
+      "price": 46805.05,
+      "change_pct": 0.85
+    },
+    {
       "label": "Gold",
-      "price": 3802.6,
-      "change_pct": 0.51
+      "price": 3799.7,
+      "change_pct": 0.43
     },
     {
       "label": "Nasdaq100",

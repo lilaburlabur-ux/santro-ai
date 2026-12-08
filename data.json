@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-08T01:56:58+00:00",
-  "as_of_local": "2026-12-08 01:56:58 UTC",
+  "as_of_utc": "2026-12-08T02:12:02+00:00",
+  "as_of_local": "2026-12-08 02:12:02 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -69,12 +69,6 @@
       "market_cap": 1480875456720.3,
       "headlines": [
         {
-          "title": "A higher-stakes Fed meeting, chip earnings, and more Nvidia fallout: What to watch this week",
-          "url": "https://finance.yahoo.com/markets/article/a-higher-stakes-fed-meeting-chip-earnings-and-more-nvidia-fallout-what-to-watch-this-week-110800588.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-06T11:08:00Z"
-        },
-        {
           "title": "Stock Market Today, Dec. 7: Nvidia Falls After Delayed 10-Q Filing Discloses Material Internal-Control Weaknesses",
           "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-7-225328092.html",
           "publisher": "Motley Fool",
@@ -85,6 +79,12 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/not-nvidia-not-broadcom-artificial-222002792.html",
           "publisher": "Motley Fool",
           "published": "2026-12-07T22:20:02Z"
+        },
+        {
+          "title": "Claude Stock Portfolio: Top 5 Stock Picks and Performance Six Months Later",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/claude-stock-portfolio-top-5-221840513.html",
+          "publisher": "Insider Monkey",
+          "published": "2026-12-07T22:18:40Z"
         }
       ]
     },
@@ -418,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": -2.19,
-          "price": 1207000.0,
+          "change_pct": -1.05,
+          "price": 1221000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": -1.24,
+          "price": 183200.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -4.66,
-          "price": 9667.0,
+          "change_pct": -4.71,
+          "price": 9662.0,
           "currency": "JPY"
         },
         {
@@ -472,8 +472,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": -0.75,
-          "price": 331.5,
+          "change_pct": -1.05,
+          "price": 330.5,
           "currency": "TWD"
         },
         {
@@ -481,8 +481,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": -3.88,
-          "price": 111.5,
+          "change_pct": -4.31,
+          "price": 111.0,
           "currency": "TWD"
         }
       ]
@@ -508,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": -2.19,
-        "price": 1207000.0,
+        "change_pct": -1.05,
+        "price": 1221000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": -1.24,
+        "price": 183200.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -4.66,
-        "price": 9667.0,
+        "change_pct": -4.71,
+        "price": 9662.0,
         "currency": "JPY"
       },
       {
@@ -562,8 +562,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": -0.75,
-        "price": 331.5,
+        "change_pct": -1.05,
+        "price": 330.5,
         "currency": "TWD"
       },
       {
@@ -571,27 +571,22 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": -3.88,
-        "price": 111.5,
+        "change_pct": -4.31,
+        "price": 111.0,
         "currency": "TWD"
       }
     ]
   },
   "tape": [
     {
-      "label": "SPX",
-      "price": 7222.54,
-      "change_pct": -1.02
-    },
-    {
       "label": "BTC",
-      "price": 46805.05,
-      "change_pct": 0.85
+      "price": 47120.92,
+      "change_pct": 1.53
     },
     {
       "label": "Gold",
-      "price": 3799.7,
-      "change_pct": 0.43
+      "price": 3810.2,
+      "change_pct": 0.71
     },
     {
       "label": "Nasdaq100",

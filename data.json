@@ -1,16 +1,18 @@
 {
-  "as_of_utc": "2026-12-08T20:39:52+00:00",
-  "as_of_local": "2026-12-08 20:39:52 UTC",
+  "as_of_utc": "2026-12-08T20:44:36+00:00",
+  "as_of_local": "2026-12-08 20:44:36 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "INTC"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
       "name": "NVIDIA",
-      "price": 129.85,
+      "price": 130.04,
       "previous_close": 130.87,
-      "change_pct": -0.78,
-      "market_cap": 3135246391571.045,
+      "change_pct": -0.63,
+      "market_cap": 3139414342987.0605,
       "headlines": [
         {
           "title": "Justice Department indicts Chinese executive in Nvidia chip smuggling case",
@@ -35,10 +37,10 @@
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
-      "price": 339.1,
+      "price": 338.8,
       "previous_close": 340.8,
-      "change_pct": -0.5,
-      "market_cap": 1758733023921.119,
+      "change_pct": -0.59,
+      "market_cap": 1757125229955.2666,
       "headlines": [
         {
           "title": "Prediction: This Is What Nvidia Stock Will Do Over the Next 5 Years Based on Its $390 Billion in Supply Commitments",
@@ -63,10 +65,10 @@
     {
       "symbol": "AVGO",
       "name": "Broadcom",
-      "price": 311.17,
+      "price": 311.27,
       "previous_close": 310.22,
-      "change_pct": 0.3,
-      "market_cap": 1485553672259.8489,
+      "change_pct": 0.34,
+      "market_cap": 1485887715633.886,
       "headlines": [
         {
           "title": "President Trump's stocks are up in 2026, but crypto and Truth Social cost him $3 billion",
@@ -91,10 +93,10 @@
     {
       "symbol": "MU",
       "name": "Micron Technology",
-      "price": 670.9,
+      "price": 670.34,
       "previous_close": 678.12,
-      "change_pct": -1.06,
-      "market_cap": 761226295626.4152,
+      "change_pct": -1.15,
+      "market_cap": 760681757135.5403,
       "headlines": [
         {
           "title": "The next big trade may have nothing to do with AI",
@@ -119,10 +121,10 @@
     {
       "symbol": "AMD",
       "name": "AMD",
-      "price": 419.25,
+      "price": 418.69,
       "previous_close": 428.69,
-      "change_pct": -2.2,
-      "market_cap": 693853158351.8834,
+      "change_pct": -2.33,
+      "market_cap": 692959408800.0574,
       "headlines": [
         {
           "title": "The Call Advanced Micro Devices Bulls Got Right Before A 94% Rally",
@@ -145,40 +147,12 @@
       ]
     },
     {
-      "symbol": "INTC",
-      "name": "Intel",
-      "price": 55.26,
-      "previous_close": 55.64,
-      "change_pct": -0.68,
-      "market_cap": 293733471755.98145,
-      "headlines": [
-        {
-          "title": "Nvidia stock wavers after 4-day losing streak as Trump defends company, chip sector attempts rebound",
-          "url": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-4-day-losing-streak-as-trump-defends-company-chip-sector-rises-133924753.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-08T13:38:34Z"
-        },
-        {
-          "title": "Intel Stocks Fall 4.90% in Chip Rout With No Company News Behind It",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/intel-stocks-fall-4-90-182215167.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-08T18:22:15Z"
-        },
-        {
-          "title": "The smartphone and PC market will continue to collapse in 2027",
-          "url": "https://finance.yahoo.com/technology/article/the-smartphone-and-pc-market-will-continue-to-collapse-in-2027-181346779.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-08T18:13:46Z"
-        }
-      ]
-    },
-    {
       "symbol": "QCOM",
       "name": "Qualcomm",
-      "price": 157.17,
+      "price": 156.89,
       "previous_close": 155.93,
-      "change_pct": 0.8,
-      "market_cap": 168171898040.77148,
+      "change_pct": 0.62,
+      "market_cap": 167840200653.07617,
       "headlines": [
         {
           "title": "The smartphone and PC market will continue to collapse in 2027",
@@ -203,10 +177,10 @@
     {
       "symbol": "ARM",
       "name": "Arm Holdings",
-      "price": 154.25,
+      "price": 154.18,
       "previous_close": 153.85,
-      "change_pct": 0.26,
-      "market_cap": 165068904571.5332,
+      "change_pct": 0.21,
+      "market_cap": 164924444122.31445,
       "headlines": [
         {
           "title": "Arm Dropped 10% in a Week as Hunterbrook Claims SoftBank Is \u201cPropping Up\u201d Arm. Time to Sell, or Load Up?",
@@ -231,10 +205,10 @@
     {
       "symbol": "MRVL",
       "name": "Marvell Technology",
-      "price": 147.72,
+      "price": 147.53,
       "previous_close": 146.71,
-      "change_pct": 0.69,
-      "market_cap": 132926747853.4851,
+      "change_pct": 0.56,
+      "market_cap": 132773753241.39404,
       "headlines": [
         {
           "title": "Broadcom vs. Marvell Technology: Which Stock Is a Better Buy for 2027?",
@@ -259,10 +233,10 @@
     {
       "symbol": "NXPI",
       "name": "NXP Semiconductors",
-      "price": 255.64,
+      "price": 255.54,
       "previous_close": 258.26,
-      "change_pct": -1.01,
-      "market_cap": 64434825698.479065,
+      "change_pct": -1.05,
+      "market_cap": 64382096717.98773,
       "headlines": [
         {
           "title": "Is NXP Semiconductors Stock Outperforming the Nasdaq?",
@@ -287,10 +261,10 @@
     {
       "symbol": "LSCC",
       "name": "Lattice Semiconductor",
-      "price": 138.42,
+      "price": 138.34,
       "previous_close": 139.93,
-      "change_pct": -1.08,
-      "market_cap": 19702524800.614655,
+      "change_pct": -1.14,
+      "market_cap": 19674080096.45302,
       "headlines": [
         {
           "title": "Unveiling December 2026s Premier AI Infrastructure Stocks",
@@ -315,10 +289,10 @@
     {
       "symbol": "AVAV",
       "name": "AeroVironment",
-      "price": 104.52,
+      "price": 105.09,
       "previous_close": 99.59,
-      "change_pct": 4.95,
-      "market_cap": 5319911100.869247,
+      "change_pct": 5.52,
+      "market_cap": 5339731143.630753,
       "headlines": [
         {
           "title": "AeroVironment Reports December 8 as the War Secretary Calls for \u201cdrone dominance.\u201d Here\u2019s What It Must Prove",
@@ -343,10 +317,10 @@
     {
       "symbol": "SYNA",
       "name": "Synaptics",
-      "price": 115.86,
+      "price": 115.89,
       "previous_close": 115.36,
-      "change_pct": 0.43,
-      "market_cap": 4602747354.54599,
+      "change_pct": 0.46,
+      "market_cap": 4604137694.991638,
       "headlines": [
         {
           "title": "This Overlooked Technology Stock Could Deliver Surprising Growth Through 2030",
@@ -371,10 +345,10 @@
     {
       "symbol": "CEVA",
       "name": "CEVA",
-      "price": 24.89,
+      "price": 24.79,
       "previous_close": 24.66,
-      "change_pct": 0.93,
-      "market_cap": 710043832.4483337,
+      "change_pct": 0.53,
+      "market_cap": 707191148.5774994,
       "headlines": [
         {
           "title": "CEVA: 3 Key Takeaways for Long-Term Investors",
@@ -401,16 +375,16 @@
     {
       "symbol": "DRAM",
       "name": "Roundhill Memory ETF",
-      "price": 39.94,
-      "change_pct": 0.95,
+      "price": 39.92,
+      "change_pct": 0.92,
       "holdings": [
         {
           "symbol": "MU",
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": -1.06,
-          "price": 670.9,
+          "change_pct": -1.15,
+          "price": 670.34,
           "currency": "USD"
         },
         {
@@ -454,8 +428,8 @@
           "name": "Seagate Technology Holdings",
           "short": "Seagate",
           "weight_pct": 4.09,
-          "change_pct": 1.34,
-          "price": 516.45,
+          "change_pct": 1.54,
+          "price": 517.48,
           "currency": "USD"
         },
         {
@@ -463,8 +437,8 @@
           "name": "Western Digital",
           "short": "Western",
           "weight_pct": 3.67,
-          "change_pct": 0.29,
-          "price": 299.71,
+          "change_pct": 0.55,
+          "price": 300.46,
           "currency": "USD"
         },
         {
@@ -491,16 +465,16 @@
   "etf": {
     "symbol": "DRAM",
     "name": "Roundhill Memory ETF",
-    "price": 39.94,
-    "change_pct": 0.95,
+    "price": 39.92,
+    "change_pct": 0.92,
     "holdings": [
       {
         "symbol": "MU",
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": -1.06,
-        "price": 670.9,
+        "change_pct": -1.15,
+        "price": 670.34,
         "currency": "USD"
       },
       {
@@ -544,8 +518,8 @@
         "name": "Seagate Technology Holdings",
         "short": "Seagate",
         "weight_pct": 4.09,
-        "change_pct": 1.34,
-        "price": 516.45,
+        "change_pct": 1.54,
+        "price": 517.48,
         "currency": "USD"
       },
       {
@@ -553,8 +527,8 @@
         "name": "Western Digital",
         "short": "Western",
         "weight_pct": 3.67,
-        "change_pct": 0.29,
-        "price": 299.71,
+        "change_pct": 0.55,
+        "price": 300.46,
         "currency": "USD"
       },
       {
@@ -580,22 +554,22 @@
   "tape": [
     {
       "label": "SPX",
-      "price": 7260.28,
-      "change_pct": 0.52
+      "price": 7261.04,
+      "change_pct": 0.53
     },
     {
       "label": "BTC",
-      "price": 47679.31,
-      "change_pct": 0.58
+      "price": 47625.33,
+      "change_pct": 0.47
     },
     {
       "label": "Gold",
-      "price": 3788.7,
-      "change_pct": 0.1
+      "price": 3791.1,
+      "change_pct": 0.17
     },
     {
       "label": "Nasdaq100",
-      "price": 26706.27,
+      "price": 26705.39,
       "change_pct": 0.95
     }
   ]

@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-08T00:00:15+00:00",
-  "as_of_local": "2026-12-08 00:00:15 UTC",
+  "as_of_utc": "2026-12-08T00:05:20+00:00",
+  "as_of_local": "2026-12-08 00:05:20 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "SYNA"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -239,6 +237,12 @@
       "market_cap": 132035778422.33276,
       "headlines": [
         {
+          "title": "2 AI Stocks to Buy After Earnings: MRVL, NTAP",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/2-ai-stocks-buy-earnings-225000309.html",
+          "publisher": "Zacks",
+          "published": "2026-12-07T22:50:00Z"
+        },
+        {
           "title": "Even Elon Musk Can\u2019t Beat the Market: Inside the Collapsed Tesla-SpaceX Merger",
           "url": "https://www.barrons.com/articles/elon-musk-tesla-spacex-stock-merger-e5dd65a3?siteid=yhoof2&yptr=yahoo",
           "publisher": "Barrons.com",
@@ -249,12 +253,6 @@
           "url": "https://www.barrons.com/articles/stock-movers-f82f4495?siteid=yhoof2&yptr=yahoo",
           "publisher": "Barrons.com",
           "published": "2026-12-07T21:26:00Z"
-        },
-        {
-          "title": "Lumentum (LITE) Reports Rapid Sales Growth as Marvell Agrees to Buy It",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-reports-rapid-sales-202736795.html",
-          "publisher": "Insider Monkey",
-          "published": "2026-12-07T20:27:36Z"
         }
       ]
     },
@@ -339,6 +337,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/ondas-lost-18-month-despite-082855246.html",
           "publisher": "TIKR",
           "published": "2026-12-05T08:28:55Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SYNA",
+      "name": "Synaptics",
+      "price": 115.36,
+      "previous_close": 115.25,
+      "change_pct": 0.1,
+      "market_cap": 4583081630.008362,
+      "headlines": [
+        {
+          "title": "This Overlooked Technology Stock Could Deliver Surprising Growth Through 2030",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/overlooked-technology-stock-could-deliver-180313265.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-03T18:03:13Z"
+        },
+        {
+          "title": "Oil And Natural Gas (NSEI:ONGC) Stock Fair Value Edges Lower On Mixed Analyst Views",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/oil-natural-gas-nsei-ongc-232246901.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-02T23:22:46Z"
+        },
+        {
+          "title": "ON Semiconductor (ON) Stock Looks Rich Based On Cash Flow",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/semiconductor-stock-looks-rich-based-043032340.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-02T04:30:32Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 47420.06,
-      "change_pct": 2.18
+      "price": 47456.43,
+      "change_pct": 2.26
     },
     {
       "label": "Gold",
-      "price": 3804.2,
-      "change_pct": 0.55
+      "price": 3807.0,
+      "change_pct": 0.63
     },
     {
       "label": "Nasdaq100",

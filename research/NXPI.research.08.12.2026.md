@@ -4,8 +4,8 @@ Signed file: `NXPI.research.08.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $256.50 (2026-12-08, ~15-min delayed) |
-| Market cap | $64.65B |
+| Current price | $255.57 (2026-12-08, ~15-min delayed) |
+| Market cap | $64.42B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Moderate technical momentum, strong fundamentals, value: reasonable, risk: high. |
@@ -15,10 +15,10 @@ Signed file: `NXPI.research.08.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Moderate | 1Y +14.51%; price +3.23% vs SMA200. |
-| Fresh setup quality | Moderate / wait | -22.29% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | Moderate | 1Y +14.10%; price +2.86% vs SMA200. |
+| Fresh setup quality | Moderate / wait | -22.57% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Strong | Profit margin 23.39%, revenue growth 19.30%. |
-| Value attractiveness | Reasonable | Forward P/E 13.99, EV/Sales 5.25. |
+| Value attractiveness | Reasonable | Forward P/E 13.93, EV/Sales 5.25. |
 | Risk level | High | Beta 1.84, ATR 5.5% of price, short float 3.01%. |
 
 **Bottom line:** Moderate technical momentum, strong fundamentals, value: reasonable, risk: high.
@@ -44,22 +44,22 @@ NXP Semiconductors N.V. provides semiconductor products in the United States, Ge
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $256.50; 52w high $330.06 (-22.29%); 52w low $185.92 (+37.96%) |
-| Trend | +3.23% vs SMA200, +3.21% vs SMA50, -0.64% vs SMA20 |
-| Momentum | RSI(14) 50.2 (neutral) |
+| Price vs 52-week range | Close $255.57; 52w high $330.06 (-22.57%); 52w low $185.92 (+37.46%) |
+| Trend | +2.86% vs SMA200, +2.84% vs SMA50, -0.98% vs SMA20 |
+| Momentum | RSI(14) 49.8 (neutral) |
 | Volatility | ATR(14) 14.04 (~5.5% of price); beta 1.84 |
-| Setup perspective | -22.29% from 52w high; no clean fresh pivot by default. |
+| Setup perspective | -22.57% from 52w high; no clean fresh pivot by default. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | -5.1% |
-| Month | +3.3% |
-| Quarter | +15.4% |
-| Half Y | -13.1% |
-| 1Y | +14.5% |
-| YTD | +17.4% |
+| Week | -5.4% |
+| Month | +2.9% |
+| Quarter | +15.0% |
+| Half Y | -13.4% |
+| 1Y | +14.1% |
+| YTD | +17.0% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ NXP Semiconductors N.V. provides semiconductor products in the United States, Ge
 | Revenue (ttm) | $13.80B | Revenue growth 19.30% y/y |
 | Profitability | Gross 56.46%, operating 33.84%, net 23.39% | ROA 10.82%, ROE 28.67% |
 | Balance sheet | Cash $3.94B, debt $10.98B | Current ratio 2.12, debt/equity 88.07 |
-| Valuation | P/E 20.18, forward P/E 13.99, P/S 4.69, P/B 5.35 | EV/Sales 5.25, EV/EBITDA 13.46 |
+| Valuation | P/E 20.11, forward P/E 13.93, P/S 4.67, P/B 5.33 | EV/Sales 5.25, EV/EBITDA 13.46 |
 | Growth expectations | Earnings growth 40.30%, EPS q/q 40.10% | Analyst mean target $300.89 (28 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -110,21 +110,21 @@ NXP Semiconductors N.V. provides semiconductor products in the United States, Ge
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $256.50 | EV/Sales | 5.25 |
-| Market cap | $64.65B | EV/EBITDA | 13.46 |
+| Price | $255.57 | EV/Sales | 5.25 |
+| Market cap | $64.42B | EV/EBITDA | 13.46 |
 | Beta | 1.84 | Gross margin | 56.46% |
-| RSI(14) | 50.2 | Operating margin | 33.84% |
+| RSI(14) | 49.8 | Operating margin | 33.84% |
 | ATR(14) | 14.04 | Profit margin | 23.39% |
-| SMA20 dist | -0.64% | ROA | 10.82% |
-| SMA50 dist | +3.21% | ROE | 28.67% |
-| SMA200 dist | +3.23% | Revenue (ttm) | $13.80B |
+| SMA20 dist | -0.98% | ROA | 10.82% |
+| SMA50 dist | +2.84% | ROE | 28.67% |
+| SMA200 dist | +2.86% | Revenue (ttm) | $13.80B |
 | 52W high | $330.06 | Revenue growth y/y | 19.30% |
 | 52W low | $185.92 | Inst. ownership | 100.99% |
-| P/E (ttm) | 20.18 | Insider ownership | 0.39% |
-| Forward P/E | 13.99 | Short float | 3.01% |
+| P/E (ttm) | 20.11 | Insider ownership | 0.39% |
+| Forward P/E | 13.93 | Short float | 3.01% |
 | PEG (trailing) | — | Avg volume | 4,543,207 |
-| P/S | 4.69 | Employees | 32,169 |
-| P/B | 5.35 | Analyst rec (1=buy..5=sell) | 2.0 |
+| P/S | 4.67 | Employees | 32,169 |
+| P/B | 5.33 | Analyst rec (1=buy..5=sell) | 2.0 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

@@ -4,7 +4,7 @@ Signed file: `AVGO.research.08.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $310.95 (2026-12-08, ~15-min delayed) |
+| Current price | $311.00 (2026-12-08, ~15-min delayed) |
 | Market cap | $1.48T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
@@ -15,8 +15,8 @@ Signed file: `AVGO.research.08.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-15.09%) with negative half-year (-20.44%). |
-| Fresh setup quality | Poor / broken | -35.21% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-15.07%) with negative half-year (-20.43%). |
+| Fresh setup quality | Poor / broken | -35.20% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 42.94%, revenue growth 85.50%. |
 | Value attractiveness | Reasonable | Forward P/E 16.11, EV/Sales 17.02. |
 | Risk level | High | Beta 1.50, ATR 5.8% of price, short float 1.23%. |
@@ -44,11 +44,11 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $310.95; 52w high $479.94 (-35.21%); 52w low $291.53 (+6.66%) |
-| Trend | -15.09% vs SMA200, -7.39% vs SMA50, -5.56% vs SMA20 |
-| Momentum | RSI(14) 44.2 (neutral) |
+| Price vs 52-week range | Close $311.00; 52w high $479.94 (-35.20%); 52w low $291.53 (+6.68%) |
+| Trend | -15.07% vs SMA200, -7.38% vs SMA50, -5.55% vs SMA20 |
+| Momentum | RSI(14) 44.3 (neutral) |
 | Volatility | ATR(14) 18.05 (~5.8% of price); beta 1.50 |
-| Setup perspective | -35.21% from 52w high — base needs to rebuild. |
+| Setup perspective | -35.20% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
@@ -59,7 +59,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Quarter | -14.5% |
 | Half Y | -20.4% |
 | 1Y | -19.7% |
-| YTD | -10.1% |
+| YTD | -10.0% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -111,14 +111,14 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $310.95 | EV/Sales | 17.02 |
+| Price | $311.00 | EV/Sales | 17.02 |
 | Market cap | $1.48T | EV/EBITDA | 29.02 |
 | Beta | 1.50 | Gross margin | 75.52% |
-| RSI(14) | 44.2 | Operating margin | 48.81% |
+| RSI(14) | 44.3 | Operating margin | 48.81% |
 | ATR(14) | 18.05 | Profit margin | 42.94% |
-| SMA20 dist | -5.56% | ROA | 15.37% |
-| SMA50 dist | -7.39% | ROE | 44.25% |
-| SMA200 dist | -15.09% | Revenue (ttm) | $89.10B |
+| SMA20 dist | -5.55% | ROA | 15.37% |
+| SMA50 dist | -7.38% | ROE | 44.25% |
+| SMA200 dist | -15.07% | Revenue (ttm) | $89.10B |
 | 52W high | $479.94 | Revenue growth y/y | 85.50% |
 | 52W low | $291.53 | Inst. ownership | 79.69% |
 | P/E (ttm) | 37.69 | Insider ownership | 1.96% |

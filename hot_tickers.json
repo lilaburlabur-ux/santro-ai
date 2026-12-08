@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-08T07:11:44+00:00",
+  "as_of": "2026-12-08T08:03:44+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -9,22 +9,6 @@
  "hot_tickers": [
   {
    "rank": 1,
-   "ticker": "SAIL",
-   "company": "SailPoint, Inc.",
-   "move_pct": -10.28,
-   "price": 23.57,
-   "volume": 12071500,
-   "volume_vs_avg": "~2x",
-   "heat_score": 73,
-   "direction": "down",
-   "why": "Sailpoint (SAIL) Stock Takes a Hit Ahead of This Development",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/sailpoint-sail-stock-takes-hit-034348079.html",
-   "published": "2026-12-08T03:43:48+00:00",
-   "sector": "Cybersecurity"
-  },
-  {
-   "rank": 2,
    "ticker": "TSLA",
    "company": "Tesla Inc",
    "move_pct": -10.36,
@@ -33,30 +17,14 @@
    "volume_vs_avg": "~2x",
    "heat_score": 72,
    "direction": "down",
-   "why": "TSLA Stock Turns Green Overnight: Tesla\u2019s Price Tag Reportedly Stalled SpaceX Merger \u2014 ARK Sees Talks Resuming After Earnings",
-   "catalyst_type": "earnings",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/tsla-stock-turns-green-overnight-043650810.html",
-   "published": "2026-12-08T04:36:50+00:00",
+   "why": "Musk Says Some Called Tesla\u2019s Semi \u201cImpossible.\u201d Its Factory Now Aims for 50,000 a Year. Paccar Should Pay Attention",
+   "catalyst_type": "momentum_narrative",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/musk-says-called-tesla-semi-065129943.html",
+   "published": "2026-12-08T06:51:29+00:00",
    "sector": "Applied AI: Industrial, Defense & Vertical"
   },
   {
-   "rank": 3,
-   "ticker": "RBRK",
-   "company": "Rubrik, Inc.",
-   "move_pct": -9.93,
-   "price": 110.47,
-   "volume": 5151100,
-   "volume_vs_avg": "~1.3x",
-   "heat_score": 66,
-   "direction": "down",
-   "why": "Rubrik (RBRK) Shares Lose Momentum as Investors React",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/rubrik-rbrk-shares-lose-momentum-034605399.html",
-   "published": "2026-12-08T03:46:05+00:00",
-   "sector": "Cybersecurity"
-  },
-  {
-   "rank": 4,
+   "rank": 2,
    "ticker": "CRWD",
    "company": "Crowdstrike Holdings Inc",
    "move_pct": -8.17,
@@ -72,39 +40,7 @@
    "sector": "Cybersecurity"
   },
   {
-   "rank": 5,
-   "ticker": "MU",
-   "company": "Micron Technology Inc",
-   "move_pct": -6.73,
-   "price": 678.12,
-   "volume": 30653400,
-   "volume_vs_avg": "~0.9x",
-   "heat_score": 43,
-   "direction": "down",
-   "why": "Ross Gerber Says Micron Should \u2018Buy Back the Whole Company\u2019 as Repurchase Window Opens Wednesday: \u2018Let the Profits Do the Talking\u2019",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/ross-gerber-says-micron-buy-035336197.html",
-   "published": "2026-12-08T03:53:36+00:00",
-   "sector": "AI Chips & Compute"
-  },
-  {
-   "rank": 6,
-   "ticker": "OKLO",
-   "company": "Oklo Inc",
-   "move_pct": -6.28,
-   "price": 18.52,
-   "volume": 9470300,
-   "volume_vs_avg": "~1.0x",
-   "heat_score": 42,
-   "direction": "down",
-   "why": "Nasdaq Futures Struggle To Rebound After Tech Rout On AI Jitters, Fed Rate Hike Concerns: TSLA, OKLO, COGT, SOXX In Focus",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-struggle-rebound-tech-035924321.html",
-   "published": "2026-12-08T03:59:24+00:00",
-   "sector": "Data Center, Power & Energy"
-  },
-  {
-   "rank": 7,
+   "rank": 3,
    "ticker": "NVDA",
    "company": "NVIDIA Corp",
    "move_pct": -5.72,
@@ -113,11 +49,27 @@
    "volume_vs_avg": "~1.1x",
    "heat_score": 41,
    "direction": "down",
-   "why": "Nvidia 10-Q Delay: Some Board Members Reportedly Seek More Time Ahead Of Wednesday Deadline Amid Investor Lawsuit",
+   "why": "Asian stocks advance after Nvidia and other AI stocks drag Wall St lower",
    "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-delay-board-052603867.html",
-   "published": "2026-12-08T05:26:03+00:00",
+   "source_url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-nvidia-other-051009080.html",
+   "published": "2026-12-08T05:10:09+00:00",
    "sector": "AI Chips & Compute"
+  },
+  {
+   "rank": 4,
+   "ticker": "SKHY",
+   "company": "SK hynix Inc (ADR)",
+   "move_pct": -5.78,
+   "price": 124.67,
+   "volume": 13210200,
+   "volume_vs_avg": "~0.6x",
+   "heat_score": 38,
+   "direction": "down",
+   "why": "SKHY And Samsung Look Cheap To This Analyst \u2014 SK Hynix Reportedly Eyes AI Memory That Could Do Some Of A GPU\u2019s Math",
+   "catalyst_type": "momentum_narrative",
+   "source_url": "https://finance.yahoo.com/technology/ai/articles/skhy-samsung-look-cheap-analyst-074139264.html",
+   "published": "2026-12-08T07:41:39+00:00",
+   "sector": "Chip Equipment & AI Hardware"
   }
  ]
 }

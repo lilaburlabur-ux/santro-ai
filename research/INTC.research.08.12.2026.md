@@ -36,10 +36,10 @@ Intel Corporation designs, develops, manufactures, markets, sells, and services 
 
 | Headline | Source | Date |
 |---|---|---|
+| Intel Sees PC Weakness Into 2027 as Server Demand Outruns Supply | MarketBeat | 2026-12-08 |
 | Nvidia stock posts 5th day of losses as Trump defends company, chip sector rebound fades | Yahoo Finance | 2026-12-08 |
 | Intel Stocks Fall 4.90% in Chip Rout With No Company News Behind It | GuruFocus.com | 2026-12-08 |
 | The smartphone and PC market will continue to collapse in 2027 | Yahoo Finance | 2026-12-08 |
-| Meta Wants 10% of AMD. That Alone Is a Compelling Reason to Buy the Stock | 24/7 Wall St. | 2026-12-08 |
 
 ## 3. Technical Analysis
 | Technical item | Read |

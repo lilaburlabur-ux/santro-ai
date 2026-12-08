@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-08T04:43:24+00:00",
-  "as_of_local": "2026-12-08 04:43:24 UTC",
+  "as_of_utc": "2026-12-08T04:58:29+00:00",
+  "as_of_local": "2026-12-08 04:58:29 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -41,12 +41,6 @@
       "market_cap": 1767549933043.7622,
       "headlines": [
         {
-          "title": "23/5 trading's first night: Nvidia's overnight traders won back nearly $80 billion",
-          "url": "https://finance.yahoo.com/markets/article/235-tradings-first-night-nvidias-overnight-traders-won-back-nearly-80-billion-125448042.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-07T12:54:48Z"
-        },
-        {
           "title": "9 Big Funds Bought SLB Last Quarter, While 7 Sold. Who\u2019s Right?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/9-big-funds-bought-slb-005019098.html",
           "publisher": "TIKR",
@@ -57,6 +51,12 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/citi-just-cut-nvidia-target-224531665.html",
           "publisher": "TIKR",
           "published": "2026-12-07T22:45:31Z"
+        },
+        {
+          "title": "Not Nvidia. Not Broadcom. This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027.",
+          "url": "https://finance.yahoo.com/technology/ai/articles/not-nvidia-not-broadcom-artificial-222002792.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-07T22:20:02Z"
         }
       ]
     },
@@ -109,10 +109,10 @@
           "published": "2026-12-08T04:16:20Z"
         },
         {
-          "title": "Micron's big run hits a surprising speed bump",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/microns-big-run-hits-surprising-033300297.html",
-          "publisher": "TheStreet",
-          "published": "2026-12-08T03:33:00Z"
+          "title": "Ross Gerber Says Micron Should \u2018Buy Back the Whole Company\u2019 as Repurchase Window Opens Wednesday: \u2018Let the Profits Do the Talking\u2019",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ross-gerber-says-micron-buy-035336197.html",
+          "publisher": "Benzinga",
+          "published": "2026-12-08T03:53:36Z"
         }
       ]
     },
@@ -131,16 +131,16 @@
           "published": "2026-12-07T21:29:15Z"
         },
         {
+          "title": "Cathie Wood\u2019s ARK Invest Buys AMD Shares Worth Over $7M: Advanced Micro Devices Expands Into Physical AI With Robotec Deal",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-invest-buys-043551703.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-08T04:35:51Z"
+        },
+        {
           "title": "Jensen Huang\u2019s Nvidia Stake Has Lost $81 Billion Since October. He Hasn\u2019t Sold a Share on the Market Since March",
           "url": "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-nvidia-stake-lost-005016748.html",
           "publisher": "TIKR",
           "published": "2026-12-08T00:50:16Z"
-        },
-        {
-          "title": "Hewlett Packard Enterprise (HPE) Unveils Sovereign Cloud Push And New AI Infrastructure Tie Up",
-          "url": "https://finance.yahoo.com/technology/ai/articles/hewlett-packard-enterprise-hpe-unveils-001748568.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-08T00:17:48Z"
         }
       ]
     },
@@ -418,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 0.36,
-          "price": 1238500.0,
+          "change_pct": 1.7,
+          "price": 1255000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": -0.22,
+          "price": 185100.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -3.8,
-          "price": 9755.0,
+          "change_pct": -3.43,
+          "price": 9792.0,
           "currency": "JPY"
         },
         {
@@ -472,8 +472,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": -2.1,
-          "price": 327.0,
+          "change_pct": -1.65,
+          "price": 328.5,
           "currency": "TWD"
         },
         {
@@ -481,8 +481,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": -5.6,
-          "price": 109.5,
+          "change_pct": -4.74,
+          "price": 110.5,
           "currency": "TWD"
         }
       ]
@@ -508,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 0.36,
-        "price": 1238500.0,
+        "change_pct": 1.7,
+        "price": 1255000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": -0.22,
+        "price": 185100.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -3.8,
-        "price": 9755.0,
+        "change_pct": -3.43,
+        "price": 9792.0,
         "currency": "JPY"
       },
       {
@@ -562,8 +562,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": -2.1,
-        "price": 327.0,
+        "change_pct": -1.65,
+        "price": 328.5,
         "currency": "TWD"
       },
       {
@@ -571,8 +571,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": -5.6,
-        "price": 109.5,
+        "change_pct": -4.74,
+        "price": 110.5,
         "currency": "TWD"
       }
     ]
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 47141.69,
-      "change_pct": 1.58
+      "price": 47260.12,
+      "change_pct": 1.83
     },
     {
       "label": "Gold",
-      "price": 3801.1,
-      "change_pct": 0.47
+      "price": 3796.9,
+      "change_pct": 0.36
     },
     {
       "label": "Nasdaq100",

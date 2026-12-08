@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-08T13:54:26+00:00",
-  "as_of_local": "2026-12-08 13:54:26 UTC",
+  "as_of_utc": "2026-12-08T13:59:25+00:00",
+  "as_of_local": "2026-12-08 13:59:25 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "NXPI"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -259,6 +257,34 @@
       ]
     },
     {
+      "symbol": "NXPI",
+      "name": "NXP Semiconductors",
+      "price": 258.26,
+      "previous_close": 268.6,
+      "change_pct": -3.85,
+      "market_cap": 65095207142.33496,
+      "headlines": [
+        {
+          "title": "Is NXP Semiconductors Stock Outperforming the Nasdaq?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nxp-semiconductors-stock-outperforming-nasdaq-120355173.html",
+          "publisher": "Barchart",
+          "published": "2026-12-04T12:03:55Z"
+        },
+        {
+          "title": "NXP Vs Micron: Which Stock Is The Better Buy?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nxp-vs-micron-stock-better-114929713.html",
+          "publisher": "Trefis",
+          "published": "2026-12-04T11:49:29Z"
+        },
+        {
+          "title": "NXP Semiconductors Sees Backlog Grow, Targets $2 Billion in Software-Defined Vehicle Revenue",
+          "url": "https://finance.yahoo.com/technology/articles/nxp-semiconductors-sees-backlog-grow-211227167.html",
+          "publisher": "MarketBeat",
+          "published": "2026-12-03T21:12:27Z"
+        }
+      ]
+    },
+    {
       "symbol": "LSCC",
       "name": "Lattice Semiconductor",
       "price": 139.93,
@@ -295,6 +321,12 @@
       "market_cap": 5061233526.069031,
       "headlines": [
         {
+          "title": "Can Space Technology Contracts Support AeroVironment's Growth?",
+          "url": "https://finance.yahoo.com/technology/articles/space-technology-contracts-support-aerovironments-125300074.html",
+          "publisher": "Zacks",
+          "published": "2026-12-08T12:53:00Z"
+        },
+        {
           "title": "Stock Futures Rebound As Investors Eye Fed Meeting \u2014 NVDA, AVGO, MU, TSLA In Focus",
           "url": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-rebound-investors-eye-114050072.html",
           "publisher": "Stocktwits",
@@ -305,12 +337,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/avav-stock-edges-higher-overnight-030930876.html",
           "publisher": "Stocktwits",
           "published": "2026-12-08T03:09:30Z"
-        },
-        {
-          "title": "AeroVironment Recent Bookings Could Drive Revenue Guidance Increase, RBC Says",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/aerovironment-recent-bookings-could-drive-155703659.html",
-          "publisher": "MT Newswires",
-          "published": "2026-12-07T15:57:03Z"
         }
       ]
     },
@@ -558,14 +584,9 @@
       "change_pct": -1.02
     },
     {
-      "label": "BTC",
-      "price": 47719.42,
-      "change_pct": 0.67
-    },
-    {
       "label": "Gold",
-      "price": 3790.2,
-      "change_pct": 0.14
+      "price": 3788.5,
+      "change_pct": 0.1
     },
     {
       "label": "Nasdaq100",

@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-08T13:29:13+00:00",
-  "as_of_local": "2026-12-08 13:29:13 UTC",
+  "as_of_utc": "2026-12-08T13:34:08+00:00",
+  "as_of_local": "2026-12-08 13:34:08 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "INTC"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -125,12 +127,6 @@
       "market_cap": 709510064530.0574,
       "headlines": [
         {
-          "title": "Why Cerebras is partnering with Nvidia",
-          "url": "https://finance.yahoo.com/video/why-cerebras-is-partnering-with-nvidia-212915662.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-07T21:29:15Z"
-        },
-        {
           "title": "Shots Fired: Jim Cramer Says Sell Nvidia, Calls AMD \u201cSuch a Buy Here.\u201d Their Multiples Say Otherwise",
           "url": "https://finance.yahoo.com/markets/stocks/articles/shots-fired-jim-cramer-says-125025457.html",
           "publisher": "TIKR",
@@ -141,34 +137,12 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-now-2026-worst-chip-121753401.html",
           "publisher": "TIKR",
           "published": "2026-12-08T12:17:53Z"
-        }
-      ]
-    },
-    {
-      "symbol": "INTC",
-      "name": "Intel",
-      "price": 55.64,
-      "previous_close": 58.51,
-      "change_pct": -4.91,
-      "market_cap": 295726596755.98145,
-      "headlines": [
-        {
-          "title": "Sandisk Stock Tops an Unwanted List and Is Primed for More Volatility",
-          "url": "https://www.barrons.com/articles/sandisk-stock-memory-ai-volatility-c9f6875e?siteid=yhoof2&yptr=yahoo",
-          "publisher": "Barrons.com",
-          "published": "2026-12-08T11:05:00Z"
         },
         {
-          "title": "These Undervalued Chip Equipment Makers Are a Buy, Analyst Says",
-          "url": "https://www.barrons.com/articles/chip-equipment-makers-stock-839c6bd9?siteid=yhoof2&yptr=yahoo",
-          "publisher": "Barrons.com",
-          "published": "2026-12-07T21:27:00Z"
-        },
-        {
-          "title": "Nvidia stock leads chip sector lower as Micron gets a downgrade",
-          "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-07T13:28:23Z"
+          "title": "3 Funds With Semiconductor Exposure After China Approves US Gallium Shipment",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/3-funds-semiconductor-exposure-china-121126061.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-08T12:11:26Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 47416.65,
-      "change_pct": 0.03
+      "price": 47420.52,
+      "change_pct": 0.04
     },
     {
       "label": "Gold",
-      "price": 3795.0,
-      "change_pct": 0.27
+      "price": 3789.8,
+      "change_pct": 0.13
     },
     {
       "label": "Nasdaq100",

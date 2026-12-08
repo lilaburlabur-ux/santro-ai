@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-08T01:01:05+00:00",
-  "as_of_local": "2026-12-08 01:01:05 UTC",
+  "as_of_utc": "2026-12-08T01:06:27+00:00",
+  "as_of_local": "2026-12-08 01:06:27 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AVGO"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -51,34 +53,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/citi-just-cut-nvidia-target-224531665.html",
           "publisher": "TIKR",
           "published": "2026-12-07T22:45:31Z"
-        },
-        {
-          "title": "Not Nvidia. Not Broadcom. This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027.",
-          "url": "https://finance.yahoo.com/technology/ai/articles/not-nvidia-not-broadcom-artificial-222002792.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-07T22:20:02Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AVGO",
-      "name": "Broadcom",
-      "price": 317.18,
-      "previous_close": 344.08,
-      "change_pct": -7.82,
-      "market_cap": 1480875456720.3,
-      "headlines": [
-        {
-          "title": "A higher-stakes Fed meeting, chip earnings, and more Nvidia fallout: What to watch this week",
-          "url": "https://finance.yahoo.com/markets/article/a-higher-stakes-fed-meeting-chip-earnings-and-more-nvidia-fallout-what-to-watch-this-week-110800588.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-06T11:08:00Z"
-        },
-        {
-          "title": "Stock Market Today, Dec. 7: Nvidia Falls After Delayed 10-Q Filing Discloses Material Internal-Control Weaknesses",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-7-225328092.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-07T22:53:28Z"
         },
         {
           "title": "Not Nvidia. Not Broadcom. This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027.",
@@ -418,8 +392,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 0.0,
-          "price": 1234000.0,
+          "change_pct": -0.16,
+          "price": 1232000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +401,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": -0.38,
-          "price": 184800.0,
+          "change_pct": -0.4,
+          "price": 184750.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +410,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -3.21,
-          "price": 9814.0,
+          "change_pct": -3.79,
+          "price": 9756.0,
           "currency": "JPY"
         },
         {
@@ -508,8 +482,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 0.0,
-        "price": 1234000.0,
+        "change_pct": -0.16,
+        "price": 1232000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +491,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": -0.38,
-        "price": 184800.0,
+        "change_pct": -0.4,
+        "price": 184750.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +500,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -3.21,
-        "price": 9814.0,
+        "change_pct": -3.79,
+        "price": 9756.0,
         "currency": "JPY"
       },
       {
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 46850.03,
-      "change_pct": 0.95
+      "price": 46852.59,
+      "change_pct": 0.96
     },
     {
       "label": "Gold",
-      "price": 3789.9,
-      "change_pct": 0.17
+      "price": 3787.9,
+      "change_pct": 0.12
     },
     {
       "label": "Nasdaq100",

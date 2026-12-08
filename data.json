@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-08T02:42:07+00:00",
-  "as_of_local": "2026-12-08 02:42:07 UTC",
+  "as_of_utc": "2026-12-08T02:47:23+00:00",
+  "as_of_local": "2026-12-08 02:47:23 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "MRVL"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -229,34 +231,6 @@
       ]
     },
     {
-      "symbol": "MRVL",
-      "name": "Marvell Technology",
-      "price": 146.71,
-      "previous_close": 151.91,
-      "change_pct": -3.42,
-      "market_cap": 132035778422.33276,
-      "headlines": [
-        {
-          "title": "2 AI Stocks to Buy After Earnings: MRVL, NTAP",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/2-ai-stocks-buy-earnings-225000309.html",
-          "publisher": "Zacks",
-          "published": "2026-12-07T22:50:00Z"
-        },
-        {
-          "title": "Even Elon Musk Can\u2019t Beat the Market: Inside the Collapsed Tesla-SpaceX Merger",
-          "url": "https://www.barrons.com/articles/elon-musk-tesla-spacex-stock-merger-e5dd65a3?siteid=yhoof2&yptr=yahoo",
-          "publisher": "Barrons.com",
-          "published": "2026-12-07T21:40:00Z"
-        },
-        {
-          "title": "Tesla, SpaceX, Nvidia, Oracle, CoreWeave, Coinbase, and More Stocks That Explain Today\u2019s Market",
-          "url": "https://www.barrons.com/articles/stock-movers-f82f4495?siteid=yhoof2&yptr=yahoo",
-          "publisher": "Barrons.com",
-          "published": "2026-12-07T21:26:00Z"
-        }
-      ]
-    },
-    {
       "symbol": "NXPI",
       "name": "NXP Semiconductors",
       "price": 258.26,
@@ -427,8 +401,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": -0.43,
-          "price": 184700.0,
+          "change_pct": -0.49,
+          "price": 184600.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +410,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -5.5,
-          "price": 9582.0,
+          "change_pct": -4.68,
+          "price": 9665.0,
           "currency": "JPY"
         },
         {
@@ -517,8 +491,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": -0.43,
-        "price": 184700.0,
+        "change_pct": -0.49,
+        "price": 184600.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +500,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -5.5,
-        "price": 9582.0,
+        "change_pct": -4.68,
+        "price": 9665.0,
         "currency": "JPY"
       },
       {
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 47170.01,
-      "change_pct": 1.64
+      "price": 46899.06,
+      "change_pct": 1.06
     },
     {
       "label": "Gold",
-      "price": 3811.4,
-      "change_pct": 0.74
+      "price": 3814.0,
+      "change_pct": 0.81
     },
     {
       "label": "Nasdaq100",

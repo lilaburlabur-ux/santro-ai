@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-08T15:57:01+00:00",
+  "as_of": "2026-12-08T16:02:15+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -11,11 +11,11 @@
    "rank": 1,
    "ticker": "SAIL",
    "company": "SailPoint, Inc.",
-   "move_pct": 13.79,
-   "price": 26.82,
-   "volume": 9952977,
+   "move_pct": 10.99,
+   "price": 26.16,
+   "volume": 10483338,
    "volume_vs_avg": "~2x",
-   "heat_score": 83,
+   "heat_score": 74,
    "direction": "up",
    "why": "SailPoint Inc (SAIL) Q3 2027 Earnings Call Highlights: AI-Driven ARR Tops $120 Million Ahead of ...",
    "catalyst_type": "earnings",
@@ -27,9 +27,9 @@
    "rank": 2,
    "ticker": "OKTA",
    "company": "Okta Inc",
-   "move_pct": 9.89,
-   "price": 229.38,
-   "volume": 1876391,
+   "move_pct": 10.05,
+   "price": 229.71,
+   "volume": 1932322,
    "volume_vs_avg": "~0.4x",
    "heat_score": 62,
    "direction": "up",
@@ -43,9 +43,9 @@
    "rank": 3,
    "ticker": "CSCO",
    "company": "Cisco Systems Inc",
-   "move_pct": 5.69,
-   "price": 116.94,
-   "volume": 6146563,
+   "move_pct": 5.66,
+   "price": 116.9,
+   "volume": 6820955,
    "volume_vs_avg": "~0.3x",
    "heat_score": 36,
    "direction": "up",
@@ -54,22 +54,6 @@
    "source_url": "https://finance.yahoo.com/technology/articles/comcast-business-named-cisco-global-150000398.html",
    "published": "2026-12-08T15:00:00+00:00",
    "sector": "Chip Equipment & AI Hardware"
-  },
-  {
-   "rank": 4,
-   "ticker": "NET",
-   "company": "Cloudflare Inc",
-   "move_pct": 5.16,
-   "price": 380.99,
-   "volume": 1318265,
-   "volume_vs_avg": "~0.3x",
-   "heat_score": 35,
-   "direction": "up",
-   "why": "Cloudflare, Nebius Partner on Enterprise AI Deployment",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/technology/ai/articles/cloudflare-nebius-partner-enterprise-ai-145352951.html",
-   "published": "2026-12-08T14:53:52+00:00",
-   "sector": "Cybersecurity"
   }
  ]
 }

@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-08T22:00:58+00:00",
-  "as_of_local": "2026-12-08 22:00:58 UTC",
+  "as_of_utc": "2026-12-08T22:05:58+00:00",
+  "as_of_local": "2026-12-08 22:05:58 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "MRVL"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -227,6 +225,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-short-seller-report-211024261.html",
           "publisher": "Simply Wall St.",
           "published": "2026-12-07T21:10:24Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MRVL",
+      "name": "Marvell Technology",
+      "price": 146.79,
+      "previous_close": 146.71,
+      "change_pct": 0.05,
+      "market_cap": 132107764577.66724,
+      "headlines": [
+        {
+          "title": "Broadcom vs. Marvell Technology: Which Stock Is a Better Buy for 2027?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-vs-marvell-technology-stock-194101491.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-08T19:41:01Z"
+        },
+        {
+          "title": "Marvell Takes Aim at Credo's Cable Business",
+          "url": "https://finance.yahoo.com/technology/articles/marvell-takes-aim-credos-cable-173011119.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-12-08T17:30:11Z"
+        },
+        {
+          "title": "Marvell (MRVL) Stock Looks Pricey Following Its Ethernet AI Network Pivot",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-mrvl-stock-looks-pricey-171654404.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-08T17:16:54Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 47382.75,
-      "change_pct": -0.04
+      "price": 47332.11,
+      "change_pct": -0.15
     },
     {
       "label": "Gold",
-      "price": 3781.9,
-      "change_pct": -0.08
+      "price": 3783.9,
+      "change_pct": -0.02
     },
     {
       "label": "Nasdaq100",

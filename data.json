@@ -1,11 +1,37 @@
 {
-  "as_of_utc": "2026-12-08T10:30:55+00:00",
-  "as_of_local": "2026-12-08 10:30:55 UTC",
+  "as_of_utc": "2026-12-08T10:36:02+00:00",
+  "as_of_local": "2026-12-08 10:36:02 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "NVDA"
-  ],
+  "errors": [],
   "stocks": [
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "price": 130.87,
+      "previous_close": 138.81,
+      "change_pct": -5.72,
+      "market_cap": 3160117772094.7266,
+      "headlines": [
+        {
+          "title": "Wall Street is sorting the AI trade by who can pay for it",
+          "url": "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-07T22:22:10Z"
+        },
+        {
+          "title": "What Vance's call for stronger export controls could mean for open source AI",
+          "url": "https://finance.yahoo.com/video/what-vances-call-for-stronger-export-controls-could-mean-for-open-source-ai-214054553.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-07T21:40:54Z"
+        },
+        {
+          "title": "Wall Street is getting pickier about the AI build-out. Here's how.",
+          "url": "https://finance.yahoo.com/video/wall-street-is-getting-pickier-about-the-ai-build-out-heres-how-213821210.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-07T21:38:21Z"
+        }
+      ]
+    },
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
@@ -77,16 +103,16 @@
           "published": "2026-12-07T13:28:23Z"
         },
         {
+          "title": "The Stock Market Is Doing Something Witnessed Only 2 Times in 155 Years -- and History Is Very Clear About What May Happen in 2027.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-doing-something-witnessed-102202811.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-08T10:22:02Z"
+        },
+        {
           "title": "Micron Should Buy Back Entire Company, Investor Says \u2014 Traders Eye Fresh Repurchase With Chips Act Restrictions Expiring",
           "url": "https://finance.yahoo.com/markets/stocks/articles/micron-buy-back-entire-company-091849451.html",
           "publisher": "Stocktwits",
           "published": "2026-12-08T09:18:49Z"
-        },
-        {
-          "title": "Top 3 Growth Stocks With Revenue Growth Up To 59%",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/top-3-growth-stocks-revenue-091028151.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-08T09:10:28Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 47507.37,
-      "change_pct": 0.22
+      "price": 47502.24,
+      "change_pct": 0.21
     },
     {
       "label": "Gold",
-      "price": 3806.1,
-      "change_pct": 0.56
+      "price": 3806.6,
+      "change_pct": 0.58
     },
     {
       "label": "Nasdaq100",

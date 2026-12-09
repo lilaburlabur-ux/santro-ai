@@ -4,8 +4,8 @@ Signed file: `QCOM.research.09.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $156.70 (2026-12-09, ~15-min delayed) |
-| Market cap | $167.67B |
+| Current price | $154.99 (2026-12-09, ~15-min delayed) |
+| Market cap | $165.84B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, mixed fundamentals, value: reasonable, risk: high. |
@@ -15,11 +15,11 @@ Signed file: `QCOM.research.09.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-7.92%) with negative half-year (-22.88%). |
-| Fresh setup quality | Poor / broken | -36.65% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-8.96%) with negative half-year (-18.04%). |
+| Fresh setup quality | Poor / broken | -37.34% from 52w high — base needs to rebuild. |
 | Fundamental quality | Mixed | Profit margin 31.61%, revenue growth -8.40%. |
-| Value attractiveness | Reasonable | Forward P/E 12.90, EV/Sales 4.08. |
-| Risk level | High | Beta 1.73, ATR 5.4% of price, short float 3.73%. |
+| Value attractiveness | Reasonable | Forward P/E 12.76, EV/Sales 4.08. |
+| Risk level | High | Beta 1.73, ATR 5.3% of price, short float 3.73%. |
 
 **Bottom line:** Low technical momentum, mixed fundamentals, value: reasonable, risk: high.
 
@@ -36,30 +36,30 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 
 | Headline | Source | Date |
 |---|---|---|
-| The smartphone and PC market will continue to collapse in 2027 | Yahoo Finance | 2026-12-08 |
-| Top 3 AI Stocks With Revenue Growth Up To 21% | Simply Wall St. | 2026-12-09 |
-| Qualcomm’s Handset Revenue Fell 26%. Now Phones Will “Continue to Collapse in 2027” | TIKR | 2026-12-08 |
-| QUALCOMM (QCOM) Could Be 16% Undervalued As AI Data Center Hopes Build | Simply Wall St. | 2026-12-08 |
+| Applied Materials vs. Qualcomm: Which Stock Is a Better Buy for 2027? | Motley Fool | 2026-12-09 |
+| Photronics Sinks 22% on Weak Outlook as CEO Blames “Tight Memory Conditions” | TIKR | 2026-12-09 |
+| Should You Buy Qualcomm Stock Now Or Wait? | Trefis | 2026-12-09 |
+| TSM vs. Qualcomm: Which Chip Stock Has More Growth Potential? | Zacks | 2026-12-09 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $156.70; 52w high $247.37 (-36.65%); 52w low $122.27 (+28.16%) |
-| Trend | -7.92% vs SMA200, -8.46% vs SMA50, -5.65% vs SMA20 |
-| Momentum | RSI(14) 42.4 (neutral) |
-| Volatility | ATR(14) 8.39 (~5.4% of price); beta 1.73 |
-| Setup perspective | -36.65% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $154.99; 52w high $247.37 (-37.34%); 52w low $122.27 (+26.77%) |
+| Trend | -8.96% vs SMA200, -9.15% vs SMA50, -6.18% vs SMA20 |
+| Momentum | RSI(14) 41.4 (neutral) |
+| Volatility | ATR(14) 8.16 (~5.3% of price); beta 1.73 |
+| Setup perspective | -37.34% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | -7.7% |
-| Month | -4.7% |
-| Quarter | -10.7% |
-| Half Y | -22.9% |
-| 1Y | -8.5% |
-| YTD | -7.5% |
+| Week | -6.4% |
+| Month | -9.1% |
+| Quarter | -11.9% |
+| Half Y | -18.0% |
+| 1Y | -9.7% |
+| YTD | -8.5% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 | Revenue (ttm) | $43.12B | Revenue growth -8.40% y/y |
 | Profitability | Gross 53.10%, operating 20.85%, net 31.61% | ROA 10.13%, ROE 52.81% |
 | Balance sheet | Cash $7.68B, debt $15.99B | Current ratio 1.86, debt/equity 52.60 |
-| Valuation | P/E 12.34, forward P/E 12.90, P/S 3.89, P/B 5.53 | EV/Sales 4.08, EV/EBITDA 16.57 |
+| Valuation | P/E 12.15, forward P/E 12.76, P/S 3.85, P/B 5.47 | EV/Sales 4.08, EV/EBITDA 16.57 |
 | Growth expectations | Earnings growth —, EPS q/q — | Analyst mean target $185.43 (28 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 | NORGES BANK | 16,209,022 | 1.51% | 2026-06-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 1.73, ATR 5.4% of price, short float 3.73%. Size positions accordingly.
+- **Volatility risk:** Beta 1.73, ATR 5.3% of price, short float 3.73%. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
@@ -111,21 +111,21 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $156.70 | EV/Sales | 4.08 |
-| Market cap | $167.67B | EV/EBITDA | 16.57 |
+| Price | $154.99 | EV/Sales | 4.08 |
+| Market cap | $165.84B | EV/EBITDA | 16.57 |
 | Beta | 1.73 | Gross margin | 53.10% |
-| RSI(14) | 42.4 | Operating margin | 20.85% |
-| ATR(14) | 8.39 | Profit margin | 31.61% |
-| SMA20 dist | -5.65% | ROA | 10.13% |
-| SMA50 dist | -8.46% | ROE | 52.81% |
-| SMA200 dist | -7.92% | Revenue (ttm) | $43.12B |
+| RSI(14) | 41.4 | Operating margin | 20.85% |
+| ATR(14) | 8.16 | Profit margin | 31.61% |
+| SMA20 dist | -6.18% | ROA | 10.13% |
+| SMA50 dist | -9.15% | ROE | 52.81% |
+| SMA200 dist | -8.96% | Revenue (ttm) | $43.12B |
 | 52W high | $247.37 | Revenue growth y/y | -8.40% |
 | 52W low | $122.27 | Inst. ownership | 82.09% |
-| P/E (ttm) | 12.34 | Insider ownership | 0.14% |
-| Forward P/E | 12.90 | Short float | 3.73% |
-| PEG (trailing) | — | Avg volume | 13,245,521 |
-| P/S | 3.89 | Employees | 57,000 |
-| P/B | 5.53 | Analyst rec (1=buy..5=sell) | 2.6 |
+| P/E (ttm) | 12.15 | Insider ownership | 0.14% |
+| Forward P/E | 12.76 | Short float | 3.73% |
+| PEG (trailing) | — | Avg volume | 13,220,815 |
+| P/S | 3.85 | Employees | 57,000 |
+| P/B | 5.47 | Analyst rec (1=buy..5=sell) | 2.6 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

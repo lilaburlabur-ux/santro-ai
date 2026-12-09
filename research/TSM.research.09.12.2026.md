@@ -4,8 +4,8 @@ Signed file: `TSM.research.09.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $337.64 (2026-12-09, ~15-min delayed) |
-| Market cap | $1.75T |
+| Current price | $334.05 (2026-12-09, ~15-min delayed) |
+| Market cap | $1.73T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, strong fundamentals, value: reasonable, risk: high. |
@@ -15,11 +15,11 @@ Signed file: `TSM.research.09.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-16.02%) with negative half-year (-20.70%). |
-| Fresh setup quality | Poor / broken | -30.50% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-16.87%) with negative half-year (-17.86%). |
+| Fresh setup quality | Poor / broken | -31.24% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 51.12%, revenue growth 50.90%. |
-| Value attractiveness | Reasonable | Forward P/E 14.42, EV/Sales 2.25. |
-| Risk level | High | Beta 1.24, ATR 5.7% of price, short float 0.69%. |
+| Value attractiveness | Reasonable | Forward P/E 14.27, EV/Sales 2.25. |
+| Risk level | High | Beta 1.24, ATR 5.6% of price, short float 0.69%. |
 
 **Bottom line:** Low technical momentum, strong fundamentals, value: reasonable, risk: high.
 
@@ -36,30 +36,30 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 
 | Headline | Source | Date |
 |---|---|---|
-| Taiwan Semiconductor Manufacturing (TSM) Stock Looks Like a Modest Bargain on Cash Flow | Simply Wall St. | 2026-12-08 |
-| Nvidia Stock Is “Not Coming Back,” Warns Dan Nathan. Gene Munster Sees 80% Growth. Who’s Right? | TIKR | 2026-12-08 |
-| Prediction: This Is What Nvidia Stock Will Do Over the Next 5 Years Based on Its $390 Billion in Supply Commitments | Motley Fool | 2026-12-08 |
-| Citi sees 77% upside in TSMC after Arizona milestone | TheStreet | 2026-12-08 |
+| Opinion: Nvidia “May Not Grow 75% Next Year,” per Gil Luria. 50% Would Still Be a Monster Year | TIKR | 2026-12-09 |
+| Top China Tech Plays Worth Adding to Your Portfolio in 2027 | Zacks | 2026-12-09 |
+| Below $124, Nvidia Would Erase “One of the Biggest Market Days of All Time.” Here’s Where It Trades Now | TIKR | 2026-12-09 |
+| ‘They’re Going to Come Back to NVIDIA,’ Says Deepwater’s Gene Munster. The Stock Is Up 2% on Its 10-Q Deadline Day. Here’s What It Means for a 65-Year-Old With $150,000 in NVIDIA | 24/7 Wall St. | 2026-12-09 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $337.64; 52w high $485.80 (-30.50%); 52w low $274.80 (+22.87%) |
-| Trend | -16.02% vs SMA200, -16.55% vs SMA50, -7.70% vs SMA20 |
-| Momentum | RSI(14) 39.5 (neutral) |
-| Volatility | ATR(14) 19.33 (~5.7% of price); beta 1.24 |
-| Setup perspective | -30.50% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $334.05; 52w high $485.80 (-31.24%); 52w low $274.80 (+21.56%) |
+| Trend | -16.87% vs SMA200, -16.93% vs SMA50, -7.90% vs SMA20 |
+| Momentum | RSI(14) 38.7 (neutral) |
+| Volatility | ATR(14) 18.61 (~5.6% of price); beta 1.24 |
+| Setup perspective | -31.24% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | -10.8% |
-| Month | -10.1% |
-| Quarter | -22.2% |
-| Half Y | -20.7% |
-| 1Y | +15.8% |
-| YTD | +6.5% |
+| Week | -9.9% |
+| Month | -14.0% |
+| Quarter | -21.7% |
+| Half Y | -17.9% |
+| 1Y | +11.8% |
+| YTD | +5.3% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 | Revenue (ttm) | $4.94T | Revenue growth 50.90% y/y |
 | Profitability | Gross 65.85%, operating 57.96%, net 51.12% | ROA 20.58%, ROE 41.86% |
 | Balance sheet | Cash $4.02T, debt $1.07T | Current ratio 2.58, debt/equity 15.19 |
-| Valuation | P/E 22.08, forward P/E 14.42, P/S 0.35, P/B 64.85 | EV/Sales 2.25, EV/EBITDA 3.08 |
+| Valuation | P/E 21.85, forward P/E 14.27, P/S 0.35, P/B 64.16 | EV/Sales 2.25, EV/EBITDA 3.08 |
 | Growth expectations | Earnings growth 68.70%, EPS q/q 68.70% | Analyst mean target $590.09 (20 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 | Price (T.Rowe) Associates Inc | 12,370,378 | 0.24% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 1.24, ATR 5.7% of price, short float 0.69%. Size positions accordingly.
+- **Volatility risk:** Beta 1.24, ATR 5.6% of price, short float 0.69%. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
@@ -111,21 +111,21 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $337.64 | EV/Sales | 2.25 |
-| Market cap | $1.75T | EV/EBITDA | 3.08 |
+| Price | $334.05 | EV/Sales | 2.25 |
+| Market cap | $1.73T | EV/EBITDA | 3.08 |
 | Beta | 1.24 | Gross margin | 65.85% |
-| RSI(14) | 39.5 | Operating margin | 57.96% |
-| ATR(14) | 19.33 | Profit margin | 51.12% |
-| SMA20 dist | -7.70% | ROA | 20.58% |
-| SMA50 dist | -16.55% | ROE | 41.86% |
-| SMA200 dist | -16.02% | Revenue (ttm) | $4.94T |
+| RSI(14) | 38.7 | Operating margin | 57.96% |
+| ATR(14) | 18.61 | Profit margin | 51.12% |
+| SMA20 dist | -7.90% | ROA | 20.58% |
+| SMA50 dist | -16.93% | ROE | 41.86% |
+| SMA200 dist | -16.87% | Revenue (ttm) | $4.94T |
 | 52W high | $485.80 | Revenue growth y/y | 50.90% |
 | 52W low | $274.80 | Inst. ownership | 15.42% |
-| P/E (ttm) | 22.08 | Insider ownership | 0.02% |
-| Forward P/E | 14.42 | Short float | 0.69% |
-| PEG (trailing) | — | Avg volume | 13,738,737 |
+| P/E (ttm) | 21.85 | Insider ownership | 0.02% |
+| Forward P/E | 14.27 | Short float | 0.69% |
+| PEG (trailing) | — | Avg volume | 13,837,776 |
 | P/S | 0.35 | Employees | 76,907 |
-| P/B | 64.85 | Analyst rec (1=buy..5=sell) | — |
+| P/B | 64.16 | Analyst rec (1=buy..5=sell) | — |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

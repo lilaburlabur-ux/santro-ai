@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-09T14:00:01+00:00",
+  "as_of": "2026-12-09T14:14:53+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -11,8 +11,8 @@
    "rank": 1,
    "ticker": "AVAV",
    "company": "AeroVironment Inc",
-   "move_pct": 16.09,
-   "price": 121.48,
+   "move_pct": 17.57,
+   "price": 123.03,
    "volume": 2083000,
    "volume_vs_avg": "~2x",
    "heat_score": 86,
@@ -27,16 +27,16 @@
    "rank": 2,
    "ticker": "SAIL",
    "company": "SailPoint, Inc.",
-   "move_pct": -6.07,
-   "price": 24.6,
+   "move_pct": -6.45,
+   "price": 24.5,
    "volume": 25786300,
    "volume_vs_avg": "~5x",
-   "heat_score": 62,
+   "heat_score": 48,
    "direction": "down",
-   "why": "RBC Raises Price Target on SailPoint to $30 From $22, Keeps Outperform Rating",
-   "catalyst_type": "analyst_action",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/rbc-raises-price-target-sailpoint-113406007.html",
-   "published": "2026-12-09T11:34:06+00:00",
+   "why": "Moving down 6.5% on ~5x average volume with no fresh headline this cycle \u2014 attention without a story.",
+   "catalyst_type": "no_news_mover",
+   "source_url": "",
+   "published": "",
    "sector": "Cybersecurity"
   }
  ]

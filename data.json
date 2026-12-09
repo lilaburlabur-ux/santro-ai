@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-09T10:25:21+00:00",
-  "as_of_local": "2026-12-09 10:25:21 UTC",
+  "as_of_utc": "2026-12-09T10:30:18+00:00",
+  "as_of_local": "2026-12-09 10:30:18 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "MU"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -14,6 +12,12 @@
       "change_pct": -0.77,
       "market_cap": 3135729434738.159,
       "headlines": [
+        {
+          "title": "Nvidia's legal headache may only be beginning: Expert",
+          "url": "https://finance.yahoo.com/markets/article/nvidias-legal-headache-may-only-be-beginning-expert-193726679.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-08T19:37:26Z"
+        },
         {
           "title": "Nvidia's Enron problem: Why JPMorgan says the comparison goes too far",
           "url": "https://finance.yahoo.com/markets/stocks/article/nvidias-enron-problem-why-jpmorgan-says-the-comparison-goes-too-far-101624681.html",
@@ -25,12 +29,6 @@
           "url": "https://finance.yahoo.com/technology/article/justice-department-indicts-chinese-executive-in-nvidia-chip-smuggling-case-174533464.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-08T17:45:33Z"
-        },
-        {
-          "title": "The next big trade may have nothing to do with AI",
-          "url": "https://finance.yahoo.com/markets/article/the-next-big-trade-may-have-nothing-to-do-with-ai-200000807.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-08T20:00:00Z"
         }
       ]
     },
@@ -87,6 +85,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-filing-deadline-093155871.html",
           "publisher": "Investing.com",
           "published": "2026-12-09T09:31:55Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "price": 665.15,
+      "previous_close": 678.12,
+      "change_pct": -1.91,
+      "market_cap": 754901586000.3073,
+      "headlines": [
+        {
+          "title": "The next big trade may have nothing to do with AI",
+          "url": "https://finance.yahoo.com/markets/article/the-next-big-trade-may-have-nothing-to-do-with-ai-200000807.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-08T20:00:00Z"
+        },
+        {
+          "title": "Sandisk\u2019s CEO: DRAM Is \u201c20 to 40x More Expensive Than NAND.\u201d Good News for Sandisk, Less So for Micron",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-ceo-dram-20-40x-102406712.html",
+          "publisher": "TIKR",
+          "published": "2026-12-09T10:24:06Z"
+        },
+        {
+          "title": "Micron Promises \u201cStrong Shareholder Return Starting December 9.\u201d Can a $250 Billion Builder Afford It?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-promises-strong-shareholder-return-100154899.html",
+          "publisher": "TIKR",
+          "published": "2026-12-09T10:01:54Z"
         }
       ]
     },
@@ -383,8 +409,8 @@
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": -1.91,
+          "price": 665.15,
           "currency": "USD"
         },
         {
@@ -473,8 +499,8 @@
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": -1.91,
+        "price": 665.15,
         "currency": "USD"
       },
       {
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 48733.86,
-      "change_pct": 3.04
+      "price": 48648.82,
+      "change_pct": 2.86
     },
     {
       "label": "Gold",
-      "price": 3806.1,
-      "change_pct": 0.24
+      "price": 3804.7,
+      "change_pct": 0.2
     },
     {
       "label": "Nasdaq100",

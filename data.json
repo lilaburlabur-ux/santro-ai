@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-09T01:03:59+00:00",
-  "as_of_local": "2026-12-09 01:03:59 UTC",
+  "as_of_utc": "2026-12-09T01:19:01+00:00",
+  "as_of_local": "2026-12-09 01:19:01 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -69,6 +69,12 @@
       "market_cap": 1489563463074.6,
       "headlines": [
         {
+          "title": "Your $300,000 in VGT Holds $140,505 in Apple, Microsoft and Nvidia",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/300-000-vgt-holds-140-010313596.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-09T01:03:13Z"
+        },
+        {
           "title": "Nvidia, Micron, SpaceX, Tesla, Charter, Toll Brothers, and More Stocks That Explain Today\u2019s Market",
           "url": "https://www.barrons.com/articles/nvidia-amd-bloom-spacex-gamestop-and-more-stocks-that-explain-todays-market-d7807206?siteid=yhoof2&yptr=yahoo",
           "publisher": "Barrons.com",
@@ -79,12 +85,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/adobe-broadcom-stock-rebound-q4-213000861.html",
           "publisher": "Zacks",
           "published": "2026-12-08T21:30:00Z"
-        },
-        {
-          "title": "Nvidia stock posts 5th day of losses as Trump defends company, chip sector rebound fades",
-          "url": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-4-day-losing-streak-as-trump-defends-company-chip-sector-rises-133924753.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-08T13:38:34Z"
         }
       ]
     },
@@ -215,16 +215,16 @@
           "published": "2026-12-08T20:37:02Z"
         },
         {
+          "title": "How to Play the Selloff in Arm Stock as OpenAI Sends Tech Names Into a Spiral",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/play-selloff-arm-stock-openai-190620979.html",
+          "publisher": "Barchart",
+          "published": "2026-12-08T19:06:20Z"
+        },
+        {
           "title": "Arm Dropped 10% in a Week as Hunterbrook Claims SoftBank Is \u201cPropping Up\u201d Arm. Time to Sell, or Load Up?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/arm-dropped-10-week-hunterbrook-105716009.html",
           "publisher": "TIKR",
           "published": "2026-12-08T10:57:16Z"
-        },
-        {
-          "title": "What Arm Holdings Short Seller Report Means For Shareholders",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-short-seller-report-211024261.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-07T21:10:24Z"
         }
       ]
     },
@@ -418,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": -1.81,
-          "price": 1247000.0,
+          "change_pct": -2.28,
+          "price": 1241000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": -2.03,
-          "price": 183200.0,
+          "change_pct": -2.35,
+          "price": 182600.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -3.74,
-          "price": 9570.0,
+          "change_pct": -4.86,
+          "price": 9459.0,
           "currency": "JPY"
         },
         {
@@ -508,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": -1.81,
-        "price": 1247000.0,
+        "change_pct": -2.28,
+        "price": 1241000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": -2.03,
-        "price": 183200.0,
+        "change_pct": -2.35,
+        "price": 182600.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -3.74,
-        "price": 9570.0,
+        "change_pct": -4.86,
+        "price": 9459.0,
         "currency": "JPY"
       },
       {
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 47409.13,
-      "change_pct": 0.01
+      "price": 47488.05,
+      "change_pct": 0.18
     },
     {
       "label": "Gold",
-      "price": 3794.1,
-      "change_pct": 0.25
+      "price": 3776.2,
+      "change_pct": -0.23
     },
     {
       "label": "Nasdaq100",

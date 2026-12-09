@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-09T13:54:50+00:00",
+  "as_of": "2026-12-09T14:00:01+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -11,11 +11,11 @@
    "rank": 1,
    "ticker": "AVAV",
    "company": "AeroVironment Inc",
-   "move_pct": 14.68,
-   "price": 120.0,
+   "move_pct": 16.09,
+   "price": 121.48,
    "volume": 2083000,
    "volume_vs_avg": "~2x",
-   "heat_score": 84,
+   "heat_score": 86,
    "direction": "up",
    "why": "Premarket movers: Lululemon plunges; AeroVironment, Synopsys jump",
    "catalyst_type": "momentum_narrative",

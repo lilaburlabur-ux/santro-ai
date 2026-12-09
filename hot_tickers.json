@@ -1,43 +1,10 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-09T14:14:53+00:00",
+  "as_of": "2026-12-09T14:30:12+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
  },
- "hot_tickers": [
-  {
-   "rank": 1,
-   "ticker": "AVAV",
-   "company": "AeroVironment Inc",
-   "move_pct": 17.57,
-   "price": 123.03,
-   "volume": 2083000,
-   "volume_vs_avg": "~2x",
-   "heat_score": 86,
-   "direction": "up",
-   "why": "Premarket movers: Lululemon plunges; AeroVironment, Synopsys jump",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-lululemon-plunges-aerovironment-123635883.html",
-   "published": "2026-12-09T12:36:35+00:00",
-   "sector": "Applied AI: Industrial, Defense & Vertical"
-  },
-  {
-   "rank": 2,
-   "ticker": "SAIL",
-   "company": "SailPoint, Inc.",
-   "move_pct": -6.45,
-   "price": 24.5,
-   "volume": 25786300,
-   "volume_vs_avg": "~5x",
-   "heat_score": 48,
-   "direction": "down",
-   "why": "Moving down 6.5% on ~5x average volume with no fresh headline this cycle \u2014 attention without a story.",
-   "catalyst_type": "no_news_mover",
-   "source_url": "",
-   "published": "",
-   "sector": "Cybersecurity"
-  }
- ]
+ "hot_tickers": []
 }

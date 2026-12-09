@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-09T12:42:58+00:00",
-  "as_of_local": "2026-12-09 12:42:58 UTC",
+  "as_of_utc": "2026-12-09T12:47:54+00:00",
+  "as_of_local": "2026-12-09 12:47:54 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -75,16 +75,16 @@
           "published": "2026-12-09T09:17:41Z"
         },
         {
+          "title": "Premarket movers: Lululemon plunges; AeroVironment, Synopsys jump",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-lululemon-plunges-aerovironment-123635883.html",
+          "publisher": "Investing.com",
+          "published": "2026-12-09T12:36:35Z"
+        },
+        {
           "title": "Own Astera Labs? Broadcom's Results May Move Your Shares",
           "url": "https://finance.yahoo.com/markets/stocks/articles/own-astera-labs-broadcoms-results-114104349.html",
           "publisher": "Trefis",
           "published": "2026-12-09T11:41:04Z"
-        },
-        {
-          "title": "AI Chips Today - Digital Realty Expands AI Infrastructure in Germany's Rhine-Ruhr Region",
-          "url": "https://finance.yahoo.com/technology/ai/articles/ai-chips-today-digital-realty-113730977.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-09T11:37:30Z"
         }
       ]
     },
@@ -97,6 +97,12 @@
       "market_cap": 754901586000.3073,
       "headlines": [
         {
+          "title": "Prediction: Micron Stock Will Soar After Dec. 17.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-micron-stock-soar-dec-124002573.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-09T12:40:02Z"
+        },
+        {
           "title": "Analysts Pick Their Top 10 Stocks For 2027 \u2014 And They're All Tech",
           "url": "https://www.investors.com/etfs-and-funds/sectors/sp500-analysts-pick-their-top-10-stocks-for-2027-and-theyre-all-tech/?src=A00220&yptr=yahoo",
           "publisher": "Investor's Business Daily",
@@ -107,12 +113,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/micron-cfo-construction-approaching-around-120535710.html",
           "publisher": "TIKR",
           "published": "2026-12-09T12:05:35Z"
-        },
-        {
-          "title": "Micron Stock Joins AI Rivals Trapped In the Nvidia Danger Zone",
-          "url": "https://www.barrons.com/articles/micron-stock-ai-rivals-nvidia-524df939?siteid=yhoof2&yptr=yahoo",
-          "publisher": "Barrons.com",
-          "published": "2026-12-09T11:42:00Z"
         }
       ]
     },
@@ -321,6 +321,12 @@
       "market_cap": 5317878226.261505,
       "headlines": [
         {
+          "title": "Premarket movers: Lululemon plunges; AeroVironment, Synopsys jump",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-lululemon-plunges-aerovironment-123635883.html",
+          "publisher": "Investing.com",
+          "published": "2026-12-09T12:36:35Z"
+        },
+        {
           "title": "AeroVironment Stock Jumps After Earnings. The Military Still Needs New Technology.",
           "url": "https://www.barrons.com/articles/aerovironment-earnings-stock-price-b49412a4?siteid=yhoof2&yptr=yahoo",
           "publisher": "Barrons.com",
@@ -331,12 +337,6 @@
           "url": "https://www.barrons.com/articles/stock-movers-2ef8674b?siteid=yhoof2&yptr=yahoo",
           "publisher": "Barrons.com",
           "published": "2026-12-09T11:35:00Z"
-        },
-        {
-          "title": "Stocks to Watch: Nvidia, ASML, Lululemon",
-          "url": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026/card/stocks-to-watch-nvidia-asml-lululemon-B0cdNlOYbz9CYTBtm6h1?siteid=yhoof2&yptr=yahoo",
-          "publisher": "The Wall Street Journal",
-          "published": "2026-12-09T10:47:32Z"
         }
       ]
     },
@@ -401,8 +401,8 @@
     {
       "symbol": "DRAM",
       "name": "Roundhill Memory ETF",
-      "price": 39.82,
-      "change_pct": 0.66,
+      "price": null,
+      "change_pct": 0.0,
       "holdings": [
         {
           "symbol": "MU",
@@ -491,8 +491,8 @@
   "etf": {
     "symbol": "DRAM",
     "name": "Roundhill Memory ETF",
-    "price": 39.82,
-    "change_pct": 0.66,
+    "price": null,
+    "change_pct": 0.0,
     "holdings": [
       {
         "symbol": "MU",
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 49466.61,
-      "change_pct": 4.59
+      "price": 49305.53,
+      "change_pct": 4.25
     },
     {
       "label": "Gold",
-      "price": 3798.2,
-      "change_pct": 0.03
+      "price": 3799.0,
+      "change_pct": 0.05
     },
     {
       "label": "Nasdaq100",

@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-09T08:18:39+00:00",
+  "as_of": "2026-12-09T08:33:51+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -89,38 +89,6 @@
   },
   {
    "rank": 6,
-   "ticker": "AVAV",
-   "company": "AeroVironment Inc",
-   "move_pct": 5.07,
-   "price": 104.64,
-   "volume": 2083000,
-   "volume_vs_avg": "~2x",
-   "heat_score": 41,
-   "direction": "up",
-   "why": "Cathie Wood\u2019s ARK Invest Adds To AVAV Stake \u2013 Drone Maker Raises FY27 Outlook, Reports $2B Backlog",
-   "catalyst_type": "earnings",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-invest-adds-042207592.html",
-   "published": "2026-12-09T04:22:07+00:00",
-   "sector": "Applied AI: Industrial, Defense & Vertical"
-  },
-  {
-   "rank": 7,
-   "ticker": "SNOW",
-   "company": "Snowflake Inc",
-   "move_pct": 5.57,
-   "price": 298.28,
-   "volume": 5793100,
-   "volume_vs_avg": "~1.1x",
-   "heat_score": 40,
-   "direction": "up",
-   "why": "Is Snowflake (SNOW) Fully Valued Following Its CFO Change And Third Quarter Results?",
-   "catalyst_type": "earnings",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/snowflake-snow-fully-valued-following-042345174.html",
-   "published": "2026-12-09T04:23:45+00:00",
-   "sector": "AI Applications & Data Software"
-  },
-  {
-   "rank": 8,
    "ticker": "SPCX",
    "company": "SpaceX",
    "move_pct": 5.41,
@@ -129,10 +97,10 @@
    "volume_vs_avg": "~0.8x",
    "heat_score": 38,
    "direction": "up",
-   "why": "SpaceX Targets 10-Gigawatt AI Expansion, Cites Valuation Gap in Dropped Tesla Deal",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/technology/ai/articles/spacex-targets-10-gigawatt-ai-071212462.html",
-   "published": "2026-12-09T07:12:12+00:00",
+   "why": "Blue Origin Raises Over $10 Billion at a $140 Billion-Plus Valuation. SpaceX Is Worth About $1.8 Trillion",
+   "catalyst_type": "financing",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/blue-origin-raises-over-10-075016708.html",
+   "published": "2026-12-09T07:50:16+00:00",
    "sector": "Applied AI: Industrial, Defense & Vertical"
   }
  ]

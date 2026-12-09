@@ -4,8 +4,8 @@ Signed file: `MRVL.research.09.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $147.87 (2026-12-09, ~15-min delayed) |
-| Market cap | $133.08B |
+| Current price | $153.88 (2026-12-09, ~15-min delayed) |
+| Market cap | $138.49B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | High technical momentum, mixed fundamentals, value: reasonable, risk: high. |
@@ -15,11 +15,11 @@ Signed file: `MRVL.research.09.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | High | 1Y +61.00%; price -23.20% vs SMA200. |
-| Fresh setup quality | Poor / broken | -53.25% from 52w high — base needs to rebuild. |
+| Technical momentum | High | 1Y +67.54%; price -20.09% vs SMA200. |
+| Fresh setup quality | Poor / broken | -51.35% from 52w high — base needs to rebuild. |
 | Fundamental quality | Mixed | Profit margin 13.59%, revenue growth 52.10%. |
-| Value attractiveness | Reasonable | Forward P/E 17.09, EV/Sales 12.37. |
-| Risk level | High | Beta 2.40, ATR 9.0% of price, short float 4.36%. |
+| Value attractiveness | Reasonable | Forward P/E 17.78, EV/Sales 12.37. |
+| Risk level | High | Beta 2.40, ATR 8.7% of price, short float 4.36%. |
 
 **Bottom line:** High technical momentum, mixed fundamentals, value: reasonable, risk: high.
 
@@ -36,30 +36,30 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 
 | Headline | Source | Date |
 |---|---|---|
+| Adobe beats on Q4 earnings, but 2027 forecast disappoints as AI disruption worries linger | Yahoo Finance | 2026-12-09 |
+| Marvell CEO Bets on $40 EPS Payday With $115 Billion Lumentum Mega Deal | GuruFocus.com | 2026-12-09 |
+| What Is Marvell Technology (MRVL) Betting On With Its New AI Cable Line? | Simply Wall St. | 2026-12-09 |
 | Marvell Technology Sees AI Growth Through 2028, Defends $11 Billion Lumentum Deal Synergies | MarketBeat | 2026-12-09 |
-| G Squared’s Victoria Greene Says Broadcom Needs ‘a Beat and a Raise and a Solid Raise’ Ahead of Earnings. Here’s What It Means for a 65-Year-Old With $200,000 in Broadcom | 24/7 Wall St. | 2026-12-09 |
-| This Stock Has a Realistic Path to 100% Upside. Here’s the Case | 24/7 Wall St. | 2026-12-09 |
-| Prediction: This Stock Could Be the Next Broadcom | 24/7 Wall St. | 2026-12-09 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $147.87; 52w high $316.28 (-53.25%); 52w low $73.66 (+100.75%) |
-| Trend | -23.20% vs SMA200, -24.53% vs SMA50, +0.41% vs SMA20 |
-| Momentum | RSI(14) 43.6 (neutral) |
-| Volatility | ATR(14) 13.31 (~9.0% of price); beta 2.40 |
-| Setup perspective | -53.25% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $153.88; 52w high $316.28 (-51.35%); 52w low $73.66 (+108.91%) |
+| Trend | -20.09% vs SMA200, -21.51% vs SMA50, +4.27% vs SMA20 |
+| Momentum | RSI(14) 46.6 (neutral) |
+| Volatility | ATR(14) 13.41 (~8.7% of price); beta 2.40 |
+| Setup perspective | -51.35% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | -3.9% |
-| Month | -4.4% |
-| Quarter | -34.8% |
-| Half Y | -41.4% |
-| 1Y | +61.0% |
-| YTD | +65.7% |
+| Week | -0.0% |
+| Month | -0.5% |
+| Quarter | -32.2% |
+| Half Y | -39.1% |
+| 1Y | +67.5% |
+| YTD | +72.4% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 | Revenue (ttm) | $10.53B | Revenue growth 52.10% y/y |
 | Profitability | Gross 52.53%, operating 18.00%, net 13.59% | ROA 4.73%, ROE 8.64% |
 | Balance sheet | Cash $3.92B, debt $5.30B | Current ratio 3.02, debt/equity 27.78 |
-| Valuation | P/E 92.42, forward P/E 17.09, P/S 12.64, P/B 6.81 | EV/Sales 12.37, EV/EBITDA 41.31 |
+| Valuation | P/E 96.17, forward P/E 17.78, P/S 13.15, P/B 7.09 | EV/Sales 12.37, EV/EBITDA 41.31 |
 | Growth expectations | Earnings growth -65.90%, EPS q/q -63.50% | Analyst mean target $254.33 (38 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 | Van Eck Associates Corporation | 13,574,478 | 1.55% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 2.40, ATR 9.0% of price, short float 4.36%. Size positions accordingly.
+- **Volatility risk:** Beta 2.40, ATR 8.7% of price, short float 4.36%. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
@@ -111,21 +111,21 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $147.87 | EV/Sales | 12.37 |
-| Market cap | $133.08B | EV/EBITDA | 41.31 |
+| Price | $153.88 | EV/Sales | 12.37 |
+| Market cap | $138.49B | EV/EBITDA | 41.31 |
 | Beta | 2.40 | Gross margin | 52.53% |
-| RSI(14) | 43.6 | Operating margin | 18.00% |
-| ATR(14) | 13.31 | Profit margin | 13.59% |
-| SMA20 dist | +0.41% | ROA | 4.73% |
-| SMA50 dist | -24.53% | ROE | 8.64% |
-| SMA200 dist | -23.20% | Revenue (ttm) | $10.53B |
+| RSI(14) | 46.6 | Operating margin | 18.00% |
+| ATR(14) | 13.41 | Profit margin | 13.59% |
+| SMA20 dist | +4.27% | ROA | 4.73% |
+| SMA50 dist | -21.51% | ROE | 8.64% |
+| SMA200 dist | -20.09% | Revenue (ttm) | $10.53B |
 | 52W high | $316.28 | Revenue growth y/y | 52.10% |
 | 52W low | $73.66 | Inst. ownership | 80.89% |
-| P/E (ttm) | 92.42 | Insider ownership | 0.50% |
-| Forward P/E | 17.09 | Short float | 4.36% |
+| P/E (ttm) | 96.17 | Insider ownership | 0.50% |
+| Forward P/E | 17.78 | Short float | 4.36% |
 | PEG (trailing) | — | Avg volume | 25,922,165 |
-| P/S | 12.64 | Employees | 7,480 |
-| P/B | 6.81 | Analyst rec (1=buy..5=sell) | 1.5 |
+| P/S | 13.15 | Employees | 7,480 |
+| P/B | 7.09 | Analyst rec (1=buy..5=sell) | 1.5 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

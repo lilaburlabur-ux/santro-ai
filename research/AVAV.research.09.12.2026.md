@@ -4,8 +4,8 @@ Signed file: `AVAV.research.09.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $139.65 (2026-12-09, ~15-min delayed) |
-| Market cap | $7.10B |
+| Current price | $140.05 (2026-12-09, ~15-min delayed) |
+| Market cap | $7.12B |
 | Sector / Industry | Industrials / Aerospace & Defense |
 | Main theme | Aerospace & Defense — see catalysts below |
 | Current stance | Low technical momentum, weak fundamentals, value: fair-to-demanding, risk: high. |
@@ -15,10 +15,10 @@ Signed file: `AVAV.research.09.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-13.53%) with negative half-year (-19.24%). |
-| Fresh setup quality | Poor / broken | -64.45% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-13.29%) with negative half-year (-19.01%). |
+| Fresh setup quality | Poor / broken | -64.35% from 52w high — base needs to rebuild. |
 | Fundamental quality | Weak | Negative profit margin (-8.31%). |
-| Value attractiveness | Fair-to-demanding | Forward P/E 31.68, EV/Sales 2.73. |
+| Value attractiveness | Fair-to-demanding | Forward P/E 31.77, EV/Sales 2.73. |
 | Risk level | High | Beta —, ATR 6.7% of price, short float 14.54%. |
 
 **Bottom line:** Low technical momentum, weak fundamentals, value: fair-to-demanding, risk: high.
@@ -36,30 +36,30 @@ AeroVironment, Inc., a defense technology provider, designs, develops, produces,
 
 | Headline | Source | Date |
 |---|---|---|
+| AeroVironment Shares Soar 15% as Earnings Crush Estimates and Outlook Jumps | GuruFocus.com | 2026-12-09 |
+| AeroVironment earnings analysis: questions answered and next catalysts | Investing.com | 2026-12-09 |
 | AeroVironment: 3 Key Takeaways for Long-Term Investors | Motley Fool | 2026-12-09 |
 | AeroVironment Stocks Soar 26.66% on Record Quarter and 2.2 Book-to-Bill | GuruFocus.com | 2026-12-09 |
-| Nvidia, Micron, Broadcom, Coinbase, AeroVironment, and More Stocks That Explain Today’s Market | Barrons.com | 2026-12-09 |
-| A 60-Year-Old Who Bought 1,000 AeroVironment Shares at $63 Just Watched It Soar 30% on a Record $2 Billion Backlog. Here’s How Much His Gain Has Grown | 24/7 Wall St. | 2026-12-09 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $139.65; 52w high $392.86 (-64.45%); 52w low $86.79 (+60.91%) |
-| Trend | -13.53% vs SMA200, +18.48% vs SMA50, +33.56% vs SMA20 |
-| Momentum | RSI(14) 67.4 (neutral) |
+| Price vs 52-week range | Close $140.05; 52w high $392.86 (-64.35%); 52w low $86.79 (+61.37%) |
+| Trend | -13.29% vs SMA200, +18.81% vs SMA50, +33.92% vs SMA20 |
+| Momentum | RSI(14) 67.6 (neutral) |
 | Volatility | ATR(14) 9.33 (~6.7% of price); beta — |
-| Setup perspective | -64.45% from 52w high — base needs to rebuild. |
+| Setup perspective | -64.35% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +34.7% |
-| Month | +10.0% |
-| Quarter | -5.0% |
-| Half Y | -19.2% |
-| 1Y | -50.6% |
-| YTD | -45.5% |
+| Week | +35.0% |
+| Month | +10.3% |
+| Quarter | -4.8% |
+| Half Y | -19.0% |
+| 1Y | -50.4% |
+| YTD | -45.3% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ AeroVironment, Inc., a defense technology provider, designs, develops, produces,
 | Revenue (ttm) | $2.08B | Revenue growth 16.30% y/y |
 | Profitability | Gross 27.71%, operating 1.22%, net -8.31% | ROA 0.28%, ROE -3.91% |
 | Balance sheet | Cash $499.40M, debt $854.25M | Current ratio 3.94, debt/equity 19.33 |
-| Valuation | P/E —, forward P/E 31.68, P/S 3.41, P/B 1.61 | EV/Sales 2.73, EV/EBITDA 22.44 |
+| Valuation | P/E —, forward P/E 31.77, P/S 3.42, P/B 1.61 | EV/Sales 2.73, EV/EBITDA 22.44 |
 | Growth expectations | Earnings growth —, EPS q/q — | Analyst mean target $205.19 (24 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ AeroVironment, Inc., a defense technology provider, designs, develops, produces,
 | Alyeska Investment Group, L.p. | 639,382 | 1.26% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Valuation risk:** Forward P/E 31.68, EV/Sales 2.73. Multiple compression is the main downside if growth disappoints.
+- **Valuation risk:** Forward P/E 31.77, EV/Sales 2.73. Multiple compression is the main downside if growth disappoints.
 - **Volatility risk:** Beta —, ATR 6.7% of price, short float 14.54%. Size positions accordingly.
 - **Short interest risk:** short float 14.54% can fuel squeezes both ways around news.
 - **Profitability risk:** trailing margins are negative; not yet a proven compounding earnings story.
@@ -114,20 +114,20 @@ AeroVironment, Inc., a defense technology provider, designs, develops, produces,
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $139.65 | EV/Sales | 2.73 |
-| Market cap | $7.10B | EV/EBITDA | 22.44 |
+| Price | $140.05 | EV/Sales | 2.73 |
+| Market cap | $7.12B | EV/EBITDA | 22.44 |
 | Beta | — | Gross margin | 27.71% |
-| RSI(14) | 67.4 | Operating margin | 1.22% |
+| RSI(14) | 67.6 | Operating margin | 1.22% |
 | ATR(14) | 9.33 | Profit margin | -8.31% |
-| SMA20 dist | +33.56% | ROA | 0.28% |
-| SMA50 dist | +18.48% | ROE | -3.91% |
-| SMA200 dist | -13.53% | Revenue (ttm) | $2.08B |
+| SMA20 dist | +33.92% | ROA | 0.28% |
+| SMA50 dist | +18.81% | ROE | -3.91% |
+| SMA200 dist | -13.29% | Revenue (ttm) | $2.08B |
 | 52W high | $392.86 | Revenue growth y/y | 16.30% |
 | 52W low | $86.79 | Inst. ownership | 91.72% |
 | P/E (ttm) | — | Insider ownership | 0.90% |
-| Forward P/E | 31.68 | Short float | 14.54% |
+| Forward P/E | 31.77 | Short float | 14.54% |
 | PEG (trailing) | — | Avg volume | 1,596,220 |
-| P/S | 3.41 | Employees | 3,991 |
+| P/S | 3.42 | Employees | 3,991 |
 | P/B | 1.61 | Analyst rec (1=buy..5=sell) | 1.6 |
 
 ## 8. Analyst Actions

@@ -3,20 +3,20 @@
 
 | Ticker | Mkt cap | 1Y | Fwd P/E | Net margin | Momentum | Value | Risk |
 |---|---|---|---|---|---|---|---|
-| NVDA | $3.13T | -30% | 7.8 | 63% | Low | Reasonable | High |
-| TSM | $1.74T | +12% | 14.3 | 51% | Low | Reasonable | High |
-| AVGO | $1.47T | -22% | 16.0 | 43% | Low | Reasonable | High |
-| MU | $809.79B | +189% | 3.5 | 64% | High | Reasonable | High |
-| AMD | $696.99B | +90% | 23.9 | 17% | High | Fair-to-demanding | High |
-| INTC | $292.01B | +36% | 30.7 | -20% | Low | Fair-to-demanding | High |
-| ARM | $167.02B | +12% | 50.4 | 17% | Low | Low (expensive) | High |
-| MRVL | $133.08B | +61% | 17.1 | 14% | High | Reasonable | High |
-| QCOM | $165.10B | -10% | 12.7 | 32% | Low | Reasonable | High |
-| NXPI | $63.46B | +12% | 13.7 | 23% | Moderate | Reasonable | High |
-| LSCC | $19.49B | +78% | 31.2 | 6% | High | Fair-to-demanding | High |
-| SYNA | $4.60B | +49% | 17.8 | -41% | Moderate | Reasonable | High |
-| CEVA | $728.59M | +15% | 34.0 | -9% | Low | Fair-to-demanding | High |
-| AVAV | $7.10B | -51% | 31.7 | -8% | Low | Fair-to-demanding | High |
+| NVDA | $3.21T | -28% | 8.0 | 63% | Low | Reasonable | High |
+| TSM | $1.77T | +14% | 14.6 | 51% | Low | Reasonable | High |
+| AVGO | $1.51T | -21% | 16.4 | 43% | Low | Reasonable | High |
+| MU | $838.81B | +200% | 3.6 | 64% | High | Reasonable | High |
+| AMD | $724.67B | +98% | 24.9 | 17% | High | Fair-to-demanding | High |
+| INTC | $305.88B | +43% | 32.2 | -20% | Low | Fair-to-demanding | High |
+| ARM | $172.42B | +15% | 52.1 | 17% | Low | Low (expensive) | High |
+| MRVL | $138.49B | +68% | 17.8 | 14% | High | Reasonable | High |
+| QCOM | $172.24B | -6% | 13.3 | 32% | Low | Reasonable | High |
+| NXPI | $66.05B | +16% | 14.3 | 23% | Moderate | Reasonable | High |
+| LSCC | $19.83B | +81% | 31.8 | 6% | High | Fair-to-demanding | High |
+| SYNA | $4.61B | +49% | 17.8 | -41% | Moderate | Reasonable | High |
+| CEVA | $745.42M | +18% | 34.8 | -9% | Low | Fair-to-demanding | High |
+| AVAV | $7.12B | -50% | 31.8 | -8% | Low | Fair-to-demanding | High |
 
 14 reports generated; failed: none.
 

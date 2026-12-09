@@ -4,8 +4,8 @@ Signed file: `AVGO.research.09.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $308.74 (2026-12-09, ~15-min delayed) |
-| Market cap | $1.47T |
+| Current price | $316.37 (2026-12-09, ~15-min delayed) |
+| Market cap | $1.51T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, strong fundamentals, value: reasonable, risk: high. |
@@ -15,11 +15,11 @@ Signed file: `AVGO.research.09.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-15.68%) with negative half-year (-16.74%). |
-| Fresh setup quality | Poor / broken | -35.67% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-13.60%) with negative half-year (-14.69%). |
+| Fresh setup quality | Poor / broken | -34.08% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 42.94%, revenue growth 85.50%. |
-| Value attractiveness | Reasonable | Forward P/E 16.01, EV/Sales 17.11. |
-| Risk level | High | Beta 1.50, ATR 5.7% of price, short float 1.23%. |
+| Value attractiveness | Reasonable | Forward P/E 16.41, EV/Sales 17.11. |
+| Risk level | High | Beta 1.50, ATR 5.6% of price, short float 1.23%. |
 
 **Bottom line:** Low technical momentum, strong fundamentals, value: reasonable, risk: high.
 
@@ -36,7 +36,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 
 | Headline | Source | Date |
 |---|---|---|
-| Stock market today: Dow, S&P 500, Nasdaq slip as Fed hikes rates, bitcoin hovers near $50K | Yahoo Finance | 2026-12-09 |
+| Stock market today: Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027 | Yahoo Finance | 2026-12-09 |
 | What investors are looking for from Broadcom's earnings today | Yahoo Finance | 2026-12-09 |
 | Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch | Yahoo Finance Video | 2026-12-09 |
 | Investors brace for market whipsaw and breaking down comparisons of Nvidia and Enron | Yahoo Finance Video | 2026-12-09 |
@@ -44,22 +44,22 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $308.74; 52w high $479.94 (-35.67%); 52w low $291.53 (+5.90%) |
-| Trend | -15.68% vs SMA200, -7.80% vs SMA50, -5.92% vs SMA20 |
-| Momentum | RSI(14) 43.6 (neutral) |
-| Volatility | ATR(14) 17.58 (~5.7% of price); beta 1.50 |
-| Setup perspective | -35.67% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $316.37; 52w high $479.94 (-34.08%); 52w low $291.53 (+8.52%) |
+| Trend | -13.60% vs SMA200, -5.57% vs SMA50, -3.71% vs SMA20 |
+| Momentum | RSI(14) 46.2 (neutral) |
+| Volatility | ATR(14) 17.58 (~5.6% of price); beta 1.50 |
+| Setup perspective | -34.08% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | -9.3% |
-| Month | -3.4% |
-| Quarter | -14.3% |
-| Half Y | -16.7% |
-| 1Y | -22.5% |
-| YTD | -10.7% |
+| Week | -7.0% |
+| Month | -1.0% |
+| Quarter | -12.2% |
+| Half Y | -14.7% |
+| 1Y | -20.5% |
+| YTD | -8.5% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Revenue (ttm) | $89.10B | Revenue growth 85.50% y/y |
 | Profitability | Gross 75.52%, operating 48.81%, net 42.94% | ROA 15.37%, ROE 44.25% |
 | Balance sheet | Cash $23.98B, debt $59.42B | Current ratio 2.50, debt/equity 59.60 |
-| Valuation | P/E 39.18, forward P/E 16.01, P/S 16.54, P/B 14.79 | EV/Sales 17.11, EV/EBITDA 29.18 |
+| Valuation | P/E 40.15, forward P/E 16.41, P/S 16.95, P/B 15.15 | EV/Sales 17.11, EV/EBITDA 29.18 |
 | Growth expectations | Earnings growth 215.30%, EPS q/q 216.10% | Analyst mean target $516.62 (47 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Capital International Investors | 82,221,573 | 1.72% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 1.50, ATR 5.7% of price, short float 1.23%. Size positions accordingly.
+- **Volatility risk:** Beta 1.50, ATR 5.6% of price, short float 1.23%. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
@@ -111,21 +111,21 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $308.74 | EV/Sales | 17.11 |
-| Market cap | $1.47T | EV/EBITDA | 29.18 |
+| Price | $316.37 | EV/Sales | 17.11 |
+| Market cap | $1.51T | EV/EBITDA | 29.18 |
 | Beta | 1.50 | Gross margin | 75.52% |
-| RSI(14) | 43.6 | Operating margin | 48.81% |
+| RSI(14) | 46.2 | Operating margin | 48.81% |
 | ATR(14) | 17.58 | Profit margin | 42.94% |
-| SMA20 dist | -5.92% | ROA | 15.37% |
-| SMA50 dist | -7.80% | ROE | 44.25% |
-| SMA200 dist | -15.68% | Revenue (ttm) | $89.10B |
+| SMA20 dist | -3.71% | ROA | 15.37% |
+| SMA50 dist | -5.57% | ROE | 44.25% |
+| SMA200 dist | -13.60% | Revenue (ttm) | $89.10B |
 | 52W high | $479.94 | Revenue growth y/y | 85.50% |
 | 52W low | $291.53 | Inst. ownership | 79.69% |
-| P/E (ttm) | 39.18 | Insider ownership | 1.96% |
-| Forward P/E | 16.01 | Short float | 1.23% |
+| P/E (ttm) | 40.15 | Insider ownership | 1.96% |
+| Forward P/E | 16.41 | Short float | 1.23% |
 | PEG (trailing) | — | Avg volume | 26,007,344 |
-| P/S | 16.54 | Employees | 33,000 |
-| P/B | 14.79 | Analyst rec (1=buy..5=sell) | 1.3 |
+| P/S | 16.95 | Employees | 33,000 |
+| P/B | 15.15 | Analyst rec (1=buy..5=sell) | 1.3 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

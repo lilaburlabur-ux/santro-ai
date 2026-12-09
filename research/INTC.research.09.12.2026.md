@@ -4,8 +4,8 @@ Signed file: `INTC.research.09.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $54.94 (2026-12-09, ~15-min delayed) |
-| Market cap | $292.01B |
+| Current price | $57.55 (2026-12-09, ~15-min delayed) |
+| Market cap | $305.88B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, weak fundamentals, value: fair-to-demanding, risk: high. |
@@ -15,11 +15,11 @@ Signed file: `INTC.research.09.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-37.74%) with negative half-year (-48.67%). |
-| Fresh setup quality | Poor / broken | -61.02% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-34.79%) with negative half-year (-46.24%). |
+| Fresh setup quality | Poor / broken | -59.17% from 52w high — base needs to rebuild. |
 | Fundamental quality | Weak | Negative profit margin (-20.09%). |
-| Value attractiveness | Fair-to-demanding | Forward P/E 30.72, EV/Sales 5.12. |
-| Risk level | High | Beta 2.44, ATR 8.2% of price, short float 3.20%. |
+| Value attractiveness | Fair-to-demanding | Forward P/E 32.18, EV/Sales 5.12. |
+| Risk level | High | Beta 2.44, ATR 7.9% of price, short float 3.20%. |
 
 **Bottom line:** Low technical momentum, weak fundamentals, value: fair-to-demanding, risk: high.
 
@@ -36,30 +36,30 @@ Intel Corporation designs, develops, manufactures, markets, sells, and services 
 
 | Headline | Source | Date |
 |---|---|---|
+| How Nvidia's chips move across the world | Yahoo Finance | 2026-12-09 |
 | AMD Has More Than Doubled in 2026 and Just Climbed Another 4% on a Strong Day for Chip Stocks. Can the Stock Reach $500 by 2027? | 24/7 Wall St. | 2026-12-09 |
 | Google says 13 quantum computers could break a bitcoin key in 21 seconds — the trick is when those machines will exist | Yahoo Finance | 2026-12-09 |
-| BC-Most Active Stocks | Associated Press | 2026-12-09 |
 | Nvidia stock poised to snap 5-day losing streak as investors await financial 10-Q report | Yahoo Finance | 2026-12-09 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $54.94; 52w high $140.94 (-61.02%); 52w low $36.05 (+52.40%) |
-| Trend | -37.74% vs SMA200, -28.54% vs SMA50, -4.60% vs SMA20 |
-| Momentum | RSI(14) 39.4 (neutral) |
-| Volatility | ATR(14) 4.52 (~8.2% of price); beta 2.44 |
-| Setup perspective | -61.02% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $57.55; 52w high $140.94 (-59.17%); 52w low $36.05 (+59.64%) |
+| Trend | -34.79% vs SMA200, -25.19% vs SMA50, -0.29% vs SMA20 |
+| Momentum | RSI(14) 42.9 (neutral) |
+| Volatility | ATR(14) 4.56 (~7.9% of price); beta 2.44 |
+| Setup perspective | -59.17% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | -9.2% |
-| Month | -7.5% |
-| Quarter | -45.2% |
-| Half Y | -48.7% |
-| 1Y | +36.3% |
-| YTD | +39.5% |
+| Week | -4.9% |
+| Month | -3.1% |
+| Quarter | -42.6% |
+| Half Y | -46.2% |
+| 1Y | +42.8% |
+| YTD | +46.1% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Intel Corporation designs, develops, manufactures, markets, sells, and services 
 | Revenue (ttm) | $59.89B | Revenue growth 20.90% y/y |
 | Profitability | Gross 40.15%, operating 10.32%, net -20.09% | ROA 1.78%, ROE -9.62% |
 | Balance sheet | Cash $54.00B, debt $50.13B | Current ratio 2.21, debt/equity 38.11 |
-| Valuation | P/E —, forward P/E 30.72, P/S 4.88, P/B 2.54 | EV/Sales 5.12, EV/EBITDA 16.04 |
+| Valuation | P/E —, forward P/E 32.18, P/S 5.11, P/B 2.66 | EV/Sales 5.12, EV/EBITDA 16.04 |
 | Growth expectations | Earnings growth -32.70%, EPS q/q -18.30% | Analyst mean target $89.21 (43 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,8 +95,8 @@ Intel Corporation designs, develops, manufactures, markets, sells, and services 
 | Softbank Group Corporation | 86,956,522 | 1.64% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Valuation risk:** Forward P/E 30.72, EV/Sales 5.12. Multiple compression is the main downside if growth disappoints.
-- **Volatility risk:** Beta 2.44, ATR 8.2% of price, short float 3.20%. Size positions accordingly.
+- **Valuation risk:** Forward P/E 32.18, EV/Sales 5.12. Multiple compression is the main downside if growth disappoints.
+- **Volatility risk:** Beta 2.44, ATR 7.9% of price, short float 3.20%. Size positions accordingly.
 - **Profitability risk:** trailing margins are negative; not yet a proven compounding earnings story.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
@@ -113,21 +113,21 @@ Intel Corporation designs, develops, manufactures, markets, sells, and services 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $54.94 | EV/Sales | 5.12 |
-| Market cap | $292.01B | EV/EBITDA | 16.04 |
+| Price | $57.55 | EV/Sales | 5.12 |
+| Market cap | $305.88B | EV/EBITDA | 16.04 |
 | Beta | 2.44 | Gross margin | 40.15% |
-| RSI(14) | 39.4 | Operating margin | 10.32% |
-| ATR(14) | 4.52 | Profit margin | -20.09% |
-| SMA20 dist | -4.60% | ROA | 1.78% |
-| SMA50 dist | -28.54% | ROE | -9.62% |
-| SMA200 dist | -37.74% | Revenue (ttm) | $59.89B |
+| RSI(14) | 42.9 | Operating margin | 10.32% |
+| ATR(14) | 4.56 | Profit margin | -20.09% |
+| SMA20 dist | -0.29% | ROA | 1.78% |
+| SMA50 dist | -25.19% | ROE | -9.62% |
+| SMA200 dist | -34.79% | Revenue (ttm) | $59.89B |
 | 52W high | $140.94 | Revenue growth y/y | 20.90% |
 | 52W low | $36.05 | Inst. ownership | 69.09% |
 | P/E (ttm) | — | Insider ownership | 12.91% |
-| Forward P/E | 30.72 | Short float | 3.20% |
+| Forward P/E | 32.18 | Short float | 3.20% |
 | PEG (trailing) | — | Avg volume | 121,260,747 |
-| P/S | 4.88 | Employees | 81,100 |
-| P/B | 2.54 | Analyst rec (1=buy..5=sell) | 2.5 |
+| P/S | 5.11 | Employees | 81,100 |
+| P/B | 2.66 | Analyst rec (1=buy..5=sell) | 2.5 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

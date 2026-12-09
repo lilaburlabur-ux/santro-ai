@@ -4,8 +4,8 @@ Signed file: `TSM.research.09.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $334.68 (2026-12-09, ~15-min delayed) |
-| Market cap | $1.74T |
+| Current price | $341.43 (2026-12-09, ~15-min delayed) |
+| Market cap | $1.77T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, strong fundamentals, value: reasonable, risk: high. |
@@ -15,11 +15,11 @@ Signed file: `TSM.research.09.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-16.71%) with negative half-year (-17.71%). |
-| Fresh setup quality | Poor / broken | -31.11% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-15.04%) with negative half-year (-16.05%). |
+| Fresh setup quality | Poor / broken | -29.72% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 51.12%, revenue growth 50.90%. |
-| Value attractiveness | Reasonable | Forward P/E 14.29, EV/Sales 2.25. |
-| Risk level | High | Beta 1.24, ATR 5.6% of price, short float 0.69%. |
+| Value attractiveness | Reasonable | Forward P/E 14.58, EV/Sales 2.25. |
+| Risk level | High | Beta 1.24, ATR 5.5% of price, short float 0.69%. |
 
 **Bottom line:** Low technical momentum, strong fundamentals, value: reasonable, risk: high.
 
@@ -36,30 +36,30 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 
 | Headline | Source | Date |
 |---|---|---|
+| How Nvidia's chips move across the world | Yahoo Finance | 2026-12-09 |
+| East Asian tech stocks: outlook, valuations, and risks | Investing.com | 2026-12-09 |
+| Nvidia Has Lost “Over Two Trillion Dollars” and Trades at a Single-Digit Multiple, per Josh Brown. Time to Buy? | TIKR | 2026-12-09 |
 | Opinion: Nvidia “May Not Grow 75% Next Year,” per Gil Luria. 50% Would Still Be a Monster Year | TIKR | 2026-12-09 |
-| Top China Tech Plays Worth Adding to Your Portfolio in 2027 | Zacks | 2026-12-09 |
-| Below $124, Nvidia Would Erase “One of the Biggest Market Days of All Time.” Here’s Where It Trades Now | TIKR | 2026-12-09 |
-| ‘They’re Going to Come Back to NVIDIA,’ Says Deepwater’s Gene Munster. The Stock Is Up 2% on Its 10-Q Deadline Day. Here’s What It Means for a 65-Year-Old With $150,000 in NVIDIA | 24/7 Wall St. | 2026-12-09 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $334.68; 52w high $485.80 (-31.11%); 52w low $274.80 (+21.79%) |
-| Trend | -16.71% vs SMA200, -16.78% vs SMA50, -7.73% vs SMA20 |
-| Momentum | RSI(14) 38.8 (neutral) |
-| Volatility | ATR(14) 18.66 (~5.6% of price); beta 1.24 |
-| Setup perspective | -31.11% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $341.43; 52w high $485.80 (-29.72%); 52w low $274.80 (+24.25%) |
+| Trend | -15.04% vs SMA200, -15.13% vs SMA50, -5.96% vs SMA20 |
+| Momentum | RSI(14) 40.8 (neutral) |
+| Volatility | ATR(14) 18.66 (~5.5% of price); beta 1.24 |
+| Setup perspective | -29.72% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | -9.7% |
-| Month | -13.9% |
-| Quarter | -21.6% |
-| Half Y | -17.7% |
-| 1Y | +12.0% |
-| YTD | +5.5% |
+| Week | -7.9% |
+| Month | -12.1% |
+| Quarter | -20.0% |
+| Half Y | -16.0% |
+| 1Y | +14.3% |
+| YTD | +7.7% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 | Revenue (ttm) | $4.94T | Revenue growth 50.90% y/y |
 | Profitability | Gross 65.85%, operating 57.96%, net 51.12% | ROA 20.58%, ROE 41.86% |
 | Balance sheet | Cash $4.02T, debt $1.07T | Current ratio 2.58, debt/equity 15.19 |
-| Valuation | P/E 21.89, forward P/E 14.29, P/S 0.35, P/B 64.29 | EV/Sales 2.25, EV/EBITDA 3.08 |
+| Valuation | P/E 22.33, forward P/E 14.58, P/S 0.36, P/B 65.58 | EV/Sales 2.25, EV/EBITDA 3.08 |
 | Growth expectations | Earnings growth 68.70%, EPS q/q 68.70% | Analyst mean target $590.09 (20 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 | Price (T.Rowe) Associates Inc | 12,370,378 | 0.24% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 1.24, ATR 5.6% of price, short float 0.69%. Size positions accordingly.
+- **Volatility risk:** Beta 1.24, ATR 5.5% of price, short float 0.69%. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
@@ -111,21 +111,21 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $334.68 | EV/Sales | 2.25 |
-| Market cap | $1.74T | EV/EBITDA | 3.08 |
+| Price | $341.43 | EV/Sales | 2.25 |
+| Market cap | $1.77T | EV/EBITDA | 3.08 |
 | Beta | 1.24 | Gross margin | 65.85% |
-| RSI(14) | 38.8 | Operating margin | 57.96% |
+| RSI(14) | 40.8 | Operating margin | 57.96% |
 | ATR(14) | 18.66 | Profit margin | 51.12% |
-| SMA20 dist | -7.73% | ROA | 20.58% |
-| SMA50 dist | -16.78% | ROE | 41.86% |
-| SMA200 dist | -16.71% | Revenue (ttm) | $4.94T |
+| SMA20 dist | -5.96% | ROA | 20.58% |
+| SMA50 dist | -15.13% | ROE | 41.86% |
+| SMA200 dist | -15.04% | Revenue (ttm) | $4.94T |
 | 52W high | $485.80 | Revenue growth y/y | 50.90% |
 | 52W low | $274.80 | Inst. ownership | 15.42% |
-| P/E (ttm) | 21.89 | Insider ownership | 0.02% |
-| Forward P/E | 14.29 | Short float | 0.69% |
+| P/E (ttm) | 22.33 | Insider ownership | 0.02% |
+| Forward P/E | 14.58 | Short float | 0.69% |
 | PEG (trailing) | — | Avg volume | 13,837,776 |
-| P/S | 0.35 | Employees | 76,907 |
-| P/B | 64.29 | Analyst rec (1=buy..5=sell) | — |
+| P/S | 0.36 | Employees | 76,907 |
+| P/B | 65.58 | Analyst rec (1=buy..5=sell) | — |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

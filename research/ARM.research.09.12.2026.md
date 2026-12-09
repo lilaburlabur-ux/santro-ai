@@ -47,7 +47,7 @@ Arm Holdings plc researches, develops, licenses, and markets central processing 
 | Price vs 52-week range | Close $161.14; 52w high $439.46 (-63.33%); 52w low $104.55 (+54.13%) |
 | Trend | -32.01% vs SMA200, -23.55% vs SMA50, -7.11% vs SMA20 |
 | Momentum | RSI(14) 41.6 (neutral) |
-| Volatility | ATR(14) 14.29 (~8.9% of price); beta 3.98 |
+| Volatility | ATR(14) 14.28 (~8.9% of price); beta 3.98 |
 | Setup perspective | -63.33% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
@@ -117,7 +117,7 @@ Arm Holdings plc researches, develops, licenses, and markets central processing 
 | Market cap | $172.42B | EV/EBITDA | 142.81 |
 | Beta | 3.98 | Gross margin | 97.44% |
 | RSI(14) | 41.6 | Operating margin | 17.02% |
-| ATR(14) | 14.29 | Profit margin | 17.13% |
+| ATR(14) | 14.28 | Profit margin | 17.13% |
 | SMA20 dist | -7.11% | ROA | 5.50% |
 | SMA50 dist | -23.55% | ROE | 11.35% |
 | SMA200 dist | -32.01% | Revenue (ttm) | $5.46B |

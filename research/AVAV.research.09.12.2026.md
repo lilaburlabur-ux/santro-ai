@@ -18,7 +18,7 @@ Signed file: `AVAV.research.09.12.2026`
 | Technical momentum | Low | Below SMA200 (-13.29%) with negative half-year (-19.01%). |
 | Fresh setup quality | Poor / broken | -64.35% from 52w high — base needs to rebuild. |
 | Fundamental quality | Weak | Negative profit margin (-8.31%). |
-| Value attractiveness | Fair-to-demanding | Forward P/E 31.77, EV/Sales 2.73. |
+| Value attractiveness | Fair-to-demanding | Forward P/E 31.52, EV/Sales 2.73. |
 | Risk level | High | Beta —, ATR 6.7% of price, short float 14.54%. |
 
 **Bottom line:** Low technical momentum, weak fundamentals, value: fair-to-demanding, risk: high.
@@ -68,7 +68,7 @@ AeroVironment, Inc., a defense technology provider, designs, develops, produces,
 | Revenue (ttm) | $2.08B | Revenue growth 16.30% y/y |
 | Profitability | Gross 27.71%, operating 1.22%, net -8.31% | ROA 0.28%, ROE -3.91% |
 | Balance sheet | Cash $499.40M, debt $854.25M | Current ratio 3.94, debt/equity 19.33 |
-| Valuation | P/E —, forward P/E 31.77, P/S 3.42, P/B 1.61 | EV/Sales 2.73, EV/EBITDA 22.44 |
+| Valuation | P/E —, forward P/E 31.52, P/S 3.42, P/B 1.61 | EV/Sales 2.73, EV/EBITDA 22.44 |
 | Growth expectations | Earnings growth —, EPS q/q — | Analyst mean target $205.19 (24 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ AeroVironment, Inc., a defense technology provider, designs, develops, produces,
 | Alyeska Investment Group, L.p. | 639,382 | 1.26% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Valuation risk:** Forward P/E 31.77, EV/Sales 2.73. Multiple compression is the main downside if growth disappoints.
+- **Valuation risk:** Forward P/E 31.52, EV/Sales 2.73. Multiple compression is the main downside if growth disappoints.
 - **Volatility risk:** Beta —, ATR 6.7% of price, short float 14.54%. Size positions accordingly.
 - **Short interest risk:** short float 14.54% can fuel squeezes both ways around news.
 - **Profitability risk:** trailing margins are negative; not yet a proven compounding earnings story.
@@ -125,7 +125,7 @@ AeroVironment, Inc., a defense technology provider, designs, develops, produces,
 | 52W high | $392.86 | Revenue growth y/y | 16.30% |
 | 52W low | $86.79 | Inst. ownership | 91.72% |
 | P/E (ttm) | — | Insider ownership | 0.90% |
-| Forward P/E | 31.77 | Short float | 14.54% |
+| Forward P/E | 31.52 | Short float | 14.54% |
 | PEG (trailing) | — | Avg volume | 1,596,220 |
 | P/S | 3.42 | Employees | 3,991 |
 | P/B | 1.61 | Analyst rec (1=buy..5=sell) | 1.6 |

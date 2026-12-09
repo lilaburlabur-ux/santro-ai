@@ -18,7 +18,7 @@ Signed file: `MRVL.research.09.12.2026`
 | Technical momentum | High | 1Y +67.54%; price -20.09% vs SMA200. |
 | Fresh setup quality | Poor / broken | -51.35% from 52w high — base needs to rebuild. |
 | Fundamental quality | Mixed | Profit margin 13.59%, revenue growth 52.10%. |
-| Value attractiveness | Reasonable | Forward P/E 17.78, EV/Sales 12.37. |
+| Value attractiveness | Reasonable | Forward P/E 17.58, EV/Sales 12.37. |
 | Risk level | High | Beta 2.40, ATR 8.7% of price, short float 4.36%. |
 
 **Bottom line:** High technical momentum, mixed fundamentals, value: reasonable, risk: high.
@@ -36,7 +36,7 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 
 | Headline | Source | Date |
 |---|---|---|
-| Adobe beats on Q4 earnings, but 2027 forecast disappoints as AI disruption worries linger | Yahoo Finance | 2026-12-09 |
+| Adobe stock sinks as 2027 revenue forecast disappoints | Yahoo Finance | 2026-12-09 |
 | Marvell CEO Bets on $40 EPS Payday With $115 Billion Lumentum Mega Deal | GuruFocus.com | 2026-12-09 |
 | What Is Marvell Technology (MRVL) Betting On With Its New AI Cable Line? | Simply Wall St. | 2026-12-09 |
 | Marvell Technology Sees AI Growth Through 2028, Defends $11 Billion Lumentum Deal Synergies | MarketBeat | 2026-12-09 |
@@ -68,7 +68,7 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 | Revenue (ttm) | $10.53B | Revenue growth 52.10% y/y |
 | Profitability | Gross 52.53%, operating 18.00%, net 13.59% | ROA 4.73%, ROE 8.64% |
 | Balance sheet | Cash $3.92B, debt $5.30B | Current ratio 3.02, debt/equity 27.78 |
-| Valuation | P/E 96.17, forward P/E 17.78, P/S 13.15, P/B 7.09 | EV/Sales 12.37, EV/EBITDA 41.31 |
+| Valuation | P/E 47.79, forward P/E 17.58, P/S 13.15, P/B 9.11 | EV/Sales 12.37, EV/EBITDA 41.31 |
 | Growth expectations | Earnings growth -65.90%, EPS q/q -63.50% | Analyst mean target $254.33 (38 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -121,11 +121,11 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 | SMA200 dist | -20.09% | Revenue (ttm) | $10.53B |
 | 52W high | $316.28 | Revenue growth y/y | 52.10% |
 | 52W low | $73.66 | Inst. ownership | 80.89% |
-| P/E (ttm) | 96.17 | Insider ownership | 0.50% |
-| Forward P/E | 17.78 | Short float | 4.36% |
+| P/E (ttm) | 47.79 | Insider ownership | 0.50% |
+| Forward P/E | 17.58 | Short float | 4.36% |
 | PEG (trailing) | — | Avg volume | 25,922,165 |
 | P/S | 13.15 | Employees | 7,480 |
-| P/B | 7.09 | Analyst rec (1=buy..5=sell) | 1.5 |
+| P/B | 9.11 | Analyst rec (1=buy..5=sell) | 1.5 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

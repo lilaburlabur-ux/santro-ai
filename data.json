@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-09T22:26:56+00:00",
-  "as_of_local": "2026-12-09 22:26:56 UTC",
+  "as_of_utc": "2026-12-09T22:32:03+00:00",
+  "as_of_local": "2026-12-09 22:32:03 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "SYNA"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -53,10 +55,10 @@
           "published": "2026-12-09T20:27:42Z"
         },
         {
-          "title": "Nvidia Has Lost \u201cOver Two Trillion Dollars\u201d and Trades at a Single-Digit Multiple, per Josh Brown. Time to Buy?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-lost-over-two-trillion-202256731.html",
+          "title": "Opinion: Taiwan Semiconductor Stock Can Retake Its $486 High at 16x Earnings. Its 5-Year Average Is 20x",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-taiwan-semiconductor-stock-retake-202234106.html",
           "publisher": "TIKR",
-          "published": "2026-12-09T20:22:56Z"
+          "published": "2026-12-09T20:22:34Z"
         }
       ]
     },
@@ -341,34 +343,6 @@
       ]
     },
     {
-      "symbol": "SYNA",
-      "name": "Synaptics",
-      "price": 116.04,
-      "previous_close": 115.74,
-      "change_pct": 0.26,
-      "market_cap": 4610097033.012543,
-      "headlines": [
-        {
-          "title": "onsemi Sees AI Data Center Revenue Doubling in 2027 as Industrial Demand Improves",
-          "url": "https://finance.yahoo.com/technology/ai/articles/onsemi-sees-ai-data-center-131314669.html",
-          "publisher": "MarketBeat",
-          "published": "2026-12-09T13:13:14Z"
-        },
-        {
-          "title": "This Overlooked Technology Stock Could Deliver Surprising Growth Through 2030",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/overlooked-technology-stock-could-deliver-180313265.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-03T18:03:13Z"
-        },
-        {
-          "title": "Oil And Natural Gas (NSEI:ONGC) Stock Fair Value Edges Lower On Mixed Analyst Views",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/oil-natural-gas-nsei-ongc-232246901.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-02T23:22:46Z"
-        }
-      ]
-    },
-    {
       "symbol": "CEVA",
       "name": "CEVA",
       "price": 26.13,
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 50271.03,
-      "change_pct": 6.29
+      "price": 50187.34,
+      "change_pct": 6.11
     },
     {
       "label": "Gold",

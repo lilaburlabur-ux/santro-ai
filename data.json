@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-09T10:20:17+00:00",
-  "as_of_local": "2026-12-09 10:20:17 UTC",
+  "as_of_utc": "2026-12-09T10:25:21+00:00",
+  "as_of_local": "2026-12-09 10:25:21 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "MU"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -41,6 +43,12 @@
       "market_cap": 1751160817667.8855,
       "headlines": [
         {
+          "title": "Apple Stock And AI Infrastructure Leaders Worth A Closer Look",
+          "url": "https://finance.yahoo.com/technology/articles/apple-stock-ai-infrastructure-leaders-100802924.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-09T10:08:02Z"
+        },
+        {
           "title": "Taiwan Semiconductor Manufacturing (TSM) Stock Looks Like a Modest Bargain on Cash Flow",
           "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-manufacturing-tsm-stock-232418222.html",
           "publisher": "Simply Wall St.",
@@ -51,12 +59,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-not-coming-back-210533895.html",
           "publisher": "TIKR",
           "published": "2026-12-08T21:05:33Z"
-        },
-        {
-          "title": "Prediction: This Is What Nvidia Stock Will Do Over the Next 5 Years Based on Its $390 Billion in Supply Commitments",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-nvidia-stock-over-next-194101811.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-08T19:41:01Z"
         }
       ]
     },
@@ -75,44 +77,16 @@
           "published": "2026-12-09T09:17:41Z"
         },
         {
+          "title": "Broadcom Is Down Around 30% From Its High. Is It a Buy for 2027?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-down-around-30-high-100502193.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-09T10:05:02Z"
+        },
+        {
           "title": "Nvidia 10-Q filing deadline; Fed decision ahead - what\u2019s moving markets",
           "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-filing-deadline-093155871.html",
           "publisher": "Investing.com",
           "published": "2026-12-09T09:31:55Z"
-        },
-        {
-          "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-p-500-open-055820540.html",
-          "publisher": "Benzinga Prediction Markets",
-          "published": "2026-12-09T05:58:20Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "price": 665.15,
-      "previous_close": 678.12,
-      "change_pct": -1.91,
-      "market_cap": 754901586000.3073,
-      "headlines": [
-        {
-          "title": "The next big trade may have nothing to do with AI",
-          "url": "https://finance.yahoo.com/markets/article/the-next-big-trade-may-have-nothing-to-do-with-ai-200000807.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-08T20:00:00Z"
-        },
-        {
-          "title": "Micron Promises \u201cStrong Shareholder Return Starting December 9.\u201d Can a $250 Billion Builder Afford It?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-promises-strong-shareholder-return-100154899.html",
-          "publisher": "TIKR",
-          "published": "2026-12-09T10:01:54Z"
-        },
-        {
-          "title": "Micron\u2019s $130B Buyback Opportunity: Why This One Analyst Reportedly Sees A Massive Shareholder Return Ahead",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-130b-buyback-opportunity-why-074755970.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-09T07:47:55Z"
         }
       ]
     },
@@ -409,8 +383,8 @@
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": -1.91,
-          "price": 665.15,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -499,8 +473,8 @@
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": -1.91,
-        "price": 665.15,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 48510.51,
-      "change_pct": 2.56
+      "price": 48733.86,
+      "change_pct": 3.04
     },
     {
       "label": "Gold",
-      "price": 3807.6,
-      "change_pct": 0.28
+      "price": 3806.1,
+      "change_pct": 0.24
     },
     {
       "label": "Nasdaq100",

@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-09T13:59:42+00:00",
-  "as_of_local": "2026-12-09 13:59:42 UTC",
+  "as_of_utc": "2026-12-09T14:04:34+00:00",
+  "as_of_local": "2026-12-09 14:04:34 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AVGO"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -57,34 +59,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/harsh-nvidia-dead-money-probably-120300677.html",
           "publisher": "TIKR",
           "published": "2026-12-09T12:03:00Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AVGO",
-      "name": "Broadcom",
-      "price": 312.04,
-      "previous_close": 310.22,
-      "change_pct": 0.59,
-      "market_cap": 1489563503864.8943,
-      "headlines": [
-        {
-          "title": "Stock market today: Dow, S&P 500, Nasdaq futures slump ahead of Fed interest rate decision",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-09T09:17:41Z"
-        },
-        {
-          "title": "Broadcom (0.8% Yield) vs. Verizon (5.8% Yield): Which Dividend Stock Could Pay You More Over the Long Haul?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-0-8-yield-vs-133801543.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-09T13:38:01Z"
-        },
-        {
-          "title": "Buyback surge offers a bridge for AI infrastructure stocks: UBS",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/buyback-surge-offers-bridge-ai-132800522.html",
-          "publisher": "Investing.com",
-          "published": "2026-12-09T13:28:00Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 49597.78,
-      "change_pct": 4.86
+      "price": 49676.7,
+      "change_pct": 5.03
     },
     {
       "label": "Gold",
-      "price": 3805.4,
-      "change_pct": 0.22
+      "price": 3799.7,
+      "change_pct": 0.07
     },
     {
       "label": "Nasdaq100",

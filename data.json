@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-09T12:17:43+00:00",
-  "as_of_local": "2026-12-09 12:17:43 UTC",
+  "as_of_utc": "2026-12-09T12:22:48+00:00",
+  "as_of_local": "2026-12-09 12:22:48 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AVGO"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -59,6 +57,34 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/where-does-gemini-113654166.html",
           "publisher": "Trefis",
           "published": "2026-12-09T11:36:54Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "price": 312.04,
+      "previous_close": 310.22,
+      "change_pct": 0.59,
+      "market_cap": 1489563503864.8943,
+      "headlines": [
+        {
+          "title": "Stock market today: Dow, S&P 500, Nasdaq futures slump ahead of Fed interest rate decision",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-09T09:17:41Z"
+        },
+        {
+          "title": "Own Astera Labs? Broadcom's Results May Move Your Shares",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/own-astera-labs-broadcoms-results-114104349.html",
+          "publisher": "Trefis",
+          "published": "2026-12-09T11:41:04Z"
+        },
+        {
+          "title": "AI Chips Today - Digital Realty Expands AI Infrastructure in Germany's Rhine-Ruhr Region",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ai-chips-today-digital-realty-113730977.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-09T11:37:30Z"
         }
       ]
     },
@@ -239,6 +265,12 @@
       "market_cap": 64293676640.562805,
       "headlines": [
         {
+          "title": "Can TXN's Embedded Processing Segment Sustain Its Recovery?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/txns-embedded-processing-segment-sustain-111500717.html",
+          "publisher": "Zacks",
+          "published": "2026-12-09T11:15:00Z"
+        },
+        {
           "title": "NXP Semiconductors (NXPI) Stock Dips While Market Gains: Key Facts",
           "url": "https://finance.yahoo.com/markets/stocks/articles/nxp-semiconductors-nxpi-stock-dips-221502281.html",
           "publisher": "Zacks",
@@ -249,12 +281,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/nxp-semiconductors-stock-outperforming-nasdaq-120355173.html",
           "publisher": "Barchart",
           "published": "2026-12-04T12:03:55Z"
-        },
-        {
-          "title": "NXP Vs Micron: Which Stock Is The Better Buy?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nxp-vs-micron-stock-better-114929713.html",
-          "publisher": "Trefis",
-          "published": "2026-12-04T11:49:29Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 48685.3,
-      "change_pct": 2.93
+      "price": 48696.44,
+      "change_pct": 2.96
     },
     {
       "label": "Gold",
-      "price": 3799.0,
-      "change_pct": 0.05
+      "price": 3796.3,
+      "change_pct": -0.02
     },
     {
       "label": "Nasdaq100",

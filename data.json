@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-09T08:08:09+00:00",
-  "as_of_local": "2026-12-09 08:08:09 UTC",
+  "as_of_utc": "2026-12-09T08:13:12+00:00",
+  "as_of_local": "2026-12-09 08:13:12 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "INTC"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -143,6 +141,34 @@
           "url": "https://www.barrons.com/articles/nvidia-amd-bloom-spacex-gamestop-and-more-stocks-that-explain-todays-market-d7807206?siteid=yhoof2&yptr=yahoo",
           "publisher": "Barrons.com",
           "published": "2026-12-08T21:31:00Z"
+        }
+      ]
+    },
+    {
+      "symbol": "INTC",
+      "name": "Intel",
+      "price": 55.35,
+      "previous_close": 55.64,
+      "change_pct": -0.52,
+      "market_cap": 294185241889.9536,
+      "headlines": [
+        {
+          "title": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share \u2014 But Bets AI Agents Could Double Its Opportunity",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/intc-stock-slides-overnight-intel-042108643.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-09T04:21:08Z"
+        },
+        {
+          "title": "Intel Sees PC Weakness Into 2027 as Server Demand Outruns Supply",
+          "url": "https://finance.yahoo.com/technology/articles/intel-sees-pc-weakness-2027-211216412.html",
+          "publisher": "MarketBeat",
+          "published": "2026-12-08T21:12:16Z"
+        },
+        {
+          "title": "What Is Intel (INTC) Bringing To Sovereign AI For Regulated Cloud Use?",
+          "url": "https://finance.yahoo.com/technology/ai/articles/intel-intc-bringing-sovereign-ai-211133195.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-08T21:11:33Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 48233.58,
-      "change_pct": 1.98
+      "price": 48059.52,
+      "change_pct": 1.61
     },
     {
       "label": "Gold",
-      "price": 3795.3,
-      "change_pct": -0.05
+      "price": 3785.6,
+      "change_pct": -0.3
     },
     {
       "label": "Nasdaq100",

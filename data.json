@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-09T13:44:07+00:00",
-  "as_of_local": "2026-12-09 13:44:07 UTC",
+  "as_of_utc": "2026-12-09T13:49:05+00:00",
+  "as_of_local": "2026-12-09 13:49:05 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "TSM"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -31,6 +29,34 @@
           "url": "https://finance.yahoo.com/technology/article/nvidia-now-has-espionage-thriller-levels-of-risk--which-is-exactly-what-wall-street-hates-most-110000227.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-09T11:00:00Z"
+        }
+      ]
+    },
+    {
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor (TSMC)",
+      "price": 337.64,
+      "previous_close": 340.8,
+      "change_pct": -0.93,
+      "market_cap": 1751160817667.8855,
+      "headlines": [
+        {
+          "title": "NVIDIA Could Be the Deal of the Decade. Here\u2019s Why",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-could-deal-decade-why-130337418.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-09T13:03:37Z"
+        },
+        {
+          "title": "Cathie Wood Just Bought $11 Million of Advanced Micro Devices Across 3 ARK Funds",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-just-bought-11-120435615.html",
+          "publisher": "TIKR",
+          "published": "2026-12-09T12:04:35Z"
+        },
+        {
+          "title": "Harsh: Nvidia \u201cIs Dead Money for Probably the Next Few Quarters,\u201d per Jason Snipe",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/harsh-nvidia-dead-money-probably-120300677.html",
+          "publisher": "TIKR",
+          "published": "2026-12-09T12:03:00Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 49777.02,
-      "change_pct": 5.24
+      "price": 49677.72,
+      "change_pct": 5.03
     },
     {
       "label": "Gold",
-      "price": 3799.5,
-      "change_pct": 0.06
+      "price": 3806.7,
+      "change_pct": 0.25
     },
     {
       "label": "Nasdaq100",

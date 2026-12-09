@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-09T11:52:48+00:00",
-  "as_of_local": "2026-12-09 11:52:48 UTC",
+  "as_of_utc": "2026-12-09T11:57:12+00:00",
+  "as_of_local": "2026-12-09 11:57:12 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "INTC"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -13,7 +11,26 @@
       "previous_close": 130.87,
       "change_pct": -0.77,
       "market_cap": 3135729434738.159,
-      "headlines": []
+      "headlines": [
+        {
+          "title": "Nvidia now has espionage-thriller levels of risk \u2014 which is exactly what Wall Street hates most",
+          "url": "https://finance.yahoo.com/technology/article/nvidia-now-has-espionage-thriller-levels-of-risk--which-is-exactly-what-wall-street-hates-most-110000227.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-09T11:00:00Z"
+        },
+        {
+          "title": "Nvidia's legal headache may only be beginning: Expert",
+          "url": "https://finance.yahoo.com/markets/article/nvidias-legal-headache-may-only-be-beginning-expert-193726679.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-08T19:37:26Z"
+        },
+        {
+          "title": "Nvidia's Enron problem: Why JPMorgan says the comparison goes too far",
+          "url": "https://finance.yahoo.com/markets/stocks/article/nvidias-enron-problem-why-jpmorgan-says-the-comparison-goes-too-far-101624681.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-09T10:16:24Z"
+        }
+      ]
     },
     {
       "symbol": "TSM",
@@ -23,6 +40,12 @@
       "change_pct": -0.93,
       "market_cap": 1751160817667.8855,
       "headlines": [
+        {
+          "title": "Where Does Your Gemini Question Go?",
+          "url": "https://finance.yahoo.com/technology/ai/articles/where-does-gemini-113654166.html",
+          "publisher": "Trefis",
+          "published": "2026-12-09T11:36:54Z"
+        },
         {
           "title": "Apple Stock And AI Infrastructure Leaders Worth A Closer Look",
           "url": "https://finance.yahoo.com/technology/articles/apple-stock-ai-infrastructure-leaders-100802924.html",
@@ -34,12 +57,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-manufacturing-tsm-stock-232418222.html",
           "publisher": "Simply Wall St.",
           "published": "2026-12-08T23:24:18Z"
-        },
-        {
-          "title": "Nvidia Stock Is \u201cNot Coming Back,\u201d Warns Dan Nathan. Gene Munster Sees 80% Growth. Who\u2019s Right?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-not-coming-back-210533895.html",
-          "publisher": "TIKR",
-          "published": "2026-12-08T21:05:33Z"
         }
       ]
     },
@@ -124,6 +141,34 @@
           "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-08-2026/card/stocks-to-watch-nvidia-spacex-toll-brothers-Uiz6iFvXkGxuY8QCZwAy?siteid=yhoof2&yptr=yahoo",
           "publisher": "The Wall Street Journal",
           "published": "2026-12-08T22:02:00Z"
+        }
+      ]
+    },
+    {
+      "symbol": "INTC",
+      "name": "Intel",
+      "price": 55.35,
+      "previous_close": 55.64,
+      "change_pct": -0.52,
+      "market_cap": 294185241889.9536,
+      "headlines": [
+        {
+          "title": "Big Tech AI spending on track to top $1 trillion, rivaling dot-com telecom boom: Chart of the Day",
+          "url": "https://finance.yahoo.com/markets/article/big-tech-ai-spending-on-track-to-top-1-trillion-rivaling-dot-com-telecom-boom-chart-of-the-day-110000293.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-09T11:00:00Z"
+        },
+        {
+          "title": "David Tepper and 108 Other Big Funds Piled Into Chip Stocks. SiTime Is 56% Below Its High. Time to Buy?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/david-tepper-108-other-big-094310514.html",
+          "publisher": "TIKR",
+          "published": "2026-12-09T09:43:10Z"
+        },
+        {
+          "title": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share \u2014 But Bets AI Agents Could Double Its Opportunity",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/intc-stock-slides-overnight-intel-042108643.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-09T04:21:08Z"
         }
       ]
     },
@@ -540,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 48627.16,
-      "change_pct": 2.81
+      "price": 48581.16,
+      "change_pct": 2.71
     },
     {
       "label": "Gold",
-      "price": 3801.7,
-      "change_pct": 0.12
+      "price": 3799.3,
+      "change_pct": 0.06
     },
     {
       "label": "Nasdaq100",

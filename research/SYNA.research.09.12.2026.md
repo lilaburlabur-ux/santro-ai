@@ -4,7 +4,7 @@ Signed file: `SYNA.research.09.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $115.86 (2026-12-09, ~15-min delayed) |
+| Current price | $115.90 (2026-12-09, ~15-min delayed) |
 | Market cap | $4.60B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
@@ -15,10 +15,10 @@ Signed file: `SYNA.research.09.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Moderate | 1Y +48.54%; price +8.37% vs SMA200. |
-| Fresh setup quality | Moderate / wait | -21.49% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | Moderate | 1Y +48.59%; price +8.41% vs SMA200. |
+| Fresh setup quality | Moderate / wait | -21.46% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Weak | Negative profit margin (-40.70%). |
-| Value attractiveness | Reasonable | Forward P/E 17.81, EV/Sales 4.26. |
+| Value attractiveness | Reasonable | Forward P/E 17.82, EV/Sales 4.26. |
 | Risk level | High | Beta 2.00, ATR 1.0% of price, short float 10.38%. |
 
 **Bottom line:** Moderate technical momentum, weak fundamentals, value: reasonable, risk: high.
@@ -44,11 +44,11 @@ Synaptics Incorporated develops, markets, and sells semiconductor products world
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $115.86; 52w high $147.57 (-21.49%); 52w low $65.08 (+78.03%) |
-| Trend | +8.37% vs SMA200, -0.94% vs SMA50, -0.75% vs SMA20 |
-| Momentum | RSI(14) 47.7 (neutral) |
+| Price vs 52-week range | Close $115.90; 52w high $147.57 (-21.46%); 52w low $65.08 (+78.09%) |
+| Trend | +8.41% vs SMA200, -0.91% vs SMA50, -0.72% vs SMA20 |
+| Momentum | RSI(14) 47.9 (neutral) |
 | Volatility | ATR(14) 1.22 (~1.0% of price); beta 2.00 |
-| Setup perspective | -21.49% from 52w high; no clean fresh pivot by default. |
+| Setup perspective | -21.46% from 52w high; no clean fresh pivot by default. |
 
 **Performance snapshot:**
 
@@ -57,8 +57,8 @@ Synaptics Incorporated develops, markets, and sells semiconductor products world
 | Week | -0.5% |
 | Month | -1.2% |
 | Quarter | +24.0% |
-| Half Y | -10.1% |
-| 1Y | +48.5% |
+| Half Y | -10.0% |
+| 1Y | +48.6% |
 | YTD | +53.0% |
 
 ## 4. Fundamental Analysis
@@ -68,7 +68,7 @@ Synaptics Incorporated develops, markets, and sells semiconductor products world
 | Revenue (ttm) | $1.20B | Revenue growth 0.50% y/y |
 | Profitability | Gross 45.98%, operating -2.90%, net -40.70% | ROA -0.94%, ROE -42.09% |
 | Balance sheet | Cash $367.70M, debt $877.00M | Current ratio 1.15, debt/equity 95.54 |
-| Valuation | P/E —, forward P/E 17.81, P/S 3.84, P/B 5.01 | EV/Sales 4.26, EV/EBITDA 51.08 |
+| Valuation | P/E —, forward P/E 17.82, P/S 3.84, P/B 5.01 | EV/Sales 4.26, EV/EBITDA 51.08 |
 | Growth expectations | Earnings growth —, EPS q/q — | Analyst mean target $130.12 (8 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -112,18 +112,18 @@ Synaptics Incorporated develops, markets, and sells semiconductor products world
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $115.86 | EV/Sales | 4.26 |
+| Price | $115.90 | EV/Sales | 4.26 |
 | Market cap | $4.60B | EV/EBITDA | 51.08 |
 | Beta | 2.00 | Gross margin | 45.98% |
-| RSI(14) | 47.7 | Operating margin | -2.90% |
+| RSI(14) | 47.9 | Operating margin | -2.90% |
 | ATR(14) | 1.22 | Profit margin | -40.70% |
-| SMA20 dist | -0.75% | ROA | -0.94% |
-| SMA50 dist | -0.94% | ROE | -42.09% |
-| SMA200 dist | +8.37% | Revenue (ttm) | $1.20B |
+| SMA20 dist | -0.72% | ROA | -0.94% |
+| SMA50 dist | -0.91% | ROE | -42.09% |
+| SMA200 dist | +8.41% | Revenue (ttm) | $1.20B |
 | 52W high | $147.57 | Revenue growth y/y | 0.50% |
 | 52W low | $65.08 | Inst. ownership | 100.40% |
 | P/E (ttm) | — | Insider ownership | 1.03% |
-| Forward P/E | 17.81 | Short float | 10.38% |
+| Forward P/E | 17.82 | Short float | 10.38% |
 | PEG (trailing) | — | Avg volume | 1,259,309 |
 | P/S | 3.84 | Employees | 1,700 |
 | P/B | 5.01 | Analyst rec (1=buy..5=sell) | — |

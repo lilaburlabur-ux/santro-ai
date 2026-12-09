@@ -4,8 +4,8 @@ Signed file: `MU.research.09.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $713.60 (2026-12-09, ~15-min delayed) |
-| Market cap | $809.89B |
+| Current price | $713.51 (2026-12-09, ~15-min delayed) |
+| Market cap | $809.79B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | High technical momentum, strong fundamentals, value: reasonable, risk: high. |
@@ -15,8 +15,8 @@ Signed file: `MU.research.09.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | High | 1Y +189.33%; price -9.59% vs SMA200. |
-| Fresh setup quality | Poor / broken | -41.18% from 52w high — base needs to rebuild. |
+| Technical momentum | High | 1Y +189.29%; price -9.60% vs SMA200. |
+| Fresh setup quality | Poor / broken | -41.19% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 63.80%, revenue growth 379.30%. |
 | Value attractiveness | Reasonable | Forward P/E 3.49, EV/Sales 5.36. |
 | Risk level | High | Beta 2.46, ATR 8.8% of price, short float 2.12%. |
@@ -44,11 +44,11 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $713.60; 52w high $1,213.18 (-41.18%); 52w low $225.26 (+216.78%) |
-| Trend | -9.59% vs SMA200, -14.27% vs SMA50, +1.35% vs SMA20 |
+| Price vs 52-week range | Close $713.51; 52w high $1,213.18 (-41.19%); 52w low $225.26 (+216.74%) |
+| Trend | -9.60% vs SMA200, -14.28% vs SMA50, +1.34% vs SMA20 |
 | Momentum | RSI(14) 47.7 (neutral) |
 | Volatility | ATR(14) 62.50 (~8.8% of price); beta 2.46 |
-| Setup perspective | -41.18% from 52w high — base needs to rebuild. |
+| Setup perspective | -41.19% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
@@ -111,14 +111,14 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $713.60 | EV/Sales | 5.36 |
-| Market cap | $809.89B | EV/EBITDA | 6.56 |
+| Price | $713.51 | EV/Sales | 5.36 |
+| Market cap | $809.79B | EV/EBITDA | 6.56 |
 | Beta | 2.46 | Gross margin | 80.72% |
 | RSI(14) | 47.7 | Operating margin | 74.59% |
 | ATR(14) | 62.50 | Profit margin | 63.80% |
-| SMA20 dist | +1.35% | ROA | 44.56% |
-| SMA50 dist | -14.27% | ROE | 88.26% |
-| SMA200 dist | -9.59% | Revenue (ttm) | $133.19B |
+| SMA20 dist | +1.34% | ROA | 44.56% |
+| SMA50 dist | -14.28% | ROE | 88.26% |
+| SMA200 dist | -9.60% | Revenue (ttm) | $133.19B |
 | 52W high | $1,213.18 | Revenue growth y/y | 379.30% |
 | 52W low | $225.26 | Inst. ownership | 70.50% |
 | P/E (ttm) | 9.79 | Insider ownership | 0.24% |

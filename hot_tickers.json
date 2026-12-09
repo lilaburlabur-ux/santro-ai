@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-09T08:33:51+00:00",
+  "as_of": "2026-12-09T08:49:10+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -89,6 +89,22 @@
   },
   {
    "rank": 6,
+   "ticker": "SNOW",
+   "company": "Snowflake Inc",
+   "move_pct": 5.57,
+   "price": 298.28,
+   "volume": 5793100,
+   "volume_vs_avg": "~1.1x",
+   "heat_score": 40,
+   "direction": "up",
+   "why": "Snowflake (SNOW) Stock Looks Fully Priced After Raised Revenue Outlook",
+   "catalyst_type": "earnings",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/snowflake-snow-stock-looks-fully-081417209.html",
+   "published": "2026-12-09T08:14:17+00:00",
+   "sector": "AI Applications & Data Software"
+  },
+  {
+   "rank": 7,
    "ticker": "SPCX",
    "company": "SpaceX",
    "move_pct": 5.41,
@@ -97,10 +113,10 @@
    "volume_vs_avg": "~0.8x",
    "heat_score": 38,
    "direction": "up",
-   "why": "Blue Origin Raises Over $10 Billion at a $140 Billion-Plus Valuation. SpaceX Is Worth About $1.8 Trillion",
-   "catalyst_type": "financing",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/blue-origin-raises-over-10-075016708.html",
-   "published": "2026-12-09T07:50:16+00:00",
+   "why": "Kalshi Trader Made Nearly $1 Million Betting on Jensen Huang\u2019s Return \u2014 Now He Sees Tesla-SpaceX Merger Talks Resuming",
+   "catalyst_type": "mna",
+   "source_url": "https://finance.yahoo.com/markets/options/articles/kalshi-trader-made-nearly-1-083008118.html",
+   "published": "2026-12-09T08:30:08+00:00",
    "sector": "Applied AI: Industrial, Defense & Vertical"
   }
  ]

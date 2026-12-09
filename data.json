@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-09T13:39:02+00:00",
-  "as_of_local": "2026-12-09 13:39:02 UTC",
+  "as_of_utc": "2026-12-09T13:44:07+00:00",
+  "as_of_local": "2026-12-09 13:44:07 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "TSM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -33,34 +35,6 @@
       ]
     },
     {
-      "symbol": "TSM",
-      "name": "Taiwan Semiconductor (TSMC)",
-      "price": 337.64,
-      "previous_close": 340.8,
-      "change_pct": -0.93,
-      "market_cap": 1751160817667.8855,
-      "headlines": [
-        {
-          "title": "NVIDIA Could Be the Deal of the Decade. Here\u2019s Why",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-could-deal-decade-why-130337418.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-09T13:03:37Z"
-        },
-        {
-          "title": "Cathie Wood Just Bought $11 Million of Advanced Micro Devices Across 3 ARK Funds",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-just-bought-11-120435615.html",
-          "publisher": "TIKR",
-          "published": "2026-12-09T12:04:35Z"
-        },
-        {
-          "title": "Harsh: Nvidia \u201cIs Dead Money for Probably the Next Few Quarters,\u201d per Jason Snipe",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/harsh-nvidia-dead-money-probably-120300677.html",
-          "publisher": "TIKR",
-          "published": "2026-12-09T12:03:00Z"
-        }
-      ]
-    },
-    {
       "symbol": "AVGO",
       "name": "Broadcom",
       "price": 312.04,
@@ -75,16 +49,16 @@
           "published": "2026-12-09T09:17:41Z"
         },
         {
+          "title": "Broadcom (0.8% Yield) vs. Verizon (5.8% Yield): Which Dividend Stock Could Pay You More Over the Long Haul?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-0-8-yield-vs-133801543.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-09T13:38:01Z"
+        },
+        {
           "title": "Buyback surge offers a bridge for AI infrastructure stocks: UBS",
           "url": "https://finance.yahoo.com/markets/stocks/articles/buyback-surge-offers-bridge-ai-132800522.html",
           "publisher": "Investing.com",
           "published": "2026-12-09T13:28:00Z"
-        },
-        {
-          "title": "NVIDIA Could Be the Deal of the Decade. Here\u2019s Why",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-could-deal-decade-why-130337418.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-09T13:03:37Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 49752.9,
-      "change_pct": 5.19
+      "price": 49777.02,
+      "change_pct": 5.24
     },
     {
       "label": "Gold",
-      "price": 3801.0,
-      "change_pct": 0.1
+      "price": 3799.5,
+      "change_pct": 0.06
     },
     {
       "label": "Nasdaq100",

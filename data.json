@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-09T10:15:09+00:00",
-  "as_of_local": "2026-12-09 10:15:09 UTC",
+  "as_of_utc": "2026-12-09T10:20:17+00:00",
+  "as_of_local": "2026-12-09 10:20:17 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "INTC"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -14,6 +12,12 @@
       "change_pct": -0.77,
       "market_cap": 3135729434738.159,
       "headlines": [
+        {
+          "title": "Nvidia's Enron problem: Why JPMorgan says the comparison goes too far",
+          "url": "https://finance.yahoo.com/markets/stocks/article/nvidias-enron-problem-why-jpmorgan-says-the-comparison-goes-too-far-101624681.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-09T10:16:24Z"
+        },
         {
           "title": "Justice Department indicts Chinese executive in Nvidia chip smuggling case",
           "url": "https://finance.yahoo.com/technology/article/justice-department-indicts-chinese-executive-in-nvidia-chip-smuggling-case-174533464.html",
@@ -25,12 +29,6 @@
           "url": "https://finance.yahoo.com/markets/article/the-next-big-trade-may-have-nothing-to-do-with-ai-200000807.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-08T20:00:00Z"
-        },
-        {
-          "title": "Nvidia's legal headache may only be beginning: Expert",
-          "url": "https://finance.yahoo.com/markets/article/nvidias-legal-headache-may-only-be-beginning-expert-193726679.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-08T19:37:26Z"
         }
       ]
     },
@@ -105,16 +103,16 @@
           "published": "2026-12-08T20:00:00Z"
         },
         {
+          "title": "Micron Promises \u201cStrong Shareholder Return Starting December 9.\u201d Can a $250 Billion Builder Afford It?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-promises-strong-shareholder-return-100154899.html",
+          "publisher": "TIKR",
+          "published": "2026-12-09T10:01:54Z"
+        },
+        {
           "title": "Micron\u2019s $130B Buyback Opportunity: Why This One Analyst Reportedly Sees A Massive Shareholder Return Ahead",
           "url": "https://finance.yahoo.com/markets/stocks/articles/micron-130b-buyback-opportunity-why-074755970.html",
           "publisher": "Stocktwits",
           "published": "2026-12-09T07:47:55Z"
-        },
-        {
-          "title": "Qualcomm\u2019s Handset Revenue Fell 26%. Now Phones Will \u201cContinue to Collapse in 2027\u201d",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-handset-revenue-fell-26-225035819.html",
-          "publisher": "TIKR",
-          "published": "2026-12-08T22:50:35Z"
         }
       ]
     },
@@ -143,6 +141,34 @@
           "url": "https://www.barrons.com/articles/nvidia-amd-bloom-spacex-gamestop-and-more-stocks-that-explain-todays-market-d7807206?siteid=yhoof2&yptr=yahoo",
           "publisher": "Barrons.com",
           "published": "2026-12-08T21:31:00Z"
+        }
+      ]
+    },
+    {
+      "symbol": "INTC",
+      "name": "Intel",
+      "price": 55.35,
+      "previous_close": 55.64,
+      "change_pct": -0.52,
+      "market_cap": 294185241889.9536,
+      "headlines": [
+        {
+          "title": "David Tepper and 108 Other Big Funds Piled Into Chip Stocks. SiTime Is 56% Below Its High. Time to Buy?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/david-tepper-108-other-big-094310514.html",
+          "publisher": "TIKR",
+          "published": "2026-12-09T09:43:10Z"
+        },
+        {
+          "title": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share \u2014 But Bets AI Agents Could Double Its Opportunity",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/intc-stock-slides-overnight-intel-042108643.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-09T04:21:08Z"
+        },
+        {
+          "title": "Intel Sees PC Weakness Into 2027 as Server Demand Outruns Supply",
+          "url": "https://finance.yahoo.com/technology/articles/intel-sees-pc-weakness-2027-211216412.html",
+          "publisher": "MarketBeat",
+          "published": "2026-12-08T21:12:16Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 48441.44,
-      "change_pct": 2.42
+      "price": 48510.51,
+      "change_pct": 2.56
     },
     {
       "label": "Gold",
-      "price": 3810.7,
-      "change_pct": 0.36
+      "price": 3807.6,
+      "change_pct": 0.28
     },
     {
       "label": "Nasdaq100",

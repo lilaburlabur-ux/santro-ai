@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-10T01:35:00+00:00",
-  "as_of_local": "2026-12-10 01:35:00 UTC",
+  "as_of_utc": "2026-12-10T01:50:00+00:00",
+  "as_of_local": "2026-12-10 01:50:00 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "SYNA"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -109,10 +111,10 @@
           "published": "2026-12-09T15:40:05Z"
         },
         {
-          "title": "3 AI Stocks to Buy With $1,000 Right Now Before 2027 Arrives",
-          "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-buy-1-010202731.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-10T01:02:02Z"
+          "title": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-10-q-filing-broadcom-earnings-fed-rate-hikes/?src=A00220&yptr=yahoo",
+          "publisher": "Investor's Business Daily",
+          "published": "2026-12-10T01:35:50Z"
         }
       ]
     },
@@ -159,16 +161,16 @@
           "published": "2026-12-09T22:05:45Z"
         },
         {
+          "title": "Core Scientific (CORZ) Names Brittany Miller COO For AI Data Center Push",
+          "url": "https://finance.yahoo.com/technology/ai/articles/core-scientific-corz-names-brittany-011745233.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-10T01:17:45Z"
+        },
+        {
           "title": "Intel Sees AI CPU Demand Surge, but Supply Constraints Threaten 2027 Growth",
           "url": "https://finance.yahoo.com/technology/ai/articles/intel-sees-ai-cpu-demand-221235526.html",
           "publisher": "MarketBeat",
           "published": "2026-12-09T22:12:35Z"
-        },
-        {
-          "title": "How Nvidia's chips move across the world",
-          "url": "https://finance.yahoo.com/technology/article/how-nvidias-chips-move-across-the-world-203746274.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-09T20:37:46Z"
         }
       ]
     },
@@ -341,34 +343,6 @@
       ]
     },
     {
-      "symbol": "SYNA",
-      "name": "Synaptics",
-      "price": 115.74,
-      "previous_close": 115.36,
-      "change_pct": 0.33,
-      "market_cap": 4610096996.64,
-      "headlines": [
-        {
-          "title": "onsemi Sees AI Data Center Revenue Doubling in 2027 as Industrial Demand Improves",
-          "url": "https://finance.yahoo.com/technology/ai/articles/onsemi-sees-ai-data-center-131314669.html",
-          "publisher": "MarketBeat",
-          "published": "2026-12-09T13:13:14Z"
-        },
-        {
-          "title": "This Overlooked Technology Stock Could Deliver Surprising Growth Through 2030",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/overlooked-technology-stock-could-deliver-180313265.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-03T18:03:13Z"
-        },
-        {
-          "title": "Oil And Natural Gas (NSEI:ONGC) Stock Fair Value Edges Lower On Mixed Analyst Views",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/oil-natural-gas-nsei-ongc-232246901.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-02T23:22:46Z"
-        }
-      ]
-    },
-    {
       "symbol": "CEVA",
       "name": "CEVA",
       "price": 24.76,
@@ -418,8 +392,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 2.77,
-          "price": 1263000.0,
+          "change_pct": 3.34,
+          "price": 1270000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +401,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 1.26,
-          "price": 184700.0,
+          "change_pct": 2.08,
+          "price": 186200.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +410,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 2.92,
-          "price": 9651.0,
+          "change_pct": 3.28,
+          "price": 9685.0,
           "currency": "JPY"
         },
         {
@@ -481,8 +455,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": 3.67,
-          "price": 113.0,
+          "change_pct": 2.75,
+          "price": 112.0,
           "currency": "TWD"
         }
       ]
@@ -508,8 +482,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 2.77,
-        "price": 1263000.0,
+        "change_pct": 3.34,
+        "price": 1270000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +491,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 1.26,
-        "price": 184700.0,
+        "change_pct": 2.08,
+        "price": 186200.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +500,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 2.92,
-        "price": 9651.0,
+        "change_pct": 3.28,
+        "price": 9685.0,
         "currency": "JPY"
       },
       {
@@ -571,8 +545,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": 3.67,
-        "price": 113.0,
+        "change_pct": 2.75,
+        "price": 112.0,
         "currency": "TWD"
       }
     ]
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 49416.66,
-      "change_pct": 4.48
+      "price": 48782.89,
+      "change_pct": 3.14
     },
     {
       "label": "Gold",
-      "price": 3809.4,
-      "change_pct": 0.32
+      "price": 3801.7,
+      "change_pct": 0.12
     },
     {
       "label": "Nasdaq100",

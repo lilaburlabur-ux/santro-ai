@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-10T12:05:35+00:00",
+  "as_of": "2026-12-10T12:20:35+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -11,16 +11,16 @@
    "rank": 1,
    "ticker": "ADBE",
    "company": "Adobe Inc",
-   "move_pct": -6.39,
-   "price": 194.81,
+   "move_pct": -6.46,
+   "price": 194.65,
    "volume": 12628700,
    "volume_vs_avg": "~3x",
-   "heat_score": 53,
+   "heat_score": 54,
    "direction": "down",
-   "why": "RBC Cuts Price Target on Adobe to $240 From $280, Keeps Outperform Rating",
+   "why": "KeyBanc Adjusts Price Target on Adobe to $180 From $195, Keeps Underweight Rating",
    "catalyst_type": "analyst_action",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/rbc-cuts-price-target-adobe-114551938.html",
-   "published": "2026-12-10T11:45:51+00:00",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/keybanc-adjusts-price-target-adobe-115247644.html",
+   "published": "2026-12-10T11:52:47+00:00",
    "sector": "AI Applications & Data Software"
   }
  ]

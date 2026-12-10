@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-10T12:41:12+00:00",
+  "as_of": "2026-12-10T12:56:37+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -11,16 +11,16 @@
    "rank": 1,
    "ticker": "ADBE",
    "company": "Adobe Inc",
-   "move_pct": -5.67,
-   "price": 196.3,
+   "move_pct": -5.77,
+   "price": 196.1,
    "volume": 12628700,
    "volume_vs_avg": "~3x",
    "heat_score": 51,
    "direction": "down",
-   "why": "Own Adobe? The Bar After Its Report Is Low",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/own-adobe-bar-report-low-120117588.html",
-   "published": "2026-12-10T12:01:17+00:00",
+   "why": "JPMorgan Adjusts Price Target on Adobe to $250 From $270",
+   "catalyst_type": "analyst_action",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-adjusts-price-target-adobe-123104056.html",
+   "published": "2026-12-10T12:31:04+00:00",
    "sector": "AI Applications & Data Software"
   }
  ]

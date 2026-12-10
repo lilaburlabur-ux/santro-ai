@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-10T09:27:34+00:00",
-  "as_of_local": "2026-12-10 09:27:34 UTC",
+  "as_of_utc": "2026-12-10T09:32:42+00:00",
+  "as_of_local": "2026-12-10 09:32:42 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -13,6 +13,12 @@
       "market_cap": 3207204716857.91,
       "headlines": [
         {
+          "title": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to Megaspeed, Jensen Huang's salary falls to $1",
+          "url": "https://finance.yahoo.com/technology/article/nvidia-files-delayed-10-q-revealing-multiple-securities-lawsuits-related-to-megaspeed-jensen-huangs-salary-falls-to-1-221136843.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-09T21:57:06Z"
+        },
+        {
           "title": "Nvidia lists losing Jensen Huang, investigations as new risk factors in delayed 10-Q filing",
           "url": "https://finance.yahoo.com/technology/article/nvidia-lists-losing-jensen-huang-investigations-as-new-risk-factors-in-delayed-10-q-filing-224819578.html",
           "publisher": "Yahoo Finance",
@@ -23,12 +29,6 @@
           "url": "https://finance.yahoo.com/video/nvidia-board-cuts-ceo-jensen-huangs-salary-to-1-amid-investigations-221408494.html",
           "publisher": "Yahoo Finance Video",
           "published": "2026-12-09T22:14:08Z"
-        },
-        {
-          "title": "The Fed's rate hike puts AI's debt-fueled boom under pressure",
-          "url": "https://finance.yahoo.com/video/the-feds-rate-hike-puts-ais-debt-fueled-boom-under-pressure-220545128.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-09T22:05:45Z"
         }
       ]
     },
@@ -97,6 +97,12 @@
       "market_cap": 838807271447.8901,
       "headlines": [
         {
+          "title": "More Competition For MU, SNDK, SKHY? Chinese Giant YMTC Reportedly Plans 4 New Factories",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/more-competition-mu-sndk-skhy-091358125.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-10T09:13:58Z"
+        },
+        {
           "title": "Zacks Earnings Trends Highlights: Nvidia Micron and Alphabet",
           "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-earnings-trends-highlights-nvidia-052500450.html",
           "publisher": "Zacks",
@@ -107,12 +113,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-samsung-shares-jump-050554902.html",
           "publisher": "Investing.com",
           "published": "2026-12-10T05:05:54Z"
-        },
-        {
-          "title": "Take-Two Interactive and Sprouts Farmers have been highlighted as Zacks Bull and Bear of the Day",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-sprouts-farmers-highlighted-045900481.html",
-          "publisher": "Zacks",
-          "published": "2026-12-10T04:59:00Z"
         }
       ]
     },
@@ -237,16 +237,16 @@
       "market_cap": 138488619034.42383,
       "headlines": [
         {
-          "title": "Morningstar Sees Value In AVGO, MRVL, AMAT Stocks: \u2018Communication-Services And Technology Most Undervalued\u2019",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/morningstar-sees-value-avgo-mrvl-073810356.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-10T07:38:10Z"
-        },
-        {
           "title": "Adobe stock sinks as 2027 revenue forecast disappoints",
           "url": "https://finance.yahoo.com/markets/stocks/article/adobe-to-report-quarterly-results-as-software-stock-lags-amid-ai-disruption-worries-211236418.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-09T21:12:36Z"
+        },
+        {
+          "title": "Morningstar Sees Value In AVGO, MRVL, AMAT Stocks: \u2018Communication-Services And Technology Most Undervalued\u2019",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/morningstar-sees-value-avgo-mrvl-073810356.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-10T07:38:10Z"
         },
         {
           "title": "Investors are bailing on Marvell, but its CEO isn't",
@@ -454,8 +454,8 @@
           "name": "Seagate Technology Holdings",
           "short": "Seagate",
           "weight_pct": 4.09,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 4.7,
+          "price": 537.92,
           "currency": "USD"
         },
         {
@@ -544,8 +544,8 @@
         "name": "Seagate Technology Holdings",
         "short": "Seagate",
         "weight_pct": 4.09,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 4.7,
+        "price": 537.92,
         "currency": "USD"
       },
       {
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 47698.35,
-      "change_pct": -5.4
+      "price": 47654.58,
+      "change_pct": -5.49
     },
     {
       "label": "Gold",
-      "price": 3785.0,
-      "change_pct": -0.44
+      "price": 3781.8,
+      "change_pct": -0.53
     },
     {
       "label": "Nasdaq100",

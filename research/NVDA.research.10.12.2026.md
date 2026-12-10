@@ -19,7 +19,7 @@ Signed file: `NVDA.research.10.12.2026`
 | Fresh setup quality | Poor / broken | -44.39% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 62.53%, revenue growth 103.20%. |
 | Value attractiveness | Reasonable | Forward P/E 7.99, EV/Sales 8.69. |
-| Risk level | High | Beta 2.32, ATR 8.0% of price, short float 1.32%. |
+| Risk level | High | Beta 2.32, ATR 8.0% of price, short float 1.44%. |
 
 **Bottom line:** Low technical momentum, strong fundamentals, value: reasonable, risk: high.
 
@@ -36,10 +36,10 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 
 | Headline | Source | Date |
 |---|---|---|
+| Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to Megaspeed, Jensen Huang's salary falls to $1 | Yahoo Finance | 2026-12-09 |
 | Nvidia lists losing Jensen Huang, investigations as new risk factors in delayed 10-Q filing | Yahoo Finance | 2026-12-09 |
 | Nvidia board cuts CEO Jensen Huang's salary to $1 amid investigations | Yahoo Finance Video | 2026-12-09 |
 | The Fed's rate hike puts AI's debt-fueled boom under pressure | Yahoo Finance Video | 2026-12-09 |
-| Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to Megaspeed, Jensen Huang's salary falls to $1 | Yahoo Finance | 2026-12-09 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
@@ -68,16 +68,16 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 | Revenue (ttm) | $361.81B | Revenue growth 103.20% y/y |
 | Profitability | Gross 74.92%, operating 66.08%, net 62.53% | ROA 56.04%, ROE 117.36% |
 | Balance sheet | Cash $97.73B, debt $38.15B | Current ratio 4.08, debt/equity 14.31 |
-| Valuation | P/E 14.06, forward P/E 7.99, P/S 8.86, P/B 12.01 | EV/Sales 8.69, EV/EBITDA 12.92 |
+| Valuation | P/E 13.95, forward P/E 7.99, P/S 8.86, P/B 12.01 | EV/Sales 8.69, EV/EBITDA 12.92 |
 | Growth expectations | Earnings growth 107.70%, EPS q/q 104.60% | Analyst mean target $235.63 (59 analysts) |
 
 ## 5. Institutional Investors and Ownership
 | Metric | Value |
 |---|---|
-| Institutional ownership | 71.61% |
+| Institutional ownership | 71.63% |
 | Insider ownership | 4.04% |
-| Short float | 1.32% |
-| Short ratio (days to cover) | 1.6 |
+| Short float | 1.44% |
+| Short ratio (days to cover) | 0.9 |
 
 **Top institutional holders:**
 
@@ -95,7 +95,7 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 | NORGES BANK | 325,951,734 | 1.35% | 2026-06-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 2.32, ATR 8.0% of price, short float 1.32%. Size positions accordingly.
+- **Volatility risk:** Beta 2.32, ATR 8.0% of price, short float 1.44%. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
@@ -120,9 +120,9 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 | SMA50 dist | -29.61% | ROE | 117.36% |
 | SMA200 dist | -33.70% | Revenue (ttm) | $361.81B |
 | 52W high | $238.86 | Revenue growth y/y | 103.20% |
-| 52W low | $125.33 | Inst. ownership | 71.61% |
-| P/E (ttm) | 14.06 | Insider ownership | 4.04% |
-| Forward P/E | 7.99 | Short float | 1.32% |
+| 52W low | $125.33 | Inst. ownership | 71.63% |
+| P/E (ttm) | 13.95 | Insider ownership | 4.04% |
+| Forward P/E | 7.99 | Short float | 1.44% |
 | PEG (trailing) | — | Avg volume | 202,143,342 |
 | P/S | 8.86 | Employees | 42,000 |
 | P/B | 12.01 | Analyst rec (1=buy..5=sell) | 1.7 |

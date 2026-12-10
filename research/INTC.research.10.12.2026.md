@@ -19,7 +19,7 @@ Signed file: `INTC.research.10.12.2026`
 | Fresh setup quality | Poor / broken | -59.17% from 52w high — base needs to rebuild. |
 | Fundamental quality | Weak | Negative profit margin (-20.09%). |
 | Value attractiveness | Fair-to-demanding | Forward P/E 32.18, EV/Sales 5.32. |
-| Risk level | High | Beta 2.44, ATR 7.9% of price, short float 3.20%. |
+| Risk level | High | Beta 2.44, ATR 7.9% of price, short float 3.37%. |
 
 **Bottom line:** Low technical momentum, weak fundamentals, value: fair-to-demanding, risk: high.
 
@@ -76,8 +76,8 @@ Intel Corporation designs, develops, manufactures, markets, sells, and services 
 |---|---|
 | Institutional ownership | 69.11% |
 | Insider ownership | 12.91% |
-| Short float | 3.20% |
-| Short ratio (days to cover) | 1.2 |
+| Short float | 3.37% |
+| Short ratio (days to cover) | 1.1 |
 
 **Top institutional holders:**
 
@@ -96,7 +96,7 @@ Intel Corporation designs, develops, manufactures, markets, sells, and services 
 
 ## 6. Risk Review and Setup Plan
 - **Valuation risk:** Forward P/E 32.18, EV/Sales 5.32. Multiple compression is the main downside if growth disappoints.
-- **Volatility risk:** Beta 2.44, ATR 7.9% of price, short float 3.20%. Size positions accordingly.
+- **Volatility risk:** Beta 2.44, ATR 7.9% of price, short float 3.37%. Size positions accordingly.
 - **Profitability risk:** trailing margins are negative; not yet a proven compounding earnings story.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
@@ -124,7 +124,7 @@ Intel Corporation designs, develops, manufactures, markets, sells, and services 
 | 52W high | $140.94 | Revenue growth y/y | 20.90% |
 | 52W low | $36.05 | Inst. ownership | 69.11% |
 | P/E (ttm) | — | Insider ownership | 12.91% |
-| Forward P/E | 32.18 | Short float | 3.20% |
+| Forward P/E | 32.18 | Short float | 3.37% |
 | PEG (trailing) | — | Avg volume | 121,264,987 |
 | P/S | 5.11 | Employees | 81,100 |
 | P/B | 2.66 | Analyst rec (1=buy..5=sell) | 2.5 |

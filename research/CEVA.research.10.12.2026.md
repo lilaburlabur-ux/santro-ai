@@ -19,7 +19,7 @@ Signed file: `CEVA.research.10.12.2026`
 | Fresh setup quality | Poor / broken | -47.80% from 52w high — base needs to rebuild. |
 | Fundamental quality | Weak | Negative profit margin (-9.25%). |
 | Value attractiveness | Fair-to-demanding | Forward P/E 34.77, EV/Sales 4.65. |
-| Risk level | High | Beta 2.01, ATR 7.2% of price, short float 9.26%. |
+| Risk level | High | Beta 2.01, ATR 7.2% of price, short float 9.03%. |
 
 **Bottom line:** Low technical momentum, weak fundamentals, value: fair-to-demanding, risk: high.
 
@@ -76,8 +76,8 @@ CEVA, Inc. provides silicon and software intellectual property (IP) solutions to
 |---|---|
 | Institutional ownership | 96.99% |
 | Insider ownership | 3.46% |
-| Short float | 9.26% |
-| Short ratio (days to cover) | 5.0 |
+| Short float | 9.03% |
+| Short ratio (days to cover) | 4.4 |
 
 **Top institutional holders:**
 
@@ -96,8 +96,8 @@ CEVA, Inc. provides silicon and software intellectual property (IP) solutions to
 
 ## 6. Risk Review and Setup Plan
 - **Valuation risk:** Forward P/E 34.77, EV/Sales 4.65. Multiple compression is the main downside if growth disappoints.
-- **Volatility risk:** Beta 2.01, ATR 7.2% of price, short float 9.26%. Size positions accordingly.
-- **Short interest risk:** short float 9.26% can fuel squeezes both ways around news.
+- **Volatility risk:** Beta 2.01, ATR 7.2% of price, short float 9.03%. Size positions accordingly.
+- **Short interest risk:** short float 9.03% can fuel squeezes both ways around news.
 - **Profitability risk:** trailing margins are negative; not yet a proven compounding earnings story.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
@@ -125,7 +125,7 @@ CEVA, Inc. provides silicon and software intellectual property (IP) solutions to
 | 52W high | $50.06 | Revenue growth y/y | 2.40% |
 | 52W low | $17.21 | Inst. ownership | 96.99% |
 | P/E (ttm) | — | Insider ownership | 3.46% |
-| Forward P/E | 34.77 | Short float | 9.26% |
+| Forward P/E | 34.77 | Short float | 9.03% |
 | PEG (trailing) | — | Avg volume | 531,715 |
 | P/S | 6.40 | Employees | 394 |
 | P/B | 2.18 | Analyst rec (1=buy..5=sell) | — |

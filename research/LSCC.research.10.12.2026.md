@@ -19,7 +19,7 @@ Signed file: `LSCC.research.10.12.2026`
 | Fresh setup quality | Moderate / wait | -10.20% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Mixed | Profit margin 5.53%, revenue growth 118.30%. |
 | Value attractiveness | Fair-to-demanding | Forward P/E 31.77, EV/Sales 25.50. |
-| Risk level | High | Beta 1.81, ATR 7.4% of price, short float 10.82%. |
+| Risk level | High | Beta 1.81, ATR 7.4% of price, short float 10.54%. |
 
 **Bottom line:** High technical momentum, mixed fundamentals, value: fair-to-demanding, risk: high.
 
@@ -76,8 +76,8 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 |---|---|
 | Institutional ownership | 108.72% |
 | Insider ownership | 0.58% |
-| Short float | 10.82% |
-| Short ratio (days to cover) | 2.9 |
+| Short float | 10.54% |
+| Short ratio (days to cover) | 2.5 |
 
 **Top institutional holders:**
 
@@ -96,8 +96,8 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 
 ## 6. Risk Review and Setup Plan
 - **Valuation risk:** Forward P/E 31.77, EV/Sales 25.50. Multiple compression is the main downside if growth disappoints.
-- **Volatility risk:** Beta 1.81, ATR 7.4% of price, short float 10.82%. Size positions accordingly.
-- **Short interest risk:** short float 10.82% can fuel squeezes both ways around news.
+- **Volatility risk:** Beta 1.81, ATR 7.4% of price, short float 10.54%. Size positions accordingly.
+- **Short interest risk:** short float 10.54% can fuel squeezes both ways around news.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
 ### Setup checklist for your journal
@@ -123,7 +123,7 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 | 52W high | $155.27 | Revenue growth y/y | 118.30% |
 | 52W low | $71.86 | Inst. ownership | 108.72% |
 | P/E (ttm) | 449.77 | Insider ownership | 0.58% |
-| Forward P/E | 31.77 | Short float | 10.82% |
+| Forward P/E | 31.77 | Short float | 10.54% |
 | PEG (trailing) | — | Avg volume | 2,670,987 |
 | P/S | 24.52 | Employees | 1,174 |
 | P/B | 13.98 | Analyst rec (1=buy..5=sell) | 1.4 |

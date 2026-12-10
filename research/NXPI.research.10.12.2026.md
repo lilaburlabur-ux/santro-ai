@@ -19,7 +19,7 @@ Signed file: `NXPI.research.10.12.2026`
 | Fresh setup quality | Moderate / wait | -20.29% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Strong | Profit margin 23.39%, revenue growth 19.30%. |
 | Value attractiveness | Reasonable | Forward P/E 14.28, EV/Sales 5.32. |
-| Risk level | High | Beta 1.84, ATR 5.3% of price, short float 3.01%. |
+| Risk level | High | Beta 1.84, ATR 5.3% of price, short float 3.20%. |
 
 **Bottom line:** Moderate technical momentum, strong fundamentals, value: reasonable, risk: high.
 
@@ -74,9 +74,9 @@ NXP Semiconductors N.V. provides semiconductor products in the United States, Ge
 ## 5. Institutional Investors and Ownership
 | Metric | Value |
 |---|---|
-| Institutional ownership | 100.99% |
+| Institutional ownership | 101.01% |
 | Insider ownership | 0.39% |
-| Short float | 3.01% |
+| Short float | 3.20% |
 | Short ratio (days to cover) | 1.3 |
 
 **Top institutional holders:**
@@ -95,7 +95,7 @@ NXP Semiconductors N.V. provides semiconductor products in the United States, Ge
 | Boston Partners | 5,095,582 | 2.02% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 1.84, ATR 5.3% of price, short float 3.01%. Size positions accordingly.
+- **Volatility risk:** Beta 1.84, ATR 5.3% of price, short float 3.20%. Size positions accordingly.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
 ### Setup checklist for your journal
@@ -119,9 +119,9 @@ NXP Semiconductors N.V. provides semiconductor products in the United States, Ge
 | SMA50 dist | +5.65% | ROE | 28.67% |
 | SMA200 dist | +5.83% | Revenue (ttm) | $13.80B |
 | 52W high | $328.75 | Revenue growth y/y | 19.30% |
-| 52W low | $185.18 | Inst. ownership | 100.99% |
+| 52W low | $185.18 | Inst. ownership | 101.01% |
 | P/E (ttm) | 20.88 | Insider ownership | 0.39% |
-| Forward P/E | 14.28 | Short float | 3.01% |
+| Forward P/E | 14.28 | Short float | 3.20% |
 | PEG (trailing) | — | Avg volume | 4,523,419 |
 | P/S | 4.79 | Employees | 32,169 |
 | P/B | 5.46 | Analyst rec (1=buy..5=sell) | 2.0 |

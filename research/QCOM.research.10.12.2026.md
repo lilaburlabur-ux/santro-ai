@@ -19,7 +19,7 @@ Signed file: `QCOM.research.10.12.2026`
 | Fresh setup quality | Poor / broken | -34.93% from 52w high — base needs to rebuild. |
 | Fundamental quality | Mixed | Profit margin 31.61%, revenue growth -8.40%. |
 | Value attractiveness | Reasonable | Forward P/E 13.26, EV/Sales 4.19. |
-| Risk level | High | Beta 1.73, ATR 5.2% of price, short float 3.73%. |
+| Risk level | High | Beta 1.73, ATR 5.2% of price, short float 3.65%. |
 
 **Bottom line:** Low technical momentum, mixed fundamentals, value: reasonable, risk: high.
 
@@ -74,10 +74,10 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 ## 5. Institutional Investors and Ownership
 | Metric | Value |
 |---|---|
-| Institutional ownership | 82.09% |
+| Institutional ownership | 82.13% |
 | Insider ownership | 0.14% |
-| Short float | 3.73% |
-| Short ratio (days to cover) | 2.6 |
+| Short float | 3.65% |
+| Short ratio (days to cover) | 2.2 |
 
 **Top institutional holders:**
 
@@ -95,7 +95,7 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 | NORGES BANK | 16,209,022 | 1.51% | 2026-06-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 1.73, ATR 5.2% of price, short float 3.73%. Size positions accordingly.
+- **Volatility risk:** Beta 1.73, ATR 5.2% of price, short float 3.65%. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
@@ -120,9 +120,9 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 | SMA50 dist | -5.72% | ROE | 52.81% |
 | SMA200 dist | -5.47% | Revenue (ttm) | $43.12B |
 | 52W high | $247.37 | Revenue growth y/y | -8.40% |
-| 52W low | $122.27 | Inst. ownership | 82.09% |
+| 52W low | $122.27 | Inst. ownership | 82.13% |
 | P/E (ttm) | 12.62 | Insider ownership | 0.14% |
-| Forward P/E | 13.26 | Short float | 3.73% |
+| Forward P/E | 13.26 | Short float | 3.65% |
 | PEG (trailing) | — | Avg volume | 13,220,815 |
 | P/S | 3.99 | Employees | 57,000 |
 | P/B | 5.68 | Analyst rec (1=buy..5=sell) | 2.6 |

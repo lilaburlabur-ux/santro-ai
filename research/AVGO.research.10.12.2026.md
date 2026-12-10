@@ -17,9 +17,9 @@ Signed file: `AVGO.research.10.12.2026`
 |---|---|---|
 | Technical momentum | Low | Below SMA200 (-13.60%) with negative half-year (-14.69%). |
 | Fresh setup quality | Poor / broken | -34.08% from 52w high — base needs to rebuild. |
-| Fundamental quality | Strong | Profit margin 42.94%, revenue growth 85.50%. |
-| Value attractiveness | Reasonable | Forward P/E 16.41, EV/Sales 17.35. |
-| Risk level | High | Beta 1.50, ATR 5.6% of price, short float 1.23%. |
+| Fundamental quality | Strong | Profit margin 42.68%, revenue growth 96.70%. |
+| Value attractiveness | Reasonable | Forward P/E 16.41, EV/Sales 14.46. |
+| Risk level | High | Beta —, ATR 5.6% of price, short float 1.29%. |
 
 **Bottom line:** Low technical momentum, strong fundamentals, value: reasonable, risk: high.
 
@@ -47,7 +47,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Price vs 52-week range | Close $316.37; 52w high $479.94 (-34.08%); 52w low $291.53 (+8.52%) |
 | Trend | -13.60% vs SMA200, -5.57% vs SMA50, -3.71% vs SMA20 |
 | Momentum | RSI(14) 46.2 (neutral) |
-| Volatility | ATR(14) 17.58 (~5.6% of price); beta 1.50 |
+| Volatility | ATR(14) 17.58 (~5.6% of price); beta — |
 | Setup perspective | -34.08% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
@@ -65,19 +65,19 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Factor | Observation | Implication / extra |
 |---|---|---|
 | Next earnings | 2026-12-09 | Next scheduled report (Yahoo estimate) |
-| Revenue (ttm) | $89.10B | Revenue growth 85.50% y/y |
-| Profitability | Gross 75.52%, operating 48.81%, net 42.94% | ROA 15.37%, ROE 44.25% |
-| Balance sheet | Cash $23.98B, debt $59.42B | Current ratio 2.50, debt/equity 59.60 |
-| Valuation | P/E 40.15, forward P/E 16.41, P/S 16.95, P/B 15.15 | EV/Sales 17.35, EV/EBITDA 29.58 |
-| Growth expectations | Earnings growth 215.30%, EPS q/q 216.10% | Analyst mean target $507.43 (47 analysts) |
+| Revenue (ttm) | $106.53B | Revenue growth 96.70% y/y |
+| Profitability | Gross 74.15%, operating 51.74%, net 42.68% | ROA 18.41%, ROE 46.92% |
+| Balance sheet | Cash $28.62B, debt $57.22B | Current ratio 2.94, debt/equity 50.87 |
+| Valuation | P/E 40.15, forward P/E 16.41, P/S 14.18, P/B 15.15 | EV/Sales 14.46, EV/EBITDA 24.12 |
+| Growth expectations | Earnings growth 84.60%, EPS q/q 84.50% | Analyst mean target $507.43 (47 analysts) |
 
 ## 5. Institutional Investors and Ownership
 | Metric | Value |
 |---|---|
-| Institutional ownership | 79.69% |
+| Institutional ownership | 79.71% |
 | Insider ownership | 1.96% |
-| Short float | 1.23% |
-| Short ratio (days to cover) | 2.2 |
+| Short float | 1.29% |
+| Short ratio (days to cover) | 1.9 |
 
 **Top institutional holders:**
 
@@ -95,7 +95,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Capital International Investors | 82,221,573 | 1.72% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 1.50, ATR 5.6% of price, short float 1.23%. Size positions accordingly.
+- **Volatility risk:** Beta —, ATR 5.6% of price, short float 1.29%. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
@@ -111,20 +111,20 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $316.37 | EV/Sales | 17.35 |
-| Market cap | $1.51T | EV/EBITDA | 29.58 |
-| Beta | 1.50 | Gross margin | 75.52% |
-| RSI(14) | 46.2 | Operating margin | 48.81% |
-| ATR(14) | 17.58 | Profit margin | 42.94% |
-| SMA20 dist | -3.71% | ROA | 15.37% |
-| SMA50 dist | -5.57% | ROE | 44.25% |
-| SMA200 dist | -13.60% | Revenue (ttm) | $89.10B |
-| 52W high | $479.94 | Revenue growth y/y | 85.50% |
-| 52W low | $291.53 | Inst. ownership | 79.69% |
+| Price | $316.37 | EV/Sales | 14.46 |
+| Market cap | $1.51T | EV/EBITDA | 24.12 |
+| Beta | — | Gross margin | 74.15% |
+| RSI(14) | 46.2 | Operating margin | 51.74% |
+| ATR(14) | 17.58 | Profit margin | 42.68% |
+| SMA20 dist | -3.71% | ROA | 18.41% |
+| SMA50 dist | -5.57% | ROE | 46.92% |
+| SMA200 dist | -13.60% | Revenue (ttm) | $106.53B |
+| 52W high | $479.94 | Revenue growth y/y | 96.70% |
+| 52W low | $291.53 | Inst. ownership | 79.71% |
 | P/E (ttm) | 40.15 | Insider ownership | 1.96% |
-| Forward P/E | 16.41 | Short float | 1.23% |
+| Forward P/E | 16.41 | Short float | 1.29% |
 | PEG (trailing) | — | Avg volume | 26,008,142 |
-| P/S | 16.95 | Employees | 33,000 |
+| P/S | 14.18 | Employees | 0 |
 | P/B | 15.15 | Analyst rec (1=buy..5=sell) | 1.3 |
 
 ## 8. Analyst Actions

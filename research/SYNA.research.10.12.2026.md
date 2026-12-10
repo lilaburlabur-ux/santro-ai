@@ -19,7 +19,7 @@ Signed file: `SYNA.research.10.12.2026`
 | Fresh setup quality | Moderate / wait | -21.37% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Weak | Negative profit margin (-40.70%). |
 | Value attractiveness | Reasonable | Forward P/E 17.84, EV/Sales 4.27. |
-| Risk level | High | Beta 2.00, ATR 1.0% of price, short float 10.38%. |
+| Risk level | High | Beta 2.00, ATR 1.0% of price, short float 18.39%. |
 
 **Bottom line:** Moderate technical momentum, weak fundamentals, value: reasonable, risk: high.
 
@@ -76,8 +76,8 @@ Synaptics Incorporated develops, markets, and sells semiconductor products world
 |---|---|
 | Institutional ownership | 100.42% |
 | Insider ownership | 1.03% |
-| Short float | 10.38% |
-| Short ratio (days to cover) | 2.5 |
+| Short float | 18.39% |
+| Short ratio (days to cover) | 3.3 |
 
 **Top institutional holders:**
 
@@ -95,8 +95,8 @@ Synaptics Incorporated develops, markets, and sells semiconductor products world
 | Goldman Sachs Group Inc | 887,365 | 2.23% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 2.00, ATR 1.0% of price, short float 10.38%. Size positions accordingly.
-- **Short interest risk:** short float 10.38% can fuel squeezes both ways around news.
+- **Volatility risk:** Beta 2.00, ATR 1.0% of price, short float 18.39%. Size positions accordingly.
+- **Short interest risk:** short float 18.39% can fuel squeezes both ways around news.
 - **Profitability risk:** trailing margins are negative; not yet a proven compounding earnings story.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
@@ -123,7 +123,7 @@ Synaptics Incorporated develops, markets, and sells semiconductor products world
 | 52W high | $147.57 | Revenue growth y/y | 0.50% |
 | 52W low | $65.08 | Inst. ownership | 100.42% |
 | P/E (ttm) | — | Insider ownership | 1.03% |
-| Forward P/E | 17.84 | Short float | 10.38% |
+| Forward P/E | 17.84 | Short float | 18.39% |
 | PEG (trailing) | — | Avg volume | 1,259,309 |
 | P/S | 3.85 | Employees | 1,700 |
 | P/B | 5.02 | Analyst rec (1=buy..5=sell) | — |

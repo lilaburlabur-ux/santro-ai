@@ -18,8 +18,8 @@ Signed file: `MRVL.research.10.12.2026`
 | Technical momentum | High | 1Y +67.54%; price -20.09% vs SMA200. |
 | Fresh setup quality | Poor / broken | -51.35% from 52w high — base needs to rebuild. |
 | Fundamental quality | Mixed | Profit margin 13.59%, revenue growth 52.10%. |
-| Value attractiveness | Reasonable | Forward P/E 17.58, EV/Sales 12.96. |
-| Risk level | High | Beta 2.40, ATR 8.7% of price, short float 4.36%. |
+| Value attractiveness | Reasonable | Forward P/E 17.78, EV/Sales 12.96. |
+| Risk level | High | Beta 2.40, ATR 8.7% of price, short float 4.79%. |
 
 **Bottom line:** High technical momentum, mixed fundamentals, value: reasonable, risk: high.
 
@@ -36,8 +36,8 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 
 | Headline | Source | Date |
 |---|---|---|
-| Morningstar Sees Value In AVGO, MRVL, AMAT Stocks: ‘Communication-Services And Technology Most Undervalued’ | Stocktwits | 2026-12-10 |
 | Adobe stock sinks as 2027 revenue forecast disappoints | Yahoo Finance | 2026-12-09 |
+| Morningstar Sees Value In AVGO, MRVL, AMAT Stocks: ‘Communication-Services And Technology Most Undervalued’ | Stocktwits | 2026-12-10 |
 | Investors are bailing on Marvell, but its CEO isn't | TheStreet | 2026-12-10 |
 | Marvell CEO Bets on $40 EPS Payday With $115 Billion Lumentum Mega Deal | GuruFocus.com | 2026-12-09 |
 
@@ -68,7 +68,7 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 | Revenue (ttm) | $10.53B | Revenue growth 52.10% y/y |
 | Profitability | Gross 52.53%, operating 18.00%, net 13.59% | ROA 4.73%, ROE 8.64% |
 | Balance sheet | Cash $3.92B, debt $5.30B | Current ratio 3.02, debt/equity 27.78 |
-| Valuation | P/E 47.79, forward P/E 17.58, P/S 13.15, P/B 9.11 | EV/Sales 12.96, EV/EBITDA 43.28 |
+| Valuation | P/E 96.17, forward P/E 17.78, P/S 13.15, P/B 7.09 | EV/Sales 12.96, EV/EBITDA 43.28 |
 | Growth expectations | Earnings growth -65.90%, EPS q/q -63.50% | Analyst mean target $254.33 (38 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -76,7 +76,7 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 |---|---|
 | Institutional ownership | 80.84% |
 | Insider ownership | 0.50% |
-| Short float | 4.36% |
+| Short float | 4.79% |
 | Short ratio (days to cover) | 1.1 |
 
 **Top institutional holders:**
@@ -95,7 +95,7 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 | Van Eck Associates Corporation | 13,574,478 | 1.55% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 2.40, ATR 8.7% of price, short float 4.36%. Size positions accordingly.
+- **Volatility risk:** Beta 2.40, ATR 8.7% of price, short float 4.79%. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
@@ -121,11 +121,11 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 | SMA200 dist | -20.09% | Revenue (ttm) | $10.53B |
 | 52W high | $316.28 | Revenue growth y/y | 52.10% |
 | 52W low | $73.66 | Inst. ownership | 80.84% |
-| P/E (ttm) | 47.79 | Insider ownership | 0.50% |
-| Forward P/E | 17.58 | Short float | 4.36% |
+| P/E (ttm) | 96.17 | Insider ownership | 0.50% |
+| Forward P/E | 17.78 | Short float | 4.79% |
 | PEG (trailing) | — | Avg volume | 25,924,215 |
 | P/S | 13.15 | Employees | 7,480 |
-| P/B | 9.11 | Analyst rec (1=buy..5=sell) | 1.5 |
+| P/B | 7.09 | Analyst rec (1=buy..5=sell) | 1.5 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

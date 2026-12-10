@@ -19,7 +19,7 @@ Signed file: `AMD.research.10.12.2026`
 | Fresh setup quality | Poor / broken | -32.58% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 16.77%, revenue growth 44.70%. |
 | Value attractiveness | Fair-to-demanding | Forward P/E 24.87, EV/Sales 15.66. |
-| Risk level | High | Beta 2.57, ATR 8.7% of price, short float 2.97%. |
+| Risk level | High | Beta 2.57, ATR 8.7% of price, short float 2.73%. |
 
 **Bottom line:** High technical momentum, strong fundamentals, value: fair-to-demanding, risk: high.
 
@@ -74,10 +74,10 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 ## 5. Institutional Investors and Ownership
 | Metric | Value |
 |---|---|
-| Institutional ownership | 75.34% |
+| Institutional ownership | 75.35% |
 | Insider ownership | 0.45% |
-| Short float | 2.97% |
-| Short ratio (days to cover) | 1.5 |
+| Short float | 2.73% |
+| Short ratio (days to cover) | 1.0 |
 
 **Top institutional holders:**
 
@@ -96,7 +96,7 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 
 ## 6. Risk Review and Setup Plan
 - **Valuation risk:** Forward P/E 24.87, EV/Sales 15.66. Multiple compression is the main downside if growth disappoints.
-- **Volatility risk:** Beta 2.57, ATR 8.7% of price, short float 2.97%. Size positions accordingly.
+- **Volatility risk:** Beta 2.57, ATR 8.7% of price, short float 2.73%. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
@@ -121,9 +121,9 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 | SMA50 dist | -15.75% | ROE | 11.96% |
 | SMA200 dist | -1.33% | Revenue (ttm) | $45.44B |
 | 52W high | $649.42 | Revenue growth y/y | 44.70% |
-| 52W low | $190.95 | Inst. ownership | 75.34% |
+| 52W low | $190.95 | Inst. ownership | 75.35% |
 | P/E (ttm) | 93.56 | Insider ownership | 0.45% |
-| Forward P/E | 24.87 | Short float | 2.97% |
+| Forward P/E | 24.87 | Short float | 2.73% |
 | PEG (trailing) | — | Avg volume | 29,979,746 |
 | P/S | 15.95 | Employees | 31,000 |
 | P/B | 10.50 | Analyst rec (1=buy..5=sell) | 1.3 |

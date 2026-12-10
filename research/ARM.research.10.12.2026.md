@@ -19,7 +19,7 @@ Signed file: `ARM.research.10.12.2026`
 | Fresh setup quality | Poor / broken | -63.33% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 17.13%, revenue growth 27.10%. |
 | Value attractiveness | Low (expensive) | Forward P/E 52.08, EV/Sales 30.98. |
-| Risk level | High | Beta 3.98, ATR 8.9% of price, short float 11.45%. |
+| Risk level | High | Beta 3.98, ATR 8.9% of price, short float 13.11%. |
 
 **Bottom line:** Low technical momentum, strong fundamentals, value: low (expensive), risk: high.
 
@@ -74,9 +74,9 @@ Arm Holdings plc researches, develops, licenses, and markets central processing 
 ## 5. Institutional Investors and Ownership
 | Metric | Value |
 |---|---|
-| Institutional ownership | 95.75% |
+| Institutional ownership | 95.80% |
 | Insider ownership | 0.08% |
-| Short float | 11.45% |
+| Short float | 13.11% |
 | Short ratio (days to cover) | 2.9 |
 
 **Top institutional holders:**
@@ -96,8 +96,8 @@ Arm Holdings plc researches, develops, licenses, and markets central processing 
 
 ## 6. Risk Review and Setup Plan
 - **Valuation risk:** Forward P/E 52.08, EV/Sales 30.98. Multiple compression is the main downside if growth disappoints.
-- **Volatility risk:** Beta 3.98, ATR 8.9% of price, short float 11.45%. Size positions accordingly.
-- **Short interest risk:** short float 11.45% can fuel squeezes both ways around news.
+- **Volatility risk:** Beta 3.98, ATR 8.9% of price, short float 13.11%. Size positions accordingly.
+- **Short interest risk:** short float 13.11% can fuel squeezes both ways around news.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
@@ -122,9 +122,9 @@ Arm Holdings plc researches, develops, licenses, and markets central processing 
 | SMA50 dist | -23.55% | ROE | 11.35% |
 | SMA200 dist | -32.01% | Revenue (ttm) | $5.46B |
 | 52W high | $439.46 | Revenue growth y/y | 27.10% |
-| 52W low | $104.55 | Inst. ownership | 95.75% |
+| 52W low | $104.55 | Inst. ownership | 95.80% |
 | P/E (ttm) | 185.22 | Insider ownership | 0.08% |
-| Forward P/E | 52.08 | Short float | 11.45% |
+| Forward P/E | 52.08 | Short float | 13.11% |
 | PEG (trailing) | — | Avg volume | 5,820,309 |
 | P/S | 31.56 | Employees | 9,584 |
 | P/B | 18.97 | Analyst rec (1=buy..5=sell) | — |

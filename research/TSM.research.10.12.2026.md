@@ -19,7 +19,7 @@ Signed file: `TSM.research.10.12.2026`
 | Fresh setup quality | Poor / broken | -29.72% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 51.12%, revenue growth 50.90%. |
 | Value attractiveness | Reasonable | Forward P/E 14.58, EV/Sales 2.28. |
-| Risk level | High | Beta 1.24, ATR 5.5% of price, short float 0.69%. |
+| Risk level | High | Beta 1.24, ATR 5.5% of price, short float 0.67%. |
 
 **Bottom line:** Low technical momentum, strong fundamentals, value: reasonable, risk: high.
 
@@ -68,16 +68,16 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 | Revenue (ttm) | $4.94T | Revenue growth 50.90% y/y |
 | Profitability | Gross 65.85%, operating 57.96%, net 51.12% | ROA 20.58%, ROE 41.86% |
 | Balance sheet | Cash $4.02T, debt $1.07T | Current ratio 2.58, debt/equity 15.19 |
-| Valuation | P/E 22.08, forward P/E 14.58, P/S 0.36, P/B 65.58 | EV/Sales 2.28, EV/EBITDA 3.13 |
+| Valuation | P/E 21.89, forward P/E 14.58, P/S 0.36, P/B 65.58 | EV/Sales 2.28, EV/EBITDA 3.13 |
 | Growth expectations | Earnings growth 68.70%, EPS q/q 68.70% | Analyst mean target $590.09 (20 analysts) |
 
 ## 5. Institutional Investors and Ownership
 | Metric | Value |
 |---|---|
-| Institutional ownership | 15.42% |
+| Institutional ownership | 15.44% |
 | Insider ownership | 0.02% |
-| Short float | 0.69% |
-| Short ratio (days to cover) | 2.3 |
+| Short float | 0.67% |
+| Short ratio (days to cover) | 1.7 |
 
 **Top institutional holders:**
 
@@ -95,7 +95,7 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 | Price (T.Rowe) Associates Inc | 12,370,378 | 0.24% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 1.24, ATR 5.5% of price, short float 0.69%. Size positions accordingly.
+- **Volatility risk:** Beta 1.24, ATR 5.5% of price, short float 0.67%. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
@@ -120,9 +120,9 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 | SMA50 dist | -15.13% | ROE | 41.86% |
 | SMA200 dist | -15.04% | Revenue (ttm) | $4.94T |
 | 52W high | $485.80 | Revenue growth y/y | 50.90% |
-| 52W low | $274.80 | Inst. ownership | 15.42% |
-| P/E (ttm) | 22.08 | Insider ownership | 0.02% |
-| Forward P/E | 14.58 | Short float | 0.69% |
+| 52W low | $274.80 | Inst. ownership | 15.44% |
+| P/E (ttm) | 21.89 | Insider ownership | 0.02% |
+| Forward P/E | 14.58 | Short float | 0.67% |
 | PEG (trailing) | — | Avg volume | 13,838,376 |
 | P/S | 0.36 | Employees | 76,907 |
 | P/B | 65.58 | Analyst rec (1=buy..5=sell) | — |

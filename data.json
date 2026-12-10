@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-10T10:18:30+00:00",
-  "as_of_local": "2026-12-10 10:18:30 UTC",
+  "as_of_utc": "2026-12-10T10:23:31+00:00",
+  "as_of_local": "2026-12-10 10:23:31 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "MRVL"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -227,6 +225,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/buy-qualcomm-stock-now-wait-152219288.html",
           "publisher": "Trefis",
           "published": "2026-12-09T15:22:19Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MRVL",
+      "name": "Marvell Technology",
+      "price": 153.88,
+      "previous_close": 146.79,
+      "change_pct": 4.83,
+      "market_cap": 138488619034.42383,
+      "headlines": [
+        {
+          "title": "Adobe stock sinks as 2027 revenue forecast disappoints",
+          "url": "https://finance.yahoo.com/markets/stocks/article/adobe-to-report-quarterly-results-as-software-stock-lags-amid-ai-disruption-worries-211236418.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-09T21:12:36Z"
+        },
+        {
+          "title": "Morningstar Sees Value In AVGO, MRVL, AMAT Stocks: \u2018Communication-Services And Technology Most Undervalued\u2019",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/morningstar-sees-value-avgo-mrvl-073810356.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-10T07:38:10Z"
+        },
+        {
+          "title": "Investors are bailing on Marvell, but its CEO isn't",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/investors-bailing-marvell-ceo-isnt-020300913.html",
+          "publisher": "TheStreet",
+          "published": "2026-12-10T02:03:00Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 47762.37,
-      "change_pct": -5.27
+      "price": 47829.56,
+      "change_pct": -5.14
     },
     {
       "label": "Gold",
-      "price": 3789.6,
-      "change_pct": -0.32
+      "price": 3793.8,
+      "change_pct": -0.21
     },
     {
       "label": "Nasdaq100",

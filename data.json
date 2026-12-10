@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-10T11:29:33+00:00",
-  "as_of_local": "2026-12-10 11:29:33 UTC",
+  "as_of_utc": "2026-12-10T11:35:02+00:00",
+  "as_of_local": "2026-12-10 11:35:02 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -41,6 +41,12 @@
       "market_cap": 1770817436354.5571,
       "headlines": [
         {
+          "title": "TSMC Sales Jump Nearly 64% as Nvidia and Apple Supplier Rides AI Boom",
+          "url": "https://finance.yahoo.com/technology/ai/articles/tsmc-sales-jump-nearly-64-111047840.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-12-10T11:10:47Z"
+        },
+        {
           "title": "TSMC Reports 63.5% Year-on-Year Increase in November Revenue Amid Continued AI Chip Demand",
           "url": "https://finance.yahoo.com/technology/ai/articles/tsmc-reports-63-5-increase-105613465.html",
           "publisher": "InvestorsHub",
@@ -50,12 +56,6 @@
           "title": "The AI Sector Is Much More Robust Than Investors Realize, Says This Chips Expert",
           "url": "https://www.barrons.com/articles/the-ai-sector-is-much-more-robust-than-investors-realize-says-this-chips-expert-5afdd094?siteid=yhoof2&yptr=yahoo",
           "publisher": "Barrons.com",
-          "published": "2026-12-10T10:00:00Z"
-        },
-        {
-          "title": "Stock Futures Slide as AI Worries, Hawkish Fed Drag on Sentiment",
-          "url": "https://www.wsj.com/finance/commodities-futures/stock-futures-slide-as-ai-worries-hawkish-fed-drag-on-sentiment-f81f817b?siteid=yhoof2&yptr=yahoo",
-          "publisher": "The Wall Street Journal",
           "published": "2026-12-10T10:00:00Z"
         }
       ]
@@ -81,10 +81,10 @@
           "published": "2026-12-09T09:17:41Z"
         },
         {
-          "title": "Broadcom Shares Rise as Quarterly Revenue Increases 97% and AI Chip Demand Supports Above-Consensus Guidance",
-          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-shares-rise-quarterly-revenue-104840799.html",
-          "publisher": "InvestorsHub",
-          "published": "2026-12-10T10:48:40Z"
+          "title": "Broadcom Doubles Revenue and Expects to Do It Again",
+          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-doubles-revenue-expects-again-112710076.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-12-10T11:27:10Z"
         }
       ]
     },
@@ -97,6 +97,12 @@
       "market_cap": 838807271447.8901,
       "headlines": [
         {
+          "title": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-10-q-filing-broadcom-earnings-fed-rate-hikes/?src=A00220&yptr=yahoo",
+          "publisher": "Investor's Business Daily",
+          "published": "2026-12-10T11:24:40Z"
+        },
+        {
           "title": "Forget 90x Chip Stocks: Western Digital Is Growing Sales 64% at 11x",
           "url": "https://finance.yahoo.com/markets/stocks/articles/forget-90x-chip-stocks-western-100725525.html",
           "publisher": "Investing.com",
@@ -107,12 +113,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/more-competition-mu-sndk-skhy-091358125.html",
           "publisher": "Stocktwits",
           "published": "2026-12-10T09:13:58Z"
-        },
-        {
-          "title": "Zacks Earnings Trends Highlights: Nvidia Micron and Alphabet",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-earnings-trends-highlights-nvidia-052500450.html",
-          "publisher": "Zacks",
-          "published": "2026-12-10T05:25:00Z"
         }
       ]
     },
@@ -472,8 +472,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": 3.34,
-          "price": 325.0,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "TWD"
         },
         {
@@ -562,8 +562,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": 3.34,
-        "price": 325.0,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "TWD"
       },
       {
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 48141.43,
-      "change_pct": -4.52
+      "price": 48169.47,
+      "change_pct": -4.46
     },
     {
       "label": "Gold",
-      "price": 3807.3,
-      "change_pct": 0.14
+      "price": 3808.0,
+      "change_pct": 0.16
     },
     {
       "label": "Nasdaq100",

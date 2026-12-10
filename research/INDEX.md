@@ -1,5 +1,5 @@
-# Watchlist Research Index — 09.12.2026
-> Research journal, not financial advice. For education and decision journaling only — not a recommendation to buy, hold, or sell. Public Yahoo Finance data retrieved 2026-12-09.
+# Watchlist Research Index — 10.12.2026
+> Research journal, not financial advice. For education and decision journaling only — not a recommendation to buy, hold, or sell. Public Yahoo Finance data retrieved 2026-12-10.
 
 | Ticker | Mkt cap | 1Y | Fwd P/E | Net margin | Momentum | Value | Risk |
 |---|---|---|---|---|---|---|---|
@@ -12,7 +12,7 @@
 | ARM | $172.42B | +15% | 52.1 | 17% | Low | Low (expensive) | High |
 | MRVL | $138.49B | +68% | 17.6 | 14% | High | Reasonable | High |
 | QCOM | $172.24B | -6% | 13.3 | 32% | Low | Reasonable | High |
-| NXPI | $66.05B | +16% | 14.3 | 23% | Moderate | Reasonable | High |
+| NXPI | $66.05B | +17% | 14.3 | 23% | Moderate | Reasonable | High |
 | LSCC | $19.83B | +81% | 31.8 | 6% | High | Fair-to-demanding | High |
 | SYNA | $4.61B | +49% | 17.8 | -41% | Moderate | Reasonable | High |
 | CEVA | $745.42M | +18% | 34.8 | -9% | Low | Fair-to-demanding | High |

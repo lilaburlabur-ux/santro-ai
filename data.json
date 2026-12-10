@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-10T08:03:11+00:00",
-  "as_of_local": "2026-12-10 08:03:11 UTC",
+  "as_of_utc": "2026-12-10T08:08:17+00:00",
+  "as_of_local": "2026-12-10 08:08:17 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "ARM"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -99,12 +97,6 @@
       "market_cap": 838807271447.8901,
       "headlines": [
         {
-          "title": "Micron stock surges as lockup for stock repurchases expires",
-          "url": "https://finance.yahoo.com/markets/article/micron-stock-surges-8-as-lockup-for-stock-repurchases-expires-160651211.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-09T16:06:51Z"
-        },
-        {
           "title": "Zacks Earnings Trends Highlights: Nvidia Micron and Alphabet",
           "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-earnings-trends-highlights-nvidia-052500450.html",
           "publisher": "Zacks",
@@ -115,6 +107,12 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-samsung-shares-jump-050554902.html",
           "publisher": "Investing.com",
           "published": "2026-12-10T05:05:54Z"
+        },
+        {
+          "title": "Take-Two Interactive and Sprouts Farmers have been highlighted as Zacks Bull and Bear of the Day",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-sprouts-farmers-highlighted-045900481.html",
+          "publisher": "Zacks",
+          "published": "2026-12-10T04:59:00Z"
         }
       ]
     },
@@ -171,6 +169,34 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/core-scientific-corz-names-brittany-011745233.html",
           "publisher": "Simply Wall St.",
           "published": "2026-12-10T01:17:45Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ARM",
+      "name": "Arm Holdings",
+      "price": 161.14,
+      "previous_close": 153.43,
+      "change_pct": 5.03,
+      "market_cap": 172419799346.92383,
+      "headlines": [
+        {
+          "title": "Arm vs. Western Digital: Which Stock Is a Better Buy for 2027?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/arm-vs-western-digital-stock-224301514.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-09T22:43:01Z"
+        },
+        {
+          "title": "European Equities Traded in the US as American Depositary Receipts Edge Higher Wednesday",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/european-equities-traded-us-american-164107322.html",
+          "publisher": "MT Newswires",
+          "published": "2026-12-09T16:41:07Z"
+        },
+        {
+          "title": "Billionaire Stanley Druckenmiller is Selling These 5 AI Stocks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-stanley-druckenmiller-selling-5-135842374.html",
+          "publisher": "Insider Monkey",
+          "published": "2026-12-09T13:58:42Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 48487.45,
-      "change_pct": -3.83
+      "price": 48465.27,
+      "change_pct": -3.88
     },
     {
       "label": "Gold",
-      "price": 3794.3,
-      "change_pct": -0.2
+      "price": 3790.4,
+      "change_pct": -0.3
     },
     {
       "label": "Nasdaq100",

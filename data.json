@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-10T02:05:14+00:00",
-  "as_of_local": "2026-12-10 02:05:14 UTC",
+  "as_of_utc": "2026-12-10T02:20:15+00:00",
+  "as_of_local": "2026-12-10 02:20:15 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "ARM"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -114,7 +112,7 @@
           "title": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
           "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-10-q-filing-broadcom-earnings-fed-rate-hikes/?src=A00220&yptr=yahoo",
           "publisher": "Investor's Business Daily",
-          "published": "2026-12-10T01:51:12Z"
+          "published": "2026-12-10T02:05:00Z"
         }
       ]
     },
@@ -175,6 +173,34 @@
       ]
     },
     {
+      "symbol": "ARM",
+      "name": "Arm Holdings",
+      "price": 153.43,
+      "previous_close": 153.85,
+      "change_pct": -0.27,
+      "market_cap": 172419800000.0,
+      "headlines": [
+        {
+          "title": "Arm vs. Western Digital: Which Stock Is a Better Buy for 2027?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/arm-vs-western-digital-stock-224301514.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-09T22:43:01Z"
+        },
+        {
+          "title": "European Equities Traded in the US as American Depositary Receipts Edge Higher Wednesday",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/european-equities-traded-us-american-164107322.html",
+          "publisher": "MT Newswires",
+          "published": "2026-12-09T16:41:07Z"
+        },
+        {
+          "title": "Billionaire Stanley Druckenmiller is Selling These 5 AI Stocks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-stanley-druckenmiller-selling-5-135842374.html",
+          "publisher": "Insider Monkey",
+          "published": "2026-12-09T13:58:42Z"
+        }
+      ]
+    },
+    {
       "symbol": "QCOM",
       "name": "Qualcomm",
       "price": 156.7,
@@ -211,6 +237,12 @@
       "market_cap": 138488614640.0,
       "headlines": [
         {
+          "title": "Investors are bailing on Marvell, but its CEO isn't",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/investors-bailing-marvell-ceo-isnt-020300913.html",
+          "publisher": "TheStreet",
+          "published": "2026-12-10T02:03:00Z"
+        },
+        {
           "title": "Adobe stock sinks as 2027 revenue forecast disappoints",
           "url": "https://finance.yahoo.com/markets/stocks/article/adobe-to-report-quarterly-results-as-software-stock-lags-amid-ai-disruption-worries-211236418.html",
           "publisher": "Yahoo Finance",
@@ -221,12 +253,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-ceo-bets-40-eps-204150853.html",
           "publisher": "GuruFocus.com",
           "published": "2026-12-09T20:41:50Z"
-        },
-        {
-          "title": "What Is Marvell Technology (MRVL) Betting On With Its New AI Cable Line?",
-          "url": "https://finance.yahoo.com/technology/ai/articles/marvell-technology-mrvl-betting-ai-201128690.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-09T20:11:28Z"
         }
       ]
     },
@@ -392,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 2.44,
-          "price": 1259000.0,
+          "change_pct": 2.93,
+          "price": 1265000.0,
           "currency": "KRW"
         },
         {
@@ -401,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 1.64,
-          "price": 185400.0,
+          "change_pct": 1.75,
+          "price": 185600.0,
           "currency": "KRW"
         },
         {
@@ -410,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 0.71,
-          "price": 9444.0,
+          "change_pct": 0.32,
+          "price": 9407.0,
           "currency": "JPY"
         },
         {
@@ -446,8 +472,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": 4.29,
-          "price": 328.0,
+          "change_pct": 5.25,
+          "price": 331.0,
           "currency": "TWD"
         },
         {
@@ -455,8 +481,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": 0.92,
-          "price": 110.0,
+          "change_pct": 3.21,
+          "price": 112.5,
           "currency": "TWD"
         }
       ]
@@ -482,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 2.44,
-        "price": 1259000.0,
+        "change_pct": 2.93,
+        "price": 1265000.0,
         "currency": "KRW"
       },
       {
@@ -491,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 1.64,
-        "price": 185400.0,
+        "change_pct": 1.75,
+        "price": 185600.0,
         "currency": "KRW"
       },
       {
@@ -500,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 0.71,
-        "price": 9444.0,
+        "change_pct": 0.32,
+        "price": 9407.0,
         "currency": "JPY"
       },
       {
@@ -536,8 +562,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": 4.29,
-        "price": 328.0,
+        "change_pct": 5.25,
+        "price": 331.0,
         "currency": "TWD"
       },
       {
@@ -545,8 +571,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": 0.92,
-        "price": 110.0,
+        "change_pct": 3.21,
+        "price": 112.5,
         "currency": "TWD"
       }
     ]
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 48975.68,
-      "change_pct": 3.55
+      "price": 49184.5,
+      "change_pct": 3.99
     },
     {
       "label": "Gold",
-      "price": 3786.0,
-      "change_pct": -0.29
+      "price": 3786.5,
+      "change_pct": -0.28
     },
     {
       "label": "Nasdaq100",

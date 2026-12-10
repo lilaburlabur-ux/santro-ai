@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-10T11:19:24+00:00",
-  "as_of_local": "2026-12-10 11:19:24 UTC",
+  "as_of_utc": "2026-12-10T11:24:34+00:00",
+  "as_of_local": "2026-12-10 11:24:34 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "ARM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -159,44 +161,16 @@
           "published": "2026-12-09T22:05:45Z"
         },
         {
+          "title": "Why Has Intel Stock Fallen So Far?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-intel-stock-fallen-far-110515527.html",
+          "publisher": "Trefis",
+          "published": "2026-12-10T11:05:15Z"
+        },
+        {
           "title": "How Nvidia's chips move across the world",
           "url": "https://finance.yahoo.com/technology/article/how-nvidias-chips-move-across-the-world-203746274.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-09T20:37:46Z"
-        },
-        {
-          "title": "Intel Stock Has Been Cut in Half From a Record High for the 5th Time Since 1980. History Says How Long the Other 4 Comebacks Took.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/intel-stock-cut-half-record-033601785.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-10T03:36:01Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ARM",
-      "name": "Arm Holdings",
-      "price": 161.14,
-      "previous_close": 153.43,
-      "change_pct": 5.03,
-      "market_cap": 172419799346.92383,
-      "headlines": [
-        {
-          "title": "Arm vs. Western Digital: Which Stock Is a Better Buy for 2027?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/arm-vs-western-digital-stock-224301514.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-09T22:43:01Z"
-        },
-        {
-          "title": "European Equities Traded in the US as American Depositary Receipts Edge Higher Wednesday",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/european-equities-traded-us-american-164107322.html",
-          "publisher": "MT Newswires",
-          "published": "2026-12-09T16:41:07Z"
-        },
-        {
-          "title": "Billionaire Stanley Druckenmiller is Selling These 5 AI Stocks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-stanley-druckenmiller-selling-5-135842374.html",
-          "publisher": "Insider Monkey",
-          "published": "2026-12-09T13:58:42Z"
         }
       ]
     },
@@ -418,8 +392,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 3.17,
+          "price": 1268000.0,
           "currency": "KRW"
         },
         {
@@ -508,8 +482,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 3.17,
+        "price": 1268000.0,
         "currency": "KRW"
       },
       {
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 48092.59,
-      "change_pct": -4.62
+      "price": 48232.59,
+      "change_pct": -4.34
     },
     {
       "label": "Gold",
-      "price": 3799.6,
-      "change_pct": -0.06
+      "price": 3804.4,
+      "change_pct": 0.07
     },
     {
       "label": "Nasdaq100",

@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-10T11:24:34+00:00",
-  "as_of_local": "2026-12-10 11:24:34 UTC",
+  "as_of_utc": "2026-12-10T11:29:33+00:00",
+  "as_of_local": "2026-12-10 11:29:33 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "ARM"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -171,6 +169,34 @@
           "url": "https://finance.yahoo.com/technology/article/how-nvidias-chips-move-across-the-world-203746274.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-09T20:37:46Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ARM",
+      "name": "Arm Holdings",
+      "price": 161.14,
+      "previous_close": 153.43,
+      "change_pct": 5.03,
+      "market_cap": 172419799346.92383,
+      "headlines": [
+        {
+          "title": "Arm vs. Western Digital: Which Stock Is a Better Buy for 2027?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/arm-vs-western-digital-stock-224301514.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-09T22:43:01Z"
+        },
+        {
+          "title": "European Equities Traded in the US as American Depositary Receipts Edge Higher Wednesday",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/european-equities-traded-us-american-164107322.html",
+          "publisher": "MT Newswires",
+          "published": "2026-12-09T16:41:07Z"
+        },
+        {
+          "title": "Billionaire Stanley Druckenmiller is Selling These 5 AI Stocks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-stanley-druckenmiller-selling-5-135842374.html",
+          "publisher": "Insider Monkey",
+          "published": "2026-12-09T13:58:42Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 48232.59,
-      "change_pct": -4.34
+      "price": 48141.43,
+      "change_pct": -4.52
     },
     {
       "label": "Gold",
-      "price": 3804.4,
-      "change_pct": 0.07
+      "price": 3807.3,
+      "change_pct": 0.14
     },
     {
       "label": "Nasdaq100",

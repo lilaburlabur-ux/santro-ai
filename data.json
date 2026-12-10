@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-10T02:40:29+00:00",
-  "as_of_local": "2026-12-10 02:40:29 UTC",
+  "as_of_utc": "2026-12-10T02:55:35+00:00",
+  "as_of_local": "2026-12-10 02:55:35 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "LSCC"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -114,7 +112,7 @@
           "title": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
           "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-10-q-filing-broadcom-earnings-fed-rate-hikes/?src=A00220&yptr=yahoo",
           "publisher": "Investor's Business Daily",
-          "published": "2026-12-10T02:29:09Z"
+          "published": "2026-12-10T02:45:30Z"
         }
       ]
     },
@@ -287,6 +285,34 @@
       ]
     },
     {
+      "symbol": "LSCC",
+      "name": "Lattice Semiconductor",
+      "price": 139.43,
+      "previous_close": 138.87,
+      "change_pct": 0.4,
+      "market_cap": 19830527054.437927,
+      "headlines": [
+        {
+          "title": "Unveiling December 2026s Premier AI Infrastructure Stocks",
+          "url": "https://finance.yahoo.com/technology/ai/articles/unveiling-december-2026s-premier-ai-151432984.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-04T15:14:32Z"
+        },
+        {
+          "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
+          "url": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-03T20:11:23Z"
+        },
+        {
+          "title": "Lattice Semiconductor Soars 16% on NSA Encryption Warning: Cloudflare CEO Warns \u201cDo Not Ignore This\u201d",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-soars-16-nsa-193605976.html",
+          "publisher": "TIKR",
+          "published": "2026-12-03T19:36:05Z"
+        }
+      ]
+    },
+    {
       "symbol": "AVAV",
       "name": "AeroVironment",
       "price": 140.05,
@@ -392,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 3.66,
-          "price": 1274000.0,
+          "change_pct": 3.91,
+          "price": 1277000.0,
           "currency": "KRW"
         },
         {
@@ -401,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 2.25,
-          "price": 186500.0,
+          "change_pct": 2.52,
+          "price": 187000.0,
           "currency": "KRW"
         },
         {
@@ -410,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 0.89,
-          "price": 9460.0,
+          "change_pct": 0.76,
+          "price": 9448.0,
           "currency": "JPY"
         },
         {
@@ -446,8 +472,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": 5.09,
-          "price": 330.5,
+          "change_pct": 5.25,
+          "price": 331.0,
           "currency": "TWD"
         },
         {
@@ -455,8 +481,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": 3.21,
-          "price": 112.5,
+          "change_pct": 2.75,
+          "price": 112.0,
           "currency": "TWD"
         }
       ]
@@ -482,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 3.66,
-        "price": 1274000.0,
+        "change_pct": 3.91,
+        "price": 1277000.0,
         "currency": "KRW"
       },
       {
@@ -491,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 2.25,
-        "price": 186500.0,
+        "change_pct": 2.52,
+        "price": 187000.0,
         "currency": "KRW"
       },
       {
@@ -500,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 0.89,
-        "price": 9460.0,
+        "change_pct": 0.76,
+        "price": 9448.0,
         "currency": "JPY"
       },
       {
@@ -536,8 +562,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": 5.09,
-        "price": 330.5,
+        "change_pct": 5.25,
+        "price": 331.0,
         "currency": "TWD"
       },
       {
@@ -545,8 +571,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": 3.21,
-        "price": 112.5,
+        "change_pct": 2.75,
+        "price": 112.0,
         "currency": "TWD"
       }
     ]
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 49026.61,
-      "change_pct": 3.66
+      "price": 48910.38,
+      "change_pct": 3.41
     },
     {
       "label": "Gold",
-      "price": 3791.3,
-      "change_pct": -0.15
+      "price": 3795.4,
+      "change_pct": -0.04
     },
     {
       "label": "Nasdaq100",

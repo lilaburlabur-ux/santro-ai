@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-10T14:17:41+00:00",
-  "as_of_local": "2026-12-10 14:17:41 UTC",
+  "as_of_utc": "2026-12-10T14:22:33+00:00",
+  "as_of_local": "2026-12-10 14:22:33 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "MU"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -19,7 +21,7 @@
           "published": "2026-12-10T14:09:24Z"
         },
         {
-          "title": "Stock market today: Dow, S&P 500, Nasdaq futures slide amid persistent inflation, Jensen Huang's congressional hearing",
+          "title": "Stock market today: Dow, S&P 500, Nasdaq futures slide with CPI inflation report, Jensen Huang's congressional hearing in focus",
           "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-10T12:45:34Z"
@@ -75,44 +77,16 @@
           "published": "2026-12-10T13:31:38Z"
         },
         {
+          "title": "Stock Market Today: Dow Sells Off 600 Points On Inflation Data; Broadcom, Nvidia Are Key Movers (Live Coverage)",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-cpi-inflation-report-nvidia-broadcom/?src=A00220&yptr=yahoo",
+          "publisher": "Investor's Business Daily",
+          "published": "2026-12-10T14:10:46Z"
+        },
+        {
           "title": "Cerebras Systems Has Plummeted 43% Since Its May IPO: This Respected Wall Street Bank Predicts 125% Gains Despite Chatter",
           "url": "https://finance.yahoo.com/markets/stocks/articles/cerebras-systems-plummeted-43-since-134536215.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-10T13:45:36Z"
-        },
-        {
-          "title": "Stock Market Today: Dow Sells Off 500 Points On Inflation Data; Broadcom, Nvidia Are Key Movers (Live Coverage)",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-cpi-inflation-report-nvidia-broadcom/?src=A00220&yptr=yahoo",
-          "publisher": "Investor's Business Daily",
-          "published": "2026-12-10T13:43:45Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "price": 739.08,
-      "previous_close": 665.15,
-      "change_pct": 11.11,
-      "market_cap": 838807271447.8901,
-      "headlines": [
-        {
-          "title": "AI Was Supposed to End the Memory Bust. Micron\u2019s Last Two Peaks Say Watch Closely.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ai-supposed-end-memory-bust-134924428.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-10T13:49:24Z"
-        },
-        {
-          "title": "UBS flags 3 memory stocks to buy after massive pullback",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ubs-flags-3-memory-stocks-134336631.html",
-          "publisher": "Investing.com",
-          "published": "2026-12-10T13:43:36Z"
-        },
-        {
-          "title": "Neoclouds and chip stocks mixed as market digests AI financing concerns, hawkish Fed signals",
-          "url": "https://finance.yahoo.com/markets/article/chip-stock-declines-as-market-digests-hawkish-fed-133138667.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-10T13:31:38Z"
         }
       ]
     },
@@ -237,6 +211,12 @@
       "market_cap": 138488619034.42383,
       "headlines": [
         {
+          "title": "Adobe stock sinks as 2027 revenue forecast disappoints",
+          "url": "https://finance.yahoo.com/markets/stocks/article/adobe-to-report-quarterly-results-as-software-stock-lags-amid-ai-disruption-worries-211236418.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-09T21:12:36Z"
+        },
+        {
           "title": "\u201cScale Up Is Not in Our 2027 Number\u201d, Says Arista\u2019s CFO. That\u2019s Upside Nobody\u2019s Counting",
           "url": "https://finance.yahoo.com/markets/stocks/articles/scale-not-2027-number-says-130025626.html",
           "publisher": "TIKR",
@@ -247,12 +227,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/most-watched-stock-marvell-technology-130006722.html",
           "publisher": "Zacks",
           "published": "2026-12-10T13:00:06Z"
-        },
-        {
-          "title": "Should You Be Worried About Marvell Stock?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/worried-marvell-stock-120528903.html",
-          "publisher": "Trefis",
-          "published": "2026-12-10T12:05:28Z"
         }
       ]
     },
@@ -409,8 +383,8 @@
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": 11.11,
-          "price": 739.08,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -499,8 +473,8 @@
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": 11.11,
-        "price": 739.08,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 48198.19,
-      "change_pct": -4.41
+      "price": 48351.45,
+      "change_pct": -4.1
     },
     {
       "label": "Gold",
-      "price": 3797.7,
-      "change_pct": -0.11
+      "price": 3795.3,
+      "change_pct": -0.17
     },
     {
       "label": "Nasdaq100",

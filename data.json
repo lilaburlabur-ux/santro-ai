@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-10T13:06:10+00:00",
-  "as_of_local": "2026-12-10 13:06:10 UTC",
+  "as_of_utc": "2026-12-10T13:11:15+00:00",
+  "as_of_local": "2026-12-10 13:11:15 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "NXPI"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -75,16 +77,16 @@
           "published": "2026-12-09T18:34:59Z"
         },
         {
-          "title": "Stock market today: Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-09T09:17:41Z"
-        },
-        {
           "title": "Dow Jones Futures Fall After Nvidia 10-Q Filing, Strong Broadcom Earnings; CPI Inflation Due",
           "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-10-q-filing-broadcom-earnings-fed-rate-hikes/?src=A00220&yptr=yahoo",
           "publisher": "Investor's Business Daily",
           "published": "2026-12-10T12:59:42Z"
+        },
+        {
+          "title": "Stock Market Today: Dow Falls Ahead Of Inflation Data; Broadcom, Nvidia Are Key Movers (Live Coverage)",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-cpi-inflation-report-nvidia-broadcom/?src=A00220&yptr=yahoo",
+          "publisher": "Investor's Business Daily",
+          "published": "2026-12-10T12:59:33Z"
         }
       ]
     },
@@ -159,16 +161,16 @@
           "published": "2026-12-09T22:05:45Z"
         },
         {
+          "title": "Prediction: This Will Be Intel\u2019s Stock Price by the End of 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-intel-stock-price-end-130401411.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-10T13:04:01Z"
+        },
+        {
           "title": "Retail investors have a lot of AI exposure",
           "url": "https://finance.yahoo.com/markets/stocks/articles/retail-investors-lot-ai-exposure-121005207.html",
           "publisher": "Axios",
           "published": "2026-12-10T12:10:05Z"
-        },
-        {
-          "title": "Why Has Intel Stock Fallen So Far?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/why-intel-stock-fallen-far-110515527.html",
-          "publisher": "Trefis",
-          "published": "2026-12-10T11:05:15Z"
         }
       ]
     },
@@ -253,34 +255,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/morningstar-sees-value-avgo-mrvl-073810356.html",
           "publisher": "Stocktwits",
           "published": "2026-12-10T07:38:10Z"
-        }
-      ]
-    },
-    {
-      "symbol": "NXPI",
-      "name": "NXP Semiconductors",
-      "price": 262.06,
-      "previous_close": 254.07,
-      "change_pct": 3.15,
-      "market_cap": 66053005419.91626,
-      "headlines": [
-        {
-          "title": "ADI Surges 22.4% in a Year: Time to Buy, Sell or Hold the Stock?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/adi-surges-22-4-time-142400148.html",
-          "publisher": "Zacks",
-          "published": "2026-12-09T14:24:00Z"
-        },
-        {
-          "title": "Can TXN's Embedded Processing Segment Sustain Its Recovery?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/txns-embedded-processing-segment-sustain-111500717.html",
-          "publisher": "Zacks",
-          "published": "2026-12-09T11:15:00Z"
-        },
-        {
-          "title": "NXP Semiconductors (NXPI) Stock Dips While Market Gains: Key Facts",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nxp-semiconductors-nxpi-stock-dips-221502281.html",
-          "publisher": "Zacks",
-          "published": "2026-12-08T22:15:02Z"
         }
       ]
     },
@@ -584,9 +558,14 @@
       "change_pct": 0.01
     },
     {
+      "label": "BTC",
+      "price": 48347.54,
+      "change_pct": -4.11
+    },
+    {
       "label": "Gold",
-      "price": 3805.2,
-      "change_pct": 0.09
+      "price": 3799.4,
+      "change_pct": -0.06
     },
     {
       "label": "Nasdaq100",

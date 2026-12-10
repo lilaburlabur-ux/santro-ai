@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-10T14:38:06+00:00",
+  "as_of": "2026-12-10T14:53:31+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -9,35 +9,35 @@
  "hot_tickers": [
   {
    "rank": 1,
-   "ticker": "UEC",
-   "company": "Uranium Energy Corp",
-   "move_pct": -13.25,
-   "price": 5.2,
-   "volume": 2017124,
-   "volume_vs_avg": "~0.2x",
-   "heat_score": 72,
-   "direction": "down",
-   "why": "Uranium Energy Eyes 50% Production Jump In Q2 \u2013 CEO Says \u2018Demand For Uranium Is The Strongest\u2019 In Decades",
+   "ticker": "AVGO",
+   "company": "Broadcom Inc",
+   "move_pct": 8.86,
+   "price": 344.41,
+   "volume": 11710397,
+   "volume_vs_avg": "~0.4x",
+   "heat_score": 58,
+   "direction": "up",
+   "why": "Nvidia, AMD, and now Broadcom show how much demand there is just to run AI",
    "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/uranium-energy-eyes-50-production-124454343.html",
-   "published": "2026-12-10T12:44:54+00:00",
-   "sector": "Powering AI"
+   "source_url": "https://finance.yahoo.com/technology/article/nvidia-amd-and-now-broadcom-show-how-much-demand-there-is-just-to-run-ai-144521547.html",
+   "published": "2026-12-10T14:45:21+00:00",
+   "sector": "AI Chips & Compute"
   },
   {
    "rank": 2,
-   "ticker": "AVGO",
-   "company": "Broadcom Inc",
-   "move_pct": 6.89,
-   "price": 338.17,
-   "volume": 7137519,
+   "ticker": "SNOW",
+   "company": "Snowflake Inc",
+   "move_pct": 5.54,
+   "price": 308.44,
+   "volume": 901264,
    "volume_vs_avg": "~0.2x",
-   "heat_score": 40,
+   "heat_score": 35,
    "direction": "up",
-   "why": "Stock Market Today: Dow Sells Off 600 Points On Inflation Data; Broadcom, Nvidia Are Key Movers (Live Coverage)",
+   "why": "AICG Launches DLH.io with dbdeux the Managed dbt Platform, on Snowflake Marketplace",
    "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/m/776e7730-6ce1-3c7e-aa3f-9806f79ad674/stock-market-today%3A-dow-sells.html",
-   "published": "2026-12-10T14:10:46+00:00",
-   "sector": "AI Chips & Compute"
+   "source_url": "https://finance.yahoo.com/technology/ai/articles/aicg-launches-dlh-io-dbdeux-133800304.html",
+   "published": "2026-12-10T13:38:00+00:00",
+   "sector": "AI Applications & Data Software"
   }
  ]
 }

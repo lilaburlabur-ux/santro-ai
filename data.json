@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-10T08:11:29+00:00",
-  "as_of_local": "2026-12-10 08:11:29 UTC",
+  "as_of_utc": "2026-12-10T08:16:29+00:00",
+  "as_of_local": "2026-12-10 08:16:29 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AMD"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -113,34 +115,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-sprouts-farmers-highlighted-045900481.html",
           "publisher": "Zacks",
           "published": "2026-12-10T04:59:00Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AMD",
-      "name": "AMD",
-      "price": 437.85,
-      "previous_close": 418.96,
-      "change_pct": 4.51,
-      "market_cap": 724670471239.7686,
-      "headlines": [
-        {
-          "title": "Cathie Wood\u2019s ARK Invest Doubles Down On XE, BEAM, CRSP, KTOS Stocks \u2014 Offloads AMD, NVDA, PLTR, SHOP",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-invest-doubles-065035396.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-10T06:50:35Z"
-        },
-        {
-          "title": "Jim Cramer makes blunt call on Nvidia stock, doubles down on AMD",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-makes-blunt-call-050300631.html",
-          "publisher": "TheStreet",
-          "published": "2026-12-10T05:03:00Z"
-        },
-        {
-          "title": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027?",
-          "url": "https://finance.yahoo.com/technology/ai/articles/amd-broadcom-nvidia-ai-chip-205001018.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-09T20:50:01Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 48359.64,
-      "change_pct": -4.09
+      "price": 48187.99,
+      "change_pct": -4.43
     },
     {
       "label": "Gold",
-      "price": 3785.8,
-      "change_pct": -0.42
+      "price": 3788.7,
+      "change_pct": -0.34
     },
     {
       "label": "Nasdaq100",

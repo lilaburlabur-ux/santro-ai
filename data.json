@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-10T10:59:06+00:00",
-  "as_of_local": "2026-12-10 10:59:06 UTC",
+  "as_of_utc": "2026-12-10T11:04:23+00:00",
+  "as_of_local": "2026-12-10 11:04:23 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -41,15 +41,15 @@
       "market_cap": 1770817436354.5571,
       "headlines": [
         {
-          "title": "The AI Sector Is Much More Robust Than Investors Realize, Says This Chips Expert",
-          "url": "https://www.barrons.com/articles/the-ai-sector-is-much-more-robust-than-investors-realize-says-this-chips-expert-5afdd094?siteid=yhoof2&yptr=yahoo",
-          "publisher": "Barrons.com",
-          "published": "2026-12-10T10:00:00Z"
-        },
-        {
           "title": "Stock Futures Slide as AI Worries, Hawkish Fed Drag on Sentiment",
           "url": "https://www.wsj.com/finance/commodities-futures/stock-futures-slide-as-ai-worries-hawkish-fed-drag-on-sentiment-f81f817b?siteid=yhoof2&yptr=yahoo",
           "publisher": "The Wall Street Journal",
+          "published": "2026-12-10T10:00:00Z"
+        },
+        {
+          "title": "The AI Sector Is Much More Robust Than Investors Realize, Says This Chips Expert",
+          "url": "https://www.barrons.com/articles/the-ai-sector-is-much-more-robust-than-investors-realize-says-this-chips-expert-5afdd094?siteid=yhoof2&yptr=yahoo",
+          "publisher": "Barrons.com",
           "published": "2026-12-10T10:00:00Z"
         },
         {
@@ -81,10 +81,10 @@
           "published": "2026-12-09T09:17:41Z"
         },
         {
-          "title": "Broadcom Scores Big on Both AI Chips and Software",
-          "url": "https://www.barrons.com/articles/broadcom-earnings-stock-price-ef340dc5?siteid=yhoof2&yptr=yahoo",
-          "publisher": "Barrons.com",
-          "published": "2026-12-10T10:44:00Z"
+          "title": "Stock Futures Fall After Fed Decision \u2014 AAPL, ADBE, AVGO In Focus",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-fall-fed-decision-104527939.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-10T10:45:27Z"
         }
       ]
     },
@@ -159,16 +159,16 @@
           "published": "2026-12-09T22:05:45Z"
         },
         {
+          "title": "How Nvidia's chips move across the world",
+          "url": "https://finance.yahoo.com/technology/article/how-nvidias-chips-move-across-the-world-203746274.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-09T20:37:46Z"
+        },
+        {
           "title": "Intel Stock Has Been Cut in Half From a Record High for the 5th Time Since 1980. History Says How Long the Other 4 Comebacks Took.",
           "url": "https://finance.yahoo.com/markets/stocks/articles/intel-stock-cut-half-record-033601785.html",
           "publisher": "Motley Fool",
           "published": "2026-12-10T03:36:01Z"
-        },
-        {
-          "title": "Core Scientific (CORZ) Names Brittany Miller COO For AI Data Center Push",
-          "url": "https://finance.yahoo.com/technology/ai/articles/core-scientific-corz-names-brittany-011745233.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-10T01:17:45Z"
         }
       ]
     },
@@ -584,9 +584,14 @@
       "change_pct": 0.01
     },
     {
+      "label": "BTC",
+      "price": 47851.71,
+      "change_pct": -5.09
+    },
+    {
       "label": "Gold",
-      "price": 3795.2,
-      "change_pct": -0.17
+      "price": 3798.4,
+      "change_pct": -0.09
     },
     {
       "label": "Nasdaq100",

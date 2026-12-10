@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-10T08:36:48+00:00",
-  "as_of_local": "2026-12-10 08:36:48 UTC",
+  "as_of_utc": "2026-12-10T08:41:47+00:00",
+  "as_of_local": "2026-12-10 08:41:47 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AVGO"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -59,6 +57,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/meet-top-5-ai-stocks-232802194.html",
           "publisher": "Motley Fool",
           "published": "2026-12-09T23:28:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "price": 316.37,
+      "previous_close": 312.04,
+      "change_pct": 1.39,
+      "market_cap": 1510233257081.3105,
+      "headlines": [
+        {
+          "title": "Broadcom gives upbeat outlook, tops revenue and earnings estimates",
+          "url": "https://finance.yahoo.com/markets/article/broadcom-gives-upbeat-outlook-tops-revenue-and-earnings-estimates-213922487.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-09T18:34:59Z"
+        },
+        {
+          "title": "Stock market today: Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-09T09:17:41Z"
+        },
+        {
+          "title": "Morningstar Sees Value In AVGO, MRVL, AMAT Stocks: \u2018Communication-Services And Technology Most Undervalued\u2019",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/morningstar-sees-value-avgo-mrvl-073810356.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-10T07:38:10Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 48189.78,
-      "change_pct": -4.42
+      "price": 47995.47,
+      "change_pct": -4.81
     },
     {
       "label": "Gold",
-      "price": 3788.4,
-      "change_pct": -0.35
+      "price": 3793.5,
+      "change_pct": -0.22
     },
     {
       "label": "Nasdaq100",

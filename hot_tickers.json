@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-10T14:23:23+00:00",
+  "as_of": "2026-12-10T14:38:06+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -9,19 +9,35 @@
  "hot_tickers": [
   {
    "rank": 1,
-   "ticker": "ADBE",
-   "company": "Adobe Inc",
-   "move_pct": -7.02,
-   "price": 193.5,
-   "volume": 12628700,
-   "volume_vs_avg": "~3x",
-   "heat_score": 56,
+   "ticker": "UEC",
+   "company": "Uranium Energy Corp",
+   "move_pct": -13.25,
+   "price": 5.2,
+   "volume": 2017124,
+   "volume_vs_avg": "~0.2x",
+   "heat_score": 72,
    "direction": "down",
-   "why": "Adobe valuation and growth analysis after guidance miss and analyst downgrades",
-   "catalyst_type": "analyst_action",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/adobe-valuation-growth-analysis-guidance-135919689.html",
-   "published": "2026-12-10T13:59:19+00:00",
-   "sector": "AI Applications & Data Software"
+   "why": "Uranium Energy Eyes 50% Production Jump In Q2 \u2013 CEO Says \u2018Demand For Uranium Is The Strongest\u2019 In Decades",
+   "catalyst_type": "momentum_narrative",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/uranium-energy-eyes-50-production-124454343.html",
+   "published": "2026-12-10T12:44:54+00:00",
+   "sector": "Powering AI"
+  },
+  {
+   "rank": 2,
+   "ticker": "AVGO",
+   "company": "Broadcom Inc",
+   "move_pct": 6.89,
+   "price": 338.17,
+   "volume": 7137519,
+   "volume_vs_avg": "~0.2x",
+   "heat_score": 40,
+   "direction": "up",
+   "why": "Stock Market Today: Dow Sells Off 600 Points On Inflation Data; Broadcom, Nvidia Are Key Movers (Live Coverage)",
+   "catalyst_type": "momentum_narrative",
+   "source_url": "https://finance.yahoo.com/m/776e7730-6ce1-3c7e-aa3f-9806f79ad674/stock-market-today%3A-dow-sells.html",
+   "published": "2026-12-10T14:10:46+00:00",
+   "sector": "AI Chips & Compute"
   }
  ]
 }

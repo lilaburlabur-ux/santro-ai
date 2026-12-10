@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-10T14:59:03+00:00",
+  "as_of": "2026-12-10T15:13:56+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -11,33 +11,17 @@
    "rank": 1,
    "ticker": "AVGO",
    "company": "Broadcom Inc",
-   "move_pct": 8.24,
-   "price": 342.43,
-   "volume": 13063015,
-   "volume_vs_avg": "~0.4x",
-   "heat_score": 56,
+   "move_pct": 5.51,
+   "price": 333.81,
+   "volume": 16075120,
+   "volume_vs_avg": "~0.5x",
+   "heat_score": 37,
    "direction": "up",
-   "why": "Nvidia, AMD, and now Broadcom show how much demand there is just to run AI",
+   "why": "Stock Market Today: Dow Slides On Inflation Data; Broadcom, Nvidia Are Key Movers (Live Coverage)",
    "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/technology/article/nvidia-amd-and-now-broadcom-show-how-much-demand-there-is-just-to-run-ai-144521547.html",
-   "published": "2026-12-10T14:45:21+00:00",
+   "source_url": "https://finance.yahoo.com/m/776e7730-6ce1-3c7e-aa3f-9806f79ad674/stock-market-today%3A-dow.html",
+   "published": "2026-12-10T14:46:30+00:00",
    "sector": "AI Chips & Compute"
-  },
-  {
-   "rank": 2,
-   "ticker": "SNOW",
-   "company": "Snowflake Inc",
-   "move_pct": 5.83,
-   "price": 309.28,
-   "volume": 1154584,
-   "volume_vs_avg": "~0.2x",
-   "heat_score": 36,
-   "direction": "up",
-   "why": "AICG Launches DLH.io with dbdeux the Managed dbt Platform, on Snowflake Marketplace",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/technology/ai/articles/aicg-launches-dlh-io-dbdeux-133800304.html",
-   "published": "2026-12-10T13:38:00+00:00",
-   "sector": "AI Applications & Data Software"
   }
  ]
 }

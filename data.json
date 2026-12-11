@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-11T10:15:06+00:00",
-  "as_of_local": "2026-12-11 10:15:06 UTC",
+  "as_of_utc": "2026-12-11T10:20:34+00:00",
+  "as_of_local": "2026-12-11 10:20:34 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "MU"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -87,6 +85,34 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-10-q-filing-no-092430073.html",
           "publisher": "Stocktwits",
           "published": "2026-12-11T09:24:30Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "price": 709.77,
+      "previous_close": 739.08,
+      "change_pct": -3.97,
+      "market_cap": 805542349504.6958,
+      "headlines": [
+        {
+          "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
+          "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-10T17:52:29Z"
+        },
+        {
+          "title": "Is Micron Stock a Buy After Its 11% Jump?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-buy-11-jump-070902251.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-11T07:09:02Z"
+        },
+        {
+          "title": "Micron Is Up 149% in 2026. Its CEO Sees 2027 and 2028 \u201cTighter Than \u201926.\u201d Take Profits, or Buy More?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-149-2026-ceo-sees-051525541.html",
+          "publisher": "TIKR",
+          "published": "2026-12-11T05:15:25Z"
         }
       ]
     },
@@ -383,8 +409,8 @@
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": -3.97,
+          "price": 709.77,
           "currency": "USD"
         },
         {
@@ -446,8 +472,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": -6.77,
-          "price": 303.0,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "TWD"
         },
         {
@@ -473,8 +499,8 @@
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": -3.97,
+        "price": 709.77,
         "currency": "USD"
       },
       {
@@ -536,8 +562,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": -6.77,
-        "price": 303.0,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "TWD"
       },
       {
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 46909.22,
-      "change_pct": 0.07
+      "price": 46869.0,
+      "change_pct": -0.02
     },
     {
       "label": "Gold",
-      "price": 3755.4,
-      "change_pct": 0.26
+      "price": 3752.8,
+      "change_pct": 0.19
     },
     {
       "label": "Nasdaq100",

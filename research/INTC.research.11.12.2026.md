@@ -18,7 +18,7 @@ Signed file: `INTC.research.11.12.2026`
 | Technical momentum | Low | Below SMA200 (-38.13%) with negative half-year (-56.13%). |
 | Fresh setup quality | Poor / broken | -61.22% from 52w high — base needs to rebuild. |
 | Fundamental quality | Weak | Negative profit margin (-20.09%). |
-| Value attractiveness | Fair-to-demanding | Forward P/E 30.56, EV/Sales 4.94. |
+| Value attractiveness | Fair-to-demanding | Forward P/E 30.51, EV/Sales 4.94. |
 | Risk level | High | Beta 2.44, ATR 8.0% of price, short float 3.37%. |
 
 **Bottom line:** Low technical momentum, weak fundamentals, value: fair-to-demanding, risk: high.
@@ -68,7 +68,7 @@ Intel Corporation designs, develops, manufactures, markets, sells, and services 
 | Revenue (ttm) | $59.89B | Revenue growth 20.90% y/y |
 | Profitability | Gross 40.15%, operating 10.32%, net -20.09% | ROA 1.78%, ROE -9.62% |
 | Balance sheet | Cash $54.00B, debt $50.13B | Current ratio 2.21, debt/equity 38.11 |
-| Valuation | P/E —, forward P/E 30.56, P/S 4.85, P/B 2.53 | EV/Sales 4.94, EV/EBITDA 15.47 |
+| Valuation | P/E —, forward P/E 30.51, P/S 4.85, P/B 2.53 | EV/Sales 4.94, EV/EBITDA 15.47 |
 | Growth expectations | Earnings growth -32.70%, EPS q/q -18.30% | Analyst mean target $88.71 (42 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ Intel Corporation designs, develops, manufactures, markets, sells, and services 
 | Softbank Group Corporation | 86,956,522 | 1.64% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Valuation risk:** Forward P/E 30.56, EV/Sales 4.94. Multiple compression is the main downside if growth disappoints.
+- **Valuation risk:** Forward P/E 30.51, EV/Sales 4.94. Multiple compression is the main downside if growth disappoints.
 - **Volatility risk:** Beta 2.44, ATR 8.0% of price, short float 3.37%. Size positions accordingly.
 - **Profitability risk:** trailing margins are negative; not yet a proven compounding earnings story.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
@@ -124,7 +124,7 @@ Intel Corporation designs, develops, manufactures, markets, sells, and services 
 | 52W high | $140.94 | Revenue growth y/y | 20.90% |
 | 52W low | $36.05 | Inst. ownership | 69.14% |
 | P/E (ttm) | — | Insider ownership | 12.91% |
-| Forward P/E | 30.56 | Short float | 3.37% |
+| Forward P/E | 30.51 | Short float | 3.37% |
 | PEG (trailing) | — | Avg volume | 121,123,592 |
 | P/S | 4.85 | Employees | 81,100 |
 | P/B | 2.53 | Analyst rec (1=buy..5=sell) | 2.5 |

@@ -68,7 +68,7 @@ NXP Semiconductors N.V. provides semiconductor products in the United States, Ge
 | Revenue (ttm) | $13.80B | Revenue growth 19.30% y/y |
 | Profitability | Gross 56.46%, operating 33.84%, net 23.39% | ROA 10.82%, ROE 28.67% |
 | Balance sheet | Cash $3.94B, debt $10.98B | Current ratio 2.12, debt/equity 88.07 |
-| Valuation | P/E 19.30, forward P/E 13.73, P/S 4.60, P/B 5.25 | EV/Sales 5.13, EV/EBITDA 13.13 |
+| Valuation | P/E 19.83, forward P/E 13.73, P/S 4.60, P/B 5.25 | EV/Sales 5.13, EV/EBITDA 13.13 |
 | Growth expectations | Earnings growth 40.30%, EPS q/q 40.10% | Analyst mean target $300.89 (28 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -120,7 +120,7 @@ NXP Semiconductors N.V. provides semiconductor products in the United States, Ge
 | SMA200 dist | +1.67% | Revenue (ttm) | $13.80B |
 | 52W high | $328.75 | Revenue growth y/y | 19.30% |
 | 52W low | $185.18 | Inst. ownership | 101.07% |
-| P/E (ttm) | 19.30 | Insider ownership | 0.39% |
+| P/E (ttm) | 19.83 | Insider ownership | 0.39% |
 | Forward P/E | 13.73 | Short float | 3.20% |
 | PEG (trailing) | — | Avg volume | 4,566,365 |
 | P/S | 4.60 | Employees | 32,169 |

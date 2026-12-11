@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-11T23:13:20+00:00",
-  "as_of_local": "2026-12-11 23:13:20 UTC",
+  "as_of_utc": "2026-12-11T23:18:12+00:00",
+  "as_of_local": "2026-12-11 23:18:12 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "TSM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -29,34 +31,6 @@
           "url": "https://finance.yahoo.com/video/ai-leaders-are-running-the-worst-pr-campaign-i-have-ever-seen-analyst-says-183656227.html",
           "publisher": "Yahoo Finance Video",
           "published": "2026-12-11T18:36:56Z"
-        }
-      ]
-    },
-    {
-      "symbol": "TSM",
-      "name": "Taiwan Semiconductor (TSMC)",
-      "price": 330.97,
-      "previous_close": 324.26,
-      "change_pct": 2.07,
-      "market_cap": 1716566973155.3237,
-      "headlines": [
-        {
-          "title": "TSMC (TSM) Exceeds Market Returns: Some Facts to Consider",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-tsm-exceeds-market-returns-214503201.html",
-          "publisher": "Zacks",
-          "published": "2026-12-11T21:45:03Z"
-        },
-        {
-          "title": "AMD Is Down 19% in a Month as NVIDIA\u2019s Turmoil Hits AI Chip Stocks. What Will It Take to Get AMD Stock Back to $500?",
-          "url": "https://finance.yahoo.com/technology/ai/articles/amd-down-19-month-nvidia-200904667.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-11T20:09:04Z"
-        },
-        {
-          "title": "Custom HBM Brings \u201cHigher Value, Higher Margins\u201d, Says Micron\u2019s CEO. Bernstein\u2019s Downgrade Judges Today\u2019s Mix",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/custom-hbm-brings-higher-value-192027339.html",
-          "publisher": "TIKR",
-          "published": "2026-12-11T19:20:27Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 46836.18,
-      "change_pct": -0.09
+      "price": 46875.64,
+      "change_pct": -0.0
     },
     {
       "label": "Gold",

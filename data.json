@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-11T11:56:49+00:00",
-  "as_of_local": "2026-12-11 11:56:49 UTC",
+  "as_of_utc": "2026-12-11T12:02:15+00:00",
+  "as_of_local": "2026-12-11 12:02:15 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "NXPI"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -75,16 +77,16 @@
           "published": "2026-12-10T13:31:38Z"
         },
         {
+          "title": "This Week In AI Chips - Quantum Computing Boosted by AI Collaboration Advances",
+          "url": "https://finance.yahoo.com/technology/ai/articles/week-ai-chips-quantum-computing-113732473.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-11T11:37:32Z"
+        },
+        {
           "title": "Social Buzz: Wallstreetbets Stocks Mixed Premarket Friday; Micron Technology to Advance, GameStop to Decline",
           "url": "https://finance.yahoo.com/markets/stocks/articles/social-buzz-wallstreetbets-stocks-mixed-113120329.html",
           "publisher": "MT Newswires",
           "published": "2026-12-11T11:31:20Z"
-        },
-        {
-          "title": "Are Broadcom's $50 Billion Guarantees An AI Bubble Risk?",
-          "url": "https://finance.yahoo.com/technology/ai/articles/broadcoms-50-billion-guarantees-ai-111927501.html",
-          "publisher": "Trefis",
-          "published": "2026-12-11T11:19:27Z"
         }
       ]
     },
@@ -97,6 +99,12 @@
       "market_cap": 805542349504.6958,
       "headlines": [
         {
+          "title": "This Week In AI Chips - Quantum Computing Boosted by AI Collaboration Advances",
+          "url": "https://finance.yahoo.com/technology/ai/articles/week-ai-chips-quantum-computing-113732473.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-11T11:37:32Z"
+        },
+        {
           "title": "Social Buzz: Wallstreetbets Stocks Mixed Premarket Friday; Micron Technology to Advance, GameStop to Decline",
           "url": "https://finance.yahoo.com/markets/stocks/articles/social-buzz-wallstreetbets-stocks-mixed-113120329.html",
           "publisher": "MT Newswires",
@@ -107,12 +115,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-micron-technology-announce-stock-111503716.html",
           "publisher": "Motley Fool",
           "published": "2026-12-11T11:15:03Z"
-        },
-        {
-          "title": "Micron Just Achieved a Major Breakthrough Outside The Data Center",
-          "url": "https://finance.yahoo.com/technology/ai/articles/micron-just-achieved-major-breakthrough-110834450.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-11T11:08:34Z"
         }
       ]
     },
@@ -257,34 +259,6 @@
       ]
     },
     {
-      "symbol": "NXPI",
-      "name": "NXP Semiconductors",
-      "price": 251.26,
-      "previous_close": 262.06,
-      "change_pct": -4.12,
-      "market_cap": 63330832380.311584,
-      "headlines": [
-        {
-          "title": "Is NXP Semiconductors (NXPI) Undervalued As Strong Sales Growth Meets A Choppy Share Price?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nxp-semiconductors-nxpi-undervalued-strong-101220248.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-11T10:12:20Z"
-        },
-        {
-          "title": "NXP Semiconductors Stocks Fall 3.9% on Export Fears Despite Minimal AI Exposure",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nxp-semiconductors-stocks-fall-3-185449916.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-10T18:54:49Z"
-        },
-        {
-          "title": "Is NXP Stock A Buy At $262?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nxp-stock-buy-262-154949404.html",
-          "publisher": "Trefis",
-          "published": "2026-12-10T15:49:49Z"
-        }
-      ]
-    },
-    {
       "symbol": "LSCC",
       "name": "Lattice Semiconductor",
       "price": 136.75,
@@ -296,7 +270,7 @@
           "title": "Dow Jones Futures Rise, Oil Prices Dive After Market Sells Off, Nvidia Nears Lows",
           "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-market-dives-fed-reaction-nvidia-lows/?src=A00220&yptr=yahoo",
           "publisher": "Investor's Business Daily",
-          "published": "2026-12-11T11:44:36Z"
+          "published": "2026-12-11T11:59:14Z"
         },
         {
           "title": "Ambiq Micro, Inc. (AMBQ) Down 12.2% Since Last Earnings Report: Can It Rebound?",
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 46841.88,
-      "change_pct": -0.07
+      "price": 46880.83,
+      "change_pct": 0.01
     },
     {
       "label": "Gold",
-      "price": 3760.8,
-      "change_pct": 0.4
+      "price": 3761.4,
+      "change_pct": 0.42
     },
     {
       "label": "Nasdaq100",

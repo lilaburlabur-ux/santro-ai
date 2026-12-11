@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-11T11:46:48+00:00",
-  "as_of_local": "2026-12-11 11:46:48 UTC",
+  "as_of_utc": "2026-12-11T11:51:49+00:00",
+  "as_of_local": "2026-12-11 11:51:49 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "CEVA"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -10,7 +12,7 @@
       "price": 125.57,
       "previous_close": 132.82,
       "change_pct": -5.46,
-      "market_cap": 3032138782630.9204,
+      "market_cap": 3013679992675.7812,
       "headlines": [
         {
           "title": "Stock market today: Dow, S&P 500, Nasdaq futures fall as investors go risk-off amid AI, Fed worries",
@@ -296,7 +298,7 @@
           "title": "Dow Jones Futures Rise, Oil Prices Dive After Market Sells Off, Nvidia Nears Lows",
           "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-market-dives-fed-reaction-nvidia-lows/?src=A00220&yptr=yahoo",
           "publisher": "Investor's Business Daily",
-          "published": "2026-12-11T11:37:38Z"
+          "published": "2026-12-11T11:44:36Z"
         },
         {
           "title": "Ambiq Micro, Inc. (AMBQ) Down 12.2% Since Last Earnings Report: Can It Rebound?",
@@ -365,34 +367,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/oil-natural-gas-nsei-ongc-232246901.html",
           "publisher": "Simply Wall St.",
           "published": "2026-12-02T23:22:46Z"
-        }
-      ]
-    },
-    {
-      "symbol": "CEVA",
-      "name": "CEVA",
-      "price": 25.43,
-      "previous_close": 26.13,
-      "change_pct": -2.68,
-      "market_cap": 725448586.5258331,
-      "headlines": [
-        {
-          "title": "CEVA: 3 Key Takeaways for Long-Term Investors",
-          "url": "https://finance.yahoo.com/technology/ai/articles/ceva-3-key-takeaways-long-223124392.html",
-          "publisher": "Motley Fool",
-          "published": "2026-11-29T22:31:24Z"
-        },
-        {
-          "title": "Why Is CEVA (CEVA) Stock Down Today? AI Chip Selloff Drags Shares",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/why-ceva-ceva-stock-down-204653822.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-11-24T20:46:53Z"
-        },
-        {
-          "title": "Nvidia News Has Investors Rethinking These U.S. AI Chip Stocks",
-          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-news-investors-rethinking-u-070751605.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-11-23T07:07:51Z"
         }
       ]
     }
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 46869.16,
-      "change_pct": -0.02
+      "price": 46855.85,
+      "change_pct": -0.04
     },
     {
       "label": "Gold",
-      "price": 3757.1,
-      "change_pct": 0.3
+      "price": 3756.2,
+      "change_pct": 0.28
     },
     {
       "label": "Nasdaq100",

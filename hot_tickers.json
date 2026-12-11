@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-11T15:56:07+00:00",
+  "as_of": "2026-12-11T16:11:20+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -9,35 +9,51 @@
  "hot_tickers": [
   {
    "rank": 1,
-   "ticker": "AVGO",
-   "company": "Broadcom Inc",
-   "move_pct": 6.92,
-   "price": 344.98,
-   "volume": 14257888,
-   "volume_vs_avg": "~0.5x",
-   "heat_score": 42,
-   "direction": "up",
-   "why": "Bank of America resets Broadcom price target after earnings",
-   "catalyst_type": "analyst_action",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-resets-broadcom-price-153700572.html",
-   "published": "2026-12-11T15:37:00+00:00",
-   "sector": "AI Chips & Compute"
-  },
-  {
-   "rank": 2,
    "ticker": "DELL",
    "company": "Dell Technologies Inc",
-   "move_pct": -6.81,
-   "price": 307.53,
-   "volume": 5863743,
-   "volume_vs_avg": "~0.6x",
-   "heat_score": 42,
+   "move_pct": -6.98,
+   "price": 306.95,
+   "volume": 6240001,
+   "volume_vs_avg": "~0.7x",
+   "heat_score": 43,
    "direction": "down",
    "why": "Nvidia's New AI Move Just Sent Dell Shares Tumbling",
    "catalyst_type": "momentum_narrative",
    "source_url": "https://finance.yahoo.com/technology/ai/articles/nvidias-ai-move-just-sent-152240456.html",
    "published": "2026-12-11T15:22:40+00:00",
    "sector": "Chip Equipment & AI Hardware"
+  },
+  {
+   "rank": 2,
+   "ticker": "AVGO",
+   "company": "Broadcom Inc",
+   "move_pct": 6.79,
+   "price": 344.58,
+   "volume": 16641157,
+   "volume_vs_avg": "~0.5x",
+   "heat_score": 41,
+   "direction": "up",
+   "why": "Broadcom\u2019s Move to Quietly Lock Down 460,000 Pieces of Taiwan Semiconductor\u2019s Most Scarce Resource Keeps Me Buying",
+   "catalyst_type": "earnings",
+   "source_url": "https://finance.yahoo.com/technology/ai/articles/broadcom-move-quietly-lock-down-154545891.html",
+   "published": "2026-12-11T15:45:45+00:00",
+   "sector": "AI Chips & Compute"
+  },
+  {
+   "rank": 3,
+   "ticker": "MU",
+   "company": "Micron Technology Inc",
+   "move_pct": 6.36,
+   "price": 754.92,
+   "volume": 20047550,
+   "volume_vs_avg": "~0.5x",
+   "heat_score": 40,
+   "direction": "up",
+   "why": "AI Software Rewrites Cut DRAM Use \u201cUp to 90%\u201d in Some Services, Says an Amazon Exec. Bad News for Micron",
+   "catalyst_type": "momentum_narrative",
+   "source_url": "https://finance.yahoo.com/technology/ai/articles/ai-software-rewrites-cut-dram-145234490.html",
+   "published": "2026-12-11T14:52:34+00:00",
+   "sector": "AI Chips & Compute"
   }
  ]
 }

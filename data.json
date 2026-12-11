@@ -1,37 +1,11 @@
 {
-  "as_of_utc": "2026-12-11T23:33:18+00:00",
-  "as_of_local": "2026-12-11 23:33:18 UTC",
+  "as_of_utc": "2026-12-11T23:38:32+00:00",
+  "as_of_local": "2026-12-11 23:38:32 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "NVDA"
+  ],
   "stocks": [
-    {
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "price": 127.53,
-      "previous_close": 125.57,
-      "change_pct": 1.56,
-      "market_cap": 3060719970703.125,
-      "headlines": [
-        {
-          "title": "Anthropic is winning as cracks emerge in the AI boom",
-          "url": "https://finance.yahoo.com/video/anthropic-is-winning-as-cracks-emerge-in-the-ai-boom-221310396.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-11T22:13:10Z"
-        },
-        {
-          "title": "AI leaders are failing, and the build-out is slow, Nvidia's role in the AI game",
-          "url": "https://finance.yahoo.com/video/ai-leaders-are-failing-and-the-build-out-is-slow-nvidias-role-in-the-ai-game-184630606.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-11T18:46:30Z"
-        },
-        {
-          "title": "AI leaders are running the 'worst PR campaign I have ever seen,' analyst says",
-          "url": "https://finance.yahoo.com/video/ai-leaders-are-running-the-worst-pr-campaign-i-have-ever-seen-analyst-says-183656227.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-11T18:36:56Z"
-        }
-      ]
-    },
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 46908.65,
-      "change_pct": 0.07
+      "price": 46854.04,
+      "change_pct": -0.05
     },
     {
       "label": "Gold",

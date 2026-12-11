@@ -1,9 +1,9 @@
 {
-  "as_of_utc": "2026-12-11T13:28:23+00:00",
-  "as_of_local": "2026-12-11 13:28:23 UTC",
+  "as_of_utc": "2026-12-11T13:33:23+00:00",
+  "as_of_local": "2026-12-11 13:33:23 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [
-    "AMD"
+    "AVGO"
   ],
   "stocks": [
     {
@@ -63,34 +63,6 @@
       ]
     },
     {
-      "symbol": "AVGO",
-      "name": "Broadcom",
-      "price": 322.66,
-      "previous_close": 316.37,
-      "change_pct": 1.99,
-      "market_cap": 1540259429722.4546,
-      "headlines": [
-        {
-          "title": "Wall Street futures edge higher as AI sector recovers ground",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html",
-          "publisher": "Reuters",
-          "published": "2026-12-11T12:24:10Z"
-        },
-        {
-          "title": "Broadcom Gains as Nvidia Faces New AI Risks",
-          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-gains-nvidia-faces-ai-121241561.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-11T12:12:41Z"
-        },
-        {
-          "title": "Broadcom Beats Q4, but 2028 AI Outlook Raises Concerns: ETFs in Focus",
-          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-beats-q4-2028-ai-120000969.html",
-          "publisher": "Zacks",
-          "published": "2026-12-11T12:00:00Z"
-        }
-      ]
-    },
-    {
       "symbol": "MU",
       "name": "Micron Technology",
       "price": 709.77,
@@ -115,6 +87,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html",
           "publisher": "Reuters",
           "published": "2026-12-11T12:24:10Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AMD",
+      "name": "AMD",
+      "price": 407.45,
+      "previous_close": 437.85,
+      "change_pct": -6.94,
+      "market_cap": 674356487922.2871,
+      "headlines": [
+        {
+          "title": "7 Stocks' Profit Growth Expected To Soar 100% \u2014 Or More \u2014 In 2027",
+          "url": "https://www.investors.com/etfs-and-funds/sectors/sp500-stocks-profit-growth-expected-to-soar-100-or-more-in-2027/?src=A00220&yptr=yahoo",
+          "publisher": "Investor's Business Daily",
+          "published": "2026-12-11T13:00:21Z"
+        },
+        {
+          "title": "Premarket movers: Planet Labs, RH slide on weak outlooks; Nvidia rebounds",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-planet-labs-rh-122738392.html",
+          "publisher": "Investing.com",
+          "published": "2026-12-11T12:27:38Z"
+        },
+        {
+          "title": "$1,000 in Intel 10 Years Ago Is Worth $1,579 Today. $1,000 in the S&P 500? $3,324",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/1-000-intel-10-years-122108194.html",
+          "publisher": "TIKR",
+          "published": "2026-12-11T12:21:08Z"
         }
       ]
     },
@@ -559,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 46703.55,
-      "change_pct": -0.37
+      "price": 46665.26,
+      "change_pct": -0.45
     },
     {
       "label": "Gold",
-      "price": 3748.5,
-      "change_pct": 0.07
+      "price": 3747.1,
+      "change_pct": 0.03
     },
     {
       "label": "Nasdaq100",

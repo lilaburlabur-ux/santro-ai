@@ -4,8 +4,8 @@ Signed file: `AMD.research.11.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $415.20 (2026-12-11, ~15-min delayed) |
-| Market cap | $687.35B |
+| Current price | $420.28 (2026-12-11, ~15-min delayed) |
+| Market cap | $695.59B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | High technical momentum, strong fundamentals, value: fair-to-demanding, risk: high. |
@@ -15,11 +15,11 @@ Signed file: `AMD.research.11.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | High | 1Y +87.52%; price -6.86% vs SMA200. |
-| Fresh setup quality | Poor / broken | -36.07% from 52w high — base needs to rebuild. |
+| Technical momentum | High | 1Y +89.81%; price -5.73% vs SMA200. |
+| Fresh setup quality | Poor / broken | -35.28% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 16.77%, revenue growth 44.70%. |
-| Value attractiveness | Fair-to-demanding | Forward P/E 23.59, EV/Sales 14.56. |
-| Risk level | High | Beta 2.57, ATR 8.9% of price, short float 2.73%. |
+| Value attractiveness | Fair-to-demanding | Forward P/E 23.87, EV/Sales 14.56. |
+| Risk level | High | Beta 2.57, ATR 8.8% of price, short float 2.73%. |
 
 **Bottom line:** High technical momentum, strong fundamentals, value: fair-to-demanding, risk: high.
 
@@ -36,30 +36,30 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 
 | Headline | Source | Date |
 |---|---|---|
+| Advanced Micro Devices (AMD) Lands $8.2 Billion AI Deal With Fei Fei Li Startup | Simply Wall St. | 2026-12-11 |
 | AMD Is Down 19% in a Month as NVIDIA’s Turmoil Hits AI Chip Stocks. What Will It Take to Get AMD Stock Back to $500? | 24/7 Wall St. | 2026-12-11 |
 | Chip Earnings Estimates Are “Just Too High for 2027,” per a Closing Bell Guest. Nvidia and AMD Have More Downside | TIKR | 2026-12-11 |
 | Nvidia stock pops as chip sector attempts to rebound | Yahoo Finance | 2026-12-11 |
-| Jim Cramer Calls Intel His “Biggest Investing Mistake of 2026” | 24/7 Wall St. | 2026-12-11 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $415.20; 52w high $649.42 (-36.07%); 52w low $190.95 (+117.44%) |
-| Trend | -6.86% vs SMA200, -18.84% vs SMA50, -8.56% vs SMA20 |
-| Momentum | RSI(14) 42.4 (neutral) |
-| Volatility | ATR(14) 37.03 (~8.9% of price); beta 2.57 |
-| Setup perspective | -36.07% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $420.28; 52w high $649.42 (-35.28%); 52w low $190.95 (+120.10%) |
+| Trend | -5.73% vs SMA200, -17.86% vs SMA50, -7.50% vs SMA20 |
+| Momentum | RSI(14) 43.2 (neutral) |
+| Volatility | ATR(14) 37.03 (~8.8% of price); beta 2.57 |
+| Setup perspective | -35.28% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | -8.0% |
-| Month | -24.9% |
-| Quarter | -15.9% |
-| Half Y | -18.8% |
-| 1Y | +87.5% |
-| YTD | +85.8% |
+| Week | -6.8% |
+| Month | -24.0% |
+| Quarter | -14.8% |
+| Half Y | -17.8% |
+| 1Y | +89.8% |
+| YTD | +88.1% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 | Revenue (ttm) | $45.44B | Revenue growth 44.70% y/y |
 | Profitability | Gross 56.00%, operating 17.82%, net 16.77% | ROA 5.90%, ROE 11.96% |
 | Balance sheet | Cash $15.78B, debt $9.21B | Current ratio 2.73, debt/equity 13.47 |
-| Valuation | P/E 88.74, forward P/E 23.59, P/S 15.13, P/B 9.96 | EV/Sales 14.56, EV/EBITDA 59.38 |
+| Valuation | P/E 89.80, forward P/E 23.87, P/S 15.31, P/B 10.08 | EV/Sales 14.56, EV/EBITDA 59.38 |
 | Growth expectations | Earnings growth 93.80%, EPS q/q 95.30% | Analyst mean target $646.19 (49 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,8 +95,8 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 | Morgan Stanley | 24,001,499 | 1.45% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Valuation risk:** Forward P/E 23.59, EV/Sales 14.56. Multiple compression is the main downside if growth disappoints.
-- **Volatility risk:** Beta 2.57, ATR 8.9% of price, short float 2.73%. Size positions accordingly.
+- **Valuation risk:** Forward P/E 23.87, EV/Sales 14.56. Multiple compression is the main downside if growth disappoints.
+- **Volatility risk:** Beta 2.57, ATR 8.8% of price, short float 2.73%. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
@@ -112,21 +112,21 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $415.20 | EV/Sales | 14.56 |
-| Market cap | $687.35B | EV/EBITDA | 59.38 |
+| Price | $420.28 | EV/Sales | 14.56 |
+| Market cap | $695.59B | EV/EBITDA | 59.38 |
 | Beta | 2.57 | Gross margin | 56.00% |
-| RSI(14) | 42.4 | Operating margin | 17.82% |
+| RSI(14) | 43.2 | Operating margin | 17.82% |
 | ATR(14) | 37.03 | Profit margin | 16.77% |
-| SMA20 dist | -8.56% | ROA | 5.90% |
-| SMA50 dist | -18.84% | ROE | 11.96% |
-| SMA200 dist | -6.86% | Revenue (ttm) | $45.44B |
+| SMA20 dist | -7.50% | ROA | 5.90% |
+| SMA50 dist | -17.86% | ROE | 11.96% |
+| SMA200 dist | -5.73% | Revenue (ttm) | $45.44B |
 | 52W high | $649.42 | Revenue growth y/y | 44.70% |
 | 52W low | $190.95 | Inst. ownership | 75.36% |
-| P/E (ttm) | 88.74 | Insider ownership | 0.45% |
-| Forward P/E | 23.59 | Short float | 2.73% |
+| P/E (ttm) | 89.80 | Insider ownership | 0.45% |
+| Forward P/E | 23.87 | Short float | 2.73% |
 | PEG (trailing) | — | Avg volume | 30,231,849 |
-| P/S | 15.13 | Employees | 31,000 |
-| P/B | 9.96 | Analyst rec (1=buy..5=sell) | 1.3 |
+| P/S | 15.31 | Employees | 31,000 |
+| P/B | 10.08 | Analyst rec (1=buy..5=sell) | 1.3 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

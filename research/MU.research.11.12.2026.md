@@ -4,8 +4,8 @@ Signed file: `MU.research.11.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $753.50 (2026-12-11, ~15-min delayed) |
-| Market cap | $855.17B |
+| Current price | $756.75 (2026-12-11, ~15-min delayed) |
+| Market cap | $858.86B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | High technical momentum, strong fundamentals, value: reasonable, risk: high. |
@@ -15,10 +15,10 @@ Signed file: `MU.research.11.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | High | 1Y +186.06%; price -4.92% vs SMA200. |
-| Fresh setup quality | Poor / broken | -37.89% from 52w high — base needs to rebuild. |
+| Technical momentum | High | 1Y +187.29%; price -4.51% vs SMA200. |
+| Fresh setup quality | Poor / broken | -37.62% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 63.80%, revenue growth 379.30%. |
-| Value attractiveness | Reasonable | Forward P/E 3.70, EV/Sales 5.74. |
+| Value attractiveness | Reasonable | Forward P/E 3.72, EV/Sales 5.74. |
 | Risk level | High | Beta 2.46, ATR 8.3% of price, short float 2.16%. |
 
 **Bottom line:** High technical momentum, strong fundamentals, value: reasonable, risk: high.
@@ -36,30 +36,30 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 
 | Headline | Source | Date |
 |---|---|---|
+| Samsung Reportedly Lifted Q4 DRAM Contract Prices About 20%. Bernstein’s Memory Peak Call Looks Early | TIKR | 2026-12-11 |
 | Where Will Micron Stock Be in 3 Years? | Motley Fool | 2026-12-11 |
 | Custom HBM Brings “Higher Value, Higher Margins”, Says Micron’s CEO. Bernstein’s Downgrade Judges Today’s Mix | TIKR | 2026-12-11 |
 | Memory Giant Micron Stock Rallies With Earnings Due; Oracle, Nike Also On Deck | Investor's Business Daily | 2026-12-11 |
-| Why Micron Stock Is Up 6.7% And What's Next | Simply Wall St. | 2026-12-11 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $753.50; 52w high $1,213.18 (-37.89%); 52w low $225.26 (+234.50%) |
-| Trend | -4.92% vs SMA200, -7.99% vs SMA50, +7.94% vs SMA20 |
-| Momentum | RSI(14) 51.4 (neutral) |
+| Price vs 52-week range | Close $756.75; 52w high $1,213.18 (-37.62%); 52w low $225.26 (+235.94%) |
+| Trend | -4.51% vs SMA200, -7.60% vs SMA50, +8.38% vs SMA20 |
+| Momentum | RSI(14) 51.6 (neutral) |
 | Volatility | ATR(14) 62.56 (~8.3% of price); beta 2.46 |
-| Setup perspective | -37.89% from 52w high — base needs to rebuild. |
+| Setup perspective | -37.62% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +3.6% |
-| Month | -7.1% |
-| Quarter | -18.4% |
-| Half Y | -23.2% |
-| 1Y | +186.1% |
-| YTD | +139.1% |
+| Week | +4.1% |
+| Month | -6.7% |
+| Quarter | -18.1% |
+| Half Y | -22.9% |
+| 1Y | +187.3% |
+| YTD | +140.1% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 | Revenue (ttm) | $133.19B | Revenue growth 379.30% y/y |
 | Profitability | Gross 80.72%, operating 74.59%, net 63.80% | ROA 44.56%, ROE 88.26% |
 | Balance sheet | Cash $43.43B, debt $5.18B | Current ratio 3.31, debt/equity 3.74 |
-| Valuation | P/E 10.14, forward P/E 3.70, P/S 6.42, P/B 6.16 | EV/Sales 5.74, EV/EBITDA 7.03 |
+| Valuation | P/E 10.18, forward P/E 3.72, P/S 6.45, P/B 6.19 | EV/Sales 5.74, EV/EBITDA 7.03 |
 | Growth expectations | Earnings growth 1059.50%, EPS q/q 1077.80% | Analyst mean target $1,431.69 (45 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -111,21 +111,21 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $753.50 | EV/Sales | 5.74 |
-| Market cap | $855.17B | EV/EBITDA | 7.03 |
+| Price | $756.75 | EV/Sales | 5.74 |
+| Market cap | $858.86B | EV/EBITDA | 7.03 |
 | Beta | 2.46 | Gross margin | 80.72% |
-| RSI(14) | 51.4 | Operating margin | 74.59% |
+| RSI(14) | 51.6 | Operating margin | 74.59% |
 | ATR(14) | 62.56 | Profit margin | 63.80% |
-| SMA20 dist | +7.94% | ROA | 44.56% |
-| SMA50 dist | -7.99% | ROE | 88.26% |
-| SMA200 dist | -4.92% | Revenue (ttm) | $133.19B |
+| SMA20 dist | +8.38% | ROA | 44.56% |
+| SMA50 dist | -7.60% | ROE | 88.26% |
+| SMA200 dist | -4.51% | Revenue (ttm) | $133.19B |
 | 52W high | $1,213.18 | Revenue growth y/y | 379.30% |
 | 52W low | $225.26 | Inst. ownership | 70.53% |
-| P/E (ttm) | 10.14 | Insider ownership | 0.24% |
-| Forward P/E | 3.70 | Short float | 2.16% |
+| P/E (ttm) | 10.18 | Insider ownership | 0.24% |
+| Forward P/E | 3.72 | Short float | 2.16% |
 | PEG (trailing) | — | Avg volume | 31,213,692 |
-| P/S | 6.42 | Employees | 61,000 |
-| P/B | 6.16 | Analyst rec (1=buy..5=sell) | 1.4 |
+| P/S | 6.45 | Employees | 61,000 |
+| P/B | 6.19 | Analyst rec (1=buy..5=sell) | 1.4 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-11T03:50:58+00:00",
-  "as_of_local": "2026-12-11 03:50:58 UTC",
+  "as_of_utc": "2026-12-11T04:06:06+00:00",
+  "as_of_local": "2026-12-11 04:06:06 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "NXPI"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -41,6 +43,12 @@
       "market_cap": 1681765783683.5903,
       "headlines": [
         {
+          "title": "Asia stocks tumble as AI funding fears hammer chipmakers",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-tumble-ai-funding-034638381.html",
+          "publisher": "Investing.com",
+          "published": "2026-12-11T03:46:38Z"
+        },
+        {
           "title": "Taiwan Semiconductor Manufacturing (TSM) is One of the Most Interesting Trillion Dollar Picks",
           "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-manufacturing-tsm-one-024810210.html",
           "publisher": "Insider Monkey",
@@ -51,12 +59,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/tsla-spcx-slip-overnight-terafab-024704975.html",
           "publisher": "Stocktwits",
           "published": "2026-12-11T02:47:04Z"
-        },
-        {
-          "title": "Pinnacle West: 3 Key Takeaways for Long-Term Investors",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/pinnacle-west-3-key-takeaways-010501659.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-11T01:05:01Z"
         }
       ]
     },
@@ -257,34 +259,6 @@
       ]
     },
     {
-      "symbol": "NXPI",
-      "name": "NXP Semiconductors",
-      "price": 251.26,
-      "previous_close": 262.06,
-      "change_pct": -4.12,
-      "market_cap": 63330832380.311584,
-      "headlines": [
-        {
-          "title": "NXP Semiconductors Stocks Fall 3.9% on Export Fears Despite Minimal AI Exposure",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nxp-semiconductors-stocks-fall-3-185449916.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-10T18:54:49Z"
-        },
-        {
-          "title": "Is NXP Stock A Buy At $262?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nxp-stock-buy-262-154949404.html",
-          "publisher": "Trefis",
-          "published": "2026-12-10T15:49:49Z"
-        },
-        {
-          "title": "Can QCOM's Automotive Technology Shape the Future of Smart Vehicles?",
-          "url": "https://finance.yahoo.com/technology/articles/qcoms-automotive-technology-shape-future-143000124.html",
-          "publisher": "Zacks",
-          "published": "2026-12-10T14:30:00Z"
-        }
-      ]
-    },
-    {
       "symbol": "LSCC",
       "name": "Lattice Semiconductor",
       "price": 136.75,
@@ -296,7 +270,7 @@
           "title": "Dow Jones Futures Fall After Market Sell-Off; Nvidia Nears Lows As Recent Buys Buckle",
           "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-market-dives-fed-reaction-nvidia-lows/?src=A00220&yptr=yahoo",
           "publisher": "Investor's Business Daily",
-          "published": "2026-12-11T03:36:34Z"
+          "published": "2026-12-11T03:55:05Z"
         },
         {
           "title": "Ambiq Micro, Inc. (AMBQ) Down 12.2% Since Last Earnings Report: Can It Rebound?",
@@ -418,8 +392,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": -6.7,
-          "price": 1183000.0,
+          "change_pct": -7.02,
+          "price": 1179000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +401,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": -5.3,
-          "price": 177000.0,
+          "change_pct": -5.35,
+          "price": 176900.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +410,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -6.88,
-          "price": 8871.0,
+          "change_pct": -7.03,
+          "price": 8856.0,
           "currency": "JPY"
         },
         {
@@ -472,8 +446,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": -6.62,
-          "price": 303.5,
+          "change_pct": -6.92,
+          "price": 302.5,
           "currency": "TWD"
         },
         {
@@ -481,8 +455,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": -6.88,
-          "price": 101.5,
+          "change_pct": -7.34,
+          "price": 101.0,
           "currency": "TWD"
         }
       ]
@@ -508,8 +482,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": -6.7,
-        "price": 1183000.0,
+        "change_pct": -7.02,
+        "price": 1179000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +491,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": -5.3,
-        "price": 177000.0,
+        "change_pct": -5.35,
+        "price": 176900.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +500,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -6.88,
-        "price": 8871.0,
+        "change_pct": -7.03,
+        "price": 8856.0,
         "currency": "JPY"
       },
       {
@@ -562,8 +536,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": -6.62,
-        "price": 303.5,
+        "change_pct": -6.92,
+        "price": 302.5,
         "currency": "TWD"
       },
       {
@@ -571,8 +545,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": -6.88,
-        "price": 101.5,
+        "change_pct": -7.34,
+        "price": 101.0,
         "currency": "TWD"
       }
     ]
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 46525.0,
-      "change_pct": -7.73
+      "price": 46666.69,
+      "change_pct": -7.44
     },
     {
       "label": "Gold",
-      "price": 3673.0,
-      "change_pct": -3.39
+      "price": 3667.8,
+      "change_pct": -3.52
     },
     {
       "label": "Nasdaq100",

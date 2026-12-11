@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-11T02:45:19+00:00",
-  "as_of_local": "2026-12-11 02:45:19 UTC",
+  "as_of_utc": "2026-12-11T03:00:25+00:00",
+  "as_of_local": "2026-12-11 03:00:25 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -41,6 +41,12 @@
       "market_cap": 1681765783683.5903,
       "headlines": [
         {
+          "title": "Taiwan Semiconductor Manufacturing (TSM) is One of the Most Interesting Trillion Dollar Picks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-manufacturing-tsm-one-024810210.html",
+          "publisher": "Insider Monkey",
+          "published": "2026-12-11T02:48:10Z"
+        },
+        {
           "title": "Pinnacle West: 3 Key Takeaways for Long-Term Investors",
           "url": "https://finance.yahoo.com/markets/stocks/articles/pinnacle-west-3-key-takeaways-010501659.html",
           "publisher": "Motley Fool",
@@ -51,12 +57,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/77-upside-applied-materials-citi-002312894.html",
           "publisher": "TIKR",
           "published": "2026-12-11T00:23:12Z"
-        },
-        {
-          "title": "Recession Chances for 2027 Are \u201cNow 30%,\u201d Double Normal, per Diane Swonk. An AI Unwind Would Hit Nvidia First",
-          "url": "https://finance.yahoo.com/economy/policy/articles/recession-chances-2027-now-30-224600309.html",
-          "publisher": "TIKR",
-          "published": "2026-12-10T22:46:00Z"
         }
       ]
     },
@@ -296,7 +296,7 @@
           "title": "Dow Jones Futures Fall After Market Sell-Off; Nvidia Nears Lows As Recent Buys Buckle",
           "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-market-dives-fed-reaction-nvidia-lows/?src=A00220&yptr=yahoo",
           "publisher": "Investor's Business Daily",
-          "published": "2026-12-11T02:33:56Z"
+          "published": "2026-12-11T02:50:20Z"
         },
         {
           "title": "Ambiq Micro, Inc. (AMBQ) Down 12.2% Since Last Earnings Report: Can It Rebound?",
@@ -418,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": -7.33,
-          "price": 1175000.0,
+          "change_pct": -7.02,
+          "price": 1179000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": -5.4,
-          "price": 176800.0,
+          "change_pct": -5.35,
+          "price": 176900.0,
           "currency": "KRW"
         },
         {
@@ -472,8 +472,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": -8.15,
-          "price": 298.5,
+          "change_pct": -7.38,
+          "price": 301.0,
           "currency": "TWD"
         },
         {
@@ -508,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": -7.33,
-        "price": 1175000.0,
+        "change_pct": -7.02,
+        "price": 1179000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": -5.4,
-        "price": 176800.0,
+        "change_pct": -5.35,
+        "price": 176900.0,
         "currency": "KRW"
       },
       {
@@ -562,8 +562,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": -8.15,
-        "price": 298.5,
+        "change_pct": -7.38,
+        "price": 301.0,
         "currency": "TWD"
       },
       {
@@ -584,9 +584,14 @@
       "change_pct": -2.91
     },
     {
+      "label": "BTC",
+      "price": 46704.61,
+      "change_pct": -7.37
+    },
+    {
       "label": "Gold",
-      "price": 3668.8,
-      "change_pct": -3.5
+      "price": 3670.7,
+      "change_pct": -3.45
     },
     {
       "label": "Nasdaq100",

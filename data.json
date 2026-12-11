@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-11T13:33:23+00:00",
-  "as_of_local": "2026-12-11 13:33:23 UTC",
+  "as_of_utc": "2026-12-11T13:38:26+00:00",
+  "as_of_local": "2026-12-11 13:38:26 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AVGO"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -59,6 +57,34 @@
           "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-10T17:52:29Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "price": 322.66,
+      "previous_close": 316.37,
+      "change_pct": 1.99,
+      "market_cap": 1540259429722.4546,
+      "headlines": [
+        {
+          "title": "US Stock Market Today: S&P 500 Futures Edge Higher On AI Funding Concerns",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-131117486.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-11T13:11:17Z"
+        },
+        {
+          "title": "Wall Street futures edge higher as AI sector recovers ground",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html",
+          "publisher": "Reuters",
+          "published": "2026-12-11T12:24:10Z"
+        },
+        {
+          "title": "Broadcom Gains as Nvidia Faces New AI Risks",
+          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-gains-nvidia-faces-ai-121241561.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-12-11T12:12:41Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 46665.26,
-      "change_pct": -0.45
+      "price": 46703.62,
+      "change_pct": -0.37
     },
     {
       "label": "Gold",
-      "price": 3747.1,
-      "change_pct": 0.03
+      "price": 3749.8,
+      "change_pct": 0.11
     },
     {
       "label": "Nasdaq100",

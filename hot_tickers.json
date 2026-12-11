@@ -1,91 +1,10 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-11T08:54:15+00:00",
+  "as_of": "2026-12-11T09:09:31+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
  },
- "hot_tickers": [
-  {
-   "rank": 1,
-   "ticker": "UEC",
-   "company": "Uranium Energy Corp",
-   "move_pct": -15.83,
-   "price": 5.05,
-   "volume": 27473500,
-   "volume_vs_avg": "~2x",
-   "heat_score": 90,
-   "direction": "down",
-   "why": "Uranium Energy (UEC) Q1 2027 Earnings Call Transcript",
-   "catalyst_type": "earnings",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/uranium-energy-uec-q1-2027-074507445.html",
-   "published": "2026-12-11T07:45:07+00:00",
-   "sector": "Powering AI"
-  },
-  {
-   "rank": 2,
-   "ticker": "SYM",
-   "company": "Symbotic Inc",
-   "move_pct": -10.17,
-   "price": 31.97,
-   "volume": 6954700,
-   "volume_vs_avg": "~3x",
-   "heat_score": 62,
-   "direction": "down",
-   "why": "Moving down 10.2% on ~3x average volume with no fresh headline this cycle \u2014 attention without a story.",
-   "catalyst_type": "no_news_mover",
-   "source_url": "",
-   "published": "",
-   "sector": "Applied AI: Industrial, Defense & Vertical"
-  },
-  {
-   "rank": 3,
-   "ticker": "TER",
-   "company": "Teradyne Inc",
-   "move_pct": -7.53,
-   "price": 211.44,
-   "volume": 3155300,
-   "volume_vs_avg": "~0.8x",
-   "heat_score": 45,
-   "direction": "down",
-   "why": "Can Teradyne (TER) Justify Its Price With Future Cash Flow?",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/teradyne-ter-justify-price-future-061559222.html",
-   "published": "2026-12-11T06:15:59+00:00",
-   "sector": "Chip Equipment & AI Hardware"
-  },
-  {
-   "rank": 4,
-   "ticker": "NVDA",
-   "company": "NVIDIA Corp",
-   "move_pct": -5.46,
-   "price": 125.57,
-   "volume": 265929300,
-   "volume_vs_avg": "~0.8x",
-   "heat_score": 38,
-   "direction": "down",
-   "why": "Nvidia Stock Faces Export Probe And AI Project Funding Risks",
-   "catalyst_type": "contract_win",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-faces-export-probe-081307505.html",
-   "published": "2026-12-11T08:13:07+00:00",
-   "sector": "AI Chips & Compute"
-  },
-  {
-   "rank": 5,
-   "ticker": "QCOM",
-   "company": "Qualcomm Inc",
-   "move_pct": -5.6,
-   "price": 151.96,
-   "volume": 9700300,
-   "volume_vs_avg": "~0.7x",
-   "heat_score": 38,
-   "direction": "down",
-   "why": "Memory Tightness: Qualcomm Exec Sees \u2018Some Demand Reduction\u2019 Next Year",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/memory-tightness-qualcomm-exec-sees-064618361.html",
-   "published": "2026-12-11T06:46:18+00:00",
-   "sector": "AI Chips & Compute"
-  }
- ]
+ "hot_tickers": []
 }

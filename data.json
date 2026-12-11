@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-11T21:00:54+00:00",
-  "as_of_local": "2026-12-11 21:00:54 UTC",
+  "as_of_utc": "2026-12-11T21:06:09+00:00",
+  "as_of_local": "2026-12-11 21:06:09 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "INTC"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -35,10 +37,10 @@
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
-      "price": 331.01,
+      "price": 330.64,
       "previous_close": 324.26,
-      "change_pct": 2.08,
-      "market_cap": 1716826233493.586,
+      "change_pct": 1.97,
+      "market_cap": 1714855506709.8855,
       "headlines": [
         {
           "title": "AMD Is Down 19% in a Month as NVIDIA\u2019s Turmoil Hits AI Chip Stocks. What Will It Take to Get AMD Stock Back to $500?",
@@ -141,34 +143,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/chip-earnings-estimates-just-too-192032792.html",
           "publisher": "TIKR",
           "published": "2026-12-11T19:20:32Z"
-        }
-      ]
-    },
-    {
-      "symbol": "INTC",
-      "name": "Intel",
-      "price": 54.65,
-      "previous_close": 53.28,
-      "change_pct": 2.57,
-      "market_cap": 290464758110.0464,
-      "headlines": [
-        {
-          "title": "Nvidia stock pops as chip sector attempts to rebound",
-          "url": "https://finance.yahoo.com/markets/article/nvidia-stock-slips-as-chip-sector-attempts-to-stabalize-144106651.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-11T14:15:57Z"
-        },
-        {
-          "title": "Jim Cramer Calls Intel His \u201cBiggest Investing Mistake of 2026\u201d",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-calls-intel-biggest-183310669.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-11T18:33:10Z"
-        },
-        {
-          "title": "Intel Lost 16% in a Week. Citi Just Cut Its Target, but Still Sees 69% Upside",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/intel-lost-16-week-citi-174417042.html",
-          "publisher": "TIKR",
-          "published": "2026-12-11T17:44:17Z"
         }
       ]
     },
@@ -287,10 +261,10 @@
     {
       "symbol": "LSCC",
       "name": "Lattice Semiconductor",
-      "price": 149.01,
+      "price": 149.03,
       "previous_close": 136.75,
-      "change_pct": 8.97,
-      "market_cap": 21193049434.640945,
+      "change_pct": 8.98,
+      "market_cap": 21195894556.114655,
       "headlines": [
         {
           "title": "Lattice Semiconductor Called 'Top Pick' For 2027",
@@ -343,10 +317,10 @@
     {
       "symbol": "SYNA",
       "name": "Synaptics",
-      "price": 116.5,
+      "price": 116.52,
       "previous_close": 115.49,
-      "change_pct": 0.87,
-      "market_cap": 4628372114.0,
+      "change_pct": 0.89,
+      "market_cap": 4629166550.95401,
       "headlines": [
         {
           "title": "onsemi Sees AI Data Center Revenue Doubling in 2027 as Industrial Demand Improves",
@@ -445,8 +419,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 0.07,
-          "price": 85.49,
+          "change_pct": 0.19,
+          "price": 85.59,
           "currency": "USD"
         },
         {
@@ -454,8 +428,8 @@
           "name": "Seagate Technology Holdings",
           "short": "Seagate",
           "weight_pct": 4.09,
-          "change_pct": 0.94,
-          "price": 509.29,
+          "change_pct": 0.98,
+          "price": 509.54,
           "currency": "USD"
         },
         {
@@ -535,8 +509,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 0.07,
-        "price": 85.49,
+        "change_pct": 0.19,
+        "price": 85.59,
         "currency": "USD"
       },
       {
@@ -544,8 +518,8 @@
         "name": "Seagate Technology Holdings",
         "short": "Seagate",
         "weight_pct": 4.09,
-        "change_pct": 0.94,
-        "price": 509.29,
+        "change_pct": 0.98,
+        "price": 509.54,
         "currency": "USD"
       },
       {
@@ -580,18 +554,18 @@
   "tape": [
     {
       "label": "SPX",
-      "price": 7066.03,
+      "price": 7066.17,
       "change_pct": 0.28
     },
     {
       "label": "BTC",
-      "price": 46432.84,
-      "change_pct": -0.95
+      "price": 46605.53,
+      "change_pct": -0.58
     },
     {
       "label": "Gold",
-      "price": 3742.5,
-      "change_pct": -0.09
+      "price": 3743.2,
+      "change_pct": -0.07
     },
     {
       "label": "Nasdaq100",

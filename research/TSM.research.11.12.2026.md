@@ -4,8 +4,8 @@ Signed file: `TSM.research.11.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $324.26 (2026-12-11, ~15-min delayed) |
-| Market cap | $1.68T |
+| Current price | $330.24 (2026-12-11, ~15-min delayed) |
+| Market cap | $1.71T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, strong fundamentals, value: reasonable, risk: high. |
@@ -15,11 +15,11 @@ Signed file: `TSM.research.11.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-19.00%) with negative half-year (-22.54%). |
-| Fresh setup quality | Poor / broken | -33.04% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-17.46%) with negative half-year (-21.65%). |
+| Fresh setup quality | Poor / broken | -31.81% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 51.12%, revenue growth 50.90%. |
-| Value attractiveness | Reasonable | Forward P/E 13.85, EV/Sales 2.13. |
-| Risk level | High | Beta 1.24, ATR 5.7% of price, short float 0.67%. |
+| Value attractiveness | Reasonable | Forward P/E 14.10, EV/Sales 2.13. |
+| Risk level | High | Beta 1.24, ATR 5.4% of price, short float 0.67%. |
 
 **Bottom line:** Low technical momentum, strong fundamentals, value: reasonable, risk: high.
 
@@ -36,30 +36,30 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 
 | Headline | Source | Date |
 |---|---|---|
-| Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street | Yahoo Finance | 2026-12-10 |
-| Lam Research Lost 16% in a Week. Citi Still Sees 88% Upside From Here | TIKR | 2026-12-11 |
-| 2 Unstoppable AI Stocks to Buy After the Nasdaq Correction | Motley Fool | 2026-12-11 |
-| Asia stocks tumble as AI funding fears hammer chipmakers | Investing.com | 2026-12-11 |
+| Custom HBM Brings “Higher Value, Higher Margins”, Says Micron’s CEO. Bernstein’s Downgrade Judges Today’s Mix | TIKR | 2026-12-11 |
+| Nvidia Missed Its Quarterly Report Deadline. Prof G Markets Calls Its Late Filing a Red Flag | TIKR | 2026-12-11 |
+| TSMC Stocks Fall 5.03% Even as November Revenue Jumps 63.5% From Last Year | GuruFocus.com | 2026-12-11 |
+| The AI Race Is Creating Three Very Different Opportunities for Nvidia, TSMC, and Micron | 24/7 Wall St. | 2026-12-11 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $324.26; 52w high $484.29 (-33.04%); 52w low $273.95 (+18.37%) |
-| Trend | -19.00% vs SMA200, -18.62% vs SMA50, -9.31% vs SMA20 |
-| Momentum | RSI(14) 37.1 (neutral) |
-| Volatility | ATR(14) 18.48 (~5.7% of price); beta 1.24 |
-| Setup perspective | -33.04% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $330.24; 52w high $484.29 (-31.81%); 52w low $273.95 (+20.55%) |
+| Trend | -17.46% vs SMA200, -16.58% vs SMA50, -6.67% vs SMA20 |
+| Momentum | RSI(14) 39.3 (neutral) |
+| Volatility | ATR(14) 17.90 (~5.4% of price); beta 1.24 |
+| Setup perspective | -31.81% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | -13.5% |
-| Month | -18.0% |
-| Quarter | -24.7% |
-| Half Y | -22.5% |
-| 1Y | +8.3% |
-| YTD | +2.6% |
+| Week | -7.6% |
+| Month | -19.9% |
+| Quarter | -20.5% |
+| Half Y | -21.6% |
+| 1Y | +7.9% |
+| YTD | +4.5% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 | Revenue (ttm) | $4.94T | Revenue growth 50.90% y/y |
 | Profitability | Gross 65.85%, operating 57.96%, net 51.12% | ROA 20.58%, ROE 41.86% |
 | Balance sheet | Cash $4.02T, debt $1.07T | Current ratio 2.58, debt/equity 15.19 |
-| Valuation | P/E 21.01, forward P/E 13.85, P/S 0.34, P/B 62.28 | EV/Sales 2.13, EV/EBITDA 2.93 |
+| Valuation | P/E 21.40, forward P/E 14.10, P/S 0.35, P/B 63.43 | EV/Sales 2.13, EV/EBITDA 2.93 |
 | Growth expectations | Earnings growth 68.70%, EPS q/q 68.70% | Analyst mean target $590.09 (20 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 | Price (T.Rowe) Associates Inc | 12,370,378 | 0.24% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 1.24, ATR 5.7% of price, short float 0.67%. Size positions accordingly.
+- **Volatility risk:** Beta 1.24, ATR 5.4% of price, short float 0.67%. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
@@ -111,21 +111,21 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $324.26 | EV/Sales | 2.13 |
-| Market cap | $1.68T | EV/EBITDA | 2.93 |
+| Price | $330.24 | EV/Sales | 2.13 |
+| Market cap | $1.71T | EV/EBITDA | 2.93 |
 | Beta | 1.24 | Gross margin | 65.85% |
-| RSI(14) | 37.1 | Operating margin | 57.96% |
-| ATR(14) | 18.48 | Profit margin | 51.12% |
-| SMA20 dist | -9.31% | ROA | 20.58% |
-| SMA50 dist | -18.62% | ROE | 41.86% |
-| SMA200 dist | -19.00% | Revenue (ttm) | $4.94T |
+| RSI(14) | 39.3 | Operating margin | 57.96% |
+| ATR(14) | 17.90 | Profit margin | 51.12% |
+| SMA20 dist | -6.67% | ROA | 20.58% |
+| SMA50 dist | -16.58% | ROE | 41.86% |
+| SMA200 dist | -17.46% | Revenue (ttm) | $4.94T |
 | 52W high | $484.29 | Revenue growth y/y | 50.90% |
 | 52W low | $273.95 | Inst. ownership | 15.45% |
-| P/E (ttm) | 21.01 | Insider ownership | 0.02% |
-| Forward P/E | 13.85 | Short float | 0.67% |
-| PEG (trailing) | — | Avg volume | 13,956,446 |
-| P/S | 0.34 | Employees | 76,907 |
-| P/B | 62.28 | Analyst rec (1=buy..5=sell) | — |
+| P/E (ttm) | 21.40 | Insider ownership | 0.02% |
+| Forward P/E | 14.10 | Short float | 0.67% |
+| PEG (trailing) | — | Avg volume | 14,134,655 |
+| P/S | 0.35 | Employees | 76,907 |
+| P/B | 63.43 | Analyst rec (1=buy..5=sell) | 1.4 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

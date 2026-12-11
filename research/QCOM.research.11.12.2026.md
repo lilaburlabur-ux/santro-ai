@@ -4,8 +4,8 @@ Signed file: `QCOM.research.11.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $151.96 (2026-12-11, ~15-min delayed) |
-| Market cap | $162.60B |
+| Current price | $155.68 (2026-12-11, ~15-min delayed) |
+| Market cap | $166.58B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, mixed fundamentals, value: reasonable, risk: high. |
@@ -15,11 +15,11 @@ Signed file: `QCOM.research.11.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-10.78%) with negative half-year (-24.30%). |
-| Fresh setup quality | Poor / broken | -38.57% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-8.64%) with negative half-year (-25.66%). |
+| Fresh setup quality | Poor / broken | -37.07% from 52w high — base needs to rebuild. |
 | Fundamental quality | Mixed | Profit margin 31.61%, revenue growth -8.40%. |
-| Value attractiveness | Reasonable | Forward P/E 12.51, EV/Sales 3.96. |
-| Risk level | High | Beta 1.73, ATR 5.5% of price, short float 3.65%. |
+| Value attractiveness | Reasonable | Forward P/E 12.82, EV/Sales 3.96. |
+| Risk level | High | Beta 1.73, ATR 5.3% of price, short float 3.65%. |
 
 **Bottom line:** Low technical momentum, mixed fundamentals, value: reasonable, risk: high.
 
@@ -36,30 +36,30 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 
 | Headline | Source | Date |
 |---|---|---|
-| Memory Tightness: Qualcomm Exec Sees ‘Some Demand Reduction’ Next Year | Stocktwits | 2026-12-11 |
-| Stock Market Today, Dec. 10: Broadcom Jumps on Strong Fiscal Q4 Results and AI Revenue Guidance | Motley Fool | 2026-12-10 |
-| Here's Why Qualcomm (QCOM) Fell More Than Broader Market | Zacks | 2026-12-10 |
-| Qualcomm Sees Automotive AI Growth Despite Memory Crunch, Targets Data Centers and Robotics | MarketBeat | 2026-12-10 |
+| SanDisk Is Down 20% in a Month as TrendForce Forecasts NAND Prices Will Start Falling in 2027. What Will It Take to Get SNDK Stock Back to $100? | 24/7 Wall St. | 2026-12-11 |
+| Musk Sides Against the Memory Bears: “The Market Is Often Wrong.” Micron’s December 17 Report Will Test Him | TIKR | 2026-12-11 |
+| AMD vs. Qualcomm: As AI Bubble Fears Grow, Which Semiconductor Stock Offers Better Value for 2027? | Motley Fool | 2026-12-11 |
+| A 65-Year-Old Who Bought 1,000 Micron Shares at $264 Just Watched It Shrug Off a Qualcomm Warning and Climb 7%. Here’s How Much His Gain Has Grown | 24/7 Wall St. | 2026-12-11 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $151.96; 52w high $247.37 (-38.57%); 52w low $122.27 (+24.29%) |
-| Trend | -10.78% vs SMA200, -10.67% vs SMA50, -7.52% vs SMA20 |
-| Momentum | RSI(14) 40.4 (neutral) |
-| Volatility | ATR(14) 8.40 (~5.5% of price); beta 1.73 |
-| Setup perspective | -38.57% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $155.68; 52w high $247.37 (-37.07%); 52w low $122.27 (+27.33%) |
+| Trend | -8.64% vs SMA200, -8.21% vs SMA50, -4.67% vs SMA20 |
+| Momentum | RSI(14) 43.4 (neutral) |
+| Volatility | ATR(14) 8.20 (~5.3% of price); beta 1.73 |
+| Setup perspective | -37.07% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | -10.1% |
-| Month | -11.9% |
-| Quarter | -16.0% |
-| Half Y | -24.3% |
-| 1Y | -11.8% |
-| YTD | -10.3% |
+| Week | -3.9% |
+| Month | -11.3% |
+| Quarter | -13.1% |
+| Half Y | -25.7% |
+| 1Y | -12.7% |
+| YTD | -8.1% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 | Revenue (ttm) | $43.12B | Revenue growth -8.40% y/y |
 | Profitability | Gross 53.10%, operating 20.85%, net 31.61% | ROA 10.13%, ROE 52.81% |
 | Balance sheet | Cash $7.68B, debt $15.99B | Current ratio 1.86, debt/equity 52.60 |
-| Valuation | P/E 11.64, forward P/E 12.51, P/S 3.77, P/B 5.36 | EV/Sales 3.96, EV/EBITDA 16.09 |
+| Valuation | P/E 11.93, forward P/E 12.82, P/S 3.86, P/B 5.49 | EV/Sales 3.96, EV/EBITDA 16.09 |
 | Growth expectations | Earnings growth —, EPS q/q — | Analyst mean target $185.43 (28 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 | NORGES BANK | 16,209,022 | 1.51% | 2026-06-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 1.73, ATR 5.5% of price, short float 3.65%. Size positions accordingly.
+- **Volatility risk:** Beta 1.73, ATR 5.3% of price, short float 3.65%. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
@@ -111,21 +111,21 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $151.96 | EV/Sales | 3.96 |
-| Market cap | $162.60B | EV/EBITDA | 16.09 |
+| Price | $155.68 | EV/Sales | 3.96 |
+| Market cap | $166.58B | EV/EBITDA | 16.09 |
 | Beta | 1.73 | Gross margin | 53.10% |
-| RSI(14) | 40.4 | Operating margin | 20.85% |
-| ATR(14) | 8.40 | Profit margin | 31.61% |
-| SMA20 dist | -7.52% | ROA | 10.13% |
-| SMA50 dist | -10.67% | ROE | 52.81% |
-| SMA200 dist | -10.78% | Revenue (ttm) | $43.12B |
+| RSI(14) | 43.4 | Operating margin | 20.85% |
+| ATR(14) | 8.20 | Profit margin | 31.61% |
+| SMA20 dist | -4.67% | ROA | 10.13% |
+| SMA50 dist | -8.21% | ROE | 52.81% |
+| SMA200 dist | -8.64% | Revenue (ttm) | $43.12B |
 | 52W high | $247.37 | Revenue growth y/y | -8.40% |
 | 52W low | $122.27 | Inst. ownership | 82.18% |
-| P/E (ttm) | 11.64 | Insider ownership | 0.14% |
-| Forward P/E | 12.51 | Short float | 3.65% |
-| PEG (trailing) | — | Avg volume | 13,090,253 |
-| P/S | 3.77 | Employees | 57,000 |
-| P/B | 5.36 | Analyst rec (1=buy..5=sell) | 2.6 |
+| P/E (ttm) | 11.93 | Insider ownership | 0.14% |
+| Forward P/E | 12.82 | Short float | 3.65% |
+| PEG (trailing) | — | Avg volume | 13,060,947 |
+| P/S | 3.86 | Employees | 57,000 |
+| P/B | 5.49 | Analyst rec (1=buy..5=sell) | 2.6 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

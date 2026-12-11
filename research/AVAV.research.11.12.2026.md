@@ -4,8 +4,8 @@ Signed file: `AVAV.research.11.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $139.84 (2026-12-11, ~15-min delayed) |
-| Market cap | $7.11B |
+| Current price | $134.72 (2026-12-11, ~15-min delayed) |
+| Market cap | $6.85B |
 | Sector / Industry | Industrials / Aerospace & Defense |
 | Main theme | Aerospace & Defense — see catalysts below |
 | Current stance | Low technical momentum, weak fundamentals, value: fair-to-demanding, risk: high. |
@@ -15,11 +15,11 @@ Signed file: `AVAV.research.11.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-13.11%) with negative half-year (-23.87%). |
-| Fresh setup quality | Poor / broken | -64.40% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-15.96%) with negative half-year (-21.02%). |
+| Fresh setup quality | Poor / broken | -65.71% from 52w high — base needs to rebuild. |
 | Fundamental quality | Weak | Negative profit margin (-8.31%). |
-| Value attractiveness | Fair-to-demanding | Forward P/E 31.47, EV/Sales 3.58. |
-| Risk level | High | Beta 1.46, ATR 6.7% of price, short float 14.87%. |
+| Value attractiveness | Fair-to-demanding | Forward P/E 30.56, EV/Sales 3.58. |
+| Risk level | High | Beta 1.46, ATR 6.8% of price, short float 14.87%. |
 
 **Bottom line:** Low technical momentum, weak fundamentals, value: fair-to-demanding, risk: high.
 
@@ -36,30 +36,30 @@ AeroVironment, Inc., a defense technology provider, designs, develops, produces,
 
 | Headline | Source | Date |
 |---|---|---|
-| Top 3 Automation Stocks With Earnings Growth Over 49% To Watch | Simply Wall St. | 2026-12-11 |
-| 3 Automation Stocks For December 2026 | Simply Wall St. | 2026-12-11 |
-| AeroVironment Q2 Earnings Call Highlights Raised Outlook and Backlog | Zacks | 2026-12-10 |
-| How Long Will AeroVironment's Cash Last? | Trefis | 2026-12-10 |
+| Why AeroVironment Stock Surged This Week | Motley Fool | 2026-12-11 |
+| AeroVironment (AVAV) Upgraded to Strong Buy: Here's What You Should Know | Zacks | 2026-12-11 |
+| Wall Street Analysts See a 49.13% Upside in AeroVironment (AVAV): Can the Stock Really Move This High? | Zacks | 2026-12-11 |
+| Wall Street Analysts See AeroVironment (AVAV) as a Buy: Should You Invest? | Zacks | 2026-12-11 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $139.84; 52w high $392.86 (-64.40%); 52w low $86.79 (+61.12%) |
-| Trend | -13.11% vs SMA200, +18.68% vs SMA50, +32.74% vs SMA20 |
-| Momentum | RSI(14) 67.4 (neutral) |
-| Volatility | ATR(14) 9.41 (~6.7% of price); beta 1.46 |
-| Setup perspective | -64.40% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $134.72; 52w high $392.86 (-65.71%); 52w low $86.79 (+55.23%) |
+| Trend | -15.96% vs SMA200, +14.44% vs SMA50, +27.04% vs SMA20 |
+| Momentum | RSI(14) 63.3 (neutral) |
+| Volatility | ATR(14) 9.23 (~6.8% of price); beta 1.46 |
+| Setup perspective | -65.71% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +28.7% |
-| Month | +13.2% |
-| Quarter | -4.7% |
-| Half Y | -23.9% |
-| 1Y | -50.3% |
-| YTD | -45.4% |
+| Week | +29.5% |
+| Month | +8.3% |
+| Quarter | -12.2% |
+| Half Y | -21.0% |
+| 1Y | -45.1% |
+| YTD | -47.4% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,8 +68,8 @@ AeroVironment, Inc., a defense technology provider, designs, develops, produces,
 | Revenue (ttm) | $2.08B | Revenue growth 16.30% y/y |
 | Profitability | Gross 27.71%, operating 0.12%, net -8.31% | ROA 0.03%, ROE -3.91% |
 | Balance sheet | Cash $499.40M, debt $854.25M | Current ratio 3.94, debt/equity 19.33 |
-| Valuation | P/E —, forward P/E 31.47, P/S 3.42, P/B 1.61 | EV/Sales 3.58, EV/EBITDA 32.34 |
-| Growth expectations | Earnings growth —, EPS q/q — | Analyst mean target $202.77 (24 analysts) |
+| Valuation | P/E —, forward P/E 30.56, P/S 3.29, P/B 1.55 | EV/Sales 3.58, EV/EBITDA 32.34 |
+| Growth expectations | Earnings growth —, EPS q/q — | Analyst mean target $202.36 (24 analysts) |
 
 ## 5. Institutional Investors and Ownership
 | Metric | Value |
@@ -95,8 +95,8 @@ AeroVironment, Inc., a defense technology provider, designs, develops, produces,
 | Alyeska Investment Group, L.p. | 639,382 | 1.26% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Valuation risk:** Forward P/E 31.47, EV/Sales 3.58. Multiple compression is the main downside if growth disappoints.
-- **Volatility risk:** Beta 1.46, ATR 6.7% of price, short float 14.87%. Size positions accordingly.
+- **Valuation risk:** Forward P/E 30.56, EV/Sales 3.58. Multiple compression is the main downside if growth disappoints.
+- **Volatility risk:** Beta 1.46, ATR 6.8% of price, short float 14.87%. Size positions accordingly.
 - **Short interest risk:** short float 14.87% can fuel squeezes both ways around news.
 - **Profitability risk:** trailing margins are negative; not yet a proven compounding earnings story.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
@@ -114,21 +114,21 @@ AeroVironment, Inc., a defense technology provider, designs, develops, produces,
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $139.84 | EV/Sales | 3.58 |
-| Market cap | $7.11B | EV/EBITDA | 32.34 |
+| Price | $134.72 | EV/Sales | 3.58 |
+| Market cap | $6.85B | EV/EBITDA | 32.34 |
 | Beta | 1.46 | Gross margin | 27.71% |
-| RSI(14) | 67.4 | Operating margin | 0.12% |
-| ATR(14) | 9.41 | Profit margin | -8.31% |
-| SMA20 dist | +32.74% | ROA | 0.03% |
-| SMA50 dist | +18.68% | ROE | -3.91% |
-| SMA200 dist | -13.11% | Revenue (ttm) | $2.08B |
+| RSI(14) | 63.3 | Operating margin | 0.12% |
+| ATR(14) | 9.23 | Profit margin | -8.31% |
+| SMA20 dist | +27.04% | ROA | 0.03% |
+| SMA50 dist | +14.44% | ROE | -3.91% |
+| SMA200 dist | -15.96% | Revenue (ttm) | $2.08B |
 | 52W high | $392.86 | Revenue growth y/y | 16.30% |
 | 52W low | $86.79 | Inst. ownership | 91.41% |
 | P/E (ttm) | — | Insider ownership | 0.90% |
-| Forward P/E | 31.47 | Short float | 14.87% |
-| PEG (trailing) | — | Avg volume | 1,596,133 |
-| P/S | 3.42 | Employees | 3,991 |
-| P/B | 1.61 | Analyst rec (1=buy..5=sell) | 1.6 |
+| Forward P/E | 30.56 | Short float | 14.87% |
+| PEG (trailing) | — | Avg volume | 1,565,450 |
+| P/S | 3.29 | Employees | 3,991 |
+| P/B | 1.55 | Analyst rec (1=buy..5=sell) | 1.6 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

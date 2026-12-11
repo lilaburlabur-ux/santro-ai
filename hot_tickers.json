@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-11T11:42:13+00:00",
+  "as_of": "2026-12-11T11:57:27+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -9,13 +9,29 @@
  "hot_tickers": [
   {
    "rank": 1,
+   "ticker": "NET",
+   "company": "Cloudflare Inc",
+   "move_pct": 5.56,
+   "price": 349.25,
+   "volume": 6045200,
+   "volume_vs_avg": "~1.3x",
+   "heat_score": 41,
+   "direction": "up",
+   "why": "Cloudflare Is Up 55% in a Year. Truist Sees Another 21%",
+   "catalyst_type": "momentum_narrative",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/cloudflare-55-truist-sees-another-082527957.html",
+   "published": "2026-12-11T08:25:27+00:00",
+   "sector": "Cybersecurity"
+  },
+  {
+   "rank": 2,
    "ticker": "ADBE",
    "company": "Adobe Inc",
-   "move_pct": -0.95,
-   "price": 202.07,
+   "move_pct": -0.65,
+   "price": 202.7,
    "volume": 15622300,
    "volume_vs_avg": "~4x",
-   "heat_score": 37,
+   "heat_score": 36,
    "direction": "down",
    "why": "Wall Street Wrap: Roblox And Ulta Win Analysts While Birkenstock, Adobe And Uber Face Doubts",
    "catalyst_type": "momentum_narrative",

@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-11T04:06:06+00:00",
-  "as_of_local": "2026-12-11 04:06:06 UTC",
+  "as_of_utc": "2026-12-11T04:21:17+00:00",
+  "as_of_local": "2026-12-11 04:21:17 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "NXPI"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -259,6 +257,34 @@
       ]
     },
     {
+      "symbol": "NXPI",
+      "name": "NXP Semiconductors",
+      "price": 251.26,
+      "previous_close": 262.06,
+      "change_pct": -4.12,
+      "market_cap": 63330832380.311584,
+      "headlines": [
+        {
+          "title": "NXP Semiconductors Stocks Fall 3.9% on Export Fears Despite Minimal AI Exposure",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nxp-semiconductors-stocks-fall-3-185449916.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-12-10T18:54:49Z"
+        },
+        {
+          "title": "Is NXP Stock A Buy At $262?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nxp-stock-buy-262-154949404.html",
+          "publisher": "Trefis",
+          "published": "2026-12-10T15:49:49Z"
+        },
+        {
+          "title": "Can QCOM's Automotive Technology Shape the Future of Smart Vehicles?",
+          "url": "https://finance.yahoo.com/technology/articles/qcoms-automotive-technology-shape-future-143000124.html",
+          "publisher": "Zacks",
+          "published": "2026-12-10T14:30:00Z"
+        }
+      ]
+    },
+    {
       "symbol": "LSCC",
       "name": "Lattice Semiconductor",
       "price": 136.75,
@@ -270,7 +296,7 @@
           "title": "Dow Jones Futures Fall After Market Sell-Off; Nvidia Nears Lows As Recent Buys Buckle",
           "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-market-dives-fed-reaction-nvidia-lows/?src=A00220&yptr=yahoo",
           "publisher": "Investor's Business Daily",
-          "published": "2026-12-11T03:55:05Z"
+          "published": "2026-12-11T04:04:11Z"
         },
         {
           "title": "Ambiq Micro, Inc. (AMBQ) Down 12.2% Since Last Earnings Report: Can It Rebound?",
@@ -392,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": -7.02,
-          "price": 1179000.0,
+          "change_pct": -7.41,
+          "price": 1174000.0,
           "currency": "KRW"
         },
         {
@@ -410,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -7.03,
-          "price": 8856.0,
+          "change_pct": -6.92,
+          "price": 8867.0,
           "currency": "JPY"
         },
         {
@@ -446,8 +472,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": -6.92,
-          "price": 302.5,
+          "change_pct": -6.46,
+          "price": 304.0,
           "currency": "TWD"
         },
         {
@@ -482,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": -7.02,
-        "price": 1179000.0,
+        "change_pct": -7.41,
+        "price": 1174000.0,
         "currency": "KRW"
       },
       {
@@ -500,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -7.03,
-        "price": 8856.0,
+        "change_pct": -6.92,
+        "price": 8867.0,
         "currency": "JPY"
       },
       {
@@ -536,8 +562,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": -6.92,
-        "price": 302.5,
+        "change_pct": -6.46,
+        "price": 304.0,
         "currency": "TWD"
       },
       {
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 46666.69,
-      "change_pct": -7.44
+      "price": 46897.61,
+      "change_pct": -6.99
     },
     {
       "label": "Gold",
-      "price": 3667.8,
-      "change_pct": -3.52
+      "price": 3665.9,
+      "change_pct": -3.57
     },
     {
       "label": "Nasdaq100",

@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-11T21:36:39+00:00",
-  "as_of_local": "2026-12-11 21:36:39 UTC",
+  "as_of_utc": "2026-12-11T21:41:47+00:00",
+  "as_of_local": "2026-12-11 21:41:47 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AMD"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -99,6 +97,12 @@
       "market_cap": 858861541362.75,
       "headlines": [
         {
+          "title": "Investors seek balm in tech earnings after bruising week",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/investors-seek-balm-tech-earnings-101012779.html",
+          "publisher": "Reuters",
+          "published": "2026-12-11T21:29:55Z"
+        },
+        {
           "title": "Samsung Reportedly Lifted Q4 DRAM Contract Prices About 20%. Bernstein\u2019s Memory Peak Call Looks Early",
           "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-reportedly-lifted-q4-dram-202121869.html",
           "publisher": "TIKR",
@@ -109,12 +113,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/where-micron-stock-3-years-200201645.html",
           "publisher": "Motley Fool",
           "published": "2026-12-11T20:02:01Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AMD",
+      "name": "AMD",
+      "price": 420.28,
+      "previous_close": 407.45,
+      "change_pct": 3.15,
+      "market_cap": 695590957000.0963,
+      "headlines": [
+        {
+          "title": "Advanced Micro Devices (AMD) Lands $8.2 Billion AI Deal With Fei Fei Li Startup",
+          "url": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-lands-202019537.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-11T20:20:19Z"
         },
         {
-          "title": "Custom HBM Brings \u201cHigher Value, Higher Margins\u201d, Says Micron\u2019s CEO. Bernstein\u2019s Downgrade Judges Today\u2019s Mix",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/custom-hbm-brings-higher-value-192027339.html",
+          "title": "AMD Is Down 19% in a Month as NVIDIA\u2019s Turmoil Hits AI Chip Stocks. What Will It Take to Get AMD Stock Back to $500?",
+          "url": "https://finance.yahoo.com/technology/ai/articles/amd-down-19-month-nvidia-200904667.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-11T20:09:04Z"
+        },
+        {
+          "title": "Chip Earnings Estimates Are \u201cJust Too High for 2027,\u201d per a Closing Bell Guest. Nvidia and AMD Have More Downside",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/chip-earnings-estimates-just-too-192032792.html",
           "publisher": "TIKR",
-          "published": "2026-12-11T19:20:27Z"
+          "published": "2026-12-11T19:20:32Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 46730.67,
-      "change_pct": -0.31
+      "price": 46650.88,
+      "change_pct": -0.48
     },
     {
       "label": "Gold",
-      "price": 3748.9,
-      "change_pct": 0.08
+      "price": 3748.6,
+      "change_pct": 0.07
     },
     {
       "label": "Nasdaq100",

@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-11T10:10:07+00:00",
-  "as_of_local": "2026-12-11 10:10:07 UTC",
+  "as_of_utc": "2026-12-11T10:15:06+00:00",
+  "as_of_local": "2026-12-11 10:15:06 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "MU"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -89,34 +91,6 @@
       ]
     },
     {
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "price": 709.77,
-      "previous_close": 739.08,
-      "change_pct": -3.97,
-      "market_cap": 805542349504.6958,
-      "headlines": [
-        {
-          "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
-          "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-10T17:52:29Z"
-        },
-        {
-          "title": "Is Micron Stock a Buy After Its 11% Jump?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-buy-11-jump-070902251.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-11T07:09:02Z"
-        },
-        {
-          "title": "99% Upside for NVIDIA? Cantor Fitzgerald Thinks So, and Here\u2019s How",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/99-upside-nvidia-cantor-fitzgerald-014455572.html",
-          "publisher": "TIKR",
-          "published": "2026-12-11T01:44:55Z"
-        }
-      ]
-    },
-    {
       "symbol": "AMD",
       "name": "AMD",
       "price": 407.45,
@@ -124,6 +98,12 @@
       "change_pct": -6.94,
       "market_cap": 674356487922.2871,
       "headlines": [
+        {
+          "title": "Nvidia, Microsoft Reportedly Rally Big Tech to Fight Washington\u2019s Potential Open-Weight AI Crackdown: \u2018Too Much Money on the Line\u2019",
+          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-microsoft-reportedly-rally-big-095938156.html",
+          "publisher": "Benzinga Private Markets",
+          "published": "2026-12-11T09:59:38Z"
+        },
         {
           "title": "Schneider Electric (ENXTPA:SU) Deepens AI Infrastructure Push With Two Global Partnerships",
           "url": "https://finance.yahoo.com/technology/ai/articles/schneider-electric-enxtpa-su-deepens-032254487.html",
@@ -135,12 +115,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/amd-lost-17-week-ai-231647119.html",
           "publisher": "TIKR",
           "published": "2026-12-10T23:16:47Z"
-        },
-        {
-          "title": "Citi\u2019s $90 Target Says Intel\u2019s 63% Plunge Went Too Far. It All Comes Down to 2028",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/citi-90-target-says-intel-225411101.html",
-          "publisher": "TIKR",
-          "published": "2026-12-10T22:54:11Z"
         }
       ]
     },
@@ -237,6 +211,12 @@
       "market_cap": 130649804612.09106,
       "headlines": [
         {
+          "title": "Lumentum Is Up 51% in a Year but Half Off Its High. Should Holders Vote Yes on Marvell\u2019s Deal?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-51-half-off-high-045807935.html",
+          "publisher": "TIKR",
+          "published": "2026-12-11T04:58:07Z"
+        },
+        {
           "title": "Marvell Lost 10% in a Week. Barclays Sees 120% Upside From Here",
           "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-lost-10-week-barclays-045028626.html",
           "publisher": "TIKR",
@@ -247,12 +227,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-10-230238630.html",
           "publisher": "Motley Fool",
           "published": "2026-12-10T23:02:38Z"
-        },
-        {
-          "title": "Marvell Sinks 6% on Nvidia\u2019s Neocloud Warning; CEO Says Demand Isn\u2019t Slowing",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-sinks-6-nvidia-neocloud-212118005.html",
-          "publisher": "TIKR",
-          "published": "2026-12-10T21:21:18Z"
         }
       ]
     },
@@ -409,8 +383,8 @@
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": -3.97,
-          "price": 709.77,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -499,8 +473,8 @@
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": -3.97,
-        "price": 709.77,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 46902.9,
-      "change_pct": 0.06
+      "price": 46909.22,
+      "change_pct": 0.07
     },
     {
       "label": "Gold",
-      "price": 3752.5,
-      "change_pct": 0.18
+      "price": 3755.4,
+      "change_pct": 0.26
     },
     {
       "label": "Nasdaq100",

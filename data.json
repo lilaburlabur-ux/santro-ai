@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-11T12:37:32+00:00",
-  "as_of_local": "2026-12-11 12:37:32 UTC",
+  "as_of_utc": "2026-12-11T12:42:31+00:00",
+  "as_of_local": "2026-12-11 12:42:31 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -13,8 +13,8 @@
       "market_cap": 3013679992675.7812,
       "headlines": [
         {
-          "title": "Stock market today: Dow, S&P 500, Nasdaq futures rise as investors go risk-off amid AI, Fed worries",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html",
+          "title": "Stock market today: Dow, S&P 500, Nasdaq futures rise after AI, Fed worries spark sell-offs",
+          "url": "https://finance.yahoo.com/news/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-11T09:18:20Z"
         },
@@ -97,6 +97,12 @@
       "market_cap": 805542349504.6958,
       "headlines": [
         {
+          "title": "Micron Stock Is Down 41% From Its Record. Can a New Memory First Turn It Around?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-down-41-record-123221918.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-11T12:32:21Z"
+        },
+        {
           "title": "Premarket movers: Planet Labs, RH slide on weak outlooks; Nvidia rebounds",
           "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-planet-labs-rh-122738392.html",
           "publisher": "Investing.com",
@@ -107,12 +113,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html",
           "publisher": "Reuters",
           "published": "2026-12-11T12:24:10Z"
-        },
-        {
-          "title": "Are These 11 Cheap Stocks Value Traps?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/11-cheap-stocks-value-traps-120926731.html",
-          "publisher": "Trefis",
-          "published": "2026-12-11T12:09:26Z"
         }
       ]
     },
@@ -445,8 +445,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": -8.55,
-          "price": 85.43,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -535,8 +535,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": -8.55,
-        "price": 85.43,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 46780.79,
-      "change_pct": -0.2
+      "price": 46705.88,
+      "change_pct": -0.36
     },
     {
       "label": "Gold",
-      "price": 3751.1,
-      "change_pct": 0.14
+      "price": 3753.3,
+      "change_pct": 0.2
     },
     {
       "label": "Nasdaq100",

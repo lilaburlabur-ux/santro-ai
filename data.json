@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-11T23:03:14+00:00",
-  "as_of_local": "2026-12-11 23:03:14 UTC",
+  "as_of_utc": "2026-12-11T23:08:18+00:00",
+  "as_of_local": "2026-12-11 23:08:18 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AVGO"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -63,6 +61,34 @@
       ]
     },
     {
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "price": 350.8,
+      "previous_close": 322.66,
+      "change_pct": 8.72,
+      "market_cap": 1674589298370.1511,
+      "headlines": [
+        {
+          "title": "Nvidia stock pops as chip sector attempts to rebound",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-stock-slips-as-chip-sector-attempts-to-stabalize-144106651.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-11T14:15:57Z"
+        },
+        {
+          "title": "Fed tightening is the market's biggest concern, Costco sees panic buying, AI stocks hammered",
+          "url": "https://finance.yahoo.com/video/fed-tightening-is-the-markets-biggest-concern-costco-sees-panic-buying-ai-stocks-hammered-151218777.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-11T15:12:18Z"
+        },
+        {
+          "title": "Nvidia vs. Broadcom: Which chip stock do you want in your portfolio?",
+          "url": "https://finance.yahoo.com/video/nvidia-vs-broadcom-which-chip-stock-do-you-want-in-your-portfolio-150200383.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-11T15:02:00Z"
+        }
+      ]
+    },
+    {
       "symbol": "MU",
       "name": "Micron Technology",
       "price": 756.75,
@@ -70,6 +96,12 @@
       "change_pct": 6.62,
       "market_cap": 858861541362.75,
       "headlines": [
+        {
+          "title": "Why Micron Stock Was Up Today",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-micron-stock-today-225002894.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-11T22:50:02Z"
+        },
         {
           "title": "Barclays\u2019 $288 Target Says Sandisk\u2019s Selloff Went Too Far",
           "url": "https://finance.yahoo.com/markets/stocks/articles/barclays-288-target-says-sandisk-221014576.html",
@@ -81,12 +113,6 @@
           "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-anthropic-meta-oracle-micron-earnings/?src=A00220&yptr=yahoo",
           "publisher": "Investor's Business Daily",
           "published": "2026-12-11T21:51:14Z"
-        },
-        {
-          "title": "Stocks to Watch Recap: Nvidia, GameStop, RH, Stellantis",
-          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026/card/stocks-to-watch-nvidia-gamestop-stellantis-31rr3GrY9pCcvDCyU7oQ?siteid=yhoof2&yptr=yahoo",
-          "publisher": "The Wall Street Journal",
-          "published": "2026-12-11T21:35:16Z"
         }
       ]
     },
@@ -183,6 +209,12 @@
       "market_cap": 166545493469.23828,
       "headlines": [
         {
+          "title": "Stock Market Today, Dec. 11: Broadcom Jumps on Better-Than-Expected Fiscal Q4 Results and Raised AI Guidance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-11-225002037.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-11T22:50:02Z"
+        },
+        {
           "title": "Top Analyst Reports for Arista, Alibaba & Qualcomm",
           "url": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-arista-alibaba-215500952.html",
           "publisher": "Zacks",
@@ -193,12 +225,6 @@
           "url": "https://finance.yahoo.com/technology/articles/qualcomm-qcom-facing-headwinds-bigger-211200054.html",
           "publisher": "TipRanks",
           "published": "2026-12-11T21:12:00Z"
-        },
-        {
-          "title": "SanDisk Is Down 20% in a Month as TrendForce Forecasts NAND Prices Will Start Falling in 2027. What Will It Take to Get SNDK Stock Back to $100?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-down-20-month-trendforce-190714889.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-11T19:07:14Z"
         }
       ]
     },
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 46767.29,
-      "change_pct": -0.23
+      "price": 46763.44,
+      "change_pct": -0.24
     },
     {
       "label": "Gold",

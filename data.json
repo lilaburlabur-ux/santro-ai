@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-11T21:06:09+00:00",
-  "as_of_local": "2026-12-11 21:06:09 UTC",
+  "as_of_utc": "2026-12-11T21:11:08+00:00",
+  "as_of_local": "2026-12-11 21:11:08 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "INTC"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -143,6 +141,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/chip-earnings-estimates-just-too-192032792.html",
           "publisher": "TIKR",
           "published": "2026-12-11T19:20:32Z"
+        }
+      ]
+    },
+    {
+      "symbol": "INTC",
+      "name": "Intel",
+      "price": 54.65,
+      "previous_close": 53.28,
+      "change_pct": 2.57,
+      "market_cap": 290464758110.0464,
+      "headlines": [
+        {
+          "title": "Nvidia stock pops as chip sector attempts to rebound",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-stock-slips-as-chip-sector-attempts-to-stabalize-144106651.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-11T14:15:57Z"
+        },
+        {
+          "title": "Jim Cramer Calls Intel His \u201cBiggest Investing Mistake of 2026\u201d",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-calls-intel-biggest-183310669.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-11T18:33:10Z"
+        },
+        {
+          "title": "Intel Lost 16% in a Week. Citi Just Cut Its Target, but Still Sees 69% Upside",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/intel-lost-16-week-citi-174417042.html",
+          "publisher": "TIKR",
+          "published": "2026-12-11T17:44:17Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 46605.53,
-      "change_pct": -0.58
+      "price": 46704.71,
+      "change_pct": -0.37
     },
     {
       "label": "Gold",
-      "price": 3743.2,
-      "change_pct": -0.07
+      "price": 3742.1,
+      "change_pct": -0.1
     },
     {
       "label": "Nasdaq100",

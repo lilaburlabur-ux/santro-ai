@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-11T08:08:20+00:00",
-  "as_of_local": "2026-12-11 08:08:20 UTC",
+  "as_of_utc": "2026-12-11T08:13:19+00:00",
+  "as_of_local": "2026-12-11 08:13:19 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "LSCC"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -287,6 +285,34 @@
       ]
     },
     {
+      "symbol": "LSCC",
+      "name": "Lattice Semiconductor",
+      "price": 136.75,
+      "previous_close": 139.43,
+      "change_pct": -1.92,
+      "market_cap": 19449363244.25,
+      "headlines": [
+        {
+          "title": "Dow Jones Futures Fall After Market Sell-Off; Nvidia Nears Lows As Recent Buys Buckle",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-market-dives-fed-reaction-nvidia-lows/?src=A00220&yptr=yahoo",
+          "publisher": "Investor's Business Daily",
+          "published": "2026-12-11T04:04:11Z"
+        },
+        {
+          "title": "Ambiq Micro, Inc. (AMBQ) Down 12.2% Since Last Earnings Report: Can It Rebound?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ambiq-micro-inc-ambq-down-153003542.html",
+          "publisher": "Zacks",
+          "published": "2026-12-10T15:30:03Z"
+        },
+        {
+          "title": "Unveiling December 2026s Premier AI Infrastructure Stocks",
+          "url": "https://finance.yahoo.com/technology/ai/articles/unveiling-december-2026s-premier-ai-151432984.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-04T15:14:32Z"
+        }
+      ]
+    },
+    {
       "symbol": "AVAV",
       "name": "AeroVironment",
       "price": 139.84,
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 46375.12,
-      "change_pct": -1.07
+      "price": 46360.38,
+      "change_pct": -1.1
     },
     {
       "label": "Gold",
-      "price": 3716.4,
-      "change_pct": -0.78
+      "price": 3727.2,
+      "change_pct": -0.5
     },
     {
       "label": "Nasdaq100",

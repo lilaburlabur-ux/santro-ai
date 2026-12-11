@@ -4,7 +4,7 @@ Signed file: `SYNA.research.11.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $116.51 (2026-12-11, ~15-min delayed) |
+| Current price | $116.52 (2026-12-11, ~15-min delayed) |
 | Market cap | $4.63B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
@@ -15,7 +15,7 @@ Signed file: `SYNA.research.11.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Moderate | 1Y +43.33%; price +8.64% vs SMA200. |
+| Technical momentum | Moderate | 1Y +43.34%; price +8.64% vs SMA200. |
 | Fresh setup quality | Moderate / wait | -21.04% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Weak | Negative profit margin (-40.70%). |
 | Value attractiveness | Reasonable | Forward P/E 17.91, EV/Sales 4.25. |
@@ -44,7 +44,7 @@ Synaptics Incorporated develops, markets, and sells semiconductor products world
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $116.51; 52w high $147.57 (-21.04%); 52w low $65.08 (+79.03%) |
+| Price vs 52-week range | Close $116.52; 52w high $147.57 (-21.04%); 52w low $65.08 (+79.04%) |
 | Trend | +8.64% vs SMA200, -0.80% vs SMA50, -0.03% vs SMA20 |
 | Momentum | RSI(14) 52.2 (neutral) |
 | Volatility | ATR(14) 1.21 (~1.0% of price); beta 2.00 |
@@ -112,7 +112,7 @@ Synaptics Incorporated develops, markets, and sells semiconductor products world
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $116.51 | EV/Sales | 4.25 |
+| Price | $116.52 | EV/Sales | 4.25 |
 | Market cap | $4.63B | EV/EBITDA | 50.98 |
 | Beta | 2.00 | Gross margin | 45.98% |
 | RSI(14) | 52.2 | Operating margin | -2.90% |

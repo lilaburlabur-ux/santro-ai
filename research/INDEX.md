@@ -5,18 +5,18 @@
 |---|---|---|---|---|---|---|---|
 | NVDA | $3.07T | -30% | 7.7 | 63% | Low | Reasonable | High |
 | TSM | $1.71T | +8% | 14.1 | 51% | Low | Reasonable | High |
-| AVGO | $1.66T | -15% | 11.3 | 43% | Low | Reasonable | High |
-| MU | $856.15B | +186% | 3.7 | 64% | High | Reasonable | High |
-| AMD | $686.93B | +87% | 23.6 | 17% | High | Fair-to-demanding | High |
-| INTC | $288.89B | +33% | 30.3 | -20% | Low | Fair-to-demanding | High |
-| ARM | $166.58B | +10% | 50.3 | 17% | Low | Low (expensive) | High |
-| MRVL | $132.54B | +59% | 17.0 | 14% | Low | Reasonable | High |
-| QCOM | $166.58B | -13% | 12.8 | 32% | Low | Reasonable | High |
-| NXPI | $64.44B | +13% | 13.9 | 23% | Moderate | Reasonable | High |
-| LSCC | $20.88B | +87% | 33.5 | 6% | High | Fair-to-demanding | High |
+| AVGO | $1.65T | -16% | 17.9 | 43% | Low | Reasonable | High |
+| MU | $855.17B | +186% | 3.7 | 64% | High | Reasonable | High |
+| AMD | $687.35B | +88% | 23.6 | 17% | High | Fair-to-demanding | High |
+| INTC | $288.44B | +33% | 30.3 | -20% | Low | Fair-to-demanding | High |
+| ARM | $166.59B | +10% | 50.3 | 17% | Low | Low (expensive) | High |
+| MRVL | $132.57B | +60% | 16.8 | 14% | Low | Reasonable | High |
+| QCOM | $166.20B | -13% | 12.8 | 32% | Low | Reasonable | High |
+| NXPI | $64.29B | +12% | 13.9 | 23% | Moderate | Reasonable | High |
+| LSCC | $20.86B | +87% | 33.4 | 6% | High | Fair-to-demanding | High |
 | SYNA | $4.63B | +43% | 17.9 | -41% | Moderate | Reasonable | High |
-| CEVA | $713.75M | +7% | 33.3 | -9% | Low | Fair-to-demanding | High |
-| AVAV | $6.85B | -45% | 30.6 | -8% | Low | Fair-to-demanding | High |
+| CEVA | $714.04M | +7% | 33.3 | -9% | Low | Fair-to-demanding | High |
+| AVAV | $6.86B | -45% | 30.4 | -8% | Low | Fair-to-demanding | High |
 
 14 reports generated; failed: none.
 

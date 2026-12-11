@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-11T08:03:30+00:00",
+  "as_of": "2026-12-11T08:18:42+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -9,6 +9,22 @@
  "hot_tickers": [
   {
    "rank": 1,
+   "ticker": "UEC",
+   "company": "Uranium Energy Corp",
+   "move_pct": -15.83,
+   "price": 5.05,
+   "volume": 27473500,
+   "volume_vs_avg": "~2x",
+   "heat_score": 90,
+   "direction": "down",
+   "why": "Uranium Energy (UEC) Q1 2027 Earnings Call Transcript",
+   "catalyst_type": "earnings",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/uranium-energy-uec-q1-2027-074507445.html",
+   "published": "2026-12-11T07:45:07+00:00",
+   "sector": "Powering AI"
+  },
+  {
+   "rank": 2,
    "ticker": "SYM",
    "company": "Symbotic Inc",
    "move_pct": -10.17,
@@ -24,7 +40,7 @@
    "sector": "Applied AI: Industrial, Defense & Vertical"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "ticker": "TER",
    "company": "Teradyne Inc",
    "move_pct": -7.53,
@@ -37,22 +53,6 @@
    "catalyst_type": "momentum_narrative",
    "source_url": "https://finance.yahoo.com/markets/stocks/articles/teradyne-ter-justify-price-future-061559222.html",
    "published": "2026-12-11T06:15:59+00:00",
-   "sector": "Chip Equipment & AI Hardware"
-  },
-  {
-   "rank": 3,
-   "ticker": "SMCI",
-   "company": "Super Micro Computer Inc",
-   "move_pct": -6.28,
-   "price": 22.37,
-   "volume": 37174700,
-   "volume_vs_avg": "~0.8x",
-   "heat_score": 41,
-   "direction": "down",
-   "why": "/C O R R E C T I O N - Super Micro Computer, Inc./",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/technology/ai/articles/supermicro-unifies-dcbbs-proactive-services-022600212.html",
-   "published": "2026-12-11T04:08:00+00:00",
    "sector": "Chip Equipment & AI Hardware"
   },
   {
@@ -84,7 +84,7 @@
    "why": "Memory Tightness: Qualcomm Exec Sees \u2018Some Demand Reduction\u2019 Next Year",
    "catalyst_type": "momentum_narrative",
    "source_url": "https://finance.yahoo.com/markets/stocks/articles/memory-tightness-qualcomm-exec-sees-064618361.html",
-   "published": "2026-12-11T06:46:18+00:00",
+   "published": "2026-12-11T06:46:18Z",
    "sector": "AI Chips & Compute"
   }
  ]

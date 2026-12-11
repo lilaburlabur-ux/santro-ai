@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-11T21:51:51+00:00",
-  "as_of_local": "2026-12-11 21:51:51 UTC",
+  "as_of_utc": "2026-12-11T21:56:55+00:00",
+  "as_of_local": "2026-12-11 21:56:55 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "MU"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -85,34 +87,6 @@
           "url": "https://finance.yahoo.com/video/nvidia-vs-broadcom-which-chip-stock-do-you-want-in-your-portfolio-150200383.html",
           "publisher": "Yahoo Finance Video",
           "published": "2026-12-11T15:02:00Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "price": 756.75,
-      "previous_close": 709.77,
-      "change_pct": 6.62,
-      "market_cap": 858861541362.75,
-      "headlines": [
-        {
-          "title": "Investors seek balm in tech earnings after bruising week",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/investors-seek-balm-tech-earnings-101012779.html",
-          "publisher": "Reuters",
-          "published": "2026-12-11T21:29:55Z"
-        },
-        {
-          "title": "Samsung Reportedly Lifted Q4 DRAM Contract Prices About 20%. Bernstein\u2019s Memory Peak Call Looks Early",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-reportedly-lifted-q4-dram-202121869.html",
-          "publisher": "TIKR",
-          "published": "2026-12-11T20:21:21Z"
-        },
-        {
-          "title": "Where Will Micron Stock Be in 3 Years?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/where-micron-stock-3-years-200201645.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-11T20:02:01Z"
         }
       ]
     },
@@ -409,8 +383,8 @@
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": 6.62,
-          "price": 756.75,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -499,8 +473,8 @@
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": 6.62,
-        "price": 756.75,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 46724.56,
-      "change_pct": -0.32
+      "price": 46700.32,
+      "change_pct": -0.38
     },
     {
       "label": "Gold",
-      "price": 3751.2,
-      "change_pct": 0.14
+      "price": 3750.8,
+      "change_pct": 0.13
     },
     {
       "label": "Nasdaq100",

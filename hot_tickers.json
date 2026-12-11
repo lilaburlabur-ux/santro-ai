@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-11T08:39:12+00:00",
+  "as_of": "2026-12-11T08:54:15+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -65,10 +65,10 @@
    "volume_vs_avg": "~0.8x",
    "heat_score": 38,
    "direction": "down",
-   "why": "Nvidia Stock Is Down 47% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028.",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-down-47-high-073101997.html",
-   "published": "2026-12-11T07:31:01+00:00",
+   "why": "Nvidia Stock Faces Export Probe And AI Project Funding Risks",
+   "catalyst_type": "contract_win",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-faces-export-probe-081307505.html",
+   "published": "2026-12-11T08:13:07+00:00",
    "sector": "AI Chips & Compute"
   },
   {

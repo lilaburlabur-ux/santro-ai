@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-11T13:59:29+00:00",
+  "as_of": "2026-12-11T14:14:29+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -22,6 +22,22 @@
    "source_url": "https://finance.yahoo.com/technology/ai/articles/dell-falls-nvidia-changes-ai-132252952.html",
    "published": "2026-12-11T13:22:52+00:00",
    "sector": "Chip Equipment & AI Hardware"
+  },
+  {
+   "rank": 2,
+   "ticker": "ADBE",
+   "company": "Adobe Inc",
+   "move_pct": -1.24,
+   "price": 201.5,
+   "volume": 15622300,
+   "volume_vs_avg": "~4x",
+   "heat_score": 38,
+   "direction": "down",
+   "why": "The Big Short\u2019s Michael Burry Buys More Adobe at 7 Times Earnings",
+   "catalyst_type": "earnings",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/big-short-michael-burry-buys-133720227.html",
+   "published": "2026-12-11T13:37:20+00:00",
+   "sector": "AI Applications & Data Software"
   }
  ]
 }

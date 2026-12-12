@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-12T12:39:06+00:00",
-  "as_of_local": "2026-12-12 12:39:06 UTC",
+  "as_of_utc": "2026-12-12T12:44:15+00:00",
+  "as_of_local": "2026-12-12 12:44:15 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -125,6 +125,12 @@
       "market_cap": 695590957000.0963,
       "headlines": [
         {
+          "title": "Jensen Huang Says Nvidia's Vera Rubin Platform Will Generate $40 Billion in Revenue Per Gigawatt, Up From $25 Billion for Grace Blackwell. What That Means for Nvidia's Growth Runway.",
+          "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-says-nvidias-vera-122702514.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-12T12:27:02Z"
+        },
+        {
           "title": "Broadcom\u2019s AI Revenue Goes From \u201cSomething Like $125 Billion\u201d to $230 Billion-Plus, per Stephanie Link. Can It Deliver?",
           "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-ai-revenue-goes-something-115044876.html",
           "publisher": "TIKR",
@@ -135,12 +141,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/amd-slid-since-october-why-105111751.html",
           "publisher": "TIKR",
           "published": "2026-12-12T10:51:11Z"
-        },
-        {
-          "title": "Advanced Micro Devices (AMD) Lands $8.2 Billion AI Deal With Fei Fei Li Startup",
-          "url": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-lands-202019537.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-11T20:20:19Z"
         }
       ]
     },
@@ -585,18 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 47567.21,
-      "change_pct": 1.36
+      "price": 47615.8,
+      "change_pct": 1.46
     },
     {
       "label": "Gold",
       "price": 3743.7,
       "change_pct": -0.06
-    },
-    {
-      "label": "Nasdaq100",
-      "price": 26312.85,
-      "change_pct": 1.28
     }
   ]
 }

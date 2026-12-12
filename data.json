@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-12T14:19:49+00:00",
-  "as_of_local": "2026-12-12 14:19:49 UTC",
+  "as_of_utc": "2026-12-12T14:24:59+00:00",
+  "as_of_local": "2026-12-12 14:24:59 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "TSM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -19,44 +21,16 @@
           "published": "2026-12-12T13:00:00Z"
         },
         {
+          "title": "This Warren Buffett Quote From 1993 Explains Exactly Why Berkshire Hathaway Made Alphabet Its Biggest Investment of 2026",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-quote-1993-explains-141002973.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-12T14:10:02Z"
+        },
+        {
           "title": "Should You Buy the iShares Semiconductor ETF After Its 38% Crash? The Answer Might Surprise You.",
           "url": "https://finance.yahoo.com/markets/stocks/articles/buy-ishares-semiconductor-etf-38-135502583.html",
           "publisher": "Motley Fool",
           "published": "2026-12-12T13:55:02Z"
-        },
-        {
-          "title": "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-anthropic-meta-oracle-micron-earnings/?src=A00220&yptr=yahoo",
-          "publisher": "Investor's Business Daily",
-          "published": "2026-12-12T13:44:20Z"
-        }
-      ]
-    },
-    {
-      "symbol": "TSM",
-      "name": "Taiwan Semiconductor (TSMC)",
-      "price": 330.97,
-      "previous_close": 324.26,
-      "change_pct": 2.07,
-      "market_cap": 1716566973155.3237,
-      "headlines": [
-        {
-          "title": "Tesla\u2019s Chip Fab Targets a First Test Chip \u201cAround June.\u201d Volume Production Still Waits for Late 2028",
-          "url": "https://finance.yahoo.com/technology/articles/tesla-chip-fab-targets-first-120535853.html",
-          "publisher": "TIKR",
-          "published": "2026-12-12T12:05:35Z"
-        },
-        {
-          "title": "MarketBeat Week in Review - 12/7 - 12/11",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/marketbeat-week-review-12-7-120000018.html",
-          "publisher": "MarketBeat",
-          "published": "2026-12-12T12:00:00Z"
-        },
-        {
-          "title": "Citi Cut Its Lam Research Target to $335 From $435. It Still Sees 88% Upside",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/citi-cut-lam-research-target-111404621.html",
-          "publisher": "TIKR",
-          "published": "2026-12-12T11:14:04Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 48010.53,
-      "change_pct": 2.3
+      "price": 48116.32,
+      "change_pct": 2.53
     },
     {
       "label": "Gold",

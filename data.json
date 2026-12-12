@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-12T18:16:51+00:00",
-  "as_of_local": "2026-12-12 18:16:51 UTC",
+  "as_of_utc": "2026-12-12T18:31:49+00:00",
+  "as_of_local": "2026-12-12 18:31:49 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "TSM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -29,34 +31,6 @@
           "url": "https://finance.yahoo.com/markets/options/articles/billionaire-alan-howard-brevan-howard-173608624.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-12T17:36:08Z"
-        }
-      ]
-    },
-    {
-      "symbol": "TSM",
-      "name": "Taiwan Semiconductor (TSMC)",
-      "price": 330.97,
-      "previous_close": 324.26,
-      "change_pct": 2.07,
-      "market_cap": 1716566973155.3237,
-      "headlines": [
-        {
-          "title": "A Taiwan Crisis Means \u201ca $10 Trillion GDP Loss,\u201d per a Hard Fork Guest. TSMC Holders Own That Risk",
-          "url": "https://finance.yahoo.com/economy/articles/taiwan-crisis-means-10-trillion-154537675.html",
-          "publisher": "TIKR",
-          "published": "2026-12-12T15:45:37Z"
-        },
-        {
-          "title": "Tesla\u2019s Chip Fab Targets a First Test Chip \u201cAround June.\u201d Volume Production Still Waits for Late 2028",
-          "url": "https://finance.yahoo.com/technology/articles/tesla-chip-fab-targets-first-120535853.html",
-          "publisher": "TIKR",
-          "published": "2026-12-12T12:05:35Z"
-        },
-        {
-          "title": "MarketBeat Week in Review - 12/7 - 12/11",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/marketbeat-week-review-12-7-120000018.html",
-          "publisher": "MarketBeat",
-          "published": "2026-12-12T12:00:00Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 47805.36,
-      "change_pct": 1.86
+      "price": 47698.3,
+      "change_pct": 1.64
     },
     {
       "label": "Gold",

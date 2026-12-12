@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-12T09:08:24+00:00",
-  "as_of_local": "2026-12-12 09:08:24 UTC",
+  "as_of_utc": "2026-12-12T09:22:33+00:00",
+  "as_of_local": "2026-12-12 09:22:33 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -153,6 +153,12 @@
       "market_cap": 290464758110.0464,
       "headlines": [
         {
+          "title": "Intel Stock Has Moved 7% or More in a Day 40 Times in 2026. Here's How Big a Position I Think Makes Sense.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/intel-stock-moved-7-more-090102170.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-12T09:01:02Z"
+        },
+        {
           "title": "Intel (INTC) Stock Gets Fair Value Trim As Analysts Split On AI And PC Risks",
           "url": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-stock-gets-fair-001546226.html",
           "publisher": "Simply Wall St.",
@@ -163,12 +169,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/mp-materials-real-loser-congress-211736132.html",
           "publisher": "TIKR",
           "published": "2026-12-11T21:17:36Z"
-        },
-        {
-          "title": "Nvidia stock pops as chip sector attempts to rebound",
-          "url": "https://finance.yahoo.com/markets/article/nvidia-stock-slips-as-chip-sector-attempts-to-stabalize-144106651.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-11T14:15:57Z"
         }
       ]
     },
@@ -454,8 +454,8 @@
           "name": "Seagate Technology Holdings",
           "short": "Seagate",
           "weight_pct": 4.09,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 0.98,
+          "price": 509.54,
           "currency": "USD"
         },
         {
@@ -544,8 +544,8 @@
         "name": "Seagate Technology Holdings",
         "short": "Seagate",
         "weight_pct": 4.09,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 0.98,
+        "price": 509.54,
         "currency": "USD"
       },
       {
@@ -585,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 47623.96,
-      "change_pct": 1.48
+      "price": 47585.74,
+      "change_pct": 1.4
     },
     {
       "label": "Gold",

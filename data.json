@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-12T12:44:15+00:00",
-  "as_of_local": "2026-12-12 12:44:15 UTC",
+  "as_of_utc": "2026-12-12T12:59:14+00:00",
+  "as_of_local": "2026-12-12 12:59:14 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -19,16 +19,16 @@
           "published": "2026-12-11T22:13:10Z"
         },
         {
+          "title": "If the Stock Market\u2019s Correction Turns Into a Crash, History Says This Sector Is the Place to Be",
+          "url": "https://finance.yahoo.com/healthcare/articles/stock-market-correction-turns-crash-123802303.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-12T12:38:02Z"
+        },
+        {
           "title": "Is xAI Broadcom\u2019s Mystery Fifth AI Customer? Two Analysts Think So",
           "url": "https://finance.yahoo.com/technology/ai/articles/xai-broadcom-mystery-fifth-ai-123224293.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-12T12:32:24Z"
-        },
-        {
-          "title": "Jensen Huang Faces Congress, Elon Musk Mocks SPCX-TSLA Merger Collapse, Sundar Pichai Bets On Quantum: Mag 7 Voices This Week",
-          "url": "https://finance.yahoo.com/technology/articles/jensen-huang-faces-congress-elon-123000703.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-12T12:30:00Z"
         }
       ]
     },
@@ -463,8 +463,8 @@
           "name": "Western Digital",
           "short": "Western",
           "weight_pct": 3.67,
-          "change_pct": 2.41,
-          "price": 303.89,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -553,8 +553,8 @@
         "name": "Western Digital",
         "short": "Western",
         "weight_pct": 3.67,
-        "change_pct": 2.41,
-        "price": 303.89,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -585,13 +585,18 @@
     },
     {
       "label": "BTC",
-      "price": 47615.8,
-      "change_pct": 1.46
+      "price": 47762.95,
+      "change_pct": 1.77
     },
     {
       "label": "Gold",
       "price": 3743.7,
       "change_pct": -0.06
+    },
+    {
+      "label": "Nasdaq100",
+      "price": 26312.85,
+      "change_pct": 1.28
     }
   ]
 }

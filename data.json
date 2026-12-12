@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-12T22:13:51+00:00",
-  "as_of_local": "2026-12-12 22:13:51 UTC",
+  "as_of_utc": "2026-12-12T22:28:56+00:00",
+  "as_of_local": "2026-12-12 22:28:56 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AVAV"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -313,34 +315,6 @@
       ]
     },
     {
-      "symbol": "AVAV",
-      "name": "AeroVironment",
-      "price": 135.82,
-      "previous_close": 139.84,
-      "change_pct": -2.87,
-      "market_cap": 6902058892.179871,
-      "headlines": [
-        {
-          "title": "Top 3 Space Stocks To Watch In December 2026",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/top-3-space-stocks-watch-181320039.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-12T18:13:20Z"
-        },
-        {
-          "title": "Jefferies Cut Its AeroVironment Target After a Record Quarter. It Still Sees 29% Upside",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/jefferies-cut-aerovironment-target-record-175246538.html",
-          "publisher": "TIKR",
-          "published": "2026-12-12T17:52:46Z"
-        },
-        {
-          "title": "The New Drone Tariff Rule That Could Help AeroVironment and Kratos Stock",
-          "url": "https://finance.yahoo.com/economy/policy/articles/drone-tariff-rule-could-help-161225294.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-12T16:12:25Z"
-        }
-      ]
-    },
-    {
       "symbol": "SYNA",
       "name": "Synaptics",
       "price": 116.52,
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 47994.31,
-      "change_pct": 2.27
+      "price": 48111.67,
+      "change_pct": 2.52
     },
     {
       "label": "Gold",

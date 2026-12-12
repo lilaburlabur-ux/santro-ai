@@ -1,9 +1,9 @@
 {
-  "as_of_utc": "2026-12-12T22:28:56+00:00",
-  "as_of_local": "2026-12-12 22:28:56 UTC",
+  "as_of_utc": "2026-12-12T22:44:31+00:00",
+  "as_of_local": "2026-12-12 22:44:31 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [
-    "AVAV"
+    "INTC"
   ],
   "stocks": [
     {
@@ -147,34 +147,6 @@
       ]
     },
     {
-      "symbol": "INTC",
-      "name": "Intel",
-      "price": 54.65,
-      "previous_close": 53.28,
-      "change_pct": 2.57,
-      "market_cap": 290464758110.0464,
-      "headlines": [
-        {
-          "title": "Cadence Design Systems Enters 2027 With Record Backlog as AI Fuels Chip Design Demand",
-          "url": "https://finance.yahoo.com/technology/ai/articles/cadence-design-systems-enters-2027-151222196.html",
-          "publisher": "MarketBeat",
-          "published": "2026-12-12T15:12:22Z"
-        },
-        {
-          "title": "Should You Buy the iShares Semiconductor ETF After Its 38% Crash? The Answer Might Surprise You.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/buy-ishares-semiconductor-etf-38-135502583.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-12T13:55:02Z"
-        },
-        {
-          "title": "Tesla\u2019s Chip Fab Targets a First Test Chip \u201cAround June.\u201d Volume Production Still Waits for Late 2028",
-          "url": "https://finance.yahoo.com/technology/articles/tesla-chip-fab-targets-first-120535853.html",
-          "publisher": "TIKR",
-          "published": "2026-12-12T12:05:35Z"
-        }
-      ]
-    },
-    {
       "symbol": "ARM",
       "name": "Arm Holdings",
       "price": 156.95,
@@ -295,6 +267,12 @@
       "market_cap": 21195894556.114655,
       "headlines": [
         {
+          "title": "6% Undervalued? Lattice Semiconductor (LSCC) After Post Quantum Cryptography Buzz",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/6-undervalued-lattice-semiconductor-lscc-221205782.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-12T22:12:05Z"
+        },
+        {
           "title": "Dow Jones Futures: Market Damaged With Oracle, Micron Due; Anthropic, Meta Lead 7 Strong Stocks",
           "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-anthropic-meta-oracle-micron-earnings/?src=A00220&yptr=yahoo",
           "publisher": "Investor's Business Daily",
@@ -305,12 +283,34 @@
           "url": "https://www.investors.com/news/airbnb-ge-lattice-semiconductor-caredx-unity-software/?src=A00220&yptr=yahoo",
           "publisher": "Investor's Business Daily",
           "published": "2026-12-12T13:04:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AVAV",
+      "name": "AeroVironment",
+      "price": 135.82,
+      "previous_close": 139.84,
+      "change_pct": -2.87,
+      "market_cap": 6902058892.179871,
+      "headlines": [
+        {
+          "title": "Top 3 Space Stocks To Watch In December 2026",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/top-3-space-stocks-watch-181320039.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-12T18:13:20Z"
         },
         {
-          "title": "Lattice Semiconductor (LSCC) Is Leaving the Market Behind",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-lscc-leaving-market-023022429.html",
-          "publisher": "Insider Monkey",
-          "published": "2026-12-12T02:30:22Z"
+          "title": "Jefferies Cut Its AeroVironment Target After a Record Quarter. It Still Sees 29% Upside",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/jefferies-cut-aerovironment-target-record-175246538.html",
+          "publisher": "TIKR",
+          "published": "2026-12-12T17:52:46Z"
+        },
+        {
+          "title": "The New Drone Tariff Rule That Could Help AeroVironment and Kratos Stock",
+          "url": "https://finance.yahoo.com/economy/policy/articles/drone-tariff-rule-could-help-161225294.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-12T16:12:25Z"
         }
       ]
     },
@@ -559,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 48111.67,
-      "change_pct": 2.52
+      "price": 48060.16,
+      "change_pct": 2.41
     },
     {
       "label": "Gold",

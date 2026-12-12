@@ -37,9 +37,9 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 | Headline | Source | Date |
 |---|---|---|
 | Anthropic is winning as cracks emerge in the AI boom | Yahoo Finance Video | 2026-12-11 |
-| AI leaders are failing, and the build-out is slow, Nvidia's role in the AI game | Yahoo Finance Video | 2026-12-11 |
-| AI leaders are running the 'worst PR campaign I have ever seen,' analyst says | Yahoo Finance Video | 2026-12-11 |
-| There’s No Derailing the AI Revolution - Here’s Why | Investing.com | 2026-12-12 |
+| Alice Huang remained involved in Megaspeed after stepping down - Reuters | Investing.com | 2026-12-12 |
+| Down 47% From Its High, Is Nvidia a Must-Buy Heading Into 2027? | Motley Fool | 2026-12-12 |
+| If You Had Invested $5,000 in Nvidia at the Beginning of the Year, Here’s How Much You’d Have Today -- and How Much You Could Have by 2028 | Motley Fool | 2026-12-12 |
 
 ## 3. Technical Analysis
 | Technical item | Read |

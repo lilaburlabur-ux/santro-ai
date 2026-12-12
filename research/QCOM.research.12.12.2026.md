@@ -36,10 +36,10 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 
 | Headline | Source | Date |
 |---|---|---|
+| Bad News: Memory Prices Are “Up About 350% in a Year,” per CNBC. Apple’s CFO Pins Most of Its Margin Pressure on It | TIKR | 2026-12-12 |
 | Kraft Heinz or Qualcomm: I Can Only Pick One Dividend Stock for the Next 20 Years. Here’s Mine | TIKR | 2026-12-11 |
 | Stock Market Today, Dec. 11: Broadcom Jumps on Better-Than-Expected Fiscal Q4 Results and Raised AI Guidance | Motley Fool | 2026-12-11 |
 | Top Analyst Reports for Arista, Alibaba & Qualcomm | Zacks | 2026-12-11 |
-| Qualcomm (QCOM) Is Facing Headwinds, but a Bigger Opportunity Is Emerging | TipRanks | 2026-12-11 |
 
 ## 3. Technical Analysis
 | Technical item | Read |

@@ -18,7 +18,7 @@ Signed file: `AVGO.research.12.12.2026`
 | Technical momentum | Low | Below SMA200 (-4.23%) with negative half-year (-7.87%). |
 | Fresh setup quality | Poor / broken | -26.91% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 42.68%, revenue growth 96.70%. |
-| Value attractiveness | Reasonable | Forward P/E 11.42, EV/Sales 14.74. |
+| Value attractiveness | Reasonable | Forward P/E 18.19, EV/Sales 14.74. |
 | Risk level | High | Beta 1.50, ATR 5.5% of price, short float 1.29%. |
 
 **Bottom line:** Low technical momentum, strong fundamentals, value: reasonable, risk: high.
@@ -36,7 +36,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 
 | Headline | Source | Date |
 |---|---|---|
-| Nvidia stock pops as chip sector attempts to rebound | Yahoo Finance | 2026-12-11 |
+| “Look Who’s Laughing Now,” Says Broadcom’s Chip Chief. Custom Chips Now Give Broadcom Pricing Power | TIKR | 2026-12-12 |
 | “Proprietary Equals Lock-In, Which Equals Super Expensive,” Says Broadcom. Warning for Nvidia’s NVLink | TIKR | 2026-12-12 |
 | Broadcom (AVGO) Shares Soar. Investors Cheer Over 3 Reasons | Insider Monkey | 2026-12-12 |
 | Opinion: 21x Earnings Would Put Alphabet Stock Back at $399. Its 5-Year Average Is 22x | TIKR | 2026-12-11 |
@@ -68,7 +68,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Revenue (ttm) | $106.53B | Revenue growth 96.70% y/y |
 | Profitability | Gross 74.15%, operating 51.74%, net 42.68% | ROA 18.41%, ROE 46.92% |
 | Balance sheet | Cash $28.62B, debt $57.22B | Current ratio 2.94, debt/equity 50.87 |
-| Valuation | P/E 37.68, forward P/E 11.42, P/S 15.72, P/B 14.90 | EV/Sales 14.74, EV/EBITDA 24.59 |
+| Valuation | P/E 44.52, forward P/E 18.19, P/S 15.72, P/B 16.80 | EV/Sales 14.74, EV/EBITDA 24.59 |
 | Growth expectations | Earnings growth 84.60%, EPS q/q 84.50% | Analyst mean target $503.98 (47 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -121,11 +121,11 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | SMA200 dist | -4.23% | Revenue (ttm) | $106.53B |
 | 52W high | $479.94 | Revenue growth y/y | 96.70% |
 | 52W low | $291.53 | Inst. ownership | 79.73% |
-| P/E (ttm) | 37.68 | Insider ownership | 1.96% |
-| Forward P/E | 11.42 | Short float | 1.29% |
+| P/E (ttm) | 44.52 | Insider ownership | 1.96% |
+| Forward P/E | 18.19 | Short float | 1.29% |
 | PEG (trailing) | — | Avg volume | 26,794,646 |
 | P/S | 15.72 | Employees | 0 |
-| P/B | 14.90 | Analyst rec (1=buy..5=sell) | 1.3 |
+| P/B | 16.80 | Analyst rec (1=buy..5=sell) | 1.3 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

@@ -37,9 +37,9 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 | Headline | Source | Date |
 |---|---|---|
 | Micron Just Grabbed the Lead in Automotive Memory. Are the Cyclical Fears Overdone? | Motley Fool | 2026-12-12 |
+| Bad News: Memory Prices Are “Up About 350% in a Year,” per CNBC. Apple’s CFO Pins Most of Its Margin Pressure on It | TIKR | 2026-12-12 |
 | Investing.com’s stocks to watch in the week ahead: December 14–18, 2026 | Investing.com | 2026-12-12 |
 | Review & Preview: Baby Bounce | Barrons.com | 2026-12-12 |
-| Micron Is Down 36% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by the End of 2027. | Motley Fool | 2026-12-12 |
 
 ## 3. Technical Analysis
 | Technical item | Read |

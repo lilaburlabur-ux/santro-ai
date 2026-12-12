@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-12T05:26:24+00:00",
-  "as_of_local": "2026-12-12 05:26:24 UTC",
+  "as_of_utc": "2026-12-12T05:41:31+00:00",
+  "as_of_local": "2026-12-12 05:41:31 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "CEVA"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -369,6 +367,34 @@
           "published": "2026-12-02T23:22:46Z"
         }
       ]
+    },
+    {
+      "symbol": "CEVA",
+      "name": "CEVA",
+      "price": 25.49,
+      "previous_close": 25.43,
+      "change_pct": 0.24,
+      "market_cap": 727160207.7306252,
+      "headlines": [
+        {
+          "title": "CEVA: 3 Key Takeaways for Long-Term Investors",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ceva-3-key-takeaways-long-223124392.html",
+          "publisher": "Motley Fool",
+          "published": "2026-11-29T22:31:24Z"
+        },
+        {
+          "title": "Why Is CEVA (CEVA) Stock Down Today? AI Chip Selloff Drags Shares",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-ceva-ceva-stock-down-204653822.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-11-24T20:46:53Z"
+        },
+        {
+          "title": "Nvidia News Has Investors Rethinking These U.S. AI Chip Stocks",
+          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-news-investors-rethinking-u-070751605.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-11-23T07:07:51Z"
+        }
+      ]
     }
   ],
   "etfs": [
@@ -410,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -8.15,
-          "price": 8750.0,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "JPY"
         },
         {
@@ -500,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -8.15,
-        "price": 8750.0,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "JPY"
       },
       {
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 47509.53,
-      "change_pct": 1.35
+      "price": 47544.15,
+      "change_pct": 1.42
     },
     {
       "label": "Gold",

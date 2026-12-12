@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-12T04:00:43+00:00",
-  "as_of_local": "2026-12-12 04:00:43 UTC",
+  "as_of_utc": "2026-12-12T04:05:54+00:00",
+  "as_of_local": "2026-12-12 04:05:54 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "LSCC"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -287,6 +285,34 @@
       ]
     },
     {
+      "symbol": "LSCC",
+      "name": "Lattice Semiconductor",
+      "price": 149.03,
+      "previous_close": 136.75,
+      "change_pct": 8.98,
+      "market_cap": 21195894556.114655,
+      "headlines": [
+        {
+          "title": "Lattice Semiconductor (LSCC) Is Leaving the Market Behind",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-lscc-leaving-market-023022429.html",
+          "publisher": "Insider Monkey",
+          "published": "2026-12-12T02:30:22Z"
+        },
+        {
+          "title": "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-anthropic-meta-oracle-micron-earnings/?src=A00220&yptr=yahoo",
+          "publisher": "Investor's Business Daily",
+          "published": "2026-12-11T23:52:32Z"
+        },
+        {
+          "title": "Lattice Semiconductor Called 'Top Pick' For 2027",
+          "url": "https://www.investors.com/news/technology/lscc-stock-lattice-semiconductor-top-pick-2027/?src=A00220&yptr=yahoo",
+          "publisher": "Investor's Business Daily",
+          "published": "2026-12-11T21:24:24Z"
+        }
+      ]
+    },
+    {
       "symbol": "AVAV",
       "name": "AeroVironment",
       "price": 135.82,
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 47438.46,
-      "change_pct": 1.2
+      "price": 47464.86,
+      "change_pct": 1.25
     },
     {
       "label": "Gold",
-      "price": 3743.7,
-      "change_pct": -0.06
+      "price": 3753.4,
+      "change_pct": 0.2
     },
     {
       "label": "Nasdaq100",

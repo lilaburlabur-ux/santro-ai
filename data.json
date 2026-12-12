@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-12T10:28:01+00:00",
-  "as_of_local": "2026-12-12 10:28:01 UTC",
+  "as_of_utc": "2026-12-12T10:35:18+00:00",
+  "as_of_local": "2026-12-12 10:35:18 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "ARM"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -171,6 +169,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/mp-materials-real-loser-congress-211736132.html",
           "publisher": "TIKR",
           "published": "2026-12-11T21:17:36Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ARM",
+      "name": "Arm Holdings",
+      "price": 156.95,
+      "previous_close": 152.12,
+      "change_pct": 3.18,
+      "market_cap": 167936496734.61914,
+      "headlines": [
+        {
+          "title": "Intel Stock And Two AI Chip Names Facing Export Control Pressure",
+          "url": "https://finance.yahoo.com/technology/ai/articles/intel-stock-two-ai-chip-111351747.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-11T11:13:51Z"
+        },
+        {
+          "title": "SNPS Stock Rises 9% Post Q4 Results: Should You Buy, Sell or Hold?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/snps-stock-rises-9-post-133100000.html",
+          "publisher": "Zacks",
+          "published": "2026-12-10T13:31:00Z"
+        },
+        {
+          "title": "Arm vs. Western Digital: Which Stock Is a Better Buy for 2027?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/arm-vs-western-digital-stock-224301514.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-09T22:43:01Z"
         }
       ]
     },
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 47683.43,
-      "change_pct": 1.6
+      "price": 47665.78,
+      "change_pct": 1.57
     },
     {
       "label": "Gold",

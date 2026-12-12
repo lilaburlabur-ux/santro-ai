@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-12T13:14:19+00:00",
-  "as_of_local": "2026-12-12 13:14:19 UTC",
+  "as_of_utc": "2026-12-12T13:29:33+00:00",
+  "as_of_local": "2026-12-12 13:29:33 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AVGO"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -61,34 +63,6 @@
       ]
     },
     {
-      "symbol": "AVGO",
-      "name": "Broadcom",
-      "price": 350.8,
-      "previous_close": 322.66,
-      "change_pct": 8.72,
-      "market_cap": 1674589298370.1511,
-      "headlines": [
-        {
-          "title": "Is xAI Broadcom\u2019s Mystery Fifth AI Customer? Two Analysts Think So",
-          "url": "https://finance.yahoo.com/technology/ai/articles/xai-broadcom-mystery-fifth-ai-123224293.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-12T12:32:24Z"
-        },
-        {
-          "title": "Broadcom Just Proved Why It's a Better Buy Than Nvidia for 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-just-proved-why-better-122301111.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-12T12:23:01Z"
-        },
-        {
-          "title": "Broadcom Is Up 11% in a Week. Is Its 100% Growth Guide Really That Good?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-11-week-100-growth-122121552.html",
-          "publisher": "TIKR",
-          "published": "2026-12-12T12:21:21Z"
-        }
-      ]
-    },
-    {
       "symbol": "MU",
       "name": "Micron Technology",
       "price": 756.75,
@@ -100,7 +74,7 @@
           "title": "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",
           "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-anthropic-meta-oracle-micron-earnings/?src=A00220&yptr=yahoo",
           "publisher": "Investor's Business Daily",
-          "published": "2026-12-12T12:28:22Z"
+          "published": "2026-12-12T13:10:02Z"
         },
         {
           "title": "My Top Artificial Intelligence (AI) Stock to Buy in December Is This Incredibly Cheap Infrastructure Provider (Hint: It Isn\u2019t Micron or Nvidia)",
@@ -293,16 +267,16 @@
       "market_cap": 21195894556.114655,
       "headlines": [
         {
+          "title": "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-anthropic-meta-oracle-micron-earnings/?src=A00220&yptr=yahoo",
+          "publisher": "Investor's Business Daily",
+          "published": "2026-12-12T13:10:02Z"
+        },
+        {
           "title": "Airbnb, GE, Hot Chip Play Lead 5 Stocks To Watch In Tough Market",
           "url": "https://www.investors.com/news/airbnb-ge-lattice-semiconductor-caredx-unity-software/?src=A00220&yptr=yahoo",
           "publisher": "Investor's Business Daily",
           "published": "2026-12-12T13:04:02Z"
-        },
-        {
-          "title": "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-anthropic-meta-oracle-micron-earnings/?src=A00220&yptr=yahoo",
-          "publisher": "Investor's Business Daily",
-          "published": "2026-12-12T12:28:22Z"
         },
         {
           "title": "Lattice Semiconductor (LSCC) Is Leaving the Market Behind",
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 47699.89,
-      "change_pct": 1.64
+      "price": 47857.07,
+      "change_pct": 1.97
     },
     {
       "label": "Gold",

@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-12T23:40:03+00:00",
-  "as_of_local": "2026-12-12 23:40:03 UTC",
+  "as_of_utc": "2026-12-12T23:55:11+00:00",
+  "as_of_local": "2026-12-12 23:55:11 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "INTC"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -21,16 +19,16 @@
           "published": "2026-12-12T13:00:00Z"
         },
         {
+          "title": "He Went From $20K to $70M Using a Strategy Anyone Can Learn",
+          "url": "https://finance.yahoo.com/video/went-20k-70m-using-strategy-233407090.html",
+          "publisher": "My First Million",
+          "published": "2026-12-12T23:34:07Z"
+        },
+        {
           "title": "Bloom Energy Stock Has Fallen About 23% in 6 Trading Days. Here's Why I'm Not Buying.",
           "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-stock-fallen-23-230701301.html",
           "publisher": "Motley Fool",
           "published": "2026-12-12T23:07:01Z"
-        },
-        {
-          "title": "Nvidia Went From $9.75 Billion in Profits Four Years Ago to About $120 Billion. Can Its Margins Hold?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-went-9-75-billion-225120674.html",
-          "publisher": "TIKR",
-          "published": "2026-12-12T22:51:20Z"
         }
       ]
     },
@@ -143,6 +141,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/forget-microsoft-amd-more-lose-152654825.html",
           "publisher": "TIKR",
           "published": "2026-12-12T15:26:54Z"
+        }
+      ]
+    },
+    {
+      "symbol": "INTC",
+      "name": "Intel",
+      "price": 54.65,
+      "previous_close": 53.28,
+      "change_pct": 2.57,
+      "market_cap": 290464758110.0464,
+      "headlines": [
+        {
+          "title": "Cadence Design Systems Enters 2027 With Record Backlog as AI Fuels Chip Design Demand",
+          "url": "https://finance.yahoo.com/technology/ai/articles/cadence-design-systems-enters-2027-151222196.html",
+          "publisher": "MarketBeat",
+          "published": "2026-12-12T15:12:22Z"
+        },
+        {
+          "title": "Should You Buy the iShares Semiconductor ETF After Its 38% Crash? The Answer Might Surprise You.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/buy-ishares-semiconductor-etf-38-135502583.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-12T13:55:02Z"
+        },
+        {
+          "title": "Tesla\u2019s Chip Fab Targets a First Test Chip \u201cAround June.\u201d Volume Production Still Waits for Late 2028",
+          "url": "https://finance.yahoo.com/technology/articles/tesla-chip-fab-targets-first-120535853.html",
+          "publisher": "TIKR",
+          "published": "2026-12-12T12:05:35Z"
         }
       ]
     },
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 47579.96,
-      "change_pct": 1.38
+      "price": 47617.21,
+      "change_pct": 1.46
     },
     {
       "label": "Gold",

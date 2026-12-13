@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-13T03:09:09+00:00",
-  "as_of_local": "2026-12-13 03:09:09 UTC",
+  "as_of_utc": "2026-12-13T03:24:15+00:00",
+  "as_of_local": "2026-12-13 03:24:15 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "TSM"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -21,16 +19,44 @@
           "published": "2026-12-12T13:00:00Z"
         },
         {
+          "title": "These 4 Stocks Have Risen Since the Sell-Off Began. Here's What They Have in Common.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/4-stocks-risen-since-sell-031202417.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-13T03:12:02Z"
+        },
+        {
           "title": "Dan Ives says Jensen Huang's time at Nvidia may be running out",
           "url": "https://finance.yahoo.com/markets/stocks/articles/dan-ives-says-jensen-huangs-020300923.html",
           "publisher": "TheStreet",
           "published": "2026-12-13T02:03:00Z"
+        }
+      ]
+    },
+    {
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor (TSMC)",
+      "price": 330.97,
+      "previous_close": 324.26,
+      "change_pct": 2.07,
+      "market_cap": 1716566973155.3237,
+      "headlines": [
+        {
+          "title": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-vs-taiwan-semiconductor-manufacturing-213546398.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-12T21:35:46Z"
         },
         {
-          "title": "Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats",
-          "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoins-bear-market-could-bottom-010543031.html",
+          "title": "Not Nvidia. Not Micron. The AI Chip Stock I'm Buying on the Dip Heading Into 2027.",
+          "url": "https://finance.yahoo.com/technology/ai/articles/not-nvidia-not-micron-ai-185902721.html",
           "publisher": "Motley Fool",
-          "published": "2026-12-13T01:05:43Z"
+          "published": "2026-12-12T18:59:02Z"
+        },
+        {
+          "title": "A Taiwan Crisis Means \u201ca $10 Trillion GDP Loss,\u201d per a Hard Fork Guest. TSMC Holders Own That Risk",
+          "url": "https://finance.yahoo.com/economy/articles/taiwan-crisis-means-10-trillion-154537675.html",
+          "publisher": "TIKR",
+          "published": "2026-12-12T15:45:37Z"
         }
       ]
     },
@@ -357,16 +383,16 @@
           "published": "2026-11-29T22:31:24Z"
         },
         {
+          "title": "Why Is CEVA (CEVA) Stock Down Today? AI Chip Selloff Drags Shares",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-ceva-ceva-stock-down-204653822.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-11-24T20:46:53Z"
+        },
+        {
           "title": "Nvidia News Has Investors Rethinking These U.S. AI Chip Stocks",
           "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-news-investors-rethinking-u-070751605.html",
           "publisher": "Simply Wall St.",
           "published": "2026-11-23T07:07:51Z"
-        },
-        {
-          "title": "Nvidia Up 8.9% After a Strong Anthropic IPO? That\u2019s What Tilt\u2019s New Investing Tool Modeled",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-8-9-strong-anthropic-204406766.html",
-          "publisher": "Benzinga Prediction Markets",
-          "published": "2026-11-19T20:44:06Z"
         }
       ]
     }
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 47998.71,
-      "change_pct": 2.28
+      "price": 47948.26,
+      "change_pct": 2.17
     },
     {
       "label": "Gold",

@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-13T13:44:12+00:00",
-  "as_of_local": "2026-12-13 13:44:12 UTC",
+  "as_of_utc": "2026-12-13T13:59:23+00:00",
+  "as_of_local": "2026-12-13 13:59:23 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AMD"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -27,8 +25,8 @@
           "published": "2026-12-13T13:32:04Z"
         },
         {
-          "title": "Wall Street Is Pricing More Fed Rate Hikes in 2027. Here's How It Affects My Investing Strategy.",
-          "url": "https://finance.yahoo.com/economy/policy/articles/wall-street-pricing-more-fed-132002521.html",
+          "title": "The Fed Raised Rates in December. History Says This Is What the Stock Market Does Next.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/fed-raised-rates-december-history-132002395.html",
           "publisher": "Motley Fool",
           "published": "2026-12-13T13:20:02Z"
         }
@@ -115,6 +113,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/lead-times-hbm-lengthening-not-130804960.html",
           "publisher": "TIKR",
           "published": "2026-12-13T13:08:04Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AMD",
+      "name": "AMD",
+      "price": 420.28,
+      "previous_close": 407.45,
+      "change_pct": 3.15,
+      "market_cap": 695590957000.0963,
+      "headlines": [
+        {
+          "title": "Nvidia, Microsoft Reportedly Rally Big Tech to Fight Washington\u2019s Potential Open-Weight AI Crackdown: \u2018Too Much Money on the Line\u2019",
+          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-microsoft-reportedly-rally-big-123005853.html",
+          "publisher": "Benzinga",
+          "published": "2026-12-13T12:30:05Z"
+        },
+        {
+          "title": "NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes \u2014 IO Fund Flags Key Risks",
+          "url": "https://finance.yahoo.com/technology/ai/articles/nvda-amd-avgo-stocks-focus-083050434.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-13T08:30:50Z"
+        },
+        {
+          "title": "\u201cAlmost 80% or More of the Cuts\u201d Came From GPU Volumes, per Bloomberg Intelligence. Nvidia Absorbs Most of the Downgrade",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/almost-80-more-cuts-came-194418582.html",
+          "publisher": "TIKR",
+          "published": "2026-12-12T19:44:18Z"
         }
       ]
     },
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 47946.43,
-      "change_pct": 0.72
+      "price": 47862.51,
+      "change_pct": 0.55
     },
     {
       "label": "Gold",

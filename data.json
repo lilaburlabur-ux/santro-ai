@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-13T06:30:41+00:00",
-  "as_of_local": "2026-12-13 06:30:41 UTC",
+  "as_of_utc": "2026-12-13T06:45:46+00:00",
+  "as_of_local": "2026-12-13 06:45:46 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "MU"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -87,6 +85,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/almost-80-more-cuts-came-194418582.html",
           "publisher": "TIKR",
           "published": "2026-12-12T19:44:18Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "price": 756.75,
+      "previous_close": 709.77,
+      "change_pct": 6.62,
+      "market_cap": 858861541362.75,
+      "headlines": [
+        {
+          "title": "Will Micron Be the Next Memory Stock to Split Its Shares?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-next-memory-stock-split-002802697.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-13T00:28:02Z"
+        },
+        {
+          "title": "Micron Just Unleashed Up to $35 Billion in Share Buybacks. Is the Stock a Buy Before Its Dec. 17 Report?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-just-unleashed-35-billion-211002358.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-12T21:10:02Z"
+        },
+        {
+          "title": "Not Nvidia. Not Micron. The AI Chip Stock I'm Buying on the Dip Heading Into 2027.",
+          "url": "https://finance.yahoo.com/technology/ai/articles/not-nvidia-not-micron-ai-185902721.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-12T18:59:02Z"
         }
       ]
     },
@@ -383,8 +409,8 @@
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 6.62,
+          "price": 756.75,
           "currency": "USD"
         },
         {
@@ -473,8 +499,8 @@
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 6.62,
+        "price": 756.75,
         "currency": "USD"
       },
       {
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 48559.86,
-      "change_pct": 3.47
+      "price": 48504.51,
+      "change_pct": 3.35
     },
     {
       "label": "Gold",

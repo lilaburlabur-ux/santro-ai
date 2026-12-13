@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-13T19:09:43+00:00",
-  "as_of_local": "2026-12-13 19:09:43 UTC",
+  "as_of_utc": "2026-12-13T19:24:44+00:00",
+  "as_of_local": "2026-12-13 19:24:44 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AVGO"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -59,6 +57,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/lead-times-hbm-lengthening-not-130804960.html",
           "publisher": "TIKR",
           "published": "2026-12-13T13:08:04Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "price": 350.8,
+      "previous_close": 322.66,
+      "change_pct": 8.72,
+      "market_cap": 1674589298370.1511,
+      "headlines": [
+        {
+          "title": "Nvidia investors may be walking into a dangerous trap",
+          "url": "https://finance.yahoo.com/markets/stocks/article/nvidia-investors-may-be-walking-into-a-dangerous-trap-170000698.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-13T17:00:00Z"
+        },
+        {
+          "title": "Is Broadcom Stock a Buy Right Now?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-stock-buy-now-165202097.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-13T16:52:02Z"
+        },
+        {
+          "title": "No Nvidia Chip Renter Should \u201cTrade at Valuations Higher Than Nvidia,\u201d Says Jim Chanos. A Warning for AMD and Broadcom",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/no-nvidia-chip-renter-trade-154923448.html",
+          "publisher": "TIKR",
+          "published": "2026-12-13T15:49:23Z"
         }
       ]
     },
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 47966.91,
-      "change_pct": 0.77
+      "price": 47902.67,
+      "change_pct": 0.63
     },
     {
       "label": "Gold",

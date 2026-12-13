@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-13T22:26:03+00:00",
-  "as_of_local": "2026-12-13 22:26:03 UTC",
+  "as_of_utc": "2026-12-13T22:31:20+00:00",
+  "as_of_local": "2026-12-13 22:31:20 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "TSM"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -31,6 +29,34 @@
           "url": "https://finance.yahoo.com/markets/article/the-ai-infrastructure-trade-set-for-2-key-rebuttals-as-lutnick-heads-for-congress-what-to-watch-this-week-110000359.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-13T11:00:00Z"
+        }
+      ]
+    },
+    {
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor (TSMC)",
+      "price": 330.97,
+      "previous_close": 324.26,
+      "change_pct": 2.07,
+      "market_cap": 1716566973155.3237,
+      "headlines": [
+        {
+          "title": "Tesla\u2019s Semiconductor Ambitions Could Undermine Samsung\u2019s $16.5 Billion Chip Deal",
+          "url": "https://finance.yahoo.com/technology/ai/articles/tesla-semiconductor-ambitions-could-undermine-221059700.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-13T22:10:59Z"
+        },
+        {
+          "title": "Prediction: These 5 Stocks Will Join the $2 Trillion Club in 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-5-stocks-join-2-155802632.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-13T15:58:02Z"
+        },
+        {
+          "title": "Broadcom\u2019s Mystery AI Chip Customer: \u201cPerhaps the Fifth Is xAI,\u201d per Susquehanna. That\u2019s a Warning for Nvidia",
+          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-mystery-ai-chip-customer-133536411.html",
+          "publisher": "TIKR",
+          "published": "2026-12-13T13:35:36Z"
         }
       ]
     },
@@ -127,6 +153,12 @@
       "market_cap": 290464758110.0464,
       "headlines": [
         {
+          "title": "Tesla\u2019s Semiconductor Ambitions Could Undermine Samsung\u2019s $16.5 Billion Chip Deal",
+          "url": "https://finance.yahoo.com/technology/ai/articles/tesla-semiconductor-ambitions-could-undermine-221059700.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-13T22:10:59Z"
+        },
+        {
           "title": "Lawmakers Target Trump\u2019s Equity Stakes. USA Rare Earth Has $1.6 Billion Riding on One",
           "url": "https://finance.yahoo.com/markets/stocks/articles/lawmakers-target-trump-equity-stakes-170536318.html",
           "publisher": "TIKR",
@@ -137,12 +169,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/cadence-design-systems-enters-2027-151222196.html",
           "publisher": "MarketBeat",
           "published": "2026-12-12T15:12:22Z"
-        },
-        {
-          "title": "Should You Buy the iShares Semiconductor ETF After Its 38% Crash? The Answer Might Surprise You.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/buy-ishares-semiconductor-etf-38-135502583.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-12T13:55:02Z"
         }
       ]
     },
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 47644.06,
-      "change_pct": 0.09
+      "price": 47768.82,
+      "change_pct": 0.35
     },
     {
       "label": "Gold",

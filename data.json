@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-13T07:21:17+00:00",
-  "as_of_local": "2026-12-13 07:21:17 UTC",
+  "as_of_utc": "2026-12-13T07:36:16+00:00",
+  "as_of_local": "2026-12-13 07:36:16 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "TSM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -29,34 +31,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/dan-ives-says-jensen-huangs-020300923.html",
           "publisher": "TheStreet",
           "published": "2026-12-13T02:03:00Z"
-        }
-      ]
-    },
-    {
-      "symbol": "TSM",
-      "name": "Taiwan Semiconductor (TSMC)",
-      "price": 330.97,
-      "previous_close": 324.26,
-      "change_pct": 2.07,
-      "market_cap": 1716566973155.3237,
-      "headlines": [
-        {
-          "title": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-vs-taiwan-semiconductor-manufacturing-213546398.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-12T21:35:46Z"
-        },
-        {
-          "title": "Not Nvidia. Not Micron. The AI Chip Stock I'm Buying on the Dip Heading Into 2027.",
-          "url": "https://finance.yahoo.com/technology/ai/articles/not-nvidia-not-micron-ai-185902721.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-12T18:59:02Z"
-        },
-        {
-          "title": "A Taiwan Crisis Means \u201ca $10 Trillion GDP Loss,\u201d per a Hard Fork Guest. TSMC Holders Own That Risk",
-          "url": "https://finance.yahoo.com/economy/articles/taiwan-crisis-means-10-trillion-154537675.html",
-          "publisher": "TIKR",
-          "published": "2026-12-12T15:45:37Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 48471.29,
-      "change_pct": 1.83
+      "price": 48518.36,
+      "change_pct": 1.92
     },
     {
       "label": "Gold",

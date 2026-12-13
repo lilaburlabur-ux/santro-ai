@@ -1,9 +1,9 @@
 {
-  "as_of_utc": "2026-12-13T08:11:35+00:00",
-  "as_of_local": "2026-12-13 08:11:35 UTC",
+  "as_of_utc": "2026-12-13T08:26:42+00:00",
+  "as_of_local": "2026-12-13 08:26:42 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [
-    "NXPI"
+    "AVAV"
   ],
   "stocks": [
     {
@@ -259,6 +259,34 @@
       ]
     },
     {
+      "symbol": "NXPI",
+      "name": "NXP Semiconductors",
+      "price": 252.0,
+      "previous_close": 251.26,
+      "change_pct": 0.29,
+      "market_cap": 63517352976.0,
+      "headlines": [
+        {
+          "title": "NXP Semiconductors (NXPI) Stock Looks Fairly Priced On Current Cash Flow",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nxp-semiconductors-nxpi-stock-looks-121710886.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-11T12:17:10Z"
+        },
+        {
+          "title": "Is NXP Semiconductors (NXPI) Undervalued As Strong Sales Growth Meets A Choppy Share Price?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nxp-semiconductors-nxpi-undervalued-strong-101220248.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-11T10:12:20Z"
+        },
+        {
+          "title": "NXP Semiconductors Stocks Fall 3.9% on Export Fears Despite Minimal AI Exposure",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nxp-semiconductors-stocks-fall-3-185449916.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-12-10T18:54:49Z"
+        }
+      ]
+    },
+    {
       "symbol": "LSCC",
       "name": "Lattice Semiconductor",
       "price": 149.03,
@@ -283,34 +311,6 @@
           "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-anthropic-meta-oracle-micron-earnings/?src=A00220&yptr=yahoo",
           "publisher": "Investor's Business Daily",
           "published": "2026-12-12T18:34:21Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AVAV",
-      "name": "AeroVironment",
-      "price": 135.82,
-      "previous_close": 139.84,
-      "change_pct": -2.87,
-      "market_cap": 6902058892.179871,
-      "headlines": [
-        {
-          "title": "Top 3 Space Stocks To Watch In December 2026",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/top-3-space-stocks-watch-181320039.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-12T18:13:20Z"
-        },
-        {
-          "title": "Jefferies Cut Its AeroVironment Target After a Record Quarter. It Still Sees 29% Upside",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/jefferies-cut-aerovironment-target-record-175246538.html",
-          "publisher": "TIKR",
-          "published": "2026-12-12T17:52:46Z"
-        },
-        {
-          "title": "The New Drone Tariff Rule That Could Help AeroVironment and Kratos Stock",
-          "url": "https://finance.yahoo.com/economy/policy/articles/drone-tariff-rule-could-help-161225294.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-12T16:12:25Z"
         }
       ]
     },
@@ -559,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 48512.85,
-      "change_pct": 1.91
+      "price": 48423.56,
+      "change_pct": 1.73
     },
     {
       "label": "Gold",

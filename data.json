@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-13T17:08:38+00:00",
-  "as_of_local": "2026-12-13 17:08:38 UTC",
+  "as_of_utc": "2026-12-13T17:23:44+00:00",
+  "as_of_local": "2026-12-13 17:23:44 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "NXPI"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -255,6 +253,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/115-upside-marvell-barclays-thinks-200625998.html",
           "publisher": "TIKR",
           "published": "2026-12-12T20:06:25Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NXPI",
+      "name": "NXP Semiconductors",
+      "price": 252.0,
+      "previous_close": 251.26,
+      "change_pct": 0.29,
+      "market_cap": 63517352976.0,
+      "headlines": [
+        {
+          "title": "These 3 Chip Stocks Yield Less Than 3%, but Dividend Growth Is the Bigger Story",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/3-chip-stocks-yield-less-140742743.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-13T14:07:42Z"
+        },
+        {
+          "title": "NXP Semiconductors (NXPI) Stock Looks Fairly Priced On Current Cash Flow",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nxp-semiconductors-nxpi-stock-looks-121710886.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-11T12:17:10Z"
+        },
+        {
+          "title": "Is NXP Semiconductors (NXPI) Undervalued As Strong Sales Growth Meets A Choppy Share Price?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nxp-semiconductors-nxpi-undervalued-strong-101220248.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-11T10:12:20Z"
         }
       ]
     },
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 47605.62,
-      "change_pct": 0.01
+      "price": 47731.3,
+      "change_pct": 0.27
     },
     {
       "label": "Gold",

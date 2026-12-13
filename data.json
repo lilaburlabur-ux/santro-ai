@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-13T10:07:38+00:00",
-  "as_of_local": "2026-12-13 10:07:38 UTC",
+  "as_of_utc": "2026-12-13T10:22:37+00:00",
+  "as_of_local": "2026-12-13 10:22:37 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -13,22 +13,22 @@
       "market_cap": 3060719970703.125,
       "headlines": [
         {
+          "title": "The S&P 500 Just Did Something It Has Only Done One Time Since 1881. Here's What Happened the Following Year.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-just-did-something-101102908.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-13T10:11:02Z"
+        },
+        {
+          "title": "Nvidia \u201cHas Its Problems Right Now. Broadcom Does Not,\u201d per Stephanie Link. Is It Time to Switch?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-problems-now-broadcom-does-095036272.html",
+          "publisher": "TIKR",
+          "published": "2026-12-13T09:50:36Z"
+        },
+        {
           "title": "AI Capex Is \u201cRunning Into a Lot of Its Own Frications,\u201d per a CNBC Guest. Nvidia Sells Into It",
           "url": "https://finance.yahoo.com/markets/stocks/articles/ai-capex-running-lot-own-083604890.html",
           "publisher": "TIKR",
           "published": "2026-12-13T08:36:04Z"
-        },
-        {
-          "title": "NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes \u2014 IO Fund Flags Key Risks",
-          "url": "https://finance.yahoo.com/technology/ai/articles/nvda-amd-avgo-stocks-focus-083050434.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-13T08:30:50Z"
-        },
-        {
-          "title": "\u201cFor Every Nvidia, You Have a Broadcom,\u201d per Stephanie Link. Broadcom Holders Get the Steadier Half of AI",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/every-nvidia-broadcom-per-stephanie-075202509.html",
-          "publisher": "TIKR",
-          "published": "2026-12-13T07:52:02Z"
         }
       ]
     },
@@ -69,6 +69,12 @@
       "market_cap": 1674589298370.1511,
       "headlines": [
         {
+          "title": "Nvidia \u201cHas Its Problems Right Now. Broadcom Does Not,\u201d per Stephanie Link. Is It Time to Switch?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-problems-now-broadcom-does-095036272.html",
+          "publisher": "TIKR",
+          "published": "2026-12-13T09:50:36Z"
+        },
+        {
           "title": "NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes \u2014 IO Fund Flags Key Risks",
           "url": "https://finance.yahoo.com/technology/ai/articles/nvda-amd-avgo-stocks-focus-083050434.html",
           "publisher": "Stocktwits",
@@ -79,12 +85,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/every-nvidia-broadcom-per-stephanie-075202509.html",
           "publisher": "TIKR",
           "published": "2026-12-13T07:52:02Z"
-        },
-        {
-          "title": "Broadcom CEO Expects AI Customers to Outgrow Its Financial 'Crutches'",
-          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-ceo-expects-ai-customers-023005871.html",
-          "publisher": "Benzinga",
-          "published": "2026-12-13T02:30:05Z"
         }
       ]
     },
@@ -109,10 +109,10 @@
           "published": "2026-12-13T09:30:02Z"
         },
         {
-          "title": "Will Micron Be the Next Memory Stock to Split Its Shares?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-next-memory-stock-split-002802697.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-13T00:28:02Z"
+          "title": "Jim Cramer: \u201cYou Could Do Worse Than Paying Four Times Next Year\u2019s Earnings\u201d for Micron. Time to Buy?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-could-worse-paying-082321017.html",
+          "publisher": "TIKR",
+          "published": "2026-12-13T08:23:21Z"
         }
       ]
     },
@@ -436,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -8.15,
-          "price": 8750.0,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "JPY"
         },
         {
@@ -526,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -8.15,
-        "price": 8750.0,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "JPY"
       },
       {
@@ -585,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 47962.6,
-      "change_pct": 0.76
+      "price": 47968.49,
+      "change_pct": 0.77
     },
     {
       "label": "Gold",

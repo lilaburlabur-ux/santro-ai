@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-13T08:06:23+00:00",
-  "as_of_local": "2026-12-13 08:06:23 UTC",
+  "as_of_utc": "2026-12-13T08:11:35+00:00",
+  "as_of_local": "2026-12-13 08:11:35 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "NXPI"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -12,6 +14,12 @@
       "change_pct": 1.56,
       "market_cap": 3060719970703.125,
       "headlines": [
+        {
+          "title": "\u201cFor Every Nvidia, You Have a Broadcom,\u201d per Stephanie Link. Broadcom Holders Get the Steadier Half of AI",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/every-nvidia-broadcom-per-stephanie-075202509.html",
+          "publisher": "TIKR",
+          "published": "2026-12-13T07:52:02Z"
+        },
         {
           "title": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027?",
           "url": "https://finance.yahoo.com/technology/ai/articles/spacex-anthropic-nvidia-best-artificial-074701272.html",
@@ -23,12 +31,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/4-stocks-risen-since-sell-031202417.html",
           "publisher": "Motley Fool",
           "published": "2026-12-13T03:12:02Z"
-        },
-        {
-          "title": "Behind Xi\u2019s Purge of Shanghai Boss: Clashes Over AI Policy",
-          "url": "https://www.wsj.com/world/china/behind-xis-purge-of-shanghai-boss-clashes-over-ai-policy-91450d8a?siteid=yhoof2&yptr=yahoo",
-          "publisher": "The Wall Street Journal",
-          "published": "2026-12-13T03:00:00Z"
         }
       ]
     },
@@ -69,6 +71,12 @@
       "market_cap": 1674589298370.1511,
       "headlines": [
         {
+          "title": "\u201cFor Every Nvidia, You Have a Broadcom,\u201d per Stephanie Link. Broadcom Holders Get the Steadier Half of AI",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/every-nvidia-broadcom-per-stephanie-075202509.html",
+          "publisher": "TIKR",
+          "published": "2026-12-13T07:52:02Z"
+        },
+        {
           "title": "Broadcom CEO Expects AI Customers to Outgrow Its Financial 'Crutches'",
           "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-ceo-expects-ai-customers-023005871.html",
           "publisher": "Benzinga",
@@ -79,12 +87,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-really-building-ai-011011585.html",
           "publisher": "Simply Wall St.",
           "published": "2026-12-13T01:10:11Z"
-        },
-        {
-          "title": "\u201cAlmost 80% or More of the Cuts\u201d Came From GPU Volumes, per Bloomberg Intelligence. Nvidia Absorbs Most of the Downgrade",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/almost-80-more-cuts-came-194418582.html",
-          "publisher": "TIKR",
-          "published": "2026-12-12T19:44:18Z"
         }
       ]
     },
@@ -253,34 +255,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/credo-down-39-2026-just-160639864.html",
           "publisher": "TIKR",
           "published": "2026-12-12T16:06:39Z"
-        }
-      ]
-    },
-    {
-      "symbol": "NXPI",
-      "name": "NXP Semiconductors",
-      "price": 252.0,
-      "previous_close": 251.26,
-      "change_pct": 0.29,
-      "market_cap": 63517352976.0,
-      "headlines": [
-        {
-          "title": "NXP Semiconductors (NXPI) Stock Looks Fairly Priced On Current Cash Flow",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nxp-semiconductors-nxpi-stock-looks-121710886.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-11T12:17:10Z"
-        },
-        {
-          "title": "Is NXP Semiconductors (NXPI) Undervalued As Strong Sales Growth Meets A Choppy Share Price?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nxp-semiconductors-nxpi-undervalued-strong-101220248.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-11T10:12:20Z"
-        },
-        {
-          "title": "NXP Semiconductors Stocks Fall 3.9% on Export Fears Despite Minimal AI Exposure",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nxp-semiconductors-stocks-fall-3-185449916.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-10T18:54:49Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 48563.32,
-      "change_pct": 2.02
+      "price": 48512.85,
+      "change_pct": 1.91
     },
     {
       "label": "Gold",

@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-13T16:53:37+00:00",
-  "as_of_local": "2026-12-13 16:53:37 UTC",
+  "as_of_utc": "2026-12-13T17:08:38+00:00",
+  "as_of_local": "2026-12-13 17:08:38 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "NXPI"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -12,6 +14,12 @@
       "change_pct": 1.56,
       "market_cap": 3060719970703.125,
       "headlines": [
+        {
+          "title": "Nvidia investors may be walking into a dangerous trap",
+          "url": "https://finance.yahoo.com/markets/stocks/article/nvidia-investors-may-be-walking-into-a-dangerous-trap-170000698.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-13T17:00:00Z"
+        },
         {
           "title": "'Just getting out of the way': Investors sell AI trade as Nvidia touches 2026 lows",
           "url": "https://finance.yahoo.com/markets/article/just-getting-out-of-the-way-investors-sell-ai-trade-as-nvidia-touches-2026-lows-140000701.html",
@@ -23,12 +31,6 @@
           "url": "https://finance.yahoo.com/markets/article/the-ai-infrastructure-trade-set-for-2-key-rebuttals-as-lutnick-heads-for-congress-what-to-watch-this-week-110000359.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-13T11:00:00Z"
-        },
-        {
-          "title": "Happy Holidays! Fuel prices are diving \u2014 for now",
-          "url": "https://finance.yahoo.com/energy/articles/happy-holidays-fuel-prices-diving-163300513.html",
-          "publisher": "TheStreet",
-          "published": "2026-12-13T16:33:00Z"
         }
       ]
     },
@@ -69,22 +71,22 @@
       "market_cap": 1674589298370.1511,
       "headlines": [
         {
+          "title": "Nvidia investors may be walking into a dangerous trap",
+          "url": "https://finance.yahoo.com/markets/stocks/article/nvidia-investors-may-be-walking-into-a-dangerous-trap-170000698.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-13T17:00:00Z"
+        },
+        {
+          "title": "Is Broadcom Stock a Buy Right Now?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-stock-buy-now-165202097.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-13T16:52:02Z"
+        },
+        {
           "title": "No Nvidia Chip Renter Should \u201cTrade at Valuations Higher Than Nvidia,\u201d Says Jim Chanos. A Warning for AMD and Broadcom",
           "url": "https://finance.yahoo.com/markets/stocks/articles/no-nvidia-chip-renter-trade-154923448.html",
           "publisher": "TIKR",
           "published": "2026-12-13T15:49:23Z"
-        },
-        {
-          "title": "Broadcom\u2019s Mystery AI Chip Customer: \u201cPerhaps the Fifth Is xAI,\u201d per Susquehanna. That\u2019s a Warning for Nvidia",
-          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-mystery-ai-chip-customer-133536411.html",
-          "publisher": "TIKR",
-          "published": "2026-12-13T13:35:36Z"
-        },
-        {
-          "title": "The AI infrastructure trade set for 2 key rebuttals as Lutnick heads for Congress: What to watch this week",
-          "url": "https://finance.yahoo.com/markets/article/the-ai-infrastructure-trade-set-for-2-key-rebuttals-as-lutnick-heads-for-congress-what-to-watch-this-week-110000359.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-13T11:00:00Z"
         }
       ]
     },
@@ -253,34 +255,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/115-upside-marvell-barclays-thinks-200625998.html",
           "publisher": "TIKR",
           "published": "2026-12-12T20:06:25Z"
-        }
-      ]
-    },
-    {
-      "symbol": "NXPI",
-      "name": "NXP Semiconductors",
-      "price": 252.0,
-      "previous_close": 251.26,
-      "change_pct": 0.29,
-      "market_cap": 63517352976.0,
-      "headlines": [
-        {
-          "title": "These 3 Chip Stocks Yield Less Than 3%, but Dividend Growth Is the Bigger Story",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/3-chip-stocks-yield-less-140742743.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-13T14:07:42Z"
-        },
-        {
-          "title": "NXP Semiconductors (NXPI) Stock Looks Fairly Priced On Current Cash Flow",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nxp-semiconductors-nxpi-stock-looks-121710886.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-11T12:17:10Z"
-        },
-        {
-          "title": "Is NXP Semiconductors (NXPI) Undervalued As Strong Sales Growth Meets A Choppy Share Price?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nxp-semiconductors-nxpi-undervalued-strong-101220248.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-11T10:12:20Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 47640.36,
-      "change_pct": 0.08
+      "price": 47605.62,
+      "change_pct": 0.01
     },
     {
       "label": "Gold",

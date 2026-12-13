@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-13T08:56:50+00:00",
-  "as_of_local": "2026-12-13 08:56:50 UTC",
+  "as_of_utc": "2026-12-13T09:02:08+00:00",
+  "as_of_local": "2026-12-13 09:02:08 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "MRVL"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -225,34 +227,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/bad-news-memory-prices-350-041933480.html",
           "publisher": "TIKR",
           "published": "2026-12-12T04:19:33Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MRVL",
-      "name": "Marvell Technology",
-      "price": 148.86,
-      "previous_close": 145.17,
-      "change_pct": 2.54,
-      "market_cap": 133970725629.30298,
-      "headlines": [
-        {
-          "title": "Nvidia Went From $9.75 Billion in Profits Four Years Ago to About $120 Billion. Can Its Margins Hold?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-went-9-75-billion-225120674.html",
-          "publisher": "TIKR",
-          "published": "2026-12-12T22:51:20Z"
-        },
-        {
-          "title": "115% Upside for Marvell? Barclays Thinks So, and Here\u2019s How",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/115-upside-marvell-barclays-thinks-200625998.html",
-          "publisher": "TIKR",
-          "published": "2026-12-12T20:06:25Z"
-        },
-        {
-          "title": "Credo Is Down 39% in 2026 and Just Hit a New 52-Week Low. Is the Selling Overdone?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/credo-down-39-2026-just-160639864.html",
-          "publisher": "TIKR",
-          "published": "2026-12-12T16:06:39Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 48374.44,
-      "change_pct": 1.62
+      "price": 48123.62,
+      "change_pct": 1.1
     },
     {
       "label": "Gold",

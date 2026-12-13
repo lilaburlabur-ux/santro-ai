@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-13T20:15:08+00:00",
-  "as_of_local": "2026-12-13 20:15:08 UTC",
+  "as_of_utc": "2026-12-13T20:30:16+00:00",
+  "as_of_local": "2026-12-13 20:30:16 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "ARM"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -105,16 +103,16 @@
           "published": "2026-12-13T11:00:00Z"
         },
         {
+          "title": "Inflation, Home Sales, Oracle, Micron, Nike, and More to Watch This Week",
+          "url": "https://www.barrons.com/articles/inflation-home-sales-oracle-micron-stock-market-cea1cf92?siteid=yhoof2&yptr=yahoo",
+          "publisher": "Barrons.com",
+          "published": "2026-12-13T19:00:00Z"
+        },
+        {
           "title": "Sandisk\u2019s CEO Reports \u201c1,700% Year-Over-Year Growth\u201d in Data Center. Memory Peak? Not Here",
           "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-ceo-reports-1-700-171056141.html",
           "publisher": "TIKR",
           "published": "2026-12-13T17:10:56Z"
-        },
-        {
-          "title": "Happy Holidays! Fuel prices are diving \u2014 for now",
-          "url": "https://finance.yahoo.com/energy/articles/happy-holidays-fuel-prices-diving-163300513.html",
-          "publisher": "TheStreet",
-          "published": "2026-12-13T16:33:00Z"
         }
       ]
     },
@@ -171,6 +169,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/buy-ishares-semiconductor-etf-38-135502583.html",
           "publisher": "Motley Fool",
           "published": "2026-12-12T13:55:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ARM",
+      "name": "Arm Holdings",
+      "price": 156.95,
+      "previous_close": 152.12,
+      "change_pct": 3.18,
+      "market_cap": 167936496734.61914,
+      "headlines": [
+        {
+          "title": "Happy Holidays! Fuel prices are diving \u2014 for now",
+          "url": "https://finance.yahoo.com/energy/articles/happy-holidays-fuel-prices-diving-163300513.html",
+          "publisher": "TheStreet",
+          "published": "2026-12-13T16:33:00Z"
+        },
+        {
+          "title": "\u201cSoftBank Is Their Own Lehman,\u201d per the RiskReversal Pod. Arm Holders Own the Fallout",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/softbank-own-lehman-per-riskreversal-041844318.html",
+          "publisher": "TIKR",
+          "published": "2026-12-12T04:18:44Z"
+        },
+        {
+          "title": "Intel Stock And Two AI Chip Names Facing Export Control Pressure",
+          "url": "https://finance.yahoo.com/technology/ai/articles/intel-stock-two-ai-chip-111351747.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-11T11:13:51Z"
         }
       ]
     },
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 47888.08,
-      "change_pct": 0.6
+      "price": 47950.55,
+      "change_pct": 0.73
     },
     {
       "label": "Gold",

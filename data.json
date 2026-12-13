@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-13T22:11:04+00:00",
-  "as_of_local": "2026-12-13 22:11:04 UTC",
+  "as_of_utc": "2026-12-13T22:26:03+00:00",
+  "as_of_local": "2026-12-13 22:26:03 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "TSM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -29,34 +31,6 @@
           "url": "https://finance.yahoo.com/markets/article/the-ai-infrastructure-trade-set-for-2-key-rebuttals-as-lutnick-heads-for-congress-what-to-watch-this-week-110000359.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-13T11:00:00Z"
-        }
-      ]
-    },
-    {
-      "symbol": "TSM",
-      "name": "Taiwan Semiconductor (TSMC)",
-      "price": 330.97,
-      "previous_close": 324.26,
-      "change_pct": 2.07,
-      "market_cap": 1716566973155.3237,
-      "headlines": [
-        {
-          "title": "Prediction: These 5 Stocks Will Join the $2 Trillion Club in 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-5-stocks-join-2-155802632.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-13T15:58:02Z"
-        },
-        {
-          "title": "Broadcom\u2019s Mystery AI Chip Customer: \u201cPerhaps the Fifth Is xAI,\u201d per Susquehanna. That\u2019s a Warning for Nvidia",
-          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-mystery-ai-chip-customer-133536411.html",
-          "publisher": "TIKR",
-          "published": "2026-12-13T13:35:36Z"
-        },
-        {
-          "title": "Lead Times for HBM Are \u201cLengthening, Not Shortening\u201d, per Stephanie Aliaga. Bernstein\u2019s Memory Peak Call Ignores That",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/lead-times-hbm-lengthening-not-130804960.html",
-          "publisher": "TIKR",
-          "published": "2026-12-13T13:08:04Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 47755.11,
-      "change_pct": 0.32
+      "price": 47644.06,
+      "change_pct": 0.09
     },
     {
       "label": "Gold",

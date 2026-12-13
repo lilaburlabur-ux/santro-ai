@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-13T11:13:02+00:00",
-  "as_of_local": "2026-12-13 11:13:02 UTC",
+  "as_of_utc": "2026-12-13T11:28:08+00:00",
+  "as_of_local": "2026-12-13 11:28:08 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "INTC"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -143,6 +141,34 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/musk-touts-grok-build-amd-192053466.html",
           "publisher": "TIKR",
           "published": "2026-12-12T19:20:53Z"
+        }
+      ]
+    },
+    {
+      "symbol": "INTC",
+      "name": "Intel",
+      "price": 54.65,
+      "previous_close": 53.28,
+      "change_pct": 2.57,
+      "market_cap": 290464758110.0464,
+      "headlines": [
+        {
+          "title": "Cadence Design Systems Enters 2027 With Record Backlog as AI Fuels Chip Design Demand",
+          "url": "https://finance.yahoo.com/technology/ai/articles/cadence-design-systems-enters-2027-151222196.html",
+          "publisher": "MarketBeat",
+          "published": "2026-12-12T15:12:22Z"
+        },
+        {
+          "title": "Should You Buy the iShares Semiconductor ETF After Its 38% Crash? The Answer Might Surprise You.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/buy-ishares-semiconductor-etf-38-135502583.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-12T13:55:02Z"
+        },
+        {
+          "title": "Tesla\u2019s Chip Fab Targets a First Test Chip \u201cAround June.\u201d Volume Production Still Waits for Late 2028",
+          "url": "https://finance.yahoo.com/technology/articles/tesla-chip-fab-targets-first-120535853.html",
+          "publisher": "TIKR",
+          "published": "2026-12-12T12:05:35Z"
         }
       ]
     },
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 47653.3,
-      "change_pct": 0.11
+      "price": 47790.59,
+      "change_pct": 0.4
     },
     {
       "label": "Gold",

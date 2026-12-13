@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-13T04:49:50+00:00",
-  "as_of_local": "2026-12-13 04:49:50 UTC",
+  "as_of_utc": "2026-12-13T05:04:58+00:00",
+  "as_of_local": "2026-12-13 05:04:58 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -13,12 +13,6 @@
       "market_cap": 3060719970703.125,
       "headlines": [
         {
-          "title": "The stock market is losing its most important asset. Investors should be worried.",
-          "url": "https://finance.yahoo.com/markets/article/the-stock-market-is-losing-its-most-important-asset-investors-should-be-worried-130000824.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-12T13:00:00Z"
-        },
-        {
           "title": "These 4 Stocks Have Risen Since the Sell-Off Began. Here's What They Have in Common.",
           "url": "https://finance.yahoo.com/markets/stocks/articles/4-stocks-risen-since-sell-031202417.html",
           "publisher": "Motley Fool",
@@ -29,6 +23,12 @@
           "url": "https://www.wsj.com/world/china/behind-xis-purge-of-shanghai-boss-clashes-over-ai-policy-91450d8a?siteid=yhoof2&yptr=yahoo",
           "publisher": "The Wall Street Journal",
           "published": "2026-12-13T03:00:00Z"
+        },
+        {
+          "title": "Dan Ives says Jensen Huang's time at Nvidia may be running out",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/dan-ives-says-jensen-huangs-020300923.html",
+          "publisher": "TheStreet",
+          "published": "2026-12-13T02:03:00Z"
         }
       ]
     },
@@ -472,8 +472,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": -6.77,
+          "price": 303.0,
           "currency": "TWD"
         },
         {
@@ -562,8 +562,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": -6.77,
+        "price": 303.0,
         "currency": "TWD"
       },
       {
@@ -585,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 48067.36,
-      "change_pct": 2.42
+      "price": 48410.58,
+      "change_pct": 3.15
     },
     {
       "label": "Gold",

@@ -1,39 +1,11 @@
 {
-  "as_of_utc": "2026-12-13T22:53:10+00:00",
-  "as_of_local": "2026-12-13 22:53:10 UTC",
+  "as_of_utc": "2026-12-13T23:01:23+00:00",
+  "as_of_local": "2026-12-13 23:01:23 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [
-    "CEVA"
+    "NVDA"
   ],
   "stocks": [
-    {
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "price": 127.53,
-      "previous_close": 125.57,
-      "change_pct": 1.56,
-      "market_cap": 3060719970703.125,
-      "headlines": [
-        {
-          "title": "Nvidia investors may be walking into a dangerous trap",
-          "url": "https://finance.yahoo.com/markets/stocks/article/nvidia-investors-may-be-walking-into-a-dangerous-trap-170000698.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-13T17:00:00Z"
-        },
-        {
-          "title": "'Just getting out of the way': Investors sell AI trade as Nvidia touches 2026 lows",
-          "url": "https://finance.yahoo.com/markets/article/just-getting-out-of-the-way-investors-sell-ai-trade-as-nvidia-touches-2026-lows-140000701.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-13T14:00:00Z"
-        },
-        {
-          "title": "The AI infrastructure trade set for 2 key rebuttals as Lutnick heads for Congress: What to watch this week",
-          "url": "https://finance.yahoo.com/markets/article/the-ai-infrastructure-trade-set-for-2-key-rebuttals-as-lutnick-heads-for-congress-what-to-watch-this-week-110000359.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-13T11:00:00Z"
-        }
-      ]
-    },
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
@@ -369,6 +341,34 @@
           "published": "2026-12-02T23:22:46Z"
         }
       ]
+    },
+    {
+      "symbol": "CEVA",
+      "name": "CEVA",
+      "price": 25.49,
+      "previous_close": 25.43,
+      "change_pct": 0.24,
+      "market_cap": 727160207.7306252,
+      "headlines": [
+        {
+          "title": "CEVA: 3 Key Takeaways for Long-Term Investors",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ceva-3-key-takeaways-long-223124392.html",
+          "publisher": "Motley Fool",
+          "published": "2026-11-29T22:31:24Z"
+        },
+        {
+          "title": "Why Is CEVA (CEVA) Stock Down Today? AI Chip Selloff Drags Shares",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-ceva-ceva-stock-down-204653822.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-11-24T20:46:53Z"
+        },
+        {
+          "title": "Nvidia News Has Investors Rethinking These U.S. AI Chip Stocks",
+          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-news-investors-rethinking-u-070751605.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-11-23T07:07:51Z"
+        }
+      ]
     }
   ],
   "etfs": [
@@ -559,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 47806.59,
-      "change_pct": 0.43
+      "price": 47744.36,
+      "change_pct": 0.3
     },
     {
       "label": "Gold",

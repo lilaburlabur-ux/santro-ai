@@ -4,8 +4,8 @@ Signed file: `QCOM.research.14.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $150.01 (2026-12-14, ~15-min delayed) |
-| Market cap | $160.51B |
+| Current price | $149.99 (2026-12-14, ~15-min delayed) |
+| Market cap | $160.49B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, mixed fundamentals, value: reasonable, risk: high. |
@@ -15,8 +15,8 @@ Signed file: `QCOM.research.14.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-11.99%) with negative half-year (-31.31%). |
-| Fresh setup quality | Poor / broken | -39.36% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-12.00%) with negative half-year (-31.32%). |
+| Fresh setup quality | Poor / broken | -39.37% from 52w high — base needs to rebuild. |
 | Fundamental quality | Mixed | Profit margin 31.61%, revenue growth -8.40%. |
 | Value attractiveness | Reasonable | Forward P/E 12.35, EV/Sales 4.05. |
 | Risk level | High | Beta 1.73, ATR 5.4% of price, short float 3.65%. |
@@ -36,26 +36,26 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 
 | Headline | Source | Date |
 |---|---|---|
-| Wall St erases gains as AI fears resurface; chips slide | Reuters | 2026-12-14 |
 | Qualcomm and MediaTek Are “Already Designing Around” Micron’s Car Memory, per Shay Boloor. Micron Claims the Robot Slot Early | TIKR | 2026-12-14 |
 | Your Neighbor's Tesla Is A Robot. Physical AI Chips Just Hit $25 Billion | Trefis | 2026-12-14 |
 | ASML vs. Qualcomm: As AI Bubble Fears Grow, Which Semiconductor Giant Is the Smarter Buy for 2027? | Motley Fool | 2026-12-14 |
+| The Zacks Analyst Blog Highlights Arista Networks, Alibaba, Qualcomm and F & M Bank | Zacks | 2026-12-14 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $150.01; 52w high $247.37 (-39.36%); 52w low $122.27 (+22.69%) |
-| Trend | -11.99% vs SMA200, -11.20% vs SMA50, -7.53% vs SMA20 |
+| Price vs 52-week range | Close $149.99; 52w high $247.37 (-39.37%); 52w low $122.27 (+22.68%) |
+| Trend | -12.00% vs SMA200, -11.21% vs SMA50, -7.54% vs SMA20 |
 | Momentum | RSI(14) 40.0 (neutral) |
 | Volatility | ATR(14) 8.13 (~5.4% of price); beta 1.73 |
-| Setup perspective | -39.36% from 52w high — base needs to rebuild. |
+| Setup perspective | -39.37% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
 | Week | -3.8% |
-| Month | -14.8% |
+| Month | -14.9% |
 | Quarter | -19.7% |
 | Half Y | -31.3% |
 | 1Y | -15.5% |
@@ -111,14 +111,14 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $150.01 | EV/Sales | 4.05 |
-| Market cap | $160.51B | EV/EBITDA | 16.46 |
+| Price | $149.99 | EV/Sales | 4.05 |
+| Market cap | $160.49B | EV/EBITDA | 16.46 |
 | Beta | 1.73 | Gross margin | 53.10% |
 | RSI(14) | 40.0 | Operating margin | 20.85% |
 | ATR(14) | 8.13 | Profit margin | 31.61% |
-| SMA20 dist | -7.53% | ROA | 10.13% |
-| SMA50 dist | -11.20% | ROE | 52.81% |
-| SMA200 dist | -11.99% | Revenue (ttm) | $43.12B |
+| SMA20 dist | -7.54% | ROA | 10.13% |
+| SMA50 dist | -11.21% | ROE | 52.81% |
+| SMA200 dist | -12.00% | Revenue (ttm) | $43.12B |
 | 52W high | $247.37 | Revenue growth y/y | -8.40% |
 | 52W low | $122.27 | Inst. ownership | 82.19% |
 | P/E (ttm) | 11.81 | Insider ownership | 0.14% |

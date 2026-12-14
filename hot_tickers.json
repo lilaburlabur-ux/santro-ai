@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-14T22:09:08+00:00",
+  "as_of": "2026-12-14T22:24:00+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -25,19 +25,19 @@
   },
   {
    "rank": 2,
-   "ticker": "NET",
-   "company": "Cloudflare Inc",
-   "move_pct": 5.1,
-   "price": 325.21,
-   "volume": 7495356,
-   "volume_vs_avg": "~1.4x",
-   "heat_score": 40,
-   "direction": "up",
-   "why": "Cloudflare Signs $8.6 Billion Compute Infrastructure Deal; Updates 2026 Outlook",
-   "catalyst_type": "earnings",
-   "source_url": "https://finance.yahoo.com/technology/articles/cloudflare-signs-8-6-billion-215150772.html",
-   "published": "2026-12-14T21:51:50+00:00",
-   "sector": "Cybersecurity"
+   "ticker": "SOUN",
+   "company": "SoundHound AI Inc",
+   "move_pct": -5.02,
+   "price": 2.46,
+   "volume": 15173656,
+   "volume_vs_avg": "~0.8x",
+   "heat_score": 37,
+   "direction": "down",
+   "why": "Rigetti Computing vs. SoundHound AI: Here's the Stock I'd Buy Today",
+   "catalyst_type": "momentum_narrative",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/rigetti-computing-vs-soundhound-ai-212807147.html",
+   "published": "2026-12-14T21:28:07+00:00",
+   "sector": "AI Applications & Data Software"
   }
  ]
 }

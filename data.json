@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-14T13:09:52+00:00",
-  "as_of_local": "2026-12-14 13:09:52 UTC",
+  "as_of_utc": "2026-12-14T13:14:42+00:00",
+  "as_of_local": "2026-12-14 13:14:42 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AVGO"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -25,10 +27,10 @@
           "published": "2026-12-13T11:00:00Z"
         },
         {
-          "title": "Equity Futures Mostly Higher as Investors Assess AI Trade, Await Commerce Secretary's Nvidia Testimony",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/equity-futures-mostly-higher-investors-125720000.html",
-          "publisher": "MT Newswires",
-          "published": "2026-12-14T12:57:20Z"
+          "title": "Stock rebound fades, euro/dollar hits fresh 21-month low, oil up",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-bounce-eyes-central-004224633.html",
+          "publisher": "Reuters",
+          "published": "2026-12-14T13:08:51Z"
         }
       ]
     },
@@ -61,34 +63,6 @@
       ]
     },
     {
-      "symbol": "AVGO",
-      "name": "Broadcom",
-      "price": 350.8,
-      "previous_close": 322.66,
-      "change_pct": 8.72,
-      "market_cap": 1674589298370.1511,
-      "headlines": [
-        {
-          "title": "Nvidia investors may be walking into a dangerous trap",
-          "url": "https://finance.yahoo.com/markets/stocks/article/nvidia-investors-may-be-walking-into-a-dangerous-trap-170000698.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-13T17:00:00Z"
-        },
-        {
-          "title": "Is VUG ETF's 16% Fall A Dip To Buy?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/vug-etfs-16-fall-dip-122234822.html",
-          "publisher": "Trefis",
-          "published": "2026-12-14T12:22:34Z"
-        },
-        {
-          "title": "Marvell Drops 8% Before Raising Guidance While Broadcom Rides a $125B AI Run Rate",
-          "url": "https://finance.yahoo.com/technology/articles/marvell-drops-8-raising-guidance-121531277.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-14T12:15:31Z"
-        }
-      ]
-    },
-    {
       "symbol": "MU",
       "name": "Micron Technology",
       "price": 756.75,
@@ -109,10 +83,10 @@
           "published": "2026-12-14T02:57:39Z"
         },
         {
-          "title": "Stock Market Today: Dow Rises But Anthropic Tumbles Ahead Of Firm's IPO Lockup Expiration (Live Coverage)",
-          "url": "https://www.investors.com/?p=11032124=true=11032124?src=A00220&yptr=yahoo",
-          "publisher": "Investor's Business Daily",
-          "published": "2026-12-14T13:07:16Z"
+          "title": "Stock rebound fades, euro/dollar hits fresh 21-month low, oil up",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-bounce-eyes-central-004224633.html",
+          "publisher": "Reuters",
+          "published": "2026-12-14T13:08:51Z"
         }
       ]
     },
@@ -125,6 +99,12 @@
       "market_cap": 695590957000.0963,
       "headlines": [
         {
+          "title": "Nvidia vs. AMD: Which Is the Better AI Chip Stock to Own for 2027?",
+          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-vs-amd-better-ai-130502055.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-14T13:05:02Z"
+        },
+        {
           "title": "How Low Can AMD Stock Go From Here?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/low-amd-stock-111128952.html",
           "publisher": "Trefis",
@@ -135,12 +115,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/trump-support-jensen-huang-always-002537746.html",
           "publisher": "TIKR",
           "published": "2026-12-14T00:25:37Z"
-        },
-        {
-          "title": "Jim Cramer sends a strong signal to Intel stock investors",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-sends-strong-signal-001700925.html",
-          "publisher": "TheStreet",
-          "published": "2026-12-14T00:17:00Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 46751.52,
-      "change_pct": -1.75
+      "price": 46772.71,
+      "change_pct": -1.71
     },
     {
       "label": "Gold",
-      "price": 3734.7,
-      "change_pct": -0.24
+      "price": 3725.6,
+      "change_pct": -0.48
     },
     {
       "label": "Nasdaq100",

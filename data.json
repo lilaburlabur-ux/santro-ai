@@ -1,11 +1,37 @@
 {
-  "as_of_utc": "2026-12-14T23:34:52+00:00",
-  "as_of_local": "2026-12-14 23:34:52 UTC",
+  "as_of_utc": "2026-12-14T23:39:52+00:00",
+  "as_of_local": "2026-12-14 23:39:52 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "NVDA"
-  ],
+  "errors": [],
   "stocks": [
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "price": 123.62,
+      "previous_close": 127.53,
+      "change_pct": -3.07,
+      "market_cap": 2966880065917.9688,
+      "headlines": [
+        {
+          "title": "DeepSeek's Huawei Chips Challenge US AI Export Controls",
+          "url": "https://finance.yahoo.com/video/deepseeks-huawei-chips-challenge-us-ai-export-controls-223010687.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-14T22:30:10Z"
+        },
+        {
+          "title": "How China's DeepSeek is moving the AI goalposts",
+          "url": "https://finance.yahoo.com/video/how-chinas-deepseek-is-moving-the-ai-goalposts-212733345.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-14T21:27:33Z"
+        },
+        {
+          "title": "Stocks rebound ahead of busy week, Anthropic sees new wave of buy ratings, outages for META & MSFT",
+          "url": "https://finance.yahoo.com/video/stocks-rebound-ahead-of-busy-week-anthropic-sees-new-wave-of-buy-ratings-outages-for-meta--msft-151421610.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-14T15:14:21Z"
+        }
+      ]
+    },
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
@@ -155,12 +181,6 @@
       "market_cap": 162532993469.23828,
       "headlines": [
         {
-          "title": "Happy Holidays! Fuel prices are diving \u2014 for now",
-          "url": "https://finance.yahoo.com/energy/articles/happy-holidays-fuel-prices-diving-163300513.html",
-          "publisher": "TheStreet",
-          "published": "2026-12-13T16:33:00Z"
-        },
-        {
           "title": "\u201cSoftBank Is Their Own Lehman,\u201d per the RiskReversal Pod. Arm Holders Own the Fallout",
           "url": "https://finance.yahoo.com/markets/stocks/articles/softbank-own-lehman-per-riskreversal-041844318.html",
           "publisher": "TIKR",
@@ -171,6 +191,12 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/intel-stock-two-ai-chip-111351747.html",
           "publisher": "Simply Wall St.",
           "published": "2026-12-11T11:13:51Z"
+        },
+        {
+          "title": "SNPS Stock Rises 9% Post Q4 Results: Should You Buy, Sell or Hold?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/snps-stock-rises-9-post-133100000.html",
+          "publisher": "Zacks",
+          "published": "2026-12-10T13:31:00Z"
         }
       ]
     },
@@ -239,6 +265,12 @@
       "market_cap": 60631347032.604675,
       "headlines": [
         {
+          "title": "Prediction: NXP Semiconductors Will Be One of the S&P 500's Best Stocks of 2027. Here's Why It's a Buy Before the End of the Year.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-nxp-semiconductors-one-p-233001980.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-14T23:30:01Z"
+        },
+        {
           "title": "Your Neighbor's Tesla Is A Robot. Physical AI Chips Just Hit $25 Billion",
           "url": "https://finance.yahoo.com/technology/ai/articles/neighbors-tesla-robot-physical-ai-114142907.html",
           "publisher": "Trefis",
@@ -249,12 +281,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/3-chip-stocks-yield-less-140742743.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-13T14:07:42Z"
-        },
-        {
-          "title": "NXP Semiconductors (NXPI) Stock Looks Fairly Priced On Current Cash Flow",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nxp-semiconductors-nxpi-stock-looks-121710886.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-11T12:17:10Z"
         }
       ]
     },
@@ -410,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 0.8,
-          "price": 8820.0,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "JPY"
         },
         {
@@ -500,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 0.8,
-        "price": 8820.0,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "JPY"
       },
       {
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 45591.01,
-      "change_pct": -4.19
+      "price": 45639.36,
+      "change_pct": -4.09
     },
     {
       "label": "Gold",
-      "price": 3680.9,
-      "change_pct": -1.68
+      "price": 3680.6,
+      "change_pct": -1.69
     },
     {
       "label": "Nasdaq100",

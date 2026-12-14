@@ -1,37 +1,11 @@
 {
-  "as_of_utc": "2026-12-14T23:29:42+00:00",
-  "as_of_local": "2026-12-14 23:29:42 UTC",
+  "as_of_utc": "2026-12-14T23:34:52+00:00",
+  "as_of_local": "2026-12-14 23:34:52 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "NVDA"
+  ],
   "stocks": [
-    {
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "price": 123.62,
-      "previous_close": 127.53,
-      "change_pct": -3.07,
-      "market_cap": 2966880065917.9688,
-      "headlines": [
-        {
-          "title": "DeepSeek's Huawei Chips Challenge US AI Export Controls",
-          "url": "https://finance.yahoo.com/video/deepseeks-huawei-chips-challenge-us-ai-export-controls-223010687.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-14T22:30:10Z"
-        },
-        {
-          "title": "How China's DeepSeek is moving the AI goalposts",
-          "url": "https://finance.yahoo.com/video/how-chinas-deepseek-is-moving-the-ai-goalposts-212733345.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-14T21:27:33Z"
-        },
-        {
-          "title": "Stocks rebound ahead of busy week, Anthropic sees new wave of buy ratings, outages for META & MSFT",
-          "url": "https://finance.yahoo.com/video/stocks-rebound-ahead-of-busy-week-anthropic-sees-new-wave-of-buy-ratings-outages-for-meta--msft-151421610.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-14T15:14:21Z"
-        }
-      ]
-    },
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 45631.06,
-      "change_pct": -4.11
+      "price": 45591.01,
+      "change_pct": -4.19
     },
     {
       "label": "Gold",
-      "price": 3681.4,
-      "change_pct": -1.66
+      "price": 3680.9,
+      "change_pct": -1.68
     },
     {
       "label": "Nasdaq100",

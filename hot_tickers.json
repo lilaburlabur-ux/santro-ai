@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-14T23:30:16+00:00",
+  "as_of": "2026-12-14T23:45:11+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -9,13 +9,29 @@
  "hot_tickers": [
   {
    "rank": 1,
+   "ticker": "NET",
+   "company": "Cloudflare Inc",
+   "move_pct": 5.7,
+   "price": 327.07,
+   "volume": 7495356,
+   "volume_vs_avg": "~1.4x",
+   "heat_score": 42,
+   "direction": "up",
+   "why": "Update: Cloudflare Signs $8.6 Billion Compute Infrastructure Deal; Updates 2026 Outlook",
+   "catalyst_type": "earnings",
+   "source_url": "https://finance.yahoo.com/technology/articles/cloudflare-signs-8-6-billion-223340994.html",
+   "published": "2026-12-14T22:33:40+00:00",
+   "sector": "Cybersecurity"
+  },
+  {
+   "rank": 2,
    "ticker": "SNOW",
    "company": "Snowflake Inc",
-   "move_pct": 5.42,
-   "price": 279.38,
+   "move_pct": 5.27,
+   "price": 278.96,
    "volume": 8415800,
    "volume_vs_avg": "~1.3x",
-   "heat_score": 41,
+   "heat_score": 40,
    "direction": "up",
    "why": "Snowflake (SNOW) Is One of AI\u2019s Clearest Software Winners",
    "catalyst_type": "momentum_narrative",

@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-14T23:39:52+00:00",
-  "as_of_local": "2026-12-14 23:39:52 UTC",
+  "as_of_utc": "2026-12-14T23:44:52+00:00",
+  "as_of_local": "2026-12-14 23:44:52 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "CEVA"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -181,6 +183,12 @@
       "market_cap": 162532993469.23828,
       "headlines": [
         {
+          "title": "Happy Holidays! Fuel prices are diving \u2014 for now",
+          "url": "https://finance.yahoo.com/energy/articles/happy-holidays-fuel-prices-diving-163300513.html",
+          "publisher": "TheStreet",
+          "published": "2026-12-13T16:33:00Z"
+        },
+        {
           "title": "\u201cSoftBank Is Their Own Lehman,\u201d per the RiskReversal Pod. Arm Holders Own the Fallout",
           "url": "https://finance.yahoo.com/markets/stocks/articles/softbank-own-lehman-per-riskreversal-041844318.html",
           "publisher": "TIKR",
@@ -191,12 +199,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/intel-stock-two-ai-chip-111351747.html",
           "publisher": "Simply Wall St.",
           "published": "2026-12-11T11:13:51Z"
-        },
-        {
-          "title": "SNPS Stock Rises 9% Post Q4 Results: Should You Buy, Sell or Hold?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/snps-stock-rises-9-post-133100000.html",
-          "publisher": "Zacks",
-          "published": "2026-12-10T13:31:00Z"
         }
       ]
     },
@@ -367,34 +369,6 @@
           "published": "2026-12-02T23:22:46Z"
         }
       ]
-    },
-    {
-      "symbol": "CEVA",
-      "name": "CEVA",
-      "price": 24.51,
-      "previous_close": 25.49,
-      "change_pct": -3.84,
-      "market_cap": 699203492.2693748,
-      "headlines": [
-        {
-          "title": "CEVA: 3 Key Takeaways for Long-Term Investors",
-          "url": "https://finance.yahoo.com/technology/ai/articles/ceva-3-key-takeaways-long-223124392.html",
-          "publisher": "Motley Fool",
-          "published": "2026-11-29T22:31:24Z"
-        },
-        {
-          "title": "Why Is CEVA (CEVA) Stock Down Today? AI Chip Selloff Drags Shares",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/why-ceva-ceva-stock-down-204653822.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-11-24T20:46:53Z"
-        },
-        {
-          "title": "Nvidia News Has Investors Rethinking These U.S. AI Chip Stocks",
-          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-news-investors-rethinking-u-070751605.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-11-23T07:07:51Z"
-        }
-      ]
     }
   ],
   "etfs": [
@@ -436,8 +410,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 0.8,
+          "price": 8820.0,
           "currency": "JPY"
         },
         {
@@ -526,8 +500,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 0.8,
+        "price": 8820.0,
         "currency": "JPY"
       },
       {
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 45639.36,
-      "change_pct": -4.09
+      "price": 45694.22,
+      "change_pct": -3.98
     },
     {
       "label": "Gold",
-      "price": 3680.6,
-      "change_pct": -1.69
+      "price": 3676.2,
+      "change_pct": -1.8
     },
     {
       "label": "Nasdaq100",

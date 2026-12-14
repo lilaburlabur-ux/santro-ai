@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-14T09:30:49+00:00",
-  "as_of_local": "2026-12-14 09:30:49 UTC",
+  "as_of_utc": "2026-12-14T09:35:52+00:00",
+  "as_of_local": "2026-12-14 09:35:52 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -41,6 +41,12 @@
       "market_cap": 1716566973155.3237,
       "headlines": [
         {
+          "title": "Forget Microsoft: Broadcom Has 10 Gigawatts Riding on \u201cthe WeWork of AI\u201d",
+          "url": "https://finance.yahoo.com/technology/ai/articles/forget-microsoft-broadcom-10-gigawatts-092828903.html",
+          "publisher": "TIKR",
+          "published": "2026-12-14T09:28:28Z"
+        },
+        {
           "title": "TSMC Reportedly Plans 10% Price Hike As Chip Demand Tightens, Stock Ticks Higher Overnight",
           "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-reportedly-plans-10-price-081942929.html",
           "publisher": "Stocktwits",
@@ -51,12 +57,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/asia-stocks-rise-chipmakers-rebound-040815164.html",
           "publisher": "Investing.com",
           "published": "2026-12-14T04:08:15Z"
-        },
-        {
-          "title": "Trump Thinks AI Could Become Too Powerful? Anthropic CEO Dario Amodei Recalls His \u2018A Little Too Super\u2019 Remark",
-          "url": "https://finance.yahoo.com/technology/ai/articles/trump-thinks-ai-could-become-031904832.html",
-          "publisher": "Benzinga",
-          "published": "2026-12-14T03:19:04Z"
         }
       ]
     },
@@ -75,16 +75,16 @@
           "published": "2026-12-13T17:00:00Z"
         },
         {
+          "title": "Forget Microsoft: Broadcom Has 10 Gigawatts Riding on \u201cthe WeWork of AI\u201d",
+          "url": "https://finance.yahoo.com/technology/ai/articles/forget-microsoft-broadcom-10-gigawatts-092828903.html",
+          "publisher": "TIKR",
+          "published": "2026-12-14T09:28:28Z"
+        },
+        {
           "title": "Investors Are Gobbling Up Broadcom (AVGO) Shares Ahead of These Shareholder Initiatives",
           "url": "https://finance.yahoo.com/markets/stocks/articles/investors-gobbling-broadcom-avgo-shares-024525142.html",
           "publisher": "Insider Monkey",
           "published": "2026-12-14T02:45:25Z"
-        },
-        {
-          "title": "TSLA, GME, NVDA, AVGO, LULU: Why Retail Traders Couldn\u2019t Take Their Eyes Off These Stocks Last Week",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/tsla-gme-nvda-avgo-lulu-020448073.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-14T02:04:48Z"
         }
       ]
     },
@@ -481,8 +481,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": -4.55,
+          "price": 96.4,
           "currency": "TWD"
         }
       ]
@@ -571,8 +571,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": -4.55,
+        "price": 96.4,
         "currency": "TWD"
       }
     ]
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 46840.09,
-      "change_pct": -1.57
+      "price": 46803.02,
+      "change_pct": -1.64
     },
     {
       "label": "Gold",
-      "price": 3714.0,
-      "change_pct": -0.79
+      "price": 3713.5,
+      "change_pct": -0.81
     },
     {
       "label": "Nasdaq100",

@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-14T04:19:17+00:00",
-  "as_of_local": "2026-12-14 04:19:17 UTC",
+  "as_of_utc": "2026-12-14T04:24:27+00:00",
+  "as_of_local": "2026-12-14 04:24:27 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "TSM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -29,34 +31,6 @@
           "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-anthropic-meta-oracle-micron-earnings/?src=A00220&yptr=yahoo",
           "publisher": "Investor's Business Daily",
           "published": "2026-12-14T04:05:48Z"
-        }
-      ]
-    },
-    {
-      "symbol": "TSM",
-      "name": "Taiwan Semiconductor (TSMC)",
-      "price": 330.97,
-      "previous_close": 324.26,
-      "change_pct": 2.07,
-      "market_cap": 1716566973155.3237,
-      "headlines": [
-        {
-          "title": "Asia stocks rise as chipmakers rebound; AI concerns remain",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/asia-stocks-rise-chipmakers-rebound-040815164.html",
-          "publisher": "Investing.com",
-          "published": "2026-12-14T04:08:15Z"
-        },
-        {
-          "title": "Nvidia Is \u201cMore Important to the Market Now Than Apple.\u201d That\u2019s a Big Problem as Investigations Ramp Up",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-more-important-market-now-015054146.html",
-          "publisher": "TIKR",
-          "published": "2026-12-14T01:50:54Z"
-        },
-        {
-          "title": "Tesla\u2019s Semiconductor Ambitions Could Undermine Samsung\u2019s $16.5 Billion Chip Deal",
-          "url": "https://finance.yahoo.com/technology/ai/articles/tesla-semiconductor-ambitions-could-undermine-221059700.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-13T22:10:59Z"
         }
       ]
     },
@@ -427,8 +401,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 0.8,
-          "price": 177300.0,
+          "change_pct": 0.85,
+          "price": 177400.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +410,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -0.31,
-          "price": 8723.0,
+          "change_pct": -0.25,
+          "price": 8728.0,
           "currency": "JPY"
         },
         {
@@ -472,8 +446,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": -3.8,
-          "price": 291.5,
+          "change_pct": -3.3,
+          "price": 293.0,
           "currency": "TWD"
         },
         {
@@ -481,8 +455,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": -3.37,
-          "price": 97.6,
+          "change_pct": -2.97,
+          "price": 98.0,
           "currency": "TWD"
         }
       ]
@@ -517,8 +491,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 0.8,
-        "price": 177300.0,
+        "change_pct": 0.85,
+        "price": 177400.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +500,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -0.31,
-        "price": 8723.0,
+        "change_pct": -0.25,
+        "price": 8728.0,
         "currency": "JPY"
       },
       {
@@ -562,8 +536,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": -3.8,
-        "price": 291.5,
+        "change_pct": -3.3,
+        "price": 293.0,
         "currency": "TWD"
       },
       {
@@ -571,8 +545,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": -3.37,
-        "price": 97.6,
+        "change_pct": -2.97,
+        "price": 98.0,
         "currency": "TWD"
       }
     ]
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 47234.78,
-      "change_pct": -0.77
+      "price": 47215.63,
+      "change_pct": -0.81
     },
     {
       "label": "Gold",
-      "price": 3727.0,
-      "change_pct": -0.45
+      "price": 3724.8,
+      "change_pct": -0.5
     },
     {
       "label": "Nasdaq100",

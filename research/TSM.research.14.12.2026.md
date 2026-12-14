@@ -4,8 +4,8 @@ Signed file: `TSM.research.14.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $326.59 (2026-12-14, ~15-min delayed) |
-| Market cap | $1.69T |
+| Current price | $323.20 (2026-12-14, ~15-min delayed) |
+| Market cap | $1.68T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, strong fundamentals, value: reasonable, risk: high. |
@@ -15,11 +15,11 @@ Signed file: `TSM.research.14.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-18.33%) with negative half-year (-25.58%). |
-| Fresh setup quality | Poor / broken | -32.56% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-19.17%) with negative half-year (-26.35%). |
+| Fresh setup quality | Poor / broken | -33.26% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 51.12%, revenue growth 50.90%. |
-| Value attractiveness | Reasonable | Forward P/E 13.95, EV/Sales 2.19. |
-| Risk level | High | Beta 1.24, ATR 5.3% of price, short float 0.67%. |
+| Value attractiveness | Reasonable | Forward P/E 13.80, EV/Sales 2.19. |
+| Risk level | High | Beta 1.24, ATR 5.4% of price, short float 0.67%. |
 
 **Bottom line:** Low technical momentum, strong fundamentals, value: reasonable, risk: high.
 
@@ -44,22 +44,22 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $326.59; 52w high $484.29 (-32.56%); 52w low $273.95 (+19.22%) |
-| Trend | -18.33% vs SMA200, -16.90% vs SMA50, -6.78% vs SMA20 |
-| Momentum | RSI(14) 38.5 (neutral) |
-| Volatility | ATR(14) 17.43 (~5.3% of price); beta 1.24 |
-| Setup perspective | -32.56% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $323.20; 52w high $484.29 (-33.26%); 52w low $273.95 (+17.98%) |
+| Trend | -19.17% vs SMA200, -17.75% vs SMA50, -7.70% vs SMA20 |
+| Momentum | RSI(14) 37.7 (neutral) |
+| Volatility | ATR(14) 17.51 (~5.4% of price); beta 1.24 |
+| Setup perspective | -33.26% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | -3.9% |
-| Month | -19.2% |
-| Quarter | -20.6% |
-| Half Y | -25.6% |
-| 1Y | +8.3% |
-| YTD | +3.3% |
+| Week | -4.9% |
+| Month | -20.0% |
+| Quarter | -21.4% |
+| Half Y | -26.4% |
+| 1Y | +7.2% |
+| YTD | +2.2% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 | Revenue (ttm) | $4.94T | Revenue growth 50.90% y/y |
 | Profitability | Gross 65.85%, operating 57.96%, net 51.12% | ROA 20.58%, ROE 41.86% |
 | Balance sheet | Cash $4.02T, debt $1.07T | Current ratio 2.58, debt/equity 15.19 |
-| Valuation | P/E 21.17, forward P/E 13.95, P/S 0.34, P/B 62.73 | EV/Sales 2.19, EV/EBITDA 3.01 |
+| Valuation | P/E 20.95, forward P/E 13.80, P/S 0.34, P/B 62.08 | EV/Sales 2.19, EV/EBITDA 3.01 |
 | Growth expectations | Earnings growth 68.70%, EPS q/q 68.70% | Analyst mean target $590.09 (20 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 | Price (T.Rowe) Associates Inc | 12,370,378 | 0.24% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 1.24, ATR 5.3% of price, short float 0.67%. Size positions accordingly.
+- **Volatility risk:** Beta 1.24, ATR 5.4% of price, short float 0.67%. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
@@ -111,21 +111,21 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $326.59 | EV/Sales | 2.19 |
-| Market cap | $1.69T | EV/EBITDA | 3.01 |
+| Price | $323.20 | EV/Sales | 2.19 |
+| Market cap | $1.68T | EV/EBITDA | 3.01 |
 | Beta | 1.24 | Gross margin | 65.85% |
-| RSI(14) | 38.5 | Operating margin | 57.96% |
-| ATR(14) | 17.43 | Profit margin | 51.12% |
-| SMA20 dist | -6.78% | ROA | 20.58% |
-| SMA50 dist | -16.90% | ROE | 41.86% |
-| SMA200 dist | -18.33% | Revenue (ttm) | $4.94T |
+| RSI(14) | 37.7 | Operating margin | 57.96% |
+| ATR(14) | 17.51 | Profit margin | 51.12% |
+| SMA20 dist | -7.70% | ROA | 20.58% |
+| SMA50 dist | -17.75% | ROE | 41.86% |
+| SMA200 dist | -19.17% | Revenue (ttm) | $4.94T |
 | 52W high | $484.29 | Revenue growth y/y | 50.90% |
 | 52W low | $273.95 | Inst. ownership | 15.45% |
-| P/E (ttm) | 21.17 | Insider ownership | 0.02% |
-| Forward P/E | 13.95 | Short float | 0.67% |
+| P/E (ttm) | 20.95 | Insider ownership | 0.02% |
+| Forward P/E | 13.80 | Short float | 0.67% |
 | PEG (trailing) | — | Avg volume | 14,121,641 |
 | P/S | 0.34 | Employees | 76,907 |
-| P/B | 62.73 | Analyst rec (1=buy..5=sell) | 1.4 |
+| P/B | 62.08 | Analyst rec (1=buy..5=sell) | 1.4 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

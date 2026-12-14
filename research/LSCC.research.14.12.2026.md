@@ -4,8 +4,8 @@ Signed file: `LSCC.research.14.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $156.14 (2026-12-14, ~15-min delayed) |
-| Market cap | $22.21B |
+| Current price | $153.72 (2026-12-14, ~15-min delayed) |
+| Market cap | $21.86B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | High technical momentum, mixed fundamentals, value: low (expensive), risk: high. |
@@ -15,11 +15,11 @@ Signed file: `LSCC.research.14.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | High | 1Y +96.75%; price +30.09% vs SMA200. |
-| Fresh setup quality | Moderate / wait | +0.00% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | High | 1Y +93.70%; price +28.09% vs SMA200. |
+| Fresh setup quality | Moderate / wait | -1.00% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Mixed | Profit margin 5.53%, revenue growth 118.30%. |
-| Value attractiveness | Low (expensive) | Forward P/E 35.56, EV/Sales 27.19. |
-| Risk level | High | Beta 1.81, ATR 7.0% of price, short float 10.54%. |
+| Value attractiveness | Low (expensive) | Forward P/E 35.01, EV/Sales 27.19. |
+| Risk level | High | Beta 1.81, ATR 7.1% of price, short float 10.54%. |
 
 **Bottom line:** High technical momentum, mixed fundamentals, value: low (expensive), risk: high.
 
@@ -36,30 +36,30 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 
 | Headline | Source | Date |
 |---|---|---|
+| Stock Market Today: Dow Skids But Oracle Rallies; Chipotle Skids Amid This AI Move (Live Coverage) | Investor's Business Daily | 2026-12-14 |
 | IBD Stock Of The Day Tops Buy Point. Its Chips Can Protect AI From Future Hackers. | Investor's Business Daily | 2026-12-14 |
-| Stock Market Today: Dow Skids As Boeing Dives; This Chip Leader, Pharma Play Test Entries (Live Coverage) | Investor's Business Daily | 2026-12-14 |
 | Lattice Semiconductor Stocks Jump 6.01% on Bank of America Upgrade | GuruFocus.com | 2026-12-14 |
 | Coherent Stocks Surge 7.54% on a Bank of America Upgrade and a $325 Target | GuruFocus.com | 2026-12-14 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $156.14; 52w high $156.14 (+0.00%); 52w low $71.86 (+117.28%) |
-| Trend | +30.09% vs SMA200, +34.87% vs SMA50, +26.93% vs SMA20 |
-| Momentum | RSI(14) 70.0 (neutral) |
-| Volatility | ATR(14) 10.94 (~7.0% of price); beta 1.81 |
-| Setup perspective | +0.00% from 52w high; no clean fresh pivot by default. |
+| Price vs 52-week range | Close $153.72; 52w high $155.27 (-1.00%); 52w low $71.86 (+113.92%) |
+| Trend | +28.09% vs SMA200, +32.83% vs SMA50, +25.08% vs SMA20 |
+| Momentum | RSI(14) 69.1 (neutral) |
+| Volatility | ATR(14) 10.94 (~7.1% of price); beta 1.81 |
+| Setup perspective | -1.00% from 52w high; no clean fresh pivot by default. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +11.6% |
-| Month | +31.4% |
-| Quarter | +46.6% |
-| Half Y | +4.8% |
-| 1Y | +96.7% |
-| YTD | +98.5% |
+| Week | +9.9% |
+| Month | +29.3% |
+| Quarter | +44.4% |
+| Half Y | +3.2% |
+| 1Y | +93.7% |
+| YTD | +95.4% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 | Revenue (ttm) | $808.80M | Revenue growth 118.30% y/y |
 | Profitability | Gross 69.49%, operating 13.09%, net 5.53% | ROA 3.83%, ROE 4.21% |
 | Balance sheet | Cash $128.28M, debt $925.31M | Current ratio 1.92, debt/equity 65.29 |
-| Valuation | P/E 503.68, forward P/E 35.56, P/S 27.46, P/B 15.66 | EV/Sales 27.19, EV/EBITDA 138.78 |
+| Valuation | P/E 495.87, forward P/E 35.01, P/S 27.03, P/B 15.42 | EV/Sales 27.19, EV/EBITDA 138.78 |
 | Growth expectations | Earnings growth 297.80%, EPS q/q 301.10% | Analyst mean target $158.73 (13 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,8 +95,8 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 | Thomas H Lee Partners LP | 4,713,306 | 3.31% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Valuation risk:** Forward P/E 35.56, EV/Sales 27.19. Multiple compression is the main downside if growth disappoints.
-- **Volatility risk:** Beta 1.81, ATR 7.0% of price, short float 10.54%. Size positions accordingly.
+- **Valuation risk:** Forward P/E 35.01, EV/Sales 27.19. Multiple compression is the main downside if growth disappoints.
+- **Volatility risk:** Beta 1.81, ATR 7.1% of price, short float 10.54%. Size positions accordingly.
 - **Short interest risk:** short float 10.54% can fuel squeezes both ways around news.
 - **Technical trap:** near 52-week highs — do not confuse an old breakout that already worked with a fresh entry.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
@@ -113,21 +113,21 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $156.14 | EV/Sales | 27.19 |
-| Market cap | $22.21B | EV/EBITDA | 138.78 |
+| Price | $153.72 | EV/Sales | 27.19 |
+| Market cap | $21.86B | EV/EBITDA | 138.78 |
 | Beta | 1.81 | Gross margin | 69.49% |
-| RSI(14) | 70.0 | Operating margin | 13.09% |
+| RSI(14) | 69.1 | Operating margin | 13.09% |
 | ATR(14) | 10.94 | Profit margin | 5.53% |
-| SMA20 dist | +26.93% | ROA | 3.83% |
-| SMA50 dist | +34.87% | ROE | 4.21% |
-| SMA200 dist | +30.09% | Revenue (ttm) | $808.80M |
-| 52W high | $156.14 | Revenue growth y/y | 118.30% |
+| SMA20 dist | +25.08% | ROA | 3.83% |
+| SMA50 dist | +32.83% | ROE | 4.21% |
+| SMA200 dist | +28.09% | Revenue (ttm) | $808.80M |
+| 52W high | $155.27 | Revenue growth y/y | 118.30% |
 | 52W low | $71.86 | Inst. ownership | 108.73% |
-| P/E (ttm) | 503.68 | Insider ownership | 0.58% |
-| Forward P/E | 35.56 | Short float | 10.54% |
+| P/E (ttm) | 495.87 | Insider ownership | 0.58% |
+| Forward P/E | 35.01 | Short float | 10.54% |
 | PEG (trailing) | — | Avg volume | 2,823,752 |
-| P/S | 27.46 | Employees | 1,174 |
-| P/B | 15.66 | Analyst rec (1=buy..5=sell) | 1.4 |
+| P/S | 27.03 | Employees | 1,174 |
+| P/B | 15.42 | Analyst rec (1=buy..5=sell) | 1.4 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

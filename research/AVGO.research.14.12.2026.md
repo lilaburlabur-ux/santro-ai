@@ -4,8 +4,8 @@ Signed file: `AVGO.research.14.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $351.91 (2026-12-14, ~15-min delayed) |
-| Market cap | $1.68T |
+| Current price | $348.12 (2026-12-14, ~15-min delayed) |
+| Market cap | $1.66T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, strong fundamentals, value: reasonable, risk: high. |
@@ -15,11 +15,11 @@ Signed file: `AVGO.research.14.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-3.97%) with negative half-year (-10.36%). |
-| Fresh setup quality | Poor / broken | -26.68% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-5.00%) with negative half-year (-11.33%). |
+| Fresh setup quality | Poor / broken | -27.47% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 42.68%, revenue growth 96.70%. |
-| Value attractiveness | Reasonable | Forward P/E 11.47, EV/Sales 16.00. |
-| Risk level | High | Beta 1.50, ATR 5.4% of price, short float 1.29%. |
+| Value attractiveness | Reasonable | Forward P/E 11.34, EV/Sales 16.00. |
+| Risk level | High | Beta 1.50, ATR 5.5% of price, short float 1.29%. |
 
 **Bottom line:** Low technical momentum, strong fundamentals, value: reasonable, risk: high.
 
@@ -44,22 +44,22 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $351.91; 52w high $479.94 (-26.68%); 52w low $291.53 (+20.71%) |
-| Trend | -3.97% vs SMA200, +5.19% vs SMA50, +7.62% vs SMA20 |
-| Momentum | RSI(14) 57.7 (neutral) |
-| Volatility | ATR(14) 19.05 (~5.4% of price); beta 1.50 |
-| Setup perspective | -26.68% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $348.12; 52w high $479.94 (-27.47%); 52w low $291.53 (+19.41%) |
+| Trend | -5.00% vs SMA200, +4.08% vs SMA50, +6.53% vs SMA20 |
+| Momentum | RSI(14) 56.4 (neutral) |
+| Volatility | ATR(14) 19.20 (~5.5% of price); beta 1.50 |
+| Setup perspective | -27.47% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +13.4% |
-| Month | -3.4% |
-| Quarter | +3.9% |
-| Half Y | -10.4% |
-| 1Y | -12.8% |
-| YTD | +1.8% |
+| Week | +12.2% |
+| Month | -4.5% |
+| Quarter | +2.8% |
+| Half Y | -11.3% |
+| 1Y | -13.7% |
+| YTD | +0.7% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Revenue (ttm) | $106.53B | Revenue growth 96.70% y/y |
 | Profitability | Gross 74.15%, operating 51.74%, net 42.68% | ROA 18.41%, ROE 46.92% |
 | Balance sheet | Cash $28.62B, debt $57.22B | Current ratio 2.94, debt/equity 50.87 |
-| Valuation | P/E 37.80, forward P/E 11.47, P/S 15.77, P/B 14.95 | EV/Sales 16.00, EV/EBITDA 26.69 |
+| Valuation | P/E 37.39, forward P/E 11.34, P/S 15.60, P/B 14.79 | EV/Sales 16.00, EV/EBITDA 26.69 |
 | Growth expectations | Earnings growth 84.60%, EPS q/q 84.50% | Analyst mean target $503.13 (47 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Capital International Investors | 82,221,573 | 1.72% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 1.50, ATR 5.4% of price, short float 1.29%. Size positions accordingly.
+- **Volatility risk:** Beta 1.50, ATR 5.5% of price, short float 1.29%. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
@@ -111,21 +111,21 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $351.91 | EV/Sales | 16.00 |
-| Market cap | $1.68T | EV/EBITDA | 26.69 |
+| Price | $348.12 | EV/Sales | 16.00 |
+| Market cap | $1.66T | EV/EBITDA | 26.69 |
 | Beta | 1.50 | Gross margin | 74.15% |
-| RSI(14) | 57.7 | Operating margin | 51.74% |
-| ATR(14) | 19.05 | Profit margin | 42.68% |
-| SMA20 dist | +7.62% | ROA | 18.41% |
-| SMA50 dist | +5.19% | ROE | 46.92% |
-| SMA200 dist | -3.97% | Revenue (ttm) | $106.53B |
+| RSI(14) | 56.4 | Operating margin | 51.74% |
+| ATR(14) | 19.20 | Profit margin | 42.68% |
+| SMA20 dist | +6.53% | ROA | 18.41% |
+| SMA50 dist | +4.08% | ROE | 46.92% |
+| SMA200 dist | -5.00% | Revenue (ttm) | $106.53B |
 | 52W high | $479.94 | Revenue growth y/y | 96.70% |
 | 52W low | $291.53 | Inst. ownership | 79.73% |
-| P/E (ttm) | 37.80 | Insider ownership | 1.96% |
-| Forward P/E | 11.47 | Short float | 1.29% |
+| P/E (ttm) | 37.39 | Insider ownership | 1.96% |
+| Forward P/E | 11.34 | Short float | 1.29% |
 | PEG (trailing) | — | Avg volume | 27,221,655 |
-| P/S | 15.77 | Employees | 0 |
-| P/B | 14.95 | Analyst rec (1=buy..5=sell) | 1.3 |
+| P/S | 15.60 | Employees | 0 |
+| P/B | 14.79 | Analyst rec (1=buy..5=sell) | 1.3 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

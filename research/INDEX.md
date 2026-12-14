@@ -3,20 +3,20 @@
 
 | Ticker | Mkt cap | 1Y | Fwd P/E | Net margin | Momentum | Value | Risk |
 |---|---|---|---|---|---|---|---|
-| NVDA | $3.01T | -30% | 7.6 | 63% | Low | Reasonable | High |
-| TSM | $1.69T | +8% | 13.9 | 51% | Low | Reasonable | High |
-| AVGO | $1.68T | -13% | 11.5 | 43% | Low | Reasonable | High |
-| MU | $875.16B | +199% | 3.8 | 64% | High | Reasonable | High |
-| AMD | $683.86B | +87% | 23.5 | 17% | High | Fair-to-demanding | High |
-| INTC | $279.89B | +33% | 29.4 | -20% | Low | Fair-to-demanding | High |
-| ARM | $165.05B | +13% | 49.8 | 17% | Low | Low (expensive) | High |
-| MRVL | $136.49B | +70% | 17.3 | 14% | High | Reasonable | High |
-| QCOM | $160.49B | -15% | 12.4 | 32% | Low | Reasonable | High |
-| NXPI | $61.74B | +7% | 13.3 | 23% | Low | Reasonable | High |
-| LSCC | $22.21B | +97% | 35.6 | 6% | High | Low (expensive) | High |
-| SYNA | $4.62B | +44% | 17.9 | -41% | Moderate | Reasonable | High |
-| CEVA | $708.05M | +6% | 33.0 | -9% | Low | Fair-to-demanding | High |
-| AVAV | $6.75B | -47% | 29.9 | -8% | Low | Fair-to-demanding | High |
+| NVDA | $2.97T | -31% | 7.4 | 63% | Low | Reasonable | High |
+| TSM | $1.68T | +7% | 13.8 | 51% | Low | Reasonable | High |
+| AVGO | $1.66T | -14% | 11.3 | 43% | Low | Reasonable | High |
+| MU | $839.45B | +187% | 3.6 | 64% | High | Reasonable | High |
+| AMD | $676.09B | +84% | 23.2 | 17% | High | Fair-to-demanding | High |
+| INTC | $275.64B | +31% | 29.0 | -20% | Low | Fair-to-demanding | High |
+| ARM | $162.53B | +12% | 49.1 | 17% | Low | Low (expensive) | High |
+| MRVL | $132.76B | +65% | 16.9 | 14% | High | Reasonable | High |
+| QCOM | $158.73B | -16% | 12.2 | 32% | Low | Reasonable | High |
+| NXPI | $60.63B | +6% | 13.1 | 23% | Low | Reasonable | High |
+| LSCC | $21.86B | +94% | 35.0 | 6% | High | Low (expensive) | High |
+| SYNA | $4.61B | +44% | 17.8 | -41% | Moderate | Reasonable | High |
+| CEVA | $699.20M | +4% | 32.6 | -9% | Low | Fair-to-demanding | High |
+| AVAV | $6.62B | -48% | 29.3 | -8% | Low | Fair-to-demanding | High |
 
 14 reports generated; failed: none.
 

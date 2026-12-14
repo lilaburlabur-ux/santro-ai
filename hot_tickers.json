@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-14T12:49:23+00:00",
+  "as_of": "2026-12-14T13:04:47+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -9,13 +9,29 @@
  "hot_tickers": [
   {
    "rank": 1,
+   "ticker": "SNOW",
+   "company": "Snowflake Inc",
+   "move_pct": 0.17,
+   "price": 265.44,
+   "volume": 22599400,
+   "volume_vs_avg": "~4x",
+   "heat_score": 35,
+   "direction": "up",
+   "why": "Is Snowflake Stock's Next Big Thing Already Here?",
+   "catalyst_type": "momentum_narrative",
+   "source_url": "https://finance.yahoo.com/technology/ai/articles/snowflake-stocks-next-big-thing-121814509.html",
+   "published": "2026-12-14T12:18:14+00:00",
+   "sector": "AI Applications & Data Software"
+  },
+  {
+   "rank": 2,
    "ticker": "DDOG",
    "company": "Datadog Inc",
-   "move_pct": -0.02,
-   "price": 165.32,
+   "move_pct": -0.67,
+   "price": 164.25,
    "volume": 18722000,
    "volume_vs_avg": "~3x",
-   "heat_score": 32,
+   "heat_score": 35,
    "direction": "down",
    "why": "Why Did Datadog Stock Fall On Friday?",
    "catalyst_type": "momentum_narrative",

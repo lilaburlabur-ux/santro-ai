@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-14T07:08:57+00:00",
-  "as_of_local": "2026-12-14 07:08:57 UTC",
+  "as_of_utc": "2026-12-14T07:14:01+00:00",
+  "as_of_local": "2026-12-14 07:14:01 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -463,8 +463,8 @@
           "name": "Western Digital",
           "short": "Western",
           "weight_pct": 3.67,
-          "change_pct": 2.41,
-          "price": 303.89,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -553,8 +553,8 @@
         "name": "Western Digital",
         "short": "Western",
         "weight_pct": 3.67,
-        "change_pct": 2.41,
-        "price": 303.89,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -585,13 +585,18 @@
     },
     {
       "label": "BTC",
-      "price": 47531.29,
-      "change_pct": -0.11
+      "price": 47503.51,
+      "change_pct": -0.17
     },
     {
       "label": "Gold",
-      "price": 3731.0,
-      "change_pct": -0.34
+      "price": 3736.9,
+      "change_pct": -0.18
+    },
+    {
+      "label": "Nasdaq100",
+      "price": 26312.85,
+      "change_pct": 1.28
     }
   ]
 }

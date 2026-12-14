@@ -1,11 +1,39 @@
 {
-  "as_of_utc": "2026-12-14T00:01:50+00:00",
-  "as_of_local": "2026-12-14 00:01:50 UTC",
+  "as_of_utc": "2026-12-14T00:06:52+00:00",
+  "as_of_local": "2026-12-14 00:06:52 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [
-    "NVDA"
+    "MRVL"
   ],
   "stocks": [
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "price": 127.53,
+      "previous_close": 125.57,
+      "change_pct": 1.56,
+      "market_cap": 3060719970703.125,
+      "headlines": [
+        {
+          "title": "Nvidia investors may be walking into a dangerous trap",
+          "url": "https://finance.yahoo.com/markets/stocks/article/nvidia-investors-may-be-walking-into-a-dangerous-trap-170000698.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-13T17:00:00Z"
+        },
+        {
+          "title": "'Just getting out of the way': Investors sell AI trade as Nvidia touches 2026 lows",
+          "url": "https://finance.yahoo.com/markets/article/just-getting-out-of-the-way-investors-sell-ai-trade-as-nvidia-touches-2026-lows-140000701.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-13T14:00:00Z"
+        },
+        {
+          "title": "The AI infrastructure trade set for 2 key rebuttals as Lutnick heads for Congress: What to watch this week",
+          "url": "https://finance.yahoo.com/markets/article/the-ai-infrastructure-trade-set-for-2-key-rebuttals-as-lutnick-heads-for-congress-what-to-watch-this-week-110000359.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-13T11:00:00Z"
+        }
+      ]
+    },
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
@@ -199,34 +227,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/bp-qualcomm-only-one-gets-142037173.html",
           "publisher": "TIKR",
           "published": "2026-12-12T14:20:37Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MRVL",
-      "name": "Marvell Technology",
-      "price": 148.86,
-      "previous_close": 145.17,
-      "change_pct": 2.54,
-      "market_cap": 133970725629.30298,
-      "headlines": [
-        {
-          "title": "Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook.",
-          "url": "https://finance.yahoo.com/technology/ai/articles/not-nvidia-not-broadcom-ai-223002849.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-13T22:30:02Z"
-        },
-        {
-          "title": "If You Bought Jim Cramer\u2019s Picks 1 Year Ago Today, Here\u2019s What You\u2019d Have",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/bought-jim-cramer-picks-1-172055805.html",
-          "publisher": "Insider Monkey",
-          "published": "2026-12-13T17:20:55Z"
-        },
-        {
-          "title": "Opinion: Chips Will \u201cBeat the S&P 500\u201d Over Any 2 to 5 Years, per Adam Parker. Time to Buy Nvidia?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-chips-beat-p-500-130608978.html",
-          "publisher": "TIKR",
-          "published": "2026-12-13T13:06:08Z"
         }
       ]
     },
@@ -559,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 47559.4,
-      "change_pct": -0.09
+      "price": 47667.23,
+      "change_pct": 0.14
     },
     {
       "label": "Gold",
-      "price": 3755.3,
-      "change_pct": 0.31
+      "price": 3762.1,
+      "change_pct": 0.49
     },
     {
       "label": "Nasdaq100",

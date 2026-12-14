@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-14T08:04:56+00:00",
+  "as_of": "2026-12-14T08:20:18+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -33,10 +33,10 @@
    "volume_vs_avg": "~1.2x",
    "heat_score": 44,
    "direction": "up",
-   "why": "Dow Jones Futures Rise In Battered Market. Oracle, Micron Earnings Ahead.",
+   "why": "Oracle, Micron Results, Anthropic IPO Lockup Expiry To Keep Tech Investors Busy As Holidays Approach",
    "catalyst_type": "earnings",
-   "source_url": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures-rise-in.html",
-   "published": "2026-12-14T04:05:48+00:00",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/oracle-micron-results-anthropic-ipo-075024450.html",
+   "published": "2026-12-14T07:50:24+00:00",
    "sector": "AI Chips & Compute"
   },
   {

@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-14T06:23:33+00:00",
-  "as_of_local": "2026-12-14 06:23:33 UTC",
+  "as_of_utc": "2026-12-14T06:38:44+00:00",
+  "as_of_local": "2026-12-14 06:38:44 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "QCOM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -201,34 +203,6 @@
       ]
     },
     {
-      "symbol": "QCOM",
-      "name": "Qualcomm",
-      "price": 155.65,
-      "previous_close": 151.96,
-      "change_pct": 2.43,
-      "market_cap": 166545493469.23828,
-      "headlines": [
-        {
-          "title": "How Many Shares of Qualcomm or Microchip Pay $1,000 a Month in Dividends?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/many-shares-qualcomm-microchip-pay-140637204.html",
-          "publisher": "TIKR",
-          "published": "2026-12-13T14:06:37Z"
-        },
-        {
-          "title": "Better Dividend Stock for Retirees: Qualcomm vs. Exxon",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/better-dividend-stock-retirees-qualcomm-182207993.html",
-          "publisher": "TIKR",
-          "published": "2026-12-12T18:22:07Z"
-        },
-        {
-          "title": "BP or Qualcomm: Only One Gets My Dividend Dollars for the Next 10 Years",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/bp-qualcomm-only-one-gets-142037173.html",
-          "publisher": "TIKR",
-          "published": "2026-12-12T14:20:37Z"
-        }
-      ]
-    },
-    {
       "symbol": "MRVL",
       "name": "Marvell Technology",
       "price": 148.86,
@@ -418,8 +392,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 2.19,
-          "price": 1190500.0,
+          "change_pct": 2.32,
+          "price": 1192000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +401,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": -0.4,
-          "price": 175200.0,
+          "change_pct": 0.06,
+          "price": 176000.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +410,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 0.98,
-          "price": 8836.0,
+          "change_pct": 0.72,
+          "price": 8813.0,
           "currency": "JPY"
         },
         {
@@ -472,8 +446,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": -5.45,
+          "price": 286.5,
           "currency": "TWD"
         },
         {
@@ -508,8 +482,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 2.19,
-        "price": 1190500.0,
+        "change_pct": 2.32,
+        "price": 1192000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +491,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": -0.4,
-        "price": 175200.0,
+        "change_pct": 0.06,
+        "price": 176000.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +500,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 0.98,
-        "price": 8836.0,
+        "change_pct": 0.72,
+        "price": 8813.0,
         "currency": "JPY"
       },
       {
@@ -562,8 +536,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": -5.45,
+        "price": 286.5,
         "currency": "TWD"
       },
       {
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 47511.41,
-      "change_pct": -0.19
+      "price": 47496.67,
+      "change_pct": -0.22
     },
     {
       "label": "Gold",

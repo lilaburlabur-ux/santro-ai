@@ -1,37 +1,11 @@
 {
-  "as_of_utc": "2026-12-13T23:51:51+00:00",
-  "as_of_local": "2026-12-13 23:51:51 UTC",
+  "as_of_utc": "2026-12-14T00:01:50+00:00",
+  "as_of_local": "2026-12-14 00:01:50 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "NVDA"
+  ],
   "stocks": [
-    {
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "price": 127.53,
-      "previous_close": 125.57,
-      "change_pct": 1.56,
-      "market_cap": 3060719970703.125,
-      "headlines": [
-        {
-          "title": "Nvidia investors may be walking into a dangerous trap",
-          "url": "https://finance.yahoo.com/markets/stocks/article/nvidia-investors-may-be-walking-into-a-dangerous-trap-170000698.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-13T17:00:00Z"
-        },
-        {
-          "title": "'Just getting out of the way': Investors sell AI trade as Nvidia touches 2026 lows",
-          "url": "https://finance.yahoo.com/markets/article/just-getting-out-of-the-way-investors-sell-ai-trade-as-nvidia-touches-2026-lows-140000701.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-13T14:00:00Z"
-        },
-        {
-          "title": "The AI infrastructure trade set for 2 key rebuttals as Lutnick heads for Congress: What to watch this week",
-          "url": "https://finance.yahoo.com/markets/article/the-ai-infrastructure-trade-set-for-2-key-rebuttals-as-lutnick-heads-for-congress-what-to-watch-this-week-110000359.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-13T11:00:00Z"
-        }
-      ]
-    },
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
@@ -106,7 +80,7 @@
           "title": "Dow Jones Futures Rise: Can Market Rebound? Oracle, Micron Earnings Ahead",
           "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-anthropic-meta-oracle-micron-earnings/?src=A00220&yptr=yahoo",
           "publisher": "Investor's Business Daily",
-          "published": "2026-12-13T23:46:18Z"
+          "published": "2026-12-13T23:56:34Z"
         },
         {
           "title": "Stock Futures Are Rising Ahead of Oracle, Micron Earnings",
@@ -296,7 +270,7 @@
           "title": "Dow Jones Futures Rise: Can Market Rebound? Oracle, Micron Earnings Ahead",
           "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-anthropic-meta-oracle-micron-earnings/?src=A00220&yptr=yahoo",
           "publisher": "Investor's Business Daily",
-          "published": "2026-12-13T23:46:18Z"
+          "published": "2026-12-13T23:56:34Z"
         },
         {
           "title": "Lattice Semiconductor (LSCC) Stock May Be 23% Overvalued As Cybersecurity Demand Builds",
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 47597.0,
-      "change_pct": -0.01
+      "price": 47559.4,
+      "change_pct": -0.09
     },
     {
       "label": "Gold",
-      "price": 3758.7,
-      "change_pct": 0.4
+      "price": 3755.3,
+      "change_pct": 0.31
     },
     {
       "label": "Nasdaq100",

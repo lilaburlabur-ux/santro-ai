@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-14T15:42:32+00:00",
+  "as_of": "2026-12-14T15:57:54+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -9,27 +9,11 @@
  "hot_tickers": [
   {
    "rank": 1,
-   "ticker": "ORCL",
-   "company": "Oracle Corp",
-   "move_pct": 6.09,
-   "price": 103.1,
-   "volume": 13857152,
-   "volume_vs_avg": "~0.4x",
-   "heat_score": 38,
-   "direction": "up",
-   "why": "Stock market today: Dow, S&P 500, Nasdaq edge higher with Oracle earnings, AI trade in focus",
-   "catalyst_type": "earnings",
-   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html",
-   "published": "2026-12-14T15:23:02+00:00",
-   "sector": "AI Software & Cloud Infrastructure"
-  },
-  {
-   "rank": 2,
    "ticker": "NET",
    "company": "Cloudflare Inc",
-   "move_pct": 5.99,
-   "price": 327.95,
-   "volume": 1890397,
+   "move_pct": 6.0,
+   "price": 328.01,
+   "volume": 2097741,
    "volume_vs_avg": "~0.4x",
    "heat_score": 38,
    "direction": "up",
@@ -40,20 +24,20 @@
    "sector": "Cybersecurity"
   },
   {
-   "rank": 3,
-   "ticker": "MRVL",
-   "company": "Marvell Technology Inc",
-   "move_pct": 5.09,
-   "price": 156.44,
-   "volume": 7731303,
-   "volume_vs_avg": "~0.2x",
-   "heat_score": 34,
+   "rank": 2,
+   "ticker": "ORCL",
+   "company": "Oracle Corp",
+   "move_pct": 5.41,
+   "price": 102.43,
+   "volume": 15303019,
+   "volume_vs_avg": "~0.4x",
+   "heat_score": 36,
    "direction": "up",
-   "why": "Update: BofA Securities Upgrades Marvell Technology to Buy From Hold, Price Target is $180",
-   "catalyst_type": "analyst_action",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/bofa-securities-upgrades-marvell-technology-152201394.html",
-   "published": "2026-12-14T15:22:01+00:00",
-   "sector": "AI Chips & Compute"
+   "why": "Stock market today: Dow, S&P 500, Nasdaq edge higher with Oracle earnings, AI trade in focus",
+   "catalyst_type": "earnings",
+   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html",
+   "published": "2026-12-14T15:23:02+00:00",
+   "sector": "AI Software & Cloud Infrastructure"
   }
  ]
 }

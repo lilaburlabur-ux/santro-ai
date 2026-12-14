@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-14T00:57:42+00:00",
+  "as_of": "2026-12-14T08:04:56+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -9,38 +9,22 @@
  "hot_tickers": [
   {
    "rank": 1,
-   "ticker": "AVGO",
-   "company": "Broadcom Inc",
-   "move_pct": 8.72,
-   "price": 350.8,
-   "volume": 59564400,
-   "volume_vs_avg": "~2x",
-   "heat_score": 65,
-   "direction": "up",
-   "why": "Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook.",
-   "catalyst_type": "earnings",
-   "source_url": "https://finance.yahoo.com/technology/ai/articles/not-nvidia-not-broadcom-ai-223002849.html",
-   "published": "2026-12-13T22:30:02+00:00",
-   "sector": "AI Chips & Compute"
-  },
-  {
-   "rank": 2,
    "ticker": "NET",
    "company": "Cloudflare Inc",
    "move_pct": -6.48,
    "price": 309.43,
    "volume": 21101700,
    "volume_vs_avg": "~4x",
-   "heat_score": 60,
+   "heat_score": 45,
    "direction": "down",
-   "why": "Palo Alto and Cloudflare Are \u201cthe Next Generation AI Based Security,\u201d per Ted Mortonson. Money Is Following",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-cloudflare-next-generation-215858186.html",
-   "published": "2026-12-13T21:58:58+00:00",
+   "why": "Moving down 6.5% on ~4x average volume with no fresh headline this cycle \u2014 attention without a story.",
+   "catalyst_type": "no_news_mover",
+   "source_url": "",
+   "published": "",
    "sector": "Cybersecurity"
   },
   {
-   "rank": 3,
+   "rank": 2,
    "ticker": "MU",
    "company": "Micron Technology Inc",
    "move_pct": 6.62,
@@ -49,14 +33,14 @@
    "volume_vs_avg": "~1.2x",
    "heat_score": 44,
    "direction": "up",
-   "why": "Dow Jones Futures Rise: Can Market Rebound? Oracle, Micron Earnings Ahead",
+   "why": "Dow Jones Futures Rise In Battered Market. Oracle, Micron Earnings Ahead.",
    "catalyst_type": "earnings",
-   "source_url": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures-rise%3A-can.html",
-   "published": "2026-12-14T00:39:07+00:00",
+   "source_url": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures-rise-in.html",
+   "published": "2026-12-14T04:05:48+00:00",
    "sector": "AI Chips & Compute"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "ticker": "META",
    "company": "Meta Platforms Inc",
    "move_pct": 5.85,
@@ -65,14 +49,14 @@
    "volume_vs_avg": "~1.3x",
    "heat_score": 42,
    "direction": "up",
-   "why": "Meta Stock Is Back in Positive Territory for 2026. Here's Why I'm Not Buying.",
+   "why": "Instagram, WhatsApp and Facebook Face Widespread Outages as Meta Flags \u2018High Disruptions\u2019 (UPDATED)",
    "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-back-positive-territory-225702633.html",
-   "published": "2026-12-13T22:57:02+00:00",
+   "source_url": "https://finance.yahoo.com/media-advertising/articles/instagram-whatsapp-facebook-face-widespread-061256653.html",
+   "published": "2026-12-14T06:12:56+00:00",
    "sector": "AI Platforms, Internet & AdTech"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "ticker": "SNOW",
    "company": "Snowflake Inc",
    "move_pct": -5.15,
@@ -88,7 +72,7 @@
    "sector": "AI Applications & Data Software"
   },
   {
-   "rank": 6,
+   "rank": 5,
    "ticker": "DDOG",
    "company": "Datadog Inc",
    "move_pct": -5.19,

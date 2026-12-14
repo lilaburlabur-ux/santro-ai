@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-14T23:44:52+00:00",
-  "as_of_local": "2026-12-14 23:44:52 UTC",
+  "as_of_utc": "2026-12-14T23:50:01+00:00",
+  "as_of_local": "2026-12-14 23:50:01 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "CEVA"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -369,6 +367,34 @@
           "published": "2026-12-02T23:22:46Z"
         }
       ]
+    },
+    {
+      "symbol": "CEVA",
+      "name": "CEVA",
+      "price": 24.51,
+      "previous_close": 25.49,
+      "change_pct": -3.84,
+      "market_cap": 699203492.2693748,
+      "headlines": [
+        {
+          "title": "CEVA: 3 Key Takeaways for Long-Term Investors",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ceva-3-key-takeaways-long-223124392.html",
+          "publisher": "Motley Fool",
+          "published": "2026-11-29T22:31:24Z"
+        },
+        {
+          "title": "Why Is CEVA (CEVA) Stock Down Today? AI Chip Selloff Drags Shares",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-ceva-ceva-stock-down-204653822.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-11-24T20:46:53Z"
+        },
+        {
+          "title": "Nvidia News Has Investors Rethinking These U.S. AI Chip Stocks",
+          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-news-investors-rethinking-u-070751605.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-11-23T07:07:51Z"
+        }
+      ]
     }
   ],
   "etfs": [
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 45694.22,
-      "change_pct": -3.98
+      "price": 45737.16,
+      "change_pct": -3.88
     },
     {
       "label": "Gold",
-      "price": 3676.2,
-      "change_pct": -1.8
+      "price": 3679.5,
+      "change_pct": -1.71
     },
     {
       "label": "Nasdaq100",

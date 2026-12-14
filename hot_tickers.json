@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-14T22:44:25+00:00",
+  "as_of": "2026-12-14T22:59:53+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -9,18 +9,18 @@
  "hot_tickers": [
   {
    "rank": 1,
-   "ticker": "SOUN",
-   "company": "SoundHound AI Inc",
-   "move_pct": -5.02,
-   "price": 2.46,
-   "volume": 15173656,
-   "volume_vs_avg": "~0.8x",
-   "heat_score": 37,
-   "direction": "down",
-   "why": "Rigetti Computing vs. SoundHound AI: Here's the Stock I'd Buy Today",
+   "ticker": "SNOW",
+   "company": "Snowflake Inc",
+   "move_pct": 5.13,
+   "price": 278.61,
+   "volume": 8415800,
+   "volume_vs_avg": "~1.3x",
+   "heat_score": 40,
+   "direction": "up",
+   "why": "Snowflake (SNOW) Is One of AI\u2019s Clearest Software Winners",
    "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/rigetti-computing-vs-soundhound-ai-212807147.html",
-   "published": "2026-12-14T21:28:07+00:00",
+   "source_url": "https://finance.yahoo.com/technology/ai/articles/snowflake-snow-one-ai-clearest-211900319.html",
+   "published": "2026-12-14T21:19:00+00:00",
    "sector": "AI Applications & Data Software"
   }
  ]

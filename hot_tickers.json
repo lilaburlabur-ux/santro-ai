@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-14T21:38:46+00:00",
+  "as_of": "2026-12-14T21:53:42+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -22,22 +22,6 @@
    "source_url": "https://finance.yahoo.com/markets/stocks/articles/datadog-soars-8-snowflake-5-182423230.html",
    "published": "2026-12-14T18:24:23+00:00",
    "sector": "AI Applications & Data Software"
-  },
-  {
-   "rank": 2,
-   "ticker": "ORCL",
-   "company": "Oracle Corp",
-   "move_pct": 5.55,
-   "price": 102.57,
-   "volume": 58118177,
-   "volume_vs_avg": "~2x",
-   "heat_score": 42,
-   "direction": "up",
-   "why": "Oracle Reports Surging Cloud Growth, Completes Texas Data Center",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/m/fe77d24c-3eff-3bc2-b148-cb266625b680/oracle-reports-surging-cloud.html",
-   "published": "2026-12-14T21:24:00+00:00",
-   "sector": "AI Software & Cloud Infrastructure"
   }
  ]
 }

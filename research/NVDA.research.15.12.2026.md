@@ -4,8 +4,8 @@ Signed file: `NVDA.research.15.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $122.56 (2026-12-15, ~15-min delayed) |
-| Market cap | $2.94T |
+| Current price | $121.16 (2026-12-15, ~15-min delayed) |
+| Market cap | $2.91T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, strong fundamentals, value: reasonable, risk: high. |
@@ -15,11 +15,11 @@ Signed file: `NVDA.research.15.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-38.45%) with negative half-year (-40.75%). |
-| Fresh setup quality | Poor / broken | -48.69% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-39.15%) with negative half-year (-41.43%). |
+| Fresh setup quality | Poor / broken | -49.28% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 62.53%, revenue growth 103.20%. |
-| Value attractiveness | Reasonable | Forward P/E 7.37, EV/Sales 8.10. |
-| Risk level | High | Beta 2.32, ATR 7.5% of price, short float 1.44%. |
+| Value attractiveness | Reasonable | Forward P/E 7.29, EV/Sales 8.10. |
+| Risk level | High | Beta 2.32, ATR 7.7% of price, short float 1.44%. |
 
 **Bottom line:** Low technical momentum, strong fundamentals, value: reasonable, risk: high.
 
@@ -36,30 +36,30 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 
 | Headline | Source | Date |
 |---|---|---|
+| Nvidia stopping shipments of approved AI chips to China: Report | Yahoo Finance | 2026-12-15 |
 | Chip stocks attempt comeback as Oracle earnings beat lifts AI trade | Yahoo Finance | 2026-12-15 |
 | Nvidia's valuation has collapsed, and this chart reveals just how brutal it has gotten | Yahoo Finance | 2026-12-15 |
-| Broadcom's Custom AI Chip Sales Soar 270%, but One Analyst Calls Its Business 'Terrible' | Benzinga Prediction Markets | 2026-12-15 |
-| I’m 70 Years Old And Buying Nvidia | 24/7 Wall St. | 2026-12-15 |
+| Amazon, Alphabet, and Meta Platforms Spent $163 Billion on AI Capex in 1 Quarter. The Depreciation Bill Is Just Arriving. | Motley Fool | 2026-12-15 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $122.56; 52w high $238.86 (-48.69%); 52w low $122.56 (+0.00%) |
-| Trend | -38.45% vs SMA200, -31.93% vs SMA50, -13.66% vs SMA20 |
-| Momentum | RSI(14) 30.7 (neutral) |
-| Volatility | ATR(14) 9.20 (~7.5% of price); beta 2.32 |
-| Setup perspective | -48.69% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $121.16; 52w high $238.86 (-49.28%); 52w low $121.16 (+0.00%) |
+| Trend | -39.15% vs SMA200, -32.70% vs SMA50, -14.60% vs SMA20 |
+| Momentum | RSI(14) 30.2 (neutral) |
+| Volatility | ATR(14) 9.37 (~7.7% of price); beta 2.32 |
+| Setup perspective | -49.28% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | -5.6% |
-| Month | -24.6% |
-| Quarter | -42.6% |
-| Half Y | -40.7% |
-| 1Y | -29.7% |
-| YTD | -34.8% |
+| Week | -6.7% |
+| Month | -25.5% |
+| Quarter | -43.3% |
+| Half Y | -41.4% |
+| 1Y | -30.5% |
+| YTD | -35.6% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 | Revenue (ttm) | $361.81B | Revenue growth 103.20% y/y |
 | Profitability | Gross 74.92%, operating 66.08%, net 62.53% | ROA 56.04%, ROE 117.36% |
 | Balance sheet | Cash $76.73B, debt $38.71B | Current ratio 4.08, debt/equity 14.52 |
-| Valuation | P/E 13.16, forward P/E 7.37, P/S 8.13, P/B 11.06 | EV/Sales 8.10, EV/EBITDA 12.04 |
+| Valuation | P/E 13.02, forward P/E 7.29, P/S 8.04, P/B 10.93 | EV/Sales 8.10, EV/EBITDA 12.04 |
 | Growth expectations | Earnings growth 107.70%, EPS q/q 104.60% | Analyst mean target $232.07 (58 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 | NORGES BANK | 325,951,734 | 1.36% | 2026-06-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 2.32, ATR 7.5% of price, short float 1.44%. Size positions accordingly.
+- **Volatility risk:** Beta 2.32, ATR 7.7% of price, short float 1.44%. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
@@ -111,21 +111,21 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $122.56 | EV/Sales | 8.10 |
-| Market cap | $2.94T | EV/EBITDA | 12.04 |
+| Price | $121.16 | EV/Sales | 8.10 |
+| Market cap | $2.91T | EV/EBITDA | 12.04 |
 | Beta | 2.32 | Gross margin | 74.92% |
-| RSI(14) | 30.7 | Operating margin | 66.08% |
-| ATR(14) | 9.20 | Profit margin | 62.53% |
-| SMA20 dist | -13.66% | ROA | 56.04% |
-| SMA50 dist | -31.93% | ROE | 117.36% |
-| SMA200 dist | -38.45% | Revenue (ttm) | $361.81B |
+| RSI(14) | 30.2 | Operating margin | 66.08% |
+| ATR(14) | 9.37 | Profit margin | 62.53% |
+| SMA20 dist | -14.60% | ROA | 56.04% |
+| SMA50 dist | -32.70% | ROE | 117.36% |
+| SMA200 dist | -39.15% | Revenue (ttm) | $361.81B |
 | 52W high | $238.86 | Revenue growth y/y | 103.20% |
-| 52W low | $122.56 | Inst. ownership | 71.96% |
-| P/E (ttm) | 13.16 | Insider ownership | 4.05% |
-| Forward P/E | 7.37 | Short float | 1.44% |
+| 52W low | $121.16 | Inst. ownership | 71.96% |
+| P/E (ttm) | 13.02 | Insider ownership | 4.05% |
+| Forward P/E | 7.29 | Short float | 1.44% |
 | PEG (trailing) | — | Avg volume | 211,879,869 |
-| P/S | 8.13 | Employees | 42,000 |
-| P/B | 11.06 | Analyst rec (1=buy..5=sell) | 1.7 |
+| P/S | 8.04 | Employees | 42,000 |
+| P/B | 10.93 | Analyst rec (1=buy..5=sell) | 1.7 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

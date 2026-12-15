@@ -4,8 +4,8 @@ Signed file: `NXPI.research.15.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $244.80 (2026-12-15, ~15-min delayed) |
-| Market cap | $61.70B |
+| Current price | $244.73 (2026-12-15, ~15-min delayed) |
+| Market cap | $61.68B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, strong fundamentals, value: reasonable, risk: high. |
@@ -15,10 +15,10 @@ Signed file: `NXPI.research.15.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-1.31%) with negative half-year (-18.21%). |
-| Fresh setup quality | Poor / broken | -25.53% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-1.34%) with negative half-year (-18.24%). |
+| Fresh setup quality | Poor / broken | -25.56% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 23.39%, revenue growth 19.30%. |
-| Value attractiveness | Reasonable | Forward P/E 13.34, EV/Sales 4.93. |
+| Value attractiveness | Reasonable | Forward P/E 13.33, EV/Sales 4.93. |
 | Risk level | High | Beta 1.84, ATR 5.3% of price, short float 3.20%. |
 
 **Bottom line:** Low technical momentum, strong fundamentals, value: reasonable, risk: high.
@@ -44,17 +44,17 @@ NXP Semiconductors N.V. provides semiconductor products in the United States, Ge
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $244.80; 52w high $328.75 (-25.53%); 52w low $185.18 (+32.20%) |
-| Trend | -1.31% vs SMA200, -1.54% vs SMA50, -3.60% vs SMA20 |
+| Price vs 52-week range | Close $244.73; 52w high $328.75 (-25.56%); 52w low $185.18 (+32.16%) |
+| Trend | -1.34% vs SMA200, -1.57% vs SMA50, -3.63% vs SMA20 |
 | Momentum | RSI(14) 46.1 (neutral) |
 | Volatility | ATR(14) 13.03 (~5.3% of price); beta 1.84 |
-| Setup perspective | -25.53% from 52w high — base needs to rebuild. |
+| Setup perspective | -25.56% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | -3.6% |
+| Week | -3.7% |
 | Month | -7.3% |
 | Quarter | +12.2% |
 | Half Y | -18.2% |
@@ -68,7 +68,7 @@ NXP Semiconductors N.V. provides semiconductor products in the United States, Ge
 | Revenue (ttm) | $13.80B | Revenue growth 19.30% y/y |
 | Profitability | Gross 56.46%, operating 33.84%, net 23.39% | ROA 10.82%, ROE 28.67% |
 | Balance sheet | Cash $3.94B, debt $10.98B | Current ratio 2.12, debt/equity 88.07 |
-| Valuation | P/E 19.26, forward P/E 13.34, P/S 4.47, P/B 5.10 | EV/Sales 4.93, EV/EBITDA 12.63 |
+| Valuation | P/E 19.25, forward P/E 13.33, P/S 4.47, P/B 5.10 | EV/Sales 4.93, EV/EBITDA 12.63 |
 | Growth expectations | Earnings growth 40.30%, EPS q/q 40.10% | Analyst mean target $301.25 (28 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -111,18 +111,18 @@ NXP Semiconductors N.V. provides semiconductor products in the United States, Ge
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $244.80 | EV/Sales | 4.93 |
-| Market cap | $61.70B | EV/EBITDA | 12.63 |
+| Price | $244.73 | EV/Sales | 4.93 |
+| Market cap | $61.68B | EV/EBITDA | 12.63 |
 | Beta | 1.84 | Gross margin | 56.46% |
 | RSI(14) | 46.1 | Operating margin | 33.84% |
 | ATR(14) | 13.03 | Profit margin | 23.39% |
-| SMA20 dist | -3.60% | ROA | 10.82% |
-| SMA50 dist | -1.54% | ROE | 28.67% |
-| SMA200 dist | -1.31% | Revenue (ttm) | $13.80B |
+| SMA20 dist | -3.63% | ROA | 10.82% |
+| SMA50 dist | -1.57% | ROE | 28.67% |
+| SMA200 dist | -1.34% | Revenue (ttm) | $13.80B |
 | 52W high | $328.75 | Revenue growth y/y | 19.30% |
 | 52W low | $185.18 | Inst. ownership | 101.12% |
-| P/E (ttm) | 19.26 | Insider ownership | 0.39% |
-| Forward P/E | 13.34 | Short float | 3.20% |
+| P/E (ttm) | 19.25 | Insider ownership | 0.39% |
+| Forward P/E | 13.33 | Short float | 3.20% |
 | PEG (trailing) | — | Avg volume | 4,717,066 |
 | P/S | 4.47 | Employees | 32,169 |
 | P/B | 5.10 | Analyst rec (1=buy..5=sell) | 1.9 |

@@ -4,8 +4,8 @@ Signed file: `QCOM.research.15.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $148.35 (2026-12-15, ~15-min delayed) |
-| Market cap | $158.74B |
+| Current price | $148.28 (2026-12-15, ~15-min delayed) |
+| Market cap | $158.66B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, mixed fundamentals, value: reasonable, risk: high. |
@@ -15,8 +15,8 @@ Signed file: `QCOM.research.15.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-12.98%) with negative half-year (-29.93%). |
-| Fresh setup quality | Poor / broken | -40.03% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-13.03%) with negative half-year (-29.97%). |
+| Fresh setup quality | Poor / broken | -40.06% from 52w high — base needs to rebuild. |
 | Fundamental quality | Mixed | Profit margin 31.61%, revenue growth -8.40%. |
 | Value attractiveness | Reasonable | Forward P/E 12.22, EV/Sales 3.87. |
 | Risk level | High | Beta 1.73, ATR 5.3% of price, short float 3.65%. |
@@ -44,11 +44,11 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $148.35; 52w high $247.37 (-40.03%); 52w low $122.27 (+21.34%) |
-| Trend | -12.98% vs SMA200, -11.83% vs SMA50, -7.96% vs SMA20 |
-| Momentum | RSI(14) 39.2 (neutral) |
+| Price vs 52-week range | Close $148.28; 52w high $247.37 (-40.06%); 52w low $122.27 (+21.28%) |
+| Trend | -13.03% vs SMA200, -11.88% vs SMA50, -8.00% vs SMA20 |
+| Momentum | RSI(14) 39.1 (neutral) |
 | Volatility | ATR(14) 7.90 (~5.3% of price); beta 1.73 |
-| Setup perspective | -40.03% from 52w high — base needs to rebuild. |
+| Setup perspective | -40.06% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
@@ -57,9 +57,9 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 | Week | -5.3% |
 | Month | -13.5% |
 | Quarter | -19.3% |
-| Half Y | -29.9% |
-| 1Y | -15.0% |
-| YTD | -12.4% |
+| Half Y | -30.0% |
+| 1Y | -15.1% |
+| YTD | -12.5% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -111,14 +111,14 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $148.35 | EV/Sales | 3.87 |
-| Market cap | $158.74B | EV/EBITDA | 15.73 |
+| Price | $148.28 | EV/Sales | 3.87 |
+| Market cap | $158.66B | EV/EBITDA | 15.73 |
 | Beta | 1.73 | Gross margin | 53.10% |
 | RSI(14) | 39.2 | Operating margin | 20.85% |
 | ATR(14) | 7.90 | Profit margin | 31.61% |
-| SMA20 dist | -7.96% | ROA | 10.13% |
-| SMA50 dist | -11.83% | ROE | 52.81% |
-| SMA200 dist | -12.98% | Revenue (ttm) | $43.12B |
+| SMA20 dist | -8.00% | ROA | 10.13% |
+| SMA50 dist | -11.88% | ROE | 52.81% |
+| SMA200 dist | -13.03% | Revenue (ttm) | $43.12B |
 | 52W high | $247.37 | Revenue growth y/y | -8.40% |
 | 52W low | $122.27 | Inst. ownership | 82.23% |
 | P/E (ttm) | 11.68 | Insider ownership | 0.14% |

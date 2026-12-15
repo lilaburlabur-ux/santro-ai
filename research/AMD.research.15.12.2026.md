@@ -4,8 +4,8 @@ Signed file: `AMD.research.15.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $421.69 (2026-12-15, ~15-min delayed) |
-| Market cap | $698.30B |
+| Current price | $422.07 (2026-12-15, ~15-min delayed) |
+| Market cap | $698.55B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | High technical momentum, strong fundamentals, value: fair-to-demanding, risk: high. |
@@ -15,8 +15,8 @@ Signed file: `AMD.research.15.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | High | 1Y +100.06%; price -5.87% vs SMA200. |
-| Fresh setup quality | Poor / broken | -35.07% from 52w high — base needs to rebuild. |
+| Technical momentum | High | 1Y +100.24%; price -5.78% vs SMA200. |
+| Fresh setup quality | Poor / broken | -35.01% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 16.77%, revenue growth 44.70%. |
 | Value attractiveness | Fair-to-demanding | Forward P/E 23.92, EV/Sales 14.60. |
 | Risk level | High | Beta 2.57, ATR 8.4% of price, short float 2.73%. |
@@ -44,11 +44,11 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $421.69; 52w high $649.42 (-35.07%); 52w low $190.95 (+120.84%) |
-| Trend | -5.87% vs SMA200, -16.16% vs SMA50, -5.01% vs SMA20 |
+| Price vs 52-week range | Close $422.07; 52w high $649.42 (-35.01%); 52w low $190.95 (+121.03%) |
+| Trend | -5.78% vs SMA200, -16.09% vs SMA50, -4.93% vs SMA20 |
 | Momentum | RSI(14) 44.1 (neutral) |
 | Volatility | ATR(14) 35.61 (~8.4% of price); beta 2.57 |
-| Setup perspective | -35.07% from 52w high — base needs to rebuild. |
+| Setup perspective | -35.01% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
@@ -56,10 +56,10 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 |---|---|
 | Week | +0.7% |
 | Month | -21.0% |
-| Quarter | -17.7% |
-| Half Y | -16.9% |
-| 1Y | +100.1% |
-| YTD | +88.7% |
+| Quarter | -17.6% |
+| Half Y | -16.8% |
+| 1Y | +100.2% |
+| YTD | +88.9% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 | Revenue (ttm) | $45.44B | Revenue growth 44.70% y/y |
 | Profitability | Gross 56.00%, operating 17.82%, net 16.77% | ROA 5.90%, ROE 11.96% |
 | Balance sheet | Cash $15.78B, debt $9.21B | Current ratio 2.73, debt/equity 13.47 |
-| Valuation | P/E 90.15, forward P/E 23.92, P/S 15.37, P/B 10.12 | EV/Sales 14.60, EV/EBITDA 59.54 |
+| Valuation | P/E 90.18, forward P/E 23.97, P/S 15.37, P/B 10.12 | EV/Sales 14.60, EV/EBITDA 59.54 |
 | Growth expectations | Earnings growth 93.80%, EPS q/q 95.30% | Analyst mean target $643.13 (49 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -112,18 +112,18 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $421.69 | EV/Sales | 14.60 |
-| Market cap | $698.30B | EV/EBITDA | 59.54 |
+| Price | $422.07 | EV/Sales | 14.60 |
+| Market cap | $698.55B | EV/EBITDA | 59.54 |
 | Beta | 2.57 | Gross margin | 56.00% |
 | RSI(14) | 44.1 | Operating margin | 17.82% |
 | ATR(14) | 35.61 | Profit margin | 16.77% |
-| SMA20 dist | -5.01% | ROA | 5.90% |
-| SMA50 dist | -16.16% | ROE | 11.96% |
-| SMA200 dist | -5.87% | Revenue (ttm) | $45.44B |
+| SMA20 dist | -4.93% | ROA | 5.90% |
+| SMA50 dist | -16.09% | ROE | 11.96% |
+| SMA200 dist | -5.78% | Revenue (ttm) | $45.44B |
 | 52W high | $649.42 | Revenue growth y/y | 44.70% |
 | 52W low | $190.95 | Inst. ownership | 75.38% |
-| P/E (ttm) | 90.15 | Insider ownership | 0.45% |
-| Forward P/E | 23.92 | Short float | 2.73% |
+| P/E (ttm) | 90.18 | Insider ownership | 0.45% |
+| Forward P/E | 23.97 | Short float | 2.73% |
 | PEG (trailing) | — | Avg volume | 30,309,014 |
 | P/S | 15.37 | Employees | 31,000 |
 | P/B | 10.12 | Analyst rec (1=buy..5=sell) | 1.3 |

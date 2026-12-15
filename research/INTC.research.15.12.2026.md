@@ -4,8 +4,8 @@ Signed file: `INTC.research.15.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $51.98 (2026-12-15, ~15-min delayed) |
-| Market cap | $276.26B |
+| Current price | $51.99 (2026-12-15, ~15-min delayed) |
+| Market cap | $276.35B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, weak fundamentals, value: fair-to-demanding, risk: high. |
@@ -15,10 +15,10 @@ Signed file: `INTC.research.15.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-41.20%) with negative half-year (-55.59%). |
-| Fresh setup quality | Poor / broken | -63.12% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-41.18%) with negative half-year (-55.58%). |
+| Fresh setup quality | Poor / broken | -63.11% from 52w high — base needs to rebuild. |
 | Fundamental quality | Weak | Negative profit margin (-20.09%). |
-| Value attractiveness | Fair-to-demanding | Forward P/E 29.02, EV/Sales 4.82. |
+| Value attractiveness | Fair-to-demanding | Forward P/E 29.03, EV/Sales 4.82. |
 | Risk level | High | Beta 2.44, ATR 8.0% of price, short float 3.37%. |
 
 **Bottom line:** Low technical momentum, weak fundamentals, value: fair-to-demanding, risk: high.
@@ -44,19 +44,19 @@ Intel Corporation designs, develops, manufactures, markets, sells, and services 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $51.98; 52w high $140.94 (-63.12%); 52w low $36.05 (+44.18%) |
-| Trend | -41.20% vs SMA200, -27.46% vs SMA50, -7.78% vs SMA20 |
-| Momentum | RSI(14) 38.1 (neutral) |
+| Price vs 52-week range | Close $51.99; 52w high $140.94 (-63.11%); 52w low $36.05 (+44.23%) |
+| Trend | -41.18% vs SMA200, -27.43% vs SMA50, -7.75% vs SMA20 |
+| Momentum | RSI(14) 38.2 (neutral) |
 | Volatility | ATR(14) 4.15 (~8.0% of price); beta 2.44 |
-| Setup perspective | -63.12% from 52w high — base needs to rebuild. |
+| Setup perspective | -63.11% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
 | Week | -6.1% |
-| Month | -12.9% |
-| Quarter | -48.6% |
+| Month | -12.8% |
+| Quarter | -48.5% |
 | Half Y | -55.6% |
 | 1Y | +37.5% |
 | YTD | +32.0% |
@@ -68,7 +68,7 @@ Intel Corporation designs, develops, manufactures, markets, sells, and services 
 | Revenue (ttm) | $59.89B | Revenue growth 20.90% y/y |
 | Profitability | Gross 40.15%, operating 10.32%, net -20.09% | ROA 1.78%, ROE -9.62% |
 | Balance sheet | Cash $54.00B, debt $50.13B | Current ratio 2.21, debt/equity 38.11 |
-| Valuation | P/E —, forward P/E 29.02, P/S 4.61, P/B 2.40 | EV/Sales 4.82, EV/EBITDA 15.07 |
+| Valuation | P/E —, forward P/E 29.03, P/S 4.61, P/B 2.40 | EV/Sales 4.82, EV/EBITDA 15.07 |
 | Growth expectations | Earnings growth -32.70%, EPS q/q -18.30% | Analyst mean target $88.24 (42 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ Intel Corporation designs, develops, manufactures, markets, sells, and services 
 | Softbank Group Corporation | 86,956,522 | 1.64% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Valuation risk:** Forward P/E 29.02, EV/Sales 4.82. Multiple compression is the main downside if growth disappoints.
+- **Valuation risk:** Forward P/E 29.03, EV/Sales 4.82. Multiple compression is the main downside if growth disappoints.
 - **Volatility risk:** Beta 2.44, ATR 8.0% of price, short float 3.37%. Size positions accordingly.
 - **Profitability risk:** trailing margins are negative; not yet a proven compounding earnings story.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
@@ -113,18 +113,18 @@ Intel Corporation designs, develops, manufactures, markets, sells, and services 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $51.98 | EV/Sales | 4.82 |
-| Market cap | $276.26B | EV/EBITDA | 15.07 |
+| Price | $51.99 | EV/Sales | 4.82 |
+| Market cap | $276.35B | EV/EBITDA | 15.07 |
 | Beta | 2.44 | Gross margin | 40.15% |
 | RSI(14) | 38.1 | Operating margin | 10.32% |
 | ATR(14) | 4.15 | Profit margin | -20.09% |
-| SMA20 dist | -7.78% | ROA | 1.78% |
-| SMA50 dist | -27.46% | ROE | -9.62% |
-| SMA200 dist | -41.20% | Revenue (ttm) | $59.89B |
+| SMA20 dist | -7.75% | ROA | 1.78% |
+| SMA50 dist | -27.43% | ROE | -9.62% |
+| SMA200 dist | -41.18% | Revenue (ttm) | $59.89B |
 | 52W high | $140.94 | Revenue growth y/y | 20.90% |
 | 52W low | $36.05 | Inst. ownership | 69.12% |
 | P/E (ttm) | — | Insider ownership | 12.91% |
-| Forward P/E | 29.02 | Short float | 3.37% |
+| Forward P/E | 29.03 | Short float | 3.37% |
 | PEG (trailing) | — | Avg volume | 120,924,847 |
 | P/S | 4.61 | Employees | 81,100 |
 | P/B | 2.40 | Analyst rec (1=buy..5=sell) | 2.5 |

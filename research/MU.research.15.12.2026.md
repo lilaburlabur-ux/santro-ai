@@ -4,8 +4,8 @@ Signed file: `MU.research.15.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $755.77 (2026-12-15, ~15-min delayed) |
-| Market cap | $857.75B |
+| Current price | $755.83 (2026-12-15, ~15-min delayed) |
+| Market cap | $857.82B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | High technical momentum, strong fundamentals, value: reasonable, risk: high. |
@@ -15,7 +15,7 @@ Signed file: `MU.research.15.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | High | 1Y +213.77%; price -5.04% vs SMA200. |
+| Technical momentum | High | 1Y +213.80%; price -5.03% vs SMA200. |
 | Fresh setup quality | Poor / broken | -37.70% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 63.80%, revenue growth 379.30%. |
 | Value attractiveness | Reasonable | Forward P/E 3.71, EV/Sales 6.00. |
@@ -44,8 +44,8 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $755.77; 52w high $1,213.18 (-37.70%); 52w low $225.26 (+235.50%) |
-| Trend | -5.04% vs SMA200, -6.24% vs SMA50, +8.26% vs SMA20 |
+| Price vs 52-week range | Close $755.83; 52w high $1,213.18 (-37.70%); 52w low $225.26 (+235.53%) |
+| Trend | -5.03% vs SMA200, -6.24% vs SMA50, +8.27% vs SMA20 |
 | Momentum | RSI(14) 51.6 (neutral) |
 | Volatility | ATR(14) 61.10 (~8.1% of price); beta 2.46 |
 | Setup perspective | -37.70% from 52w high — base needs to rebuild. |
@@ -111,14 +111,14 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $755.77 | EV/Sales | 6.00 |
-| Market cap | $857.75B | EV/EBITDA | 7.34 |
+| Price | $755.83 | EV/Sales | 6.00 |
+| Market cap | $857.82B | EV/EBITDA | 7.34 |
 | Beta | 2.46 | Gross margin | 80.72% |
 | RSI(14) | 51.6 | Operating margin | 74.59% |
 | ATR(14) | 61.10 | Profit margin | 63.80% |
-| SMA20 dist | +8.26% | ROA | 44.56% |
+| SMA20 dist | +8.27% | ROA | 44.56% |
 | SMA50 dist | -6.24% | ROE | 88.26% |
-| SMA200 dist | -5.04% | Revenue (ttm) | $133.19B |
+| SMA200 dist | -5.03% | Revenue (ttm) | $133.19B |
 | 52W high | $1,213.18 | Revenue growth y/y | 379.30% |
 | 52W low | $225.26 | Inst. ownership | 70.56% |
 | P/E (ttm) | 10.17 | Insider ownership | 0.24% |

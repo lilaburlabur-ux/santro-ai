@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-15T12:45:07+00:00",
+  "as_of": "2026-12-15T13:00:14+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -11,16 +11,16 @@
    "rank": 1,
    "ticker": "NET",
    "company": "Cloudflare Inc",
-   "move_pct": 6.89,
-   "price": 332.99,
+   "move_pct": 7.53,
+   "price": 335.0,
    "volume": 7628000,
    "volume_vs_avg": "~1.4x",
-   "heat_score": 46,
+   "heat_score": 49,
    "direction": "up",
-   "why": "NET Stock Jumps on Cloudflare's $8.6B AI Deal: Can Growth Justify 43x Sales?",
+   "why": "Premarket movers: Oracle rises; Kodak, Cloudflare and Dave & Buster\u2019s jump",
    "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/technology/ai/articles/net-stock-jumps-cloudflares-8-110706879.html",
-   "published": "2026-12-15T11:07:06+00:00",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-oracle-rises-kodak-122702690.html",
+   "published": "2026-12-15T12:27:02+00:00",
    "sector": "Cybersecurity"
   }
  ]

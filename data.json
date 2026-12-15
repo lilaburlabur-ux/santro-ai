@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-15T10:01:40+00:00",
-  "as_of_local": "2026-12-15 10:01:40 UTC",
+  "as_of_utc": "2026-12-15T10:06:52+00:00",
+  "as_of_local": "2026-12-15 10:06:52 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -125,12 +125,6 @@
       "market_cap": 676094286570.5,
       "headlines": [
         {
-          "title": "AMD just delivered a massive AI demand signal, not unlike Broadcom",
-          "url": "https://finance.yahoo.com/markets/article/amd-just-delivered-a-massive-ai-demand-signal-not-unlike-broadcom-180056253.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-14T18:00:56Z"
-        },
-        {
           "title": "Oracle's next move could rattle more than its own stock",
           "url": "https://finance.yahoo.com/markets/stocks/articles/oracles-next-move-could-rattle-030300460.html",
           "publisher": "TheStreet",
@@ -141,6 +135,12 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/bloom-energy-draws-fresh-institutional-012249308.html",
           "publisher": "Simply Wall St.",
           "published": "2026-12-15T01:22:49Z"
+        },
+        {
+          "title": "AMD vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy for 2027?",
+          "url": "https://finance.yahoo.com/technology/ai/articles/amd-vs-broadcom-artificial-intelligence-010102120.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-15T01:01:02Z"
         }
       ]
     },
@@ -401,8 +401,8 @@
     {
       "symbol": "DRAM",
       "name": "Roundhill Memory ETF",
-      "price": 39.39,
-      "change_pct": -2.38,
+      "price": null,
+      "change_pct": 0.0,
       "holdings": [
         {
           "symbol": "MU",
@@ -491,8 +491,8 @@
   "etf": {
     "symbol": "DRAM",
     "name": "Roundhill Memory ETF",
-    "price": 39.39,
-    "change_pct": -2.38,
+    "price": null,
+    "change_pct": 0.0,
     "holdings": [
       {
         "symbol": "MU",
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 44877.01,
-      "change_pct": -1.79
+      "price": 45023.75,
+      "change_pct": -1.47
     },
     {
       "label": "Gold",
-      "price": 3726.6,
-      "change_pct": 1.0
+      "price": 3724.6,
+      "change_pct": 0.95
     },
     {
       "label": "Nasdaq100",

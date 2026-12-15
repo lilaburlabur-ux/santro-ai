@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-15T12:39:15+00:00",
-  "as_of_local": "2026-12-15 12:39:15 UTC",
+  "as_of_utc": "2026-12-15T12:44:41+00:00",
+  "as_of_local": "2026-12-15 12:44:41 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "SYNA"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -69,6 +71,12 @@
       "market_cap": 1661796005295.0605,
       "headlines": [
         {
+          "title": "Is The Whole Stock Market Falling, Or Seven Giants?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/whole-stock-market-falling-seven-122347980.html",
+          "publisher": "Trefis",
+          "published": "2026-12-15T12:23:47Z"
+        },
+        {
           "title": "NVIDIA Is Down This Week as Broadcom Gains. Is the AI Leadership Changing Hands?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-down-week-broadcom-gains-121752791.html",
           "publisher": "24/7 Wall St.",
@@ -79,12 +87,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-micron-lead-wall-streets-113535240.html",
           "publisher": "GuruFocus.com",
           "published": "2026-12-15T11:35:35Z"
-        },
-        {
-          "title": "Broadcom Has Just Piled More Misery on Nvidia Stock Investors",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-just-piled-more-misery-092202511.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-15T09:22:02Z"
         }
       ]
     },
@@ -341,34 +343,6 @@
       ]
     },
     {
-      "symbol": "SYNA",
-      "name": "Synaptics",
-      "price": 116.0,
-      "previous_close": 116.52,
-      "change_pct": -0.45,
-      "market_cap": 4608507856.0,
-      "headlines": [
-        {
-          "title": "onsemi Sees AI Data Center Revenue Doubling in 2027 as Industrial Demand Improves",
-          "url": "https://finance.yahoo.com/technology/ai/articles/onsemi-sees-ai-data-center-131314669.html",
-          "publisher": "MarketBeat",
-          "published": "2026-12-09T13:13:14Z"
-        },
-        {
-          "title": "This Overlooked Technology Stock Could Deliver Surprising Growth Through 2030",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/overlooked-technology-stock-could-deliver-180313265.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-03T18:03:13Z"
-        },
-        {
-          "title": "Oil And Natural Gas (NSEI:ONGC) Stock Fair Value Edges Lower On Mixed Analyst Views",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/oil-natural-gas-nsei-ongc-232246901.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-02T23:22:46Z"
-        }
-      ]
-    },
-    {
       "symbol": "CEVA",
       "name": "CEVA",
       "price": 24.51,
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 45662.52,
-      "change_pct": -0.07
+      "price": 45810.08,
+      "change_pct": 0.25
     },
     {
       "label": "Gold",
-      "price": 3725.3,
-      "change_pct": 0.97
+      "price": 3728.9,
+      "change_pct": 1.07
     },
     {
       "label": "Nasdaq100",

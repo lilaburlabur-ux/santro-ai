@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-15T22:19:48+00:00",
+  "as_of": "2026-12-15T22:34:56+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -11,8 +11,8 @@
    "rank": 1,
    "ticker": "NET",
    "company": "Cloudflare Inc",
-   "move_pct": 10.51,
-   "price": 344.28,
+   "move_pct": 10.44,
+   "price": 344.05,
    "volume": 12162777,
    "volume_vs_avg": "~2x",
    "heat_score": 73,
@@ -20,18 +20,18 @@
    "why": "Dow Jones Futures: Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise",
    "catalyst_type": "momentum_narrative",
    "source_url": "https://finance.yahoo.com/m/b6d32695-5725-3fdd-affc-b5d61500670b/dow-jones-futures%3A-dow%2C.html",
-   "published": "2026-12-15T21:49:02+00:00",
+   "published": "2026-12-15T22:00:40+00:00",
    "sector": "Cybersecurity"
   },
   {
    "rank": 2,
    "ticker": "ORCL",
    "company": "Oracle Corp",
-   "move_pct": 9.22,
-   "price": 107.69,
+   "move_pct": 8.77,
+   "price": 107.25,
    "volume": 97704234,
    "volume_vs_avg": "~3x",
-   "heat_score": 70,
+   "heat_score": 68,
    "direction": "up",
    "why": "What Will the AI Trade Look Like in 2027? Oracle Offers Clues",
    "catalyst_type": "momentum_narrative",
@@ -49,10 +49,10 @@
    "volume_vs_avg": "~1.2x",
    "heat_score": 44,
    "direction": "up",
-   "why": "Datadog Stocks Jump 5.95% as Software Rebound Extends Into a Second Day",
+   "why": "Datadog Insider Sold Shares Worth $2,031,521, According to a Recent SEC Filing",
    "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/datadog-stocks-jump-5-95-195045651.html",
-   "published": "2026-12-15T19:50:45+00:00",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/datadog-insider-sold-shares-worth-220224868.html",
+   "published": "2026-12-15T22:02:24+00:00",
    "sector": "AI Applications & Data Software"
   }
  ]

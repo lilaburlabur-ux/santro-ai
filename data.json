@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-15T03:07:06+00:00",
-  "as_of_local": "2026-12-15 03:07:06 UTC",
+  "as_of_utc": "2026-12-15T03:22:04+00:00",
+  "as_of_local": "2026-12-15 03:22:04 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "ARM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -103,16 +105,16 @@
           "published": "2026-12-14T13:55:58Z"
         },
         {
+          "title": "Oracle's next move could rattle more than its own stock",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/oracles-next-move-could-rattle-030300460.html",
+          "publisher": "TheStreet",
+          "published": "2026-12-15T03:03:00Z"
+        },
+        {
           "title": "Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings",
           "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp500-nasdaq/?src=A00220&yptr=yahoo",
           "publisher": "Investor's Business Daily",
           "published": "2026-12-15T01:47:20Z"
-        },
-        {
-          "title": "SK Hynix Reportedly Plans a Chip Plant in Ohio. Here's My Take on Micron Stock Now.",
-          "url": "https://finance.yahoo.com/technology/articles/sk-hynix-reportedly-plans-chip-010102780.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-15T01:01:02Z"
         }
       ]
     },
@@ -131,16 +133,16 @@
           "published": "2026-12-14T18:00:56Z"
         },
         {
+          "title": "Oracle's next move could rattle more than its own stock",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/oracles-next-move-could-rattle-030300460.html",
+          "publisher": "TheStreet",
+          "published": "2026-12-15T03:03:00Z"
+        },
+        {
           "title": "Bloom Energy (BE) Draws Fresh Institutional Attention As AI Data Center Power Theme Builds",
           "url": "https://finance.yahoo.com/technology/ai/articles/bloom-energy-draws-fresh-institutional-012249308.html",
           "publisher": "Simply Wall St.",
           "published": "2026-12-15T01:22:49Z"
-        },
-        {
-          "title": "AMD vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy for 2027?",
-          "url": "https://finance.yahoo.com/technology/ai/articles/amd-vs-broadcom-artificial-intelligence-010102120.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-15T01:01:02Z"
         }
       ]
     },
@@ -169,34 +171,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-bought-11-195706657.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-14T19:57:06Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ARM",
-      "name": "Arm Holdings",
-      "price": 151.9,
-      "previous_close": 156.95,
-      "change_pct": -3.22,
-      "market_cap": 162532993469.23828,
-      "headlines": [
-        {
-          "title": "Happy Holidays! Fuel prices are diving \u2014 for now",
-          "url": "https://finance.yahoo.com/energy/articles/happy-holidays-fuel-prices-diving-163300513.html",
-          "publisher": "TheStreet",
-          "published": "2026-12-13T16:33:00Z"
-        },
-        {
-          "title": "\u201cSoftBank Is Their Own Lehman,\u201d per the RiskReversal Pod. Arm Holders Own the Fallout",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/softbank-own-lehman-per-riskreversal-041844318.html",
-          "publisher": "TIKR",
-          "published": "2026-12-12T04:18:44Z"
-        },
-        {
-          "title": "Intel Stock And Two AI Chip Names Facing Export Control Pressure",
-          "url": "https://finance.yahoo.com/technology/ai/articles/intel-stock-two-ai-chip-111351747.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-11T11:13:51Z"
         }
       ]
     },
@@ -418,8 +392,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": -3.95,
-          "price": 1144000.0,
+          "change_pct": -4.7,
+          "price": 1135000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +401,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": -1.71,
-          "price": 172500.0,
+          "change_pct": -2.28,
+          "price": 171500.0,
           "currency": "KRW"
         },
         {
@@ -472,8 +446,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": -2.62,
-          "price": 279.0,
+          "change_pct": -3.32,
+          "price": 277.0,
           "currency": "TWD"
         },
         {
@@ -481,8 +455,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": -2.07,
-          "price": 94.4,
+          "change_pct": -2.8,
+          "price": 93.7,
           "currency": "TWD"
         }
       ]
@@ -508,8 +482,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": -3.95,
-        "price": 1144000.0,
+        "change_pct": -4.7,
+        "price": 1135000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +491,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": -1.71,
-        "price": 172500.0,
+        "change_pct": -2.28,
+        "price": 171500.0,
         "currency": "KRW"
       },
       {
@@ -562,8 +536,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": -2.62,
-        "price": 279.0,
+        "change_pct": -3.32,
+        "price": 277.0,
         "currency": "TWD"
       },
       {
@@ -571,8 +545,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": -2.07,
-        "price": 94.4,
+        "change_pct": -2.8,
+        "price": 93.7,
         "currency": "TWD"
       }
     ]
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 45302.91,
-      "change_pct": -4.8
+      "price": 45317.53,
+      "change_pct": -4.77
     },
     {
       "label": "Gold",
-      "price": 3711.6,
-      "change_pct": -0.86
+      "price": 3715.9,
+      "change_pct": -0.74
     },
     {
       "label": "Nasdaq100",

@@ -4,8 +4,8 @@ Signed file: `AVGO.research.15.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $356.42 (2026-12-15, ~15-min delayed) |
-| Market cap | $1.70T |
+| Current price | $349.95 (2026-12-15, ~15-min delayed) |
+| Market cap | $1.67T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, strong fundamentals, value: reasonable, risk: high. |
@@ -15,11 +15,11 @@ Signed file: `AVGO.research.15.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-2.79%) with negative half-year (-5.06%). |
-| Fresh setup quality | Poor / broken | -25.74% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-4.54%) with negative half-year (-6.79%). |
+| Fresh setup quality | Poor / broken | -27.08% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 42.68%, revenue growth 96.70%. |
-| Value attractiveness | Reasonable | Forward P/E 11.60, EV/Sales 15.88. |
-| Risk level | High | Beta 1.50, ATR 5.2% of price, short float 1.29%. |
+| Value attractiveness | Reasonable | Forward P/E 11.39, EV/Sales 15.88. |
+| Risk level | High | Beta 1.50, ATR 5.3% of price, short float 1.29%. |
 
 **Bottom line:** Low technical momentum, strong fundamentals, value: reasonable, risk: high.
 
@@ -37,29 +37,29 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Headline | Source | Date |
 |---|---|---|
 | Chip stocks attempt comeback as Oracle earnings beat lifts AI trade | Yahoo Finance | 2026-12-15 |
+| Marvell’s (MRVL) Growth Has More Room to Run | TipRanks | 2026-12-15 |
+| Prediction: This Will Be Broadcom's Stock Price at the End of 2027 | Motley Fool | 2026-12-15 |
 | Is Broadcom a Smarter AI Chip Bet Than Nvidia Right Now? | Motley Fool | 2026-12-15 |
-| AMD Is Up 97% This Year but Has Tumbled 21% in the Past Month. Can AMD Stock Climb to $500 Before the End of 2027? | 24/7 Wall St. | 2026-12-15 |
-| WSJ Says Retirees Are 60% in Stocks. It’s Really a Handful of Tech Giants, and 4 of Them Are in Bear Markets | 24/7 Wall St. | 2026-12-15 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $356.42; 52w high $479.94 (-25.74%); 52w low $291.53 (+22.26%) |
-| Trend | -2.79% vs SMA200, +6.60% vs SMA50, +8.68% vs SMA20 |
-| Momentum | RSI(14) 58.8 (neutral) |
-| Volatility | ATR(14) 18.62 (~5.2% of price); beta 1.50 |
-| Setup perspective | -25.74% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $349.95; 52w high $479.94 (-27.08%); 52w low $291.53 (+20.04%) |
+| Trend | -4.54% vs SMA200, +4.71% vs SMA50, +6.81% vs SMA20 |
+| Momentum | RSI(14) 57.0 (neutral) |
+| Volatility | ATR(14) 18.62 (~5.3% of price); beta 1.50 |
+| Setup perspective | -27.08% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +14.2% |
-| Month | +2.7% |
-| Quarter | +5.2% |
-| Half Y | -5.1% |
-| 1Y | -0.2% |
-| YTD | +3.1% |
+| Week | +12.1% |
+| Month | +0.8% |
+| Quarter | +3.3% |
+| Half Y | -6.8% |
+| 1Y | -2.0% |
+| YTD | +1.2% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Revenue (ttm) | $106.53B | Revenue growth 96.70% y/y |
 | Profitability | Gross 74.15%, operating 51.74%, net 42.68% | ROA 18.41%, ROE 46.92% |
 | Balance sheet | Cash $28.62B, debt $57.22B | Current ratio 2.94, debt/equity 50.87 |
-| Valuation | P/E 38.28, forward P/E 11.60, P/S 15.97, P/B 15.14 | EV/Sales 15.88, EV/EBITDA 26.49 |
+| Valuation | P/E 37.59, forward P/E 11.39, P/S 15.68, P/B 14.87 | EV/Sales 15.88, EV/EBITDA 26.49 |
 | Growth expectations | Earnings growth 84.60%, EPS q/q 84.50% | Analyst mean target $502.07 (47 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Capital International Investors | 82,221,573 | 1.72% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 1.50, ATR 5.2% of price, short float 1.29%. Size positions accordingly.
+- **Volatility risk:** Beta 1.50, ATR 5.3% of price, short float 1.29%. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
@@ -111,21 +111,21 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $356.42 | EV/Sales | 15.88 |
-| Market cap | $1.70T | EV/EBITDA | 26.49 |
+| Price | $349.95 | EV/Sales | 15.88 |
+| Market cap | $1.67T | EV/EBITDA | 26.49 |
 | Beta | 1.50 | Gross margin | 74.15% |
-| RSI(14) | 58.8 | Operating margin | 51.74% |
+| RSI(14) | 57.0 | Operating margin | 51.74% |
 | ATR(14) | 18.62 | Profit margin | 42.68% |
-| SMA20 dist | +8.68% | ROA | 18.41% |
-| SMA50 dist | +6.60% | ROE | 46.92% |
-| SMA200 dist | -2.79% | Revenue (ttm) | $106.53B |
+| SMA20 dist | +6.81% | ROA | 18.41% |
+| SMA50 dist | +4.71% | ROE | 46.92% |
+| SMA200 dist | -4.54% | Revenue (ttm) | $106.53B |
 | 52W high | $479.94 | Revenue growth y/y | 96.70% |
 | 52W low | $291.53 | Inst. ownership | 79.74% |
-| P/E (ttm) | 38.28 | Insider ownership | 1.96% |
-| Forward P/E | 11.60 | Short float | 1.29% |
+| P/E (ttm) | 37.59 | Insider ownership | 1.96% |
+| Forward P/E | 11.39 | Short float | 1.29% |
 | PEG (trailing) | — | Avg volume | 27,407,577 |
-| P/S | 15.97 | Employees | 0 |
-| P/B | 15.14 | Analyst rec (1=buy..5=sell) | 1.3 |
+| P/S | 15.68 | Employees | 0 |
+| P/B | 14.87 | Analyst rec (1=buy..5=sell) | 1.3 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

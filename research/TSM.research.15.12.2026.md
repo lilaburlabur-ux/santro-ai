@@ -4,8 +4,8 @@ Signed file: `TSM.research.15.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $319.71 (2026-12-15, ~15-min delayed) |
-| Market cap | $1.66T |
+| Current price | $317.41 (2026-12-15, ~15-min delayed) |
+| Market cap | $1.65T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, strong fundamentals, value: reasonable, risk: high. |
@@ -15,10 +15,10 @@ Signed file: `TSM.research.15.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-20.01%) with negative half-year (-24.50%). |
-| Fresh setup quality | Poor / broken | -33.99% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-20.58%) with negative half-year (-25.03%). |
+| Fresh setup quality | Poor / broken | -34.46% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 51.12%, revenue growth 50.90%. |
-| Value attractiveness | Reasonable | Forward P/E 13.65, EV/Sales 2.12. |
+| Value attractiveness | Reasonable | Forward P/E 13.56, EV/Sales 2.12. |
 | Risk level | High | Beta 1.24, ATR 5.3% of price, short float 0.67%. |
 
 **Bottom line:** Low technical momentum, strong fundamentals, value: reasonable, risk: high.
@@ -36,30 +36,30 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 
 | Headline | Source | Date |
 |---|---|---|
+| Taiwan Semiconductor Manufacturing (TSM) Hits Record 74% Foundry Share On AI Demand | Simply Wall St. | 2026-12-15 |
+| Beyond Big Tech: Investment Opportunities for 2027 | Zacks | 2026-12-15 |
 | TSMC Stocks Fall 1.21% as Nvidia China Shipment Report Hits Taiwan Chip Shares | GuruFocus.com | 2026-12-15 |
 | Not Nvidia. Not Broadcom. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Chip Stock Through 2030, It Would Be This One. | Motley Fool | 2026-12-15 |
-| GlobalFoundries Is Down 61% From Its May High. Will $34 Hold? | TIKR | 2026-12-15 |
-| Is Taiwan Semiconductor Manufacturing (TSM) Undervalued After Record November Revenue? | Simply Wall St. | 2026-12-15 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $319.71; 52w high $484.29 (-33.98%); 52w low $273.95 (+16.71%) |
-| Trend | -20.00% vs SMA200, -17.95% vs SMA50, -8.01% vs SMA20 |
-| Momentum | RSI(14) 36.9 (neutral) |
+| Price vs 52-week range | Close $317.41; 52w high $484.29 (-34.46%); 52w low $273.95 (+15.87%) |
+| Trend | -20.58% vs SMA200, -18.53% vs SMA50, -8.64% vs SMA20 |
+| Momentum | RSI(14) 36.3 (neutral) |
 | Volatility | ATR(14) 16.86 (~5.3% of price); beta 1.24 |
-| Setup perspective | -33.99% from 52w high — base needs to rebuild. |
+| Setup perspective | -34.46% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | -5.0% |
-| Month | -19.6% |
-| Quarter | -23.2% |
-| Half Y | -24.5% |
-| 1Y | +10.7% |
-| YTD | +1.1% |
+| Week | -5.7% |
+| Month | -20.1% |
+| Quarter | -23.8% |
+| Half Y | -25.0% |
+| 1Y | +9.9% |
+| YTD | +0.4% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 | Revenue (ttm) | $4.94T | Revenue growth 50.90% y/y |
 | Profitability | Gross 65.85%, operating 57.96%, net 51.12% | ROA 20.58%, ROE 41.86% |
 | Balance sheet | Cash $4.02T, debt $1.07T | Current ratio 2.58, debt/equity 15.19 |
-| Valuation | P/E 20.72, forward P/E 13.65, P/S 0.34, P/B 61.40 | EV/Sales 2.12, EV/EBITDA 2.92 |
+| Valuation | P/E 20.57, forward P/E 13.56, P/S 0.33, P/B 60.97 | EV/Sales 2.12, EV/EBITDA 2.92 |
 | Growth expectations | Earnings growth 68.70%, EPS q/q 68.70% | Analyst mean target $590.09 (20 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -111,21 +111,21 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $319.71 | EV/Sales | 2.12 |
-| Market cap | $1.66T | EV/EBITDA | 2.92 |
+| Price | $317.41 | EV/Sales | 2.12 |
+| Market cap | $1.65T | EV/EBITDA | 2.92 |
 | Beta | 1.24 | Gross margin | 65.85% |
-| RSI(14) | 36.9 | Operating margin | 57.96% |
+| RSI(14) | 36.3 | Operating margin | 57.96% |
 | ATR(14) | 16.86 | Profit margin | 51.12% |
-| SMA20 dist | -8.01% | ROA | 20.58% |
-| SMA50 dist | -17.95% | ROE | 41.86% |
-| SMA200 dist | -20.00% | Revenue (ttm) | $4.94T |
+| SMA20 dist | -8.64% | ROA | 20.58% |
+| SMA50 dist | -18.53% | ROE | 41.86% |
+| SMA200 dist | -20.58% | Revenue (ttm) | $4.94T |
 | 52W high | $484.29 | Revenue growth y/y | 50.90% |
 | 52W low | $273.95 | Inst. ownership | 15.42% |
-| P/E (ttm) | 20.72 | Insider ownership | 0.02% |
-| Forward P/E | 13.65 | Short float | 0.67% |
+| P/E (ttm) | 20.57 | Insider ownership | 0.02% |
+| Forward P/E | 13.56 | Short float | 0.67% |
 | PEG (trailing) | — | Avg volume | 14,140,969 |
-| P/S | 0.34 | Employees | 76,907 |
-| P/B | 61.40 | Analyst rec (1=buy..5=sell) | 1.4 |
+| P/S | 0.33 | Employees | 76,907 |
+| P/B | 60.97 | Analyst rec (1=buy..5=sell) | 1.4 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

@@ -4,7 +4,7 @@ Signed file: `SYNA.research.15.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $116.65 (2026-12-15, ~15-min delayed) |
+| Current price | $116.57 (2026-12-15, ~15-min delayed) |
 | Market cap | $4.63B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
@@ -15,10 +15,10 @@ Signed file: `SYNA.research.15.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Moderate | 1Y +50.66%; price +8.41% vs SMA200. |
-| Fresh setup quality | Moderate / wait | -20.95% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | Moderate | 1Y +50.55%; price +8.34% vs SMA200. |
+| Fresh setup quality | Moderate / wait | -21.01% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Weak | Negative profit margin (-40.70%). |
-| Value attractiveness | Reasonable | Forward P/E 17.93, EV/Sales 4.27. |
+| Value attractiveness | Reasonable | Forward P/E 17.92, EV/Sales 4.27. |
 | Risk level | High | Beta 2.00, ATR 1.0% of price, short float 18.35%. |
 
 **Bottom line:** Moderate technical momentum, weak fundamentals, value: reasonable, risk: high.
@@ -44,22 +44,22 @@ Synaptics Incorporated develops, markets, and sells semiconductor products world
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $116.65; 52w high $147.57 (-20.95%); 52w low $65.08 (+79.25%) |
-| Trend | +8.41% vs SMA200, -0.54% vs SMA50, +0.22% vs SMA20 |
-| Momentum | RSI(14) 53.0 (neutral) |
+| Price vs 52-week range | Close $116.57; 52w high $147.57 (-21.01%); 52w low $65.08 (+79.12%) |
+| Trend | +8.34% vs SMA200, -0.61% vs SMA50, +0.15% vs SMA20 |
+| Momentum | RSI(14) 52.5 (neutral) |
 | Volatility | ATR(14) 1.15 (~1.0% of price); beta 2.00 |
-| Setup perspective | -20.95% from 52w high; no clean fresh pivot by default. |
+| Setup perspective | -21.01% from 52w high; no clean fresh pivot by default. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +0.8% |
+| Week | +0.7% |
 | Month | -1.3% |
-| Quarter | +30.7% |
+| Quarter | +30.6% |
 | Half Y | -13.6% |
-| 1Y | +50.7% |
-| YTD | +54.0% |
+| 1Y | +50.5% |
+| YTD | +53.9% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Synaptics Incorporated develops, markets, and sells semiconductor products world
 | Revenue (ttm) | $1.20B | Revenue growth 0.50% y/y |
 | Profitability | Gross 45.98%, operating -2.90%, net -40.70% | ROA -0.94%, ROE -42.09% |
 | Balance sheet | Cash $367.70M, debt $877.00M | Current ratio 1.15, debt/equity 95.54 |
-| Valuation | P/E —, forward P/E 17.93, P/S 3.87, P/B 5.05 | EV/Sales 4.27, EV/EBITDA 51.18 |
+| Valuation | P/E —, forward P/E 17.92, P/S 3.86, P/B 5.04 | EV/Sales 4.27, EV/EBITDA 51.18 |
 | Growth expectations | Earnings growth —, EPS q/q — | Analyst mean target $130.12 (8 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -112,21 +112,21 @@ Synaptics Incorporated develops, markets, and sells semiconductor products world
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $116.65 | EV/Sales | 4.27 |
+| Price | $116.57 | EV/Sales | 4.27 |
 | Market cap | $4.63B | EV/EBITDA | 51.18 |
 | Beta | 2.00 | Gross margin | 45.98% |
-| RSI(14) | 53.0 | Operating margin | -2.90% |
+| RSI(14) | 52.5 | Operating margin | -2.90% |
 | ATR(14) | 1.15 | Profit margin | -40.70% |
-| SMA20 dist | +0.22% | ROA | -0.94% |
-| SMA50 dist | -0.54% | ROE | -42.09% |
-| SMA200 dist | +8.41% | Revenue (ttm) | $1.20B |
+| SMA20 dist | +0.15% | ROA | -0.94% |
+| SMA50 dist | -0.61% | ROE | -42.09% |
+| SMA200 dist | +8.34% | Revenue (ttm) | $1.20B |
 | 52W high | $147.57 | Revenue growth y/y | 0.50% |
 | 52W low | $65.08 | Inst. ownership | 100.75% |
 | P/E (ttm) | — | Insider ownership | 1.01% |
-| Forward P/E | 17.93 | Short float | 18.35% |
+| Forward P/E | 17.92 | Short float | 18.35% |
 | PEG (trailing) | — | Avg volume | 1,298,931 |
-| P/S | 3.87 | Employees | 1,700 |
-| P/B | 5.05 | Analyst rec (1=buy..5=sell) | — |
+| P/S | 3.86 | Employees | 1,700 |
+| P/B | 5.04 | Analyst rec (1=buy..5=sell) | — |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

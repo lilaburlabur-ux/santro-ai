@@ -1,37 +1,11 @@
 {
-  "as_of_utc": "2026-12-15T03:27:20+00:00",
-  "as_of_local": "2026-12-15 03:27:20 UTC",
+  "as_of_utc": "2026-12-15T03:42:26+00:00",
+  "as_of_local": "2026-12-15 03:42:26 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "NVDA"
+  ],
   "stocks": [
-    {
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "price": 123.62,
-      "previous_close": 127.53,
-      "change_pct": -3.07,
-      "market_cap": 2966880065917.9688,
-      "headlines": [
-        {
-          "title": "DeepSeek's Huawei Chips Challenge US AI Export Controls",
-          "url": "https://finance.yahoo.com/video/deepseeks-huawei-chips-challenge-us-ai-export-controls-223010687.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-14T22:30:10Z"
-        },
-        {
-          "title": "How China's DeepSeek is moving the AI goalposts",
-          "url": "https://finance.yahoo.com/video/how-chinas-deepseek-is-moving-the-ai-goalposts-212733345.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-14T21:27:33Z"
-        },
-        {
-          "title": "Stocks rebound ahead of busy week, Anthropic sees new wave of buy ratings, outages for META & MSFT",
-          "url": "https://finance.yahoo.com/video/stocks-rebound-ahead-of-busy-week-anthropic-sees-new-wave-of-buy-ratings-outages-for-meta--msft-151421610.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-14T15:14:21Z"
-        }
-      ]
-    },
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
@@ -103,16 +77,16 @@
           "published": "2026-12-14T13:55:58Z"
         },
         {
+          "title": "Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp500-nasdaq/?src=A00220&yptr=yahoo",
+          "publisher": "Investor's Business Daily",
+          "published": "2026-12-15T03:26:11Z"
+        },
+        {
           "title": "Oracle's next move could rattle more than its own stock",
           "url": "https://finance.yahoo.com/markets/stocks/articles/oracles-next-move-could-rattle-030300460.html",
           "publisher": "TheStreet",
           "published": "2026-12-15T03:03:00Z"
-        },
-        {
-          "title": "Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp500-nasdaq/?src=A00220&yptr=yahoo",
-          "publisher": "Investor's Business Daily",
-          "published": "2026-12-15T01:47:20Z"
         }
       ]
     },
@@ -418,8 +392,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": -4.45,
-          "price": 1138000.0,
+          "change_pct": -4.95,
+          "price": 1132000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +401,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": -2.11,
-          "price": 171800.0,
+          "change_pct": -2.39,
+          "price": 171300.0,
           "currency": "KRW"
         },
         {
@@ -472,8 +446,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": -2.44,
-          "price": 279.5,
+          "change_pct": -2.27,
+          "price": 280.0,
           "currency": "TWD"
         },
         {
@@ -481,8 +455,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": -2.18,
-          "price": 94.3,
+          "change_pct": -1.87,
+          "price": 94.6,
           "currency": "TWD"
         }
       ]
@@ -508,8 +482,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": -4.45,
-        "price": 1138000.0,
+        "change_pct": -4.95,
+        "price": 1132000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +491,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": -2.11,
-        "price": 171800.0,
+        "change_pct": -2.39,
+        "price": 171300.0,
         "currency": "KRW"
       },
       {
@@ -562,8 +536,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": -2.44,
-        "price": 279.5,
+        "change_pct": -2.27,
+        "price": 280.0,
         "currency": "TWD"
       },
       {
@@ -571,8 +545,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": -2.18,
-        "price": 94.3,
+        "change_pct": -1.87,
+        "price": 94.6,
         "currency": "TWD"
       }
     ]
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 45360.8,
-      "change_pct": -4.68
+      "price": 45159.08,
+      "change_pct": -5.1
     },
     {
       "label": "Gold",
-      "price": 3718.5,
-      "change_pct": -0.67
+      "price": 3715.2,
+      "change_pct": -0.76
     },
     {
       "label": "Nasdaq100",

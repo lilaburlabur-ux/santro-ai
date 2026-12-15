@@ -1,16 +1,18 @@
 {
-  "as_of_utc": "2026-12-15T15:52:41+00:00",
-  "as_of_local": "2026-12-15 15:52:41 UTC",
+  "as_of_utc": "2026-12-15T15:57:44+00:00",
+  "as_of_local": "2026-12-15 15:57:44 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "MU"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
       "name": "NVIDIA",
-      "price": 121.19,
+      "price": 120.77,
       "previous_close": 123.62,
-      "change_pct": -1.96,
-      "market_cap": 2908560058593.75,
+      "change_pct": -2.31,
+      "market_cap": 2898479919433.5938,
       "headlines": [
         {
           "title": "Nvidia stopping shipments of approved AI chips to China: Report",
@@ -35,10 +37,10 @@
     {
       "symbol": "AVGO",
       "name": "Broadcom",
-      "price": 352.8,
+      "price": 351.91,
       "previous_close": 348.12,
-      "change_pct": 1.34,
-      "market_cap": 1683563745825.0906,
+      "change_pct": 1.09,
+      "market_cap": 1680365495396.1292,
       "headlines": [
         {
           "title": "Chip stocks attempt comeback as Oracle earnings beat lifts AI trade",
@@ -63,10 +65,10 @@
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
-      "price": 320.11,
+      "price": 318.83,
       "previous_close": 323.2,
-      "change_pct": -0.96,
-      "market_cap": 1659723273459.0903,
+      "change_pct": -1.35,
+      "market_cap": 1653629072723.9834,
       "headlines": [
         {
           "title": "Intel Doesn\u2019t Have to Beat TSMC to Make Its Foundry Business a Success",
@@ -89,40 +91,12 @@
       ]
     },
     {
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "price": 765.06,
-      "previous_close": 739.65,
-      "change_pct": 3.44,
-      "market_cap": 868133935304.1099,
-      "headlines": [
-        {
-          "title": "S&P 500 wobbles as bank, healthcare losses offset AI gains; Oracle up",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-oracle-results-124422196.html",
-          "publisher": "Reuters",
-          "published": "2026-12-15T15:45:33Z"
-        },
-        {
-          "title": "Stocks to Watch: Oracle, Anthropic, Strategy",
-          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026/card/stocks-to-watch-oracle-astrazeneca-strategy-x8UsdGHsFBkcU5BgvwKR?siteid=yhoof2&yptr=yahoo",
-          "publisher": "The Wall Street Journal",
-          "published": "2026-12-15T14:55:33Z"
-        },
-        {
-          "title": "Chip stocks attempt comeback as Oracle earnings beat lifts AI trade",
-          "url": "https://finance.yahoo.com/markets/article/nvidia-edges-higher-as-chip-stocks-attempt-comeback-141649141.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-15T14:16:49Z"
-        }
-      ]
-    },
-    {
       "symbol": "AMD",
       "name": "AMD",
-      "price": 409.48,
+      "price": 408.67,
       "previous_close": 408.5,
-      "change_pct": 0.24,
-      "market_cap": 677525902128.3953,
+      "change_pct": 0.04,
+      "market_cap": 676383902842.3379,
       "headlines": [
         {
           "title": "Anthropic Soars 7% on Lockup Day as Oracle Lifts AI: JPMorgan Sees \u201cA Notable but Temporary Overhang\u201d",
@@ -147,10 +121,10 @@
     {
       "symbol": "INTC",
       "name": "Intel",
-      "price": 52.05,
+      "price": 51.97,
       "previous_close": 51.86,
-      "change_pct": 0.37,
-      "market_cap": 276619165267.94434,
+      "change_pct": 0.22,
+      "market_cap": 276326311492.9199,
       "headlines": [
         {
           "title": "Stocks to Watch: Oracle, Anthropic, Strategy",
@@ -175,10 +149,10 @@
     {
       "symbol": "ARM",
       "name": "Arm Holdings",
-      "price": 160.96,
+      "price": 160.19,
       "previous_close": 151.9,
-      "change_pct": 5.96,
-      "market_cap": 172227207183.8379,
+      "change_pct": 5.46,
+      "market_cap": 171317700653.07617,
       "headlines": [
         {
           "title": "Happy Holidays! Fuel prices are diving \u2014 for now",
@@ -203,10 +177,10 @@
     {
       "symbol": "QCOM",
       "name": "Qualcomm",
-      "price": 147.74,
+      "price": 147.59,
       "previous_close": 148.35,
-      "change_pct": -0.41,
-      "market_cap": 158081805877.68555,
+      "change_pct": -0.51,
+      "market_cap": 157921296081.54297,
       "headlines": [
         {
           "title": "Qualcomm Is Down 13% in 2026 as Its Phone Chips Slump. Time to Buy the \u201cNon-Handset Revenue Inflection\u201d?",
@@ -231,10 +205,10 @@
     {
       "symbol": "MRVL",
       "name": "Marvell Technology",
-      "price": 152.03,
+      "price": 151.68,
       "previous_close": 147.51,
-      "change_pct": 3.06,
-      "market_cap": 136814659405.12085,
+      "change_pct": 2.83,
+      "market_cap": 136508656448.36426,
       "headlines": [
         {
           "title": "Marvell Rises 3% as Oracle Says Its AI Build-Out Is \u201cFully Funded\u201d",
@@ -259,10 +233,10 @@
     {
       "symbol": "NXPI",
       "name": "NXP Semiconductors",
-      "price": 243.99,
+      "price": 243.65,
       "previous_close": 240.55,
-      "change_pct": 1.43,
-      "market_cap": 61471941593.811584,
+      "change_pct": 1.29,
+      "market_cap": 61429093047.37439,
       "headlines": [
         {
           "title": "Prediction: NXP Semiconductors Will Be One of the S&P 500's Best Stocks of 2027. Here's Why It's a Buy Before the End of the Year.",
@@ -287,10 +261,10 @@
     {
       "symbol": "LSCC",
       "name": "Lattice Semiconductor",
-      "price": 158.48,
+      "price": 158.24,
       "previous_close": 153.72,
-      "change_pct": 3.1,
-      "market_cap": 22537083950.7444,
+      "change_pct": 2.94,
+      "market_cap": 22505794125.109055,
       "headlines": [
         {
           "title": "Lattice Semiconductor Is Up 109% in 2026: Take Profits, or Buy More?",
@@ -315,10 +289,10 @@
     {
       "symbol": "AVAV",
       "name": "AeroVironment",
-      "price": 134.4,
+      "price": 133.59,
       "previous_close": 130.22,
-      "change_pct": 3.21,
-      "market_cap": 6829897091.433441,
+      "change_pct": 2.59,
+      "market_cap": 6805759154.408279,
       "headlines": [
         {
           "title": "3 Drone Technology Stocks to Watch as Industry Momentum Builds",
@@ -343,10 +317,10 @@
     {
       "symbol": "SYNA",
       "name": "Synaptics",
-      "price": 116.63,
+      "price": 116.65,
       "previous_close": 116.0,
-      "change_pct": 0.54,
-      "market_cap": 4633544895.784485,
+      "change_pct": 0.56,
+      "market_cap": 4634331452.020905,
       "headlines": [
         {
           "title": "onsemi Sees AI Data Center Revenue Doubling in 2027 as Industrial Demand Improves",
@@ -401,16 +375,16 @@
     {
       "symbol": "DRAM",
       "name": "Roundhill Memory ETF",
-      "price": 39.33,
-      "change_pct": -0.17,
+      "price": 39.26,
+      "change_pct": -0.33,
       "holdings": [
         {
           "symbol": "MU",
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": 3.44,
-          "price": 765.06,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -445,8 +419,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": -2.22,
-          "price": 84.29,
+          "change_pct": -2.53,
+          "price": 84.02,
           "currency": "USD"
         },
         {
@@ -454,8 +428,8 @@
           "name": "Seagate Technology Holdings",
           "short": "Seagate",
           "weight_pct": 4.09,
-          "change_pct": 1.58,
-          "price": 534.02,
+          "change_pct": 1.15,
+          "price": 531.78,
           "currency": "USD"
         },
         {
@@ -463,8 +437,8 @@
           "name": "Western Digital",
           "short": "Western",
           "weight_pct": 3.67,
-          "change_pct": 4.04,
-          "price": 328.09,
+          "change_pct": 3.91,
+          "price": 327.67,
           "currency": "USD"
         },
         {
@@ -491,16 +465,16 @@
   "etf": {
     "symbol": "DRAM",
     "name": "Roundhill Memory ETF",
-    "price": 39.33,
-    "change_pct": -0.17,
+    "price": 39.26,
+    "change_pct": -0.33,
     "holdings": [
       {
         "symbol": "MU",
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": 3.44,
-        "price": 765.06,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -535,8 +509,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": -2.22,
-        "price": 84.29,
+        "change_pct": -2.53,
+        "price": 84.02,
         "currency": "USD"
       },
       {
@@ -544,8 +518,8 @@
         "name": "Seagate Technology Holdings",
         "short": "Seagate",
         "weight_pct": 4.09,
-        "change_pct": 1.58,
-        "price": 534.02,
+        "change_pct": 1.15,
+        "price": 531.78,
         "currency": "USD"
       },
       {
@@ -553,8 +527,8 @@
         "name": "Western Digital",
         "short": "Western",
         "weight_pct": 3.67,
-        "change_pct": 4.04,
-        "price": 328.09,
+        "change_pct": 3.91,
+        "price": 327.67,
         "currency": "USD"
       },
       {
@@ -580,23 +554,23 @@
   "tape": [
     {
       "label": "SPX",
-      "price": 6955.48,
-      "change_pct": -0.42
+      "price": 6946.35,
+      "change_pct": -0.55
     },
     {
       "label": "BTC",
-      "price": 45195.68,
-      "change_pct": -1.1
+      "price": 45068.18,
+      "change_pct": -1.38
     },
     {
       "label": "Gold",
-      "price": 3711.1,
-      "change_pct": 0.58
+      "price": 3716.4,
+      "change_pct": 0.73
     },
     {
       "label": "Nasdaq100",
-      "price": 25980.16,
-      "change_pct": 0.11
+      "price": 25939.8,
+      "change_pct": -0.05
     }
   ]
 }

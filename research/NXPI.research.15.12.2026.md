@@ -4,8 +4,8 @@ Signed file: `NXPI.research.15.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $244.73 (2026-12-15, ~15-min delayed) |
-| Market cap | $61.68B |
+| Current price | $245.41 (2026-12-15, ~15-min delayed) |
+| Market cap | $61.86B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, strong fundamentals, value: reasonable, risk: high. |
@@ -15,10 +15,10 @@ Signed file: `NXPI.research.15.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-1.34%) with negative half-year (-18.24%). |
-| Fresh setup quality | Poor / broken | -25.56% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-1.07%) with negative half-year (-18.01%). |
+| Fresh setup quality | Poor / broken | -25.35% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 23.39%, revenue growth 19.30%. |
-| Value attractiveness | Reasonable | Forward P/E 13.33, EV/Sales 4.93. |
+| Value attractiveness | Reasonable | Forward P/E 13.37, EV/Sales 4.93. |
 | Risk level | High | Beta 1.84, ATR 5.3% of price, short float 3.20%. |
 
 **Bottom line:** Low technical momentum, strong fundamentals, value: reasonable, risk: high.
@@ -36,30 +36,30 @@ NXP Semiconductors N.V. provides semiconductor products in the United States, Ge
 
 | Headline | Source | Date |
 |---|---|---|
+| 3 US Chip Stocks Investors Are Watching For Export Limits And Reshoring | Simply Wall St. | 2026-12-15 |
 | Prediction: NXP Semiconductors Will Be One of the S&P 500's Best Stocks of 2027. Here's Why It's a Buy Before the End of the Year. | Motley Fool | 2026-12-14 |
 | Your Neighbor's Tesla Is A Robot. Physical AI Chips Just Hit $25 Billion | Trefis | 2026-12-14 |
 | These 3 Chip Stocks Yield Less Than 3%, but Dividend Growth Is the Bigger Story | 24/7 Wall St. | 2026-12-13 |
-| NXP Semiconductors (NXPI) Stock Looks Fairly Priced On Current Cash Flow | Simply Wall St. | 2026-12-11 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $244.73; 52w high $328.75 (-25.56%); 52w low $185.18 (+32.16%) |
-| Trend | -1.34% vs SMA200, -1.57% vs SMA50, -3.63% vs SMA20 |
-| Momentum | RSI(14) 46.1 (neutral) |
+| Price vs 52-week range | Close $245.41; 52w high $328.75 (-25.35%); 52w low $185.18 (+32.53%) |
+| Trend | -1.07% vs SMA200, -1.30% vs SMA50, -3.38% vs SMA20 |
+| Momentum | RSI(14) 46.4 (neutral) |
 | Volatility | ATR(14) 13.03 (~5.3% of price); beta 1.84 |
-| Setup perspective | -25.56% from 52w high — base needs to rebuild. |
+| Setup perspective | -25.35% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | -3.7% |
-| Month | -7.3% |
-| Quarter | +12.2% |
-| Half Y | -18.2% |
-| 1Y | +9.1% |
-| YTD | +12.5% |
+| Week | -3.4% |
+| Month | -7.1% |
+| Quarter | +12.5% |
+| Half Y | -18.0% |
+| 1Y | +9.4% |
+| YTD | +12.8% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ NXP Semiconductors N.V. provides semiconductor products in the United States, Ge
 | Revenue (ttm) | $13.80B | Revenue growth 19.30% y/y |
 | Profitability | Gross 56.46%, operating 33.84%, net 23.39% | ROA 10.82%, ROE 28.67% |
 | Balance sheet | Cash $3.94B, debt $10.98B | Current ratio 2.12, debt/equity 88.07 |
-| Valuation | P/E 19.25, forward P/E 13.33, P/S 4.47, P/B 5.10 | EV/Sales 4.93, EV/EBITDA 12.63 |
+| Valuation | P/E 19.31, forward P/E 13.37, P/S 4.48, P/B 5.12 | EV/Sales 4.93, EV/EBITDA 12.63 |
 | Growth expectations | Earnings growth 40.30%, EPS q/q 40.10% | Analyst mean target $301.25 (28 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -111,21 +111,21 @@ NXP Semiconductors N.V. provides semiconductor products in the United States, Ge
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $244.73 | EV/Sales | 4.93 |
-| Market cap | $61.68B | EV/EBITDA | 12.63 |
+| Price | $245.41 | EV/Sales | 4.93 |
+| Market cap | $61.86B | EV/EBITDA | 12.63 |
 | Beta | 1.84 | Gross margin | 56.46% |
-| RSI(14) | 46.1 | Operating margin | 33.84% |
+| RSI(14) | 46.4 | Operating margin | 33.84% |
 | ATR(14) | 13.03 | Profit margin | 23.39% |
-| SMA20 dist | -3.63% | ROA | 10.82% |
-| SMA50 dist | -1.57% | ROE | 28.67% |
-| SMA200 dist | -1.34% | Revenue (ttm) | $13.80B |
+| SMA20 dist | -3.38% | ROA | 10.82% |
+| SMA50 dist | -1.30% | ROE | 28.67% |
+| SMA200 dist | -1.07% | Revenue (ttm) | $13.80B |
 | 52W high | $328.75 | Revenue growth y/y | 19.30% |
 | 52W low | $185.18 | Inst. ownership | 101.12% |
-| P/E (ttm) | 19.25 | Insider ownership | 0.39% |
-| Forward P/E | 13.33 | Short float | 3.20% |
+| P/E (ttm) | 19.31 | Insider ownership | 0.39% |
+| Forward P/E | 13.37 | Short float | 3.20% |
 | PEG (trailing) | — | Avg volume | 4,717,066 |
-| P/S | 4.47 | Employees | 32,169 |
-| P/B | 5.10 | Analyst rec (1=buy..5=sell) | 1.9 |
+| P/S | 4.48 | Employees | 32,169 |
+| P/B | 5.12 | Analyst rec (1=buy..5=sell) | 1.9 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

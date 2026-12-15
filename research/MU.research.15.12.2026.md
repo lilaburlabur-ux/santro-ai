@@ -4,8 +4,8 @@ Signed file: `MU.research.15.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $761.96 (2026-12-15, ~15-min delayed) |
-| Market cap | $864.77B |
+| Current price | $756.07 (2026-12-15, ~15-min delayed) |
+| Market cap | $858.08B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | High technical momentum, strong fundamentals, value: reasonable, risk: high. |
@@ -15,11 +15,11 @@ Signed file: `MU.research.15.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | High | 1Y +216.34%; price -4.26% vs SMA200. |
-| Fresh setup quality | Poor / broken | -37.19% from 52w high — base needs to rebuild. |
+| Technical momentum | High | 1Y +213.89%; price -5.00% vs SMA200. |
+| Fresh setup quality | Poor / broken | -37.68% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 63.80%, revenue growth 379.30%. |
-| Value attractiveness | Reasonable | Forward P/E 3.74, EV/Sales 6.00. |
-| Risk level | High | Beta 2.46, ATR 8.0% of price, short float 2.16%. |
+| Value attractiveness | Reasonable | Forward P/E 3.71, EV/Sales 6.00. |
+| Risk level | High | Beta 2.46, ATR 8.1% of price, short float 2.16%. |
 
 **Bottom line:** High technical momentum, strong fundamentals, value: reasonable, risk: high.
 
@@ -36,30 +36,30 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 
 | Headline | Source | Date |
 |---|---|---|
-| Stocks to Watch: Oracle, Anthropic, Strategy | The Wall Street Journal | 2026-12-15 |
-| Chip stocks attempt comeback as Oracle earnings beat lifts AI trade | Yahoo Finance | 2026-12-15 |
-| SK Hynix Says DRAM and HBM Are Booked Through 2029. Micron’s Order Book Looks Short Next to That | TIKR | 2026-12-15 |
-| Jim Cramer: Wall Street “Simply Doesn’t Trust Nvidia Anymore” | 24/7 Wall St. | 2026-12-15 |
+| Micron earnings outlook holds despite weaker memory price forecasts | Proactive | 2026-12-15 |
+| 2 AI Stocks That Could Be the Next NVIDIA by 2027 | Zacks | 2026-12-15 |
+| Micron Stocks Rise 2.23% as Chipmakers Rebound Ahead of Thursday's Earnings Report | GuruFocus.com | 2026-12-15 |
+| Not Nvidia. Not Broadcom. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Chip Stock Through 2030, It Would Be This One. | Motley Fool | 2026-12-15 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $761.96; 52w high $1,213.18 (-37.19%); 52w low $225.26 (+238.25%) |
-| Trend | -4.26% vs SMA200, -5.49% vs SMA50, +9.10% vs SMA20 |
-| Momentum | RSI(14) 52.1 (neutral) |
-| Volatility | ATR(14) 61.01 (~8.0% of price); beta 2.46 |
-| Setup perspective | -37.19% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $756.07; 52w high $1,213.18 (-37.68%); 52w low $225.26 (+235.63%) |
+| Trend | -5.00% vs SMA200, -6.21% vs SMA50, +8.30% vs SMA20 |
+| Momentum | RSI(14) 51.6 (neutral) |
+| Volatility | ATR(14) 61.10 (~8.1% of price); beta 2.46 |
+| Setup perspective | -37.68% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +14.6% |
-| Month | -2.1% |
-| Quarter | -17.8% |
-| Half Y | -25.3% |
-| 1Y | +216.3% |
-| YTD | +141.7% |
+| Week | +13.7% |
+| Month | -2.9% |
+| Quarter | -18.4% |
+| Half Y | -25.9% |
+| 1Y | +213.9% |
+| YTD | +139.9% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 | Revenue (ttm) | $133.19B | Revenue growth 379.30% y/y |
 | Profitability | Gross 80.72%, operating 74.59%, net 63.80% | ROA 44.56%, ROE 88.26% |
 | Balance sheet | Cash $43.43B, debt $5.18B | Current ratio 3.31, debt/equity 3.74 |
-| Valuation | P/E 10.25, forward P/E 3.74, P/S 6.49, P/B 6.23 | EV/Sales 6.00, EV/EBITDA 7.34 |
+| Valuation | P/E 10.17, forward P/E 3.71, P/S 6.44, P/B 6.18 | EV/Sales 6.00, EV/EBITDA 7.34 |
 | Growth expectations | Earnings growth 1059.50%, EPS q/q 1077.80% | Analyst mean target $1,394.58 (45 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 | Primecap Management Company | 18,621,420 | 1.65% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 2.46, ATR 8.0% of price, short float 2.16%. Size positions accordingly.
+- **Volatility risk:** Beta 2.46, ATR 8.1% of price, short float 2.16%. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
@@ -111,21 +111,21 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $761.96 | EV/Sales | 6.00 |
-| Market cap | $864.77B | EV/EBITDA | 7.34 |
+| Price | $756.07 | EV/Sales | 6.00 |
+| Market cap | $858.08B | EV/EBITDA | 7.34 |
 | Beta | 2.46 | Gross margin | 80.72% |
-| RSI(14) | 52.1 | Operating margin | 74.59% |
-| ATR(14) | 61.01 | Profit margin | 63.80% |
-| SMA20 dist | +9.10% | ROA | 44.56% |
-| SMA50 dist | -5.49% | ROE | 88.26% |
-| SMA200 dist | -4.26% | Revenue (ttm) | $133.19B |
+| RSI(14) | 51.6 | Operating margin | 74.59% |
+| ATR(14) | 61.10 | Profit margin | 63.80% |
+| SMA20 dist | +8.30% | ROA | 44.56% |
+| SMA50 dist | -6.21% | ROE | 88.26% |
+| SMA200 dist | -5.00% | Revenue (ttm) | $133.19B |
 | 52W high | $1,213.18 | Revenue growth y/y | 379.30% |
 | 52W low | $225.26 | Inst. ownership | 70.56% |
-| P/E (ttm) | 10.25 | Insider ownership | 0.24% |
-| Forward P/E | 3.74 | Short float | 2.16% |
+| P/E (ttm) | 10.17 | Insider ownership | 0.24% |
+| Forward P/E | 3.71 | Short float | 2.16% |
 | PEG (trailing) | — | Avg volume | 31,819,785 |
-| P/S | 6.49 | Employees | 61,000 |
-| P/B | 6.23 | Analyst rec (1=buy..5=sell) | 1.4 |
+| P/S | 6.44 | Employees | 61,000 |
+| P/B | 6.18 | Analyst rec (1=buy..5=sell) | 1.4 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

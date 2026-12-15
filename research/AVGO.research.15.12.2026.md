@@ -4,8 +4,8 @@ Signed file: `AVGO.research.15.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $352.07 (2026-12-15, ~15-min delayed) |
-| Market cap | $1.68T |
+| Current price | $356.69 (2026-12-15, ~15-min delayed) |
+| Market cap | $1.70T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, strong fundamentals, value: reasonable, risk: high. |
@@ -15,11 +15,11 @@ Signed file: `AVGO.research.15.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-3.97%) with negative half-year (-6.22%). |
-| Fresh setup quality | Poor / broken | -26.64% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-2.71%) with negative half-year (-4.99%). |
+| Fresh setup quality | Poor / broken | -25.68% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 42.68%, revenue growth 96.70%. |
-| Value attractiveness | Reasonable | Forward P/E 11.47, EV/Sales 15.88. |
-| Risk level | High | Beta 1.50, ATR 5.3% of price, short float 1.29%. |
+| Value attractiveness | Reasonable | Forward P/E 11.62, EV/Sales 15.88. |
+| Risk level | High | Beta 1.50, ATR 5.2% of price, short float 1.29%. |
 
 **Bottom line:** Low technical momentum, strong fundamentals, value: reasonable, risk: high.
 
@@ -37,29 +37,29 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Headline | Source | Date |
 |---|---|---|
 | Chip stocks attempt comeback as Oracle earnings beat lifts AI trade | Yahoo Finance | 2026-12-15 |
-| Broadcom Is “Taking Some Incremental Share” at Amazon and Google, per an Analyst. Amazon’s Nvidia Order Says Otherwise | TIKR | 2026-12-15 |
-| Broadcom's Custom AI Chip Sales Soar 270%, but One Analyst Calls Its Business 'Terrible' | Benzinga Prediction Markets | 2026-12-15 |
-| ‘I Think This Stock Would Soar’ if Jensen Huang Steps Aside as CEO, Says Jim Cramer. NVIDIA Has Tumbled 24% in a Month. Here’s What It Means for a 65-Year-Old With $200,000 in NVIDIA | 24/7 Wall St. | 2026-12-15 |
+| Is Broadcom a Smarter AI Chip Bet Than Nvidia Right Now? | Motley Fool | 2026-12-15 |
+| AMD Is Up 97% This Year but Has Tumbled 21% in the Past Month. Can AMD Stock Climb to $500 Before the End of 2027? | 24/7 Wall St. | 2026-12-15 |
+| WSJ Says Retirees Are 60% in Stocks. It’s Really a Handful of Tech Giants, and 4 of Them Are in Bear Markets | 24/7 Wall St. | 2026-12-15 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $352.07; 52w high $479.94 (-26.64%); 52w low $291.53 (+20.77%) |
-| Trend | -3.97% vs SMA200, +5.33% vs SMA50, +7.43% vs SMA20 |
-| Momentum | RSI(14) 57.6 (neutral) |
-| Volatility | ATR(14) 18.62 (~5.3% of price); beta 1.50 |
-| Setup perspective | -26.64% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $356.69; 52w high $479.94 (-25.68%); 52w low $291.53 (+22.35%) |
+| Trend | -2.71% vs SMA200, +6.68% vs SMA50, +8.76% vs SMA20 |
+| Momentum | RSI(14) 58.9 (neutral) |
+| Volatility | ATR(14) 18.62 (~5.2% of price); beta 1.50 |
+| Setup perspective | -25.68% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +12.8% |
-| Month | +1.5% |
-| Quarter | +3.9% |
-| Half Y | -6.2% |
-| 1Y | -1.5% |
-| YTD | +1.8% |
+| Week | +14.3% |
+| Month | +2.8% |
+| Quarter | +5.3% |
+| Half Y | -5.0% |
+| 1Y | -0.2% |
+| YTD | +3.2% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Revenue (ttm) | $106.53B | Revenue growth 96.70% y/y |
 | Profitability | Gross 74.15%, operating 51.74%, net 42.68% | ROA 18.41%, ROE 46.92% |
 | Balance sheet | Cash $28.62B, debt $57.22B | Current ratio 2.94, debt/equity 50.87 |
-| Valuation | P/E 37.82, forward P/E 11.47, P/S 15.78, P/B 14.96 | EV/Sales 15.88, EV/EBITDA 26.49 |
+| Valuation | P/E 38.31, forward P/E 11.62, P/S 15.98, P/B 15.15 | EV/Sales 15.88, EV/EBITDA 26.49 |
 | Growth expectations | Earnings growth 84.60%, EPS q/q 84.50% | Analyst mean target $502.07 (47 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Capital International Investors | 82,221,573 | 1.72% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 1.50, ATR 5.3% of price, short float 1.29%. Size positions accordingly.
+- **Volatility risk:** Beta 1.50, ATR 5.2% of price, short float 1.29%. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
@@ -111,21 +111,21 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $352.07 | EV/Sales | 15.88 |
-| Market cap | $1.68T | EV/EBITDA | 26.49 |
+| Price | $356.69 | EV/Sales | 15.88 |
+| Market cap | $1.70T | EV/EBITDA | 26.49 |
 | Beta | 1.50 | Gross margin | 74.15% |
-| RSI(14) | 57.6 | Operating margin | 51.74% |
+| RSI(14) | 58.9 | Operating margin | 51.74% |
 | ATR(14) | 18.62 | Profit margin | 42.68% |
-| SMA20 dist | +7.43% | ROA | 18.41% |
-| SMA50 dist | +5.33% | ROE | 46.92% |
-| SMA200 dist | -3.97% | Revenue (ttm) | $106.53B |
+| SMA20 dist | +8.76% | ROA | 18.41% |
+| SMA50 dist | +6.68% | ROE | 46.92% |
+| SMA200 dist | -2.71% | Revenue (ttm) | $106.53B |
 | 52W high | $479.94 | Revenue growth y/y | 96.70% |
 | 52W low | $291.53 | Inst. ownership | 79.74% |
-| P/E (ttm) | 37.82 | Insider ownership | 1.96% |
-| Forward P/E | 11.47 | Short float | 1.29% |
+| P/E (ttm) | 38.31 | Insider ownership | 1.96% |
+| Forward P/E | 11.62 | Short float | 1.29% |
 | PEG (trailing) | — | Avg volume | 27,407,577 |
-| P/S | 15.78 | Employees | 0 |
-| P/B | 14.96 | Analyst rec (1=buy..5=sell) | 1.3 |
+| P/S | 15.98 | Employees | 0 |
+| P/B | 15.15 | Analyst rec (1=buy..5=sell) | 1.3 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

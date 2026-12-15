@@ -4,8 +4,8 @@ Signed file: `NVDA.research.15.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $121.16 (2026-12-15, ~15-min delayed) |
-| Market cap | $2.91T |
+| Current price | $120.49 (2026-12-15, ~15-min delayed) |
+| Market cap | $2.89T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, strong fundamentals, value: reasonable, risk: high. |
@@ -15,11 +15,11 @@ Signed file: `NVDA.research.15.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-39.15%) with negative half-year (-41.43%). |
-| Fresh setup quality | Poor / broken | -49.28% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-39.49%) with negative half-year (-41.75%). |
+| Fresh setup quality | Poor / broken | -49.56% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 62.53%, revenue growth 103.20%. |
-| Value attractiveness | Reasonable | Forward P/E 7.29, EV/Sales 8.10. |
-| Risk level | High | Beta 2.32, ATR 7.7% of price, short float 1.44%. |
+| Value attractiveness | Reasonable | Forward P/E 7.25, EV/Sales 8.10. |
+| Risk level | High | Beta 2.32, ATR 7.8% of price, short float 1.44%. |
 
 **Bottom line:** Low technical momentum, strong fundamentals, value: reasonable, risk: high.
 
@@ -36,30 +36,30 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 
 | Headline | Source | Date |
 |---|---|---|
-| Nvidia stopping shipments of approved AI chips to China: Report | Yahoo Finance | 2026-12-15 |
+| Nvidia stock sinks 2%, on pace for lowest close since May 2025 | Yahoo Finance | 2026-12-15 |
+| Investors weigh 2027 price targets, Nvidia buy-now- pay-later chips, tech leaders at G20 | Yahoo Finance Video | 2026-12-15 |
 | Chip stocks attempt comeback as Oracle earnings beat lifts AI trade | Yahoo Finance | 2026-12-15 |
-| Nvidia's valuation has collapsed, and this chart reveals just how brutal it has gotten | Yahoo Finance | 2026-12-15 |
-| Amazon, Alphabet, and Meta Platforms Spent $163 Billion on AI Capex in 1 Quarter. The Depreciation Bill Is Just Arriving. | Motley Fool | 2026-12-15 |
+| Nvidia stopping shipments of approved AI chips to China: Report | Yahoo Finance | 2026-12-15 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $121.16; 52w high $238.86 (-49.28%); 52w low $121.16 (+0.00%) |
-| Trend | -39.15% vs SMA200, -32.70% vs SMA50, -14.60% vs SMA20 |
-| Momentum | RSI(14) 30.2 (neutral) |
-| Volatility | ATR(14) 9.37 (~7.7% of price); beta 2.32 |
-| Setup perspective | -49.28% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $120.49; 52w high $238.86 (-49.56%); 52w low $120.49 (+0.00%) |
+| Trend | -39.49% vs SMA200, -33.07% vs SMA50, -15.06% vs SMA20 |
+| Momentum | RSI(14) 29.9 (oversold) |
+| Volatility | ATR(14) 9.37 (~7.8% of price); beta 2.32 |
+| Setup perspective | -49.56% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | -6.7% |
-| Month | -25.5% |
-| Quarter | -43.3% |
-| Half Y | -41.4% |
-| 1Y | -30.5% |
-| YTD | -35.6% |
+| Week | -7.2% |
+| Month | -25.9% |
+| Quarter | -43.6% |
+| Half Y | -41.8% |
+| 1Y | -30.9% |
+| YTD | -35.9% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 | Revenue (ttm) | $361.81B | Revenue growth 103.20% y/y |
 | Profitability | Gross 74.92%, operating 66.08%, net 62.53% | ROA 56.04%, ROE 117.36% |
 | Balance sheet | Cash $76.73B, debt $38.71B | Current ratio 4.08, debt/equity 14.52 |
-| Valuation | P/E 13.02, forward P/E 7.29, P/S 8.04, P/B 10.93 | EV/Sales 8.10, EV/EBITDA 12.04 |
+| Valuation | P/E 12.94, forward P/E 7.25, P/S 7.99, P/B 10.87 | EV/Sales 8.10, EV/EBITDA 12.04 |
 | Growth expectations | Earnings growth 107.70%, EPS q/q 104.60% | Analyst mean target $232.07 (58 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 | NORGES BANK | 325,951,734 | 1.36% | 2026-06-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 2.32, ATR 7.7% of price, short float 1.44%. Size positions accordingly.
+- **Volatility risk:** Beta 2.32, ATR 7.8% of price, short float 1.44%. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
@@ -111,21 +111,21 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $121.16 | EV/Sales | 8.10 |
-| Market cap | $2.91T | EV/EBITDA | 12.04 |
+| Price | $120.49 | EV/Sales | 8.10 |
+| Market cap | $2.89T | EV/EBITDA | 12.04 |
 | Beta | 2.32 | Gross margin | 74.92% |
-| RSI(14) | 30.2 | Operating margin | 66.08% |
+| RSI(14) | 29.9 | Operating margin | 66.08% |
 | ATR(14) | 9.37 | Profit margin | 62.53% |
-| SMA20 dist | -14.60% | ROA | 56.04% |
-| SMA50 dist | -32.70% | ROE | 117.36% |
-| SMA200 dist | -39.15% | Revenue (ttm) | $361.81B |
+| SMA20 dist | -15.06% | ROA | 56.04% |
+| SMA50 dist | -33.07% | ROE | 117.36% |
+| SMA200 dist | -39.49% | Revenue (ttm) | $361.81B |
 | 52W high | $238.86 | Revenue growth y/y | 103.20% |
-| 52W low | $121.16 | Inst. ownership | 71.96% |
-| P/E (ttm) | 13.02 | Insider ownership | 4.05% |
-| Forward P/E | 7.29 | Short float | 1.44% |
+| 52W low | $120.49 | Inst. ownership | 71.96% |
+| P/E (ttm) | 12.94 | Insider ownership | 4.05% |
+| Forward P/E | 7.25 | Short float | 1.44% |
 | PEG (trailing) | — | Avg volume | 211,879,869 |
-| P/S | 8.04 | Employees | 42,000 |
-| P/B | 10.93 | Analyst rec (1=buy..5=sell) | 1.7 |
+| P/S | 7.99 | Employees | 42,000 |
+| P/B | 10.87 | Analyst rec (1=buy..5=sell) | 1.7 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

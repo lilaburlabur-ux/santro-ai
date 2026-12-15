@@ -4,8 +4,8 @@ Signed file: `AMD.research.15.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $410.20 (2026-12-15, ~15-min delayed) |
-| Market cap | $678.92B |
+| Current price | $422.83 (2026-12-15, ~15-min delayed) |
+| Market cap | $699.81B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | High technical momentum, strong fundamentals, value: fair-to-demanding, risk: high. |
@@ -15,11 +15,11 @@ Signed file: `AMD.research.15.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | High | 1Y +94.61%; price -8.42% vs SMA200. |
-| Fresh setup quality | Poor / broken | -36.84% from 52w high — base needs to rebuild. |
+| Technical momentum | High | 1Y +100.60%; price -5.61% vs SMA200. |
+| Fresh setup quality | Poor / broken | -34.89% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 16.77%, revenue growth 44.70%. |
-| Value attractiveness | Fair-to-demanding | Forward P/E 23.25, EV/Sales 14.60. |
-| Risk level | High | Beta 2.57, ATR 8.6% of price, short float 2.73%. |
+| Value attractiveness | Fair-to-demanding | Forward P/E 23.97, EV/Sales 14.60. |
+| Risk level | High | Beta 2.57, ATR 8.4% of price, short float 2.73%. |
 
 **Bottom line:** High technical momentum, strong fundamentals, value: fair-to-demanding, risk: high.
 
@@ -36,30 +36,30 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 
 | Headline | Source | Date |
 |---|---|---|
-| Chip stocks attempt comeback as Oracle earnings beat lifts AI trade | Yahoo Finance | 2026-12-15 |
-| ‘I Think This Stock Would Soar’ if Jensen Huang Steps Aside as CEO, Says Jim Cramer. NVIDIA Has Tumbled 24% in a Month. Here’s What It Means for a 65-Year-Old With $200,000 in NVIDIA | 24/7 Wall St. | 2026-12-15 |
-| Cathie Wood Makes Bold Nvidia Stock Move After 48% Plunge | GuruFocus.com | 2026-12-15 |
-| Neocloud Deals Reach $32B: Can Partners Fund NVIDIA's AI Growth? | Zacks | 2026-12-15 |
+| AMD Is Up 97% This Year but Has Tumbled 21% in the Past Month. Can AMD Stock Climb to $500 Before the End of 2027? | 24/7 Wall St. | 2026-12-15 |
+| 2 AI Stocks That Could Be the Next NVIDIA by 2027 | Zacks | 2026-12-15 |
+| AMD Stocks Move Lower After Bank of America Cuts Target to $550 | GuruFocus.com | 2026-12-15 |
+| Intel Stock Could Have a Second Chance at Becoming a Wall Street Favorite | 24/7 Wall St. | 2026-12-15 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $410.20; 52w high $649.42 (-36.84%); 52w low $190.95 (+114.82%) |
-| Trend | -8.42% vs SMA200, -18.41% vs SMA50, -7.48% vs SMA20 |
-| Momentum | RSI(14) 42.0 (neutral) |
-| Volatility | ATR(14) 35.20 (~8.6% of price); beta 2.57 |
-| Setup perspective | -36.84% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $422.83; 52w high $649.42 (-34.89%); 52w low $190.95 (+121.43%) |
+| Trend | -5.61% vs SMA200, -15.94% vs SMA50, -4.77% vs SMA20 |
+| Momentum | RSI(14) 44.3 (neutral) |
+| Volatility | ATR(14) 35.61 (~8.4% of price); beta 2.57 |
+| Setup perspective | -34.89% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | -2.1% |
-| Month | -23.2% |
-| Quarter | -20.0% |
-| Half Y | -19.1% |
-| 1Y | +94.6% |
-| YTD | +83.6% |
+| Week | +0.9% |
+| Month | -20.8% |
+| Quarter | -17.5% |
+| Half Y | -16.6% |
+| 1Y | +100.6% |
+| YTD | +89.2% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 | Revenue (ttm) | $45.44B | Revenue growth 44.70% y/y |
 | Profitability | Gross 56.00%, operating 17.82%, net 16.77% | ROA 5.90%, ROE 11.96% |
 | Balance sheet | Cash $15.78B, debt $9.21B | Current ratio 2.73, debt/equity 13.47 |
-| Valuation | P/E 87.65, forward P/E 23.25, P/S 14.94, P/B 9.84 | EV/Sales 14.60, EV/EBITDA 59.54 |
+| Valuation | P/E 90.35, forward P/E 23.97, P/S 15.40, P/B 10.14 | EV/Sales 14.60, EV/EBITDA 59.54 |
 | Growth expectations | Earnings growth 93.80%, EPS q/q 95.30% | Analyst mean target $643.13 (49 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,8 +95,8 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 | Morgan Stanley | 24,001,499 | 1.45% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Valuation risk:** Forward P/E 23.25, EV/Sales 14.60. Multiple compression is the main downside if growth disappoints.
-- **Volatility risk:** Beta 2.57, ATR 8.6% of price, short float 2.73%. Size positions accordingly.
+- **Valuation risk:** Forward P/E 23.97, EV/Sales 14.60. Multiple compression is the main downside if growth disappoints.
+- **Volatility risk:** Beta 2.57, ATR 8.4% of price, short float 2.73%. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
@@ -112,21 +112,21 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $410.20 | EV/Sales | 14.60 |
-| Market cap | $678.92B | EV/EBITDA | 59.54 |
+| Price | $422.83 | EV/Sales | 14.60 |
+| Market cap | $699.81B | EV/EBITDA | 59.54 |
 | Beta | 2.57 | Gross margin | 56.00% |
-| RSI(14) | 42.0 | Operating margin | 17.82% |
-| ATR(14) | 35.20 | Profit margin | 16.77% |
-| SMA20 dist | -7.48% | ROA | 5.90% |
-| SMA50 dist | -18.41% | ROE | 11.96% |
-| SMA200 dist | -8.42% | Revenue (ttm) | $45.44B |
+| RSI(14) | 44.3 | Operating margin | 17.82% |
+| ATR(14) | 35.61 | Profit margin | 16.77% |
+| SMA20 dist | -4.77% | ROA | 5.90% |
+| SMA50 dist | -15.94% | ROE | 11.96% |
+| SMA200 dist | -5.61% | Revenue (ttm) | $45.44B |
 | 52W high | $649.42 | Revenue growth y/y | 44.70% |
 | 52W low | $190.95 | Inst. ownership | 75.38% |
-| P/E (ttm) | 87.65 | Insider ownership | 0.45% |
-| Forward P/E | 23.25 | Short float | 2.73% |
+| P/E (ttm) | 90.35 | Insider ownership | 0.45% |
+| Forward P/E | 23.97 | Short float | 2.73% |
 | PEG (trailing) | — | Avg volume | 30,309,014 |
-| P/S | 14.94 | Employees | 31,000 |
-| P/B | 9.84 | Analyst rec (1=buy..5=sell) | 1.3 |
+| P/S | 15.40 | Employees | 31,000 |
+| P/B | 10.14 | Analyst rec (1=buy..5=sell) | 1.3 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

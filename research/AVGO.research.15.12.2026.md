@@ -37,9 +37,9 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Headline | Source | Date |
 |---|---|---|
 | Chip stocks attempt comeback as Oracle earnings beat lifts AI trade | Yahoo Finance | 2026-12-15 |
+| Nvidia Stock Hits New Low On Relaxed Chip Financing | Investor's Business Daily | 2026-12-15 |
 | Marvell’s (MRVL) Growth Has More Room to Run | TipRanks | 2026-12-15 |
 | Prediction: This Will Be Broadcom's Stock Price at the End of 2027 | Motley Fool | 2026-12-15 |
-| Is Broadcom a Smarter AI Chip Bet Than Nvidia Right Now? | Motley Fool | 2026-12-15 |
 
 ## 3. Technical Analysis
 | Technical item | Read |

@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-15T13:35:41+00:00",
+  "as_of": "2026-12-15T13:51:08+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -11,33 +11,17 @@
    "rank": 1,
    "ticker": "ORCL",
    "company": "Oracle Corp",
-   "move_pct": 6.35,
-   "price": 104.86,
+   "move_pct": 5.19,
+   "price": 103.72,
    "volume": 67671100,
    "volume_vs_avg": "~2x",
-   "heat_score": 46,
+   "heat_score": 42,
    "direction": "up",
-   "why": "Stock market today: Dow, S&P 500, Nasdaq futures gain as Oracle stock rises, bitcoin drops",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html",
-   "published": "2026-12-15T13:22:01+00:00",
+   "why": "BMO Capital Adjusts Oracle Price Target to $135 From $195",
+   "catalyst_type": "analyst_action",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/bmo-capital-adjusts-oracle-price-132235521.html",
+   "published": "2026-12-15T13:22:35+00:00",
    "sector": "AI Software & Cloud Infrastructure"
-  },
-  {
-   "rank": 2,
-   "ticker": "NET",
-   "company": "Cloudflare Inc",
-   "move_pct": 6.64,
-   "price": 332.24,
-   "volume": 7628000,
-   "volume_vs_avg": "~1.4x",
-   "heat_score": 45,
-   "direction": "up",
-   "why": "NET Stock Jumps on Cloudflare's $8.6B AI Deal: Can Growth Justify 43x Sales?",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/technology/ai/articles/net-stock-jumps-cloudflares-8-110706879.html",
-   "published": "2026-12-15T11:07:06+00:00",
-   "sector": "Cybersecurity"
   }
  ]
 }

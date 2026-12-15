@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-15T12:44:41+00:00",
-  "as_of_local": "2026-12-15 12:44:41 UTC",
+  "as_of_utc": "2026-12-15T12:49:35+00:00",
+  "as_of_local": "2026-12-15 12:49:35 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "SYNA"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -211,6 +209,12 @@
       "market_cap": 158734506530.76172,
       "headlines": [
         {
+          "title": "CVS or Qualcomm: The One Dividend Stock I\u2019d Hold for the Next 20 Years",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cvs-qualcomm-one-dividend-stock-123128461.html",
+          "publisher": "TIKR",
+          "published": "2026-12-15T12:31:28Z"
+        },
+        {
           "title": "Oracle, Nvidia, Anthropic, Bristol Myers, Boeing, Meta, DJT, and More Stocks That Explain Today\u2019s Market",
           "url": "https://www.barrons.com/articles/stock-movers-4b141823?siteid=yhoof2&yptr=yahoo",
           "publisher": "Barrons.com",
@@ -221,12 +225,6 @@
           "url": "https://finance.yahoo.com/technology/articles/qualcomm-mediatek-already-designing-around-130612786.html",
           "publisher": "TIKR",
           "published": "2026-12-14T13:06:12Z"
-        },
-        {
-          "title": "Your Neighbor's Tesla Is A Robot. Physical AI Chips Just Hit $25 Billion",
-          "url": "https://finance.yahoo.com/technology/ai/articles/neighbors-tesla-robot-physical-ai-114142907.html",
-          "publisher": "Trefis",
-          "published": "2026-12-14T11:41:42Z"
         }
       ]
     },
@@ -339,6 +337,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/top-3-space-stocks-watch-181320039.html",
           "publisher": "Simply Wall St.",
           "published": "2026-12-12T18:13:20Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SYNA",
+      "name": "Synaptics",
+      "price": 116.0,
+      "previous_close": 116.52,
+      "change_pct": -0.45,
+      "market_cap": 4608507856.0,
+      "headlines": [
+        {
+          "title": "onsemi Sees AI Data Center Revenue Doubling in 2027 as Industrial Demand Improves",
+          "url": "https://finance.yahoo.com/technology/ai/articles/onsemi-sees-ai-data-center-131314669.html",
+          "publisher": "MarketBeat",
+          "published": "2026-12-09T13:13:14Z"
+        },
+        {
+          "title": "This Overlooked Technology Stock Could Deliver Surprising Growth Through 2030",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/overlooked-technology-stock-could-deliver-180313265.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-03T18:03:13Z"
+        },
+        {
+          "title": "Oil And Natural Gas (NSEI:ONGC) Stock Fair Value Edges Lower On Mixed Analyst Views",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/oil-natural-gas-nsei-ongc-232246901.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-02T23:22:46Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 45810.08,
-      "change_pct": 0.25
+      "price": 45843.84,
+      "change_pct": 0.32
     },
     {
       "label": "Gold",
-      "price": 3728.9,
-      "change_pct": 1.07
+      "price": 3728.7,
+      "change_pct": 1.06
     },
     {
       "label": "Nasdaq100",

@@ -1,11 +1,39 @@
 {
-  "as_of_utc": "2026-12-15T00:15:31+00:00",
-  "as_of_local": "2026-12-15 00:15:31 UTC",
+  "as_of_utc": "2026-12-15T00:20:26+00:00",
+  "as_of_local": "2026-12-15 00:20:26 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [
-    "NVDA"
+    "MRVL"
   ],
   "stocks": [
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "price": 123.62,
+      "previous_close": 127.53,
+      "change_pct": -3.07,
+      "market_cap": 2966880065917.9688,
+      "headlines": [
+        {
+          "title": "DeepSeek's Huawei Chips Challenge US AI Export Controls",
+          "url": "https://finance.yahoo.com/video/deepseeks-huawei-chips-challenge-us-ai-export-controls-223010687.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-14T22:30:10Z"
+        },
+        {
+          "title": "How China's DeepSeek is moving the AI goalposts",
+          "url": "https://finance.yahoo.com/video/how-chinas-deepseek-is-moving-the-ai-goalposts-212733345.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-14T21:27:33Z"
+        },
+        {
+          "title": "Stocks rebound ahead of busy week, Anthropic sees new wave of buy ratings, outages for META & MSFT",
+          "url": "https://finance.yahoo.com/video/stocks-rebound-ahead-of-busy-week-anthropic-sees-new-wave-of-buy-ratings-outages-for-meta--msft-151421610.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-14T15:14:21Z"
+        }
+      ]
+    },
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
@@ -49,16 +77,16 @@
           "published": "2026-12-13T17:00:00Z"
         },
         {
+          "title": "Chamath Palihapitiya Warns the AI Data Center Boom Is Hitting a Funding Wall",
+          "url": "https://finance.yahoo.com/technology/ai/articles/chamath-palihapitiya-warns-ai-data-000728162.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-15T00:07:28Z"
+        },
+        {
           "title": "Citi\u2019s top semiconductor stock picks for 2027",
           "url": "https://finance.yahoo.com/markets/stocks/articles/citi-top-semiconductor-stock-picks-195838169.html",
           "publisher": "Investing.com",
           "published": "2026-12-14T19:58:38Z"
-        },
-        {
-          "title": "Cathie Wood\u2019s ARK Bought $11 Million of AMD Last Week While Selling NVIDIA. AMD Stock Has Sunk 25% in a Month Despite a 94% Gain This Year",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-bought-11-195706657.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-14T19:57:06Z"
         }
       ]
     },
@@ -199,34 +227,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/neighbors-tesla-robot-physical-ai-114142907.html",
           "publisher": "Trefis",
           "published": "2026-12-14T11:41:42Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MRVL",
-      "name": "Marvell Technology",
-      "price": 147.51,
-      "previous_close": 148.86,
-      "change_pct": -0.91,
-      "market_cap": 132755749836.2732,
-      "headlines": [
-        {
-          "title": "Oracle, Nvidia, Anthropic, Bristol Myers, Boeing, Meta, DJT, and More Stocks That Explain Today\u2019s Market",
-          "url": "https://www.barrons.com/articles/stock-movers-4b141823?siteid=yhoof2&yptr=yahoo",
-          "publisher": "Barrons.com",
-          "published": "2026-12-14T21:36:00Z"
-        },
-        {
-          "title": "Broadcom Is Up 11% in a Week, and Nomura Sees Custom AI Chip Shipments Roughly Doubling. What Will It Take to Get AVGO Stock Back to $400?",
-          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-11-week-nomura-sees-195617234.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-14T19:56:17Z"
-        },
-        {
-          "title": "Why Marvell Stock Is Gaining",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/why-marvell-stock-gaining-183501560.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-14T18:35:01Z"
         }
       ]
     },
@@ -401,8 +401,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": -0.23,
-          "price": 175500.0,
+          "change_pct": -0.28,
+          "price": 175000.0,
           "currency": "KRW"
         },
         {
@@ -410,8 +410,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 0.0,
-          "price": 8820.0,
+          "change_pct": -0.36,
+          "price": 8788.0,
           "currency": "JPY"
         },
         {
@@ -491,8 +491,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": -0.23,
-        "price": 175500.0,
+        "change_pct": -0.28,
+        "price": 175000.0,
         "currency": "KRW"
       },
       {
@@ -500,8 +500,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 0.0,
-        "price": 8820.0,
+        "change_pct": -0.36,
+        "price": 8788.0,
         "currency": "JPY"
       },
       {
@@ -559,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 45671.69,
-      "change_pct": -4.02
+      "price": 45597.97,
+      "change_pct": -4.18
     },
     {
       "label": "Gold",
-      "price": 3677.5,
-      "change_pct": -1.77
+      "price": 3687.0,
+      "change_pct": -1.51
     },
     {
       "label": "Nasdaq100",

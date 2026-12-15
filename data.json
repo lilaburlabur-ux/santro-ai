@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-15T13:30:00+00:00",
-  "as_of_local": "2026-12-15 13:30:00 UTC",
+  "as_of_utc": "2026-12-15T13:35:24+00:00",
+  "as_of_local": "2026-12-15 13:35:24 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "MRVL"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -127,22 +125,22 @@
       "market_cap": 676094286570.5,
       "headlines": [
         {
+          "title": "Price Prediction: AMD Stock Will Hit $500 on This Date",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/price-prediction-amd-stock-hit-131755890.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-15T13:17:55Z"
+        },
+        {
+          "title": "Micron's Q1 Results: Can DRAM, NAND & HBM Sustain the Growth Momentum?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/microns-q1-results-dram-nand-122000441.html",
+          "publisher": "Zacks",
+          "published": "2026-12-15T12:20:00Z"
+        },
+        {
           "title": "NVIDIA Is Down This Week as Broadcom Gains. Is the AI Leadership Changing Hands?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-down-week-broadcom-gains-121752791.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-15T12:17:52Z"
-        },
-        {
-          "title": "The Nasdaq-100 Is About to Flash a Death Cross",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-100-flash-death-cross-121332502.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-15T12:13:32Z"
-        },
-        {
-          "title": "HBM4E Could Bring \u201c53% More Revenue per Stack,\u201d per Shay Boloor. Micron\u2019s Guidance Should Show the Same Lift",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/hbm4e-could-bring-53-more-115812781.html",
-          "publisher": "TIKR",
-          "published": "2026-12-15T11:58:12Z"
         }
       ]
     },
@@ -227,6 +225,34 @@
           "url": "https://finance.yahoo.com/technology/articles/qualcomm-mediatek-already-designing-around-130612786.html",
           "publisher": "TIKR",
           "published": "2026-12-14T13:06:12Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MRVL",
+      "name": "Marvell Technology",
+      "price": 147.51,
+      "previous_close": 148.86,
+      "change_pct": -0.91,
+      "market_cap": 132755749836.2732,
+      "headlines": [
+        {
+          "title": "5 Stocks Where Analyst Downgrades May Have Created Buying Opportunities",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-where-analyst-downgrades-131000923.html",
+          "publisher": "MarketBeat",
+          "published": "2026-12-15T13:10:00Z"
+        },
+        {
+          "title": "8 Stocks' Growth Is About To Boom For The Next Five Years",
+          "url": "https://www.investors.com/etfs-and-funds/sectors/sp500-stocks-growth-is-about-to-take-off-for-the-next-five-years/?src=A00220&yptr=yahoo",
+          "publisher": "Investor's Business Daily",
+          "published": "2026-12-15T12:24:58Z"
+        },
+        {
+          "title": "Jim Cramer: \u201cEstimate Cuts Are Why the Multiple Keeps Shrinking.\u201d Nvidia\u2019s Cheap Stock Just Got Less Cheap",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-estimate-cuts-why-122103043.html",
+          "publisher": "TIKR",
+          "published": "2026-12-15T12:21:03Z"
         }
       ]
     },
@@ -419,8 +445,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 0.71,
-          "price": 86.2,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -509,8 +535,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 0.71,
-        "price": 86.2,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 45765.84,
-      "change_pct": 0.15
+      "price": 45731.48,
+      "change_pct": 0.08
     },
     {
       "label": "Gold",
-      "price": 3732.1,
-      "change_pct": 1.15
+      "price": 3729.0,
+      "change_pct": 1.07
     },
     {
       "label": "Nasdaq100",

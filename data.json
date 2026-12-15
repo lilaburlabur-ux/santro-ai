@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-15T01:11:07+00:00",
-  "as_of_local": "2026-12-15 01:11:07 UTC",
+  "as_of_utc": "2026-12-15T01:26:16+00:00",
+  "as_of_local": "2026-12-15 01:26:16 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -41,6 +41,12 @@
       "market_cap": 1676268071660.8,
       "headlines": [
         {
+          "title": "Taiwan's TSMC reaches record 74% global foundry market share",
+          "url": "https://finance.yahoo.com/technology/articles/taiwans-tsmc-reaches-record-74-010627384.html",
+          "publisher": "IntelliNews",
+          "published": "2026-12-15T01:06:27Z"
+        },
+        {
           "title": "Taiwan Semiconductor Manufacturing vs. ASML: Which AI Stock Will Outperform in 2027?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-manufacturing-vs-asml-220502418.html",
           "publisher": "Motley Fool",
@@ -51,12 +57,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-bought-11-195706657.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-14T19:57:06Z"
-        },
-        {
-          "title": "Nvidia Is Vulnerable. The Case for Another 25% Downside.",
-          "url": "https://www.barrons.com/articles/nvidia-stock-ai-technology-chips-593e536e?siteid=yhoof2&yptr=yahoo",
-          "publisher": "Barrons.com",
-          "published": "2026-12-14T18:25:00Z"
         }
       ]
     },
@@ -75,16 +75,16 @@
           "published": "2026-12-13T17:00:00Z"
         },
         {
+          "title": "Market Chatter: Nscale Explored Reverse Merger With Ionic Digital for Stock Listing, Cash; Talks Ended Without Deal",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-nscale-explored-reverse-010610094.html",
+          "publisher": "MT Newswires",
+          "published": "2026-12-15T01:06:10Z"
+        },
+        {
           "title": "AMD vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy for 2027?",
           "url": "https://finance.yahoo.com/technology/ai/articles/amd-vs-broadcom-artificial-intelligence-010102120.html",
           "publisher": "Motley Fool",
           "published": "2026-12-15T01:01:02Z"
-        },
-        {
-          "title": "Chamath Palihapitiya Warns the AI Data Center Boom Is Hitting a Funding Wall",
-          "url": "https://finance.yahoo.com/technology/ai/articles/chamath-palihapitiya-warns-ai-data-000728162.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-15T00:07:28Z"
         }
       ]
     },
@@ -418,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": -3.27,
-          "price": 1152000.0,
+          "change_pct": -3.53,
+          "price": 1149000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": -0.63,
-          "price": 174400.0,
+          "change_pct": -0.46,
+          "price": 174700.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 0.44,
-          "price": 8859.0,
+          "change_pct": 0.45,
+          "price": 8860.0,
           "currency": "JPY"
         },
         {
@@ -472,8 +472,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": -5.45,
-          "price": 286.5,
+          "change_pct": -0.52,
+          "price": 285.0,
           "currency": "TWD"
         },
         {
@@ -481,7 +481,7 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": -4.55,
+          "change_pct": 0.0,
           "price": 96.4,
           "currency": "TWD"
         }
@@ -508,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": -3.27,
-        "price": 1152000.0,
+        "change_pct": -3.53,
+        "price": 1149000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": -0.63,
-        "price": 174400.0,
+        "change_pct": -0.46,
+        "price": 174700.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 0.44,
-        "price": 8859.0,
+        "change_pct": 0.45,
+        "price": 8860.0,
         "currency": "JPY"
       },
       {
@@ -562,8 +562,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": -5.45,
-        "price": 286.5,
+        "change_pct": -0.52,
+        "price": 285.0,
         "currency": "TWD"
       },
       {
@@ -571,7 +571,7 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": -4.55,
+        "change_pct": 0.0,
         "price": 96.4,
         "currency": "TWD"
       }
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 45564.99,
-      "change_pct": -4.25
+      "price": 45567.22,
+      "change_pct": -4.24
     },
     {
       "label": "Gold",
-      "price": 3698.5,
-      "change_pct": -1.21
+      "price": 3696.2,
+      "change_pct": -1.27
     },
     {
       "label": "Nasdaq100",

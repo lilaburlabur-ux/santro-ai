@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-15T12:03:53+00:00",
-  "as_of_local": "2026-12-15 12:03:53 UTC",
+  "as_of_utc": "2026-12-15T12:08:52+00:00",
+  "as_of_local": "2026-12-15 12:08:52 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "SYNA"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -99,6 +97,12 @@
       "market_cap": 839454192318.8073,
       "headlines": [
         {
+          "title": "Is AI A Bubble? Micron's Report Won't Tell You",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ai-bubble-microns-report-wont-114749286.html",
+          "publisher": "Trefis",
+          "published": "2026-12-15T11:47:49Z"
+        },
+        {
           "title": "Broadcom and Micron Lead Wall Street's AI Chip Picks as 2027 Risks Build",
           "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-micron-lead-wall-streets-113535240.html",
           "publisher": "GuruFocus.com",
@@ -109,12 +113,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/wedbush-delivers-urgent-message-micron-112117756.html",
           "publisher": "GuruFocus.com",
           "published": "2026-12-15T11:21:17Z"
-        },
-        {
-          "title": "Google Is Pursuing Memory Deals \u201cInto 2035,\u201d per an Investor Post. Micron\u2019s 2031 Contracts May Not Be the Longest",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/google-pursuing-memory-deals-2035-111858948.html",
-          "publisher": "TIKR",
-          "published": "2026-12-15T11:18:58Z"
         }
       ]
     },
@@ -343,6 +341,34 @@
       ]
     },
     {
+      "symbol": "SYNA",
+      "name": "Synaptics",
+      "price": 116.0,
+      "previous_close": 116.52,
+      "change_pct": -0.45,
+      "market_cap": 4608507856.0,
+      "headlines": [
+        {
+          "title": "onsemi Sees AI Data Center Revenue Doubling in 2027 as Industrial Demand Improves",
+          "url": "https://finance.yahoo.com/technology/ai/articles/onsemi-sees-ai-data-center-131314669.html",
+          "publisher": "MarketBeat",
+          "published": "2026-12-09T13:13:14Z"
+        },
+        {
+          "title": "This Overlooked Technology Stock Could Deliver Surprising Growth Through 2030",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/overlooked-technology-stock-could-deliver-180313265.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-03T18:03:13Z"
+        },
+        {
+          "title": "Oil And Natural Gas (NSEI:ONGC) Stock Fair Value Edges Lower On Mixed Analyst Views",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/oil-natural-gas-nsei-ongc-232246901.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-02T23:22:46Z"
+        }
+      ]
+    },
+    {
       "symbol": "CEVA",
       "name": "CEVA",
       "price": 24.51,
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 45453.65,
-      "change_pct": -0.53
+      "price": 45451.01,
+      "change_pct": -0.54
     },
     {
       "label": "Gold",
-      "price": 3718.3,
-      "change_pct": 0.78
+      "price": 3720.5,
+      "change_pct": 0.84
     },
     {
       "label": "Nasdaq100",

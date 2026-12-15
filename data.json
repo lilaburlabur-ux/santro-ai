@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-15T08:30:28+00:00",
-  "as_of_local": "2026-12-15 08:30:28 UTC",
+  "as_of_utc": "2026-12-15T08:35:38+00:00",
+  "as_of_local": "2026-12-15 08:35:38 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "LSCC"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -25,10 +27,10 @@
           "published": "2026-12-14T21:27:33Z"
         },
         {
-          "title": "SpaceX Just Borrowed $32 Billion, and It's Not for Rockets",
-          "url": "https://finance.yahoo.com/technology/ai/articles/spacex-just-borrowed-32-billion-075002179.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-15T07:50:02Z"
+          "title": "European shares open lower as tech, banks weigh",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-open-lower-tech-082326480.html",
+          "publisher": "Reuters",
+          "published": "2026-12-15T08:23:26Z"
         }
       ]
     },
@@ -281,34 +283,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/3-chip-stocks-yield-less-140742743.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-13T14:07:42Z"
-        }
-      ]
-    },
-    {
-      "symbol": "LSCC",
-      "name": "Lattice Semiconductor",
-      "price": 153.72,
-      "previous_close": 149.03,
-      "change_pct": 3.15,
-      "market_cap": 21862933394.135345,
-      "headlines": [
-        {
-          "title": "IBD Stock Of The Day Lattice Semi Flirts With Breakout. Its Chips Can Protect AI From Future Hackers.",
-          "url": "https://www.investors.com/research/ibd-stock-of-the-day/lattice-semiconductor-lscc-stock-analyst-upgrade/?src=A00220&yptr=yahoo",
-          "publisher": "Investor's Business Daily",
-          "published": "2026-12-14T22:33:02Z"
-        },
-        {
-          "title": "Cloudflare Will Continue To Win For Investors",
-          "url": "https://finance.yahoo.com/video/cloudflare-continue-win-investors-212517662.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-14T21:25:17Z"
-        },
-        {
-          "title": "Lattice Semiconductor Stocks Jump 6.01% on Bank of America Upgrade",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-stocks-jump-6-174051597.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-14T17:40:51Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 43914.97,
-      "change_pct": -3.9
+      "price": 44284.85,
+      "change_pct": -3.09
     },
     {
       "label": "Gold",
-      "price": 3722.1,
-      "change_pct": 0.88
+      "price": 3725.4,
+      "change_pct": 0.97
     },
     {
       "label": "Nasdaq100",

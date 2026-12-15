@@ -1,9 +1,9 @@
 {
-  "as_of_utc": "2026-12-15T23:30:18+00:00",
-  "as_of_local": "2026-12-15 23:30:18 UTC",
+  "as_of_utc": "2026-12-15T23:35:16+00:00",
+  "as_of_local": "2026-12-15 23:35:16 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [
-    "QCOM"
+    "AMD"
   ],
   "stocks": [
     {
@@ -119,34 +119,6 @@
       ]
     },
     {
-      "symbol": "AMD",
-      "name": "AMD",
-      "price": 415.79,
-      "previous_close": 408.5,
-      "change_pct": 1.78,
-      "market_cap": 688159728740.076,
-      "headlines": [
-        {
-          "title": "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-15-221135684.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-15T22:11:35Z"
-        },
-        {
-          "title": "Marvell\u2019s (MRVL) Growth Has More Room to Run",
-          "url": "https://finance.yahoo.com/technology/articles/marvell-mrvl-growth-more-room-211000245.html",
-          "publisher": "TipRanks",
-          "published": "2026-12-15T21:10:00Z"
-        },
-        {
-          "title": "AMD Is Up 97% This Year but Has Tumbled 21% in the Past Month. Can AMD Stock Climb to $500 Before the End of 2027?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/amd-97-tumbled-21-past-190225234.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-15T19:02:25Z"
-        }
-      ]
-    },
-    {
       "symbol": "INTC",
       "name": "Intel",
       "price": 51.32,
@@ -199,6 +171,34 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/arm-soars-6-oracle-beats-165106223.html",
           "publisher": "TIKR",
           "published": "2026-12-15T16:51:06Z"
+        }
+      ]
+    },
+    {
+      "symbol": "QCOM",
+      "name": "Qualcomm",
+      "price": 145.98,
+      "previous_close": 148.35,
+      "change_pct": -1.6,
+      "market_cap": 156198595428.4668,
+      "headlines": [
+        {
+          "title": "Musk Wants Starlink to Be a \u201cMajor Mobile Provider.\u201d That\u2019s Good News for Qualcomm",
+          "url": "https://finance.yahoo.com/technology/articles/musk-wants-starlink-major-mobile-211012362.html",
+          "publisher": "TIKR",
+          "published": "2026-12-15T21:10:12Z"
+        },
+        {
+          "title": "Qualcomm Stock Hits Its Lowest Since July",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-stock-hits-lowest-since-171322477.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-15T17:13:22Z"
+        },
+        {
+          "title": "Qualcomm Is Down 13% in 2026 as Its Phone Chips Slump. Time to Buy the \u201cNon-Handset Revenue Inflection\u201d?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-down-13-2026-phone-135253481.html",
+          "publisher": "TIKR",
+          "published": "2026-12-15T13:52:53Z"
         }
       ]
     },
@@ -270,7 +270,7 @@
           "title": "Dow Jones Futures: Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise",
           "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-dow-nvidia-hit-new-lows-anthropic-spacex-cloudflare/?src=A00220&yptr=yahoo",
           "publisher": "Investor's Business Daily",
-          "published": "2026-12-15T23:20:01Z"
+          "published": "2026-12-15T23:24:16Z"
         },
         {
           "title": "3 AI Chip Stocks Investors May Watch Outside China",
@@ -559,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 44350.76,
-      "change_pct": -2.95
+      "price": 44243.65,
+      "change_pct": -3.18
     },
     {
       "label": "Gold",
-      "price": 3718.8,
-      "change_pct": 0.79
+      "price": 3716.9,
+      "change_pct": 0.74
     },
     {
       "label": "Nasdaq100",

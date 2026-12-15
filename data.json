@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-15T22:39:34+00:00",
-  "as_of_local": "2026-12-15 22:39:34 UTC",
+  "as_of_utc": "2026-12-15T22:44:44+00:00",
+  "as_of_local": "2026-12-15 22:44:44 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "NXPI"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -255,6 +253,34 @@
           "url": "https://finance.yahoo.com/technology/articles/marvell-mrvl-growth-more-room-211000245.html",
           "publisher": "TipRanks",
           "published": "2026-12-15T21:10:00Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NXPI",
+      "name": "NXP Semiconductors",
+      "price": 241.66,
+      "previous_close": 240.55,
+      "change_pct": 0.46,
+      "market_cap": 60911126003.12561,
+      "headlines": [
+        {
+          "title": "3 US Chip Stocks Investors Are Watching For Export Limits And Reshoring",
+          "url": "https://finance.yahoo.com/technology/articles/3-us-chip-stocks-investors-191210025.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-15T19:12:10Z"
+        },
+        {
+          "title": "Prediction: NXP Semiconductors Will Be One of the S&P 500's Best Stocks of 2027. Here's Why It's a Buy Before the End of the Year.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-nxp-semiconductors-one-p-233001980.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-14T23:30:01Z"
+        },
+        {
+          "title": "Your Neighbor's Tesla Is A Robot. Physical AI Chips Just Hit $25 Billion",
+          "url": "https://finance.yahoo.com/technology/ai/articles/neighbors-tesla-robot-physical-ai-114142907.html",
+          "publisher": "Trefis",
+          "published": "2026-12-14T11:41:42Z"
         }
       ]
     },
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 44953.94,
-      "change_pct": -1.63
+      "price": 44873.61,
+      "change_pct": -1.8
     },
     {
       "label": "Gold",

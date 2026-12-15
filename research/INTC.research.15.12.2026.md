@@ -4,8 +4,8 @@ Signed file: `INTC.research.15.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $51.99 (2026-12-15, ~15-min delayed) |
-| Market cap | $276.30B |
+| Current price | $51.98 (2026-12-15, ~15-min delayed) |
+| Market cap | $276.26B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, weak fundamentals, value: fair-to-demanding, risk: high. |
@@ -15,7 +15,7 @@ Signed file: `INTC.research.15.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-41.19%) with negative half-year (-55.59%). |
+| Technical momentum | Low | Below SMA200 (-41.20%) with negative half-year (-55.59%). |
 | Fresh setup quality | Poor / broken | -63.12% from 52w high — base needs to rebuild. |
 | Fundamental quality | Weak | Negative profit margin (-20.09%). |
 | Value attractiveness | Fair-to-demanding | Forward P/E 29.02, EV/Sales 4.82. |
@@ -44,9 +44,9 @@ Intel Corporation designs, develops, manufactures, markets, sells, and services 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $51.99; 52w high $140.94 (-63.12%); 52w low $36.05 (+44.20%) |
-| Trend | -41.19% vs SMA200, -27.45% vs SMA50, -7.77% vs SMA20 |
-| Momentum | RSI(14) 38.2 (neutral) |
+| Price vs 52-week range | Close $51.98; 52w high $140.94 (-63.12%); 52w low $36.05 (+44.18%) |
+| Trend | -41.20% vs SMA200, -27.46% vs SMA50, -7.78% vs SMA20 |
+| Momentum | RSI(14) 38.1 (neutral) |
 | Volatility | ATR(14) 4.15 (~8.0% of price); beta 2.44 |
 | Setup perspective | -63.12% from 52w high — base needs to rebuild. |
 
@@ -113,14 +113,14 @@ Intel Corporation designs, develops, manufactures, markets, sells, and services 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $51.99 | EV/Sales | 4.82 |
-| Market cap | $276.30B | EV/EBITDA | 15.07 |
+| Price | $51.98 | EV/Sales | 4.82 |
+| Market cap | $276.26B | EV/EBITDA | 15.07 |
 | Beta | 2.44 | Gross margin | 40.15% |
-| RSI(14) | 38.2 | Operating margin | 10.32% |
+| RSI(14) | 38.1 | Operating margin | 10.32% |
 | ATR(14) | 4.15 | Profit margin | -20.09% |
-| SMA20 dist | -7.77% | ROA | 1.78% |
-| SMA50 dist | -27.45% | ROE | -9.62% |
-| SMA200 dist | -41.19% | Revenue (ttm) | $59.89B |
+| SMA20 dist | -7.78% | ROA | 1.78% |
+| SMA50 dist | -27.46% | ROE | -9.62% |
+| SMA200 dist | -41.20% | Revenue (ttm) | $59.89B |
 | 52W high | $140.94 | Revenue growth y/y | 20.90% |
 | 52W low | $36.05 | Inst. ownership | 69.12% |
 | P/E (ttm) | — | Insider ownership | 12.91% |

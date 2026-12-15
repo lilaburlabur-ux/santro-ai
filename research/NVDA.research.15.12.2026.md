@@ -4,7 +4,7 @@ Signed file: `NVDA.research.15.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $120.49 (2026-12-15, ~15-min delayed) |
+| Current price | $120.46 (2026-12-15, ~15-min delayed) |
 | Market cap | $2.89T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
@@ -15,8 +15,8 @@ Signed file: `NVDA.research.15.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-39.49%) with negative half-year (-41.75%). |
-| Fresh setup quality | Poor / broken | -49.56% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-39.51%) with negative half-year (-41.76%). |
+| Fresh setup quality | Poor / broken | -49.57% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 62.53%, revenue growth 103.20%. |
 | Value attractiveness | Reasonable | Forward P/E 7.25, EV/Sales 8.10. |
 | Risk level | High | Beta 2.32, ATR 7.8% of price, short float 1.44%. |
@@ -36,19 +36,19 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 
 | Headline | Source | Date |
 |---|---|---|
-| Nvidia stock sinks 2%, on pace for lowest close since May 2025 | Yahoo Finance | 2026-12-15 |
 | Investors weigh 2027 price targets, Nvidia buy-now- pay-later chips, tech leaders at G20 | Yahoo Finance Video | 2026-12-15 |
 | Chip stocks attempt comeback as Oracle earnings beat lifts AI trade | Yahoo Finance | 2026-12-15 |
 | Nvidia stopping shipments of approved AI chips to China: Report | Yahoo Finance | 2026-12-15 |
+| Nvidia's valuation has collapsed, and this chart reveals just how brutal it has gotten | Yahoo Finance | 2026-12-15 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $120.49; 52w high $238.86 (-49.56%); 52w low $120.49 (+0.00%) |
-| Trend | -39.49% vs SMA200, -33.07% vs SMA50, -15.06% vs SMA20 |
+| Price vs 52-week range | Close $120.46; 52w high $238.86 (-49.57%); 52w low $120.46 (+0.00%) |
+| Trend | -39.51% vs SMA200, -33.08% vs SMA50, -15.07% vs SMA20 |
 | Momentum | RSI(14) 29.9 (oversold) |
 | Volatility | ATR(14) 9.37 (~7.8% of price); beta 2.32 |
-| Setup perspective | -49.56% from 52w high — base needs to rebuild. |
+| Setup perspective | -49.57% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
@@ -59,7 +59,7 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 | Quarter | -43.6% |
 | Half Y | -41.8% |
 | 1Y | -30.9% |
-| YTD | -35.9% |
+| YTD | -36.0% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -111,16 +111,16 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $120.49 | EV/Sales | 8.10 |
+| Price | $120.46 | EV/Sales | 8.10 |
 | Market cap | $2.89T | EV/EBITDA | 12.04 |
 | Beta | 2.32 | Gross margin | 74.92% |
 | RSI(14) | 29.9 | Operating margin | 66.08% |
 | ATR(14) | 9.37 | Profit margin | 62.53% |
-| SMA20 dist | -15.06% | ROA | 56.04% |
-| SMA50 dist | -33.07% | ROE | 117.36% |
-| SMA200 dist | -39.49% | Revenue (ttm) | $361.81B |
+| SMA20 dist | -15.07% | ROA | 56.04% |
+| SMA50 dist | -33.08% | ROE | 117.36% |
+| SMA200 dist | -39.51% | Revenue (ttm) | $361.81B |
 | 52W high | $238.86 | Revenue growth y/y | 103.20% |
-| 52W low | $120.49 | Inst. ownership | 71.96% |
+| 52W low | $120.46 | Inst. ownership | 71.96% |
 | P/E (ttm) | 12.94 | Insider ownership | 4.05% |
 | Forward P/E | 7.25 | Short float | 1.44% |
 | PEG (trailing) | — | Avg volume | 211,879,869 |

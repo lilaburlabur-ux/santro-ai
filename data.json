@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-15T05:53:36+00:00",
-  "as_of_local": "2026-12-15 05:53:36 UTC",
+  "as_of_utc": "2026-12-15T05:58:51+00:00",
+  "as_of_local": "2026-12-15 05:58:51 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -97,12 +97,6 @@
       "market_cap": 839454192318.8073,
       "headlines": [
         {
-          "title": "Futures rise after the worst December start since the 1980s",
-          "url": "https://finance.yahoo.com/video/futures-rise-after-the-worst-december-start-since-the-1980s-135558297.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-14T13:55:58Z"
-        },
-        {
           "title": "Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings",
           "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp500-nasdaq/?src=A00220&yptr=yahoo",
           "publisher": "Investor's Business Daily",
@@ -113,6 +107,12 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/oracles-next-move-could-rattle-030300460.html",
           "publisher": "TheStreet",
           "published": "2026-12-15T03:03:00Z"
+        },
+        {
+          "title": "SK Hynix Reportedly Plans a Chip Plant in Ohio. Here's My Take on Micron Stock Now.",
+          "url": "https://finance.yahoo.com/technology/articles/sk-hynix-reportedly-plans-chip-010102780.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-15T01:01:02Z"
         }
       ]
     },
@@ -427,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": -2.85,
-          "price": 170500.0,
+          "change_pct": -2.91,
+          "price": 170400.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -1.45,
-          "price": 8692.0,
+          "change_pct": -1.54,
+          "price": 8684.0,
           "currency": "JPY"
         },
         {
@@ -517,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": -2.85,
-        "price": 170500.0,
+        "change_pct": -2.91,
+        "price": 170400.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -1.45,
-        "price": 8692.0,
+        "change_pct": -1.54,
+        "price": 8684.0,
         "currency": "JPY"
       },
       {
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 44437.66,
-      "change_pct": -6.62
+      "price": 44395.5,
+      "change_pct": -6.7
     },
     {
       "label": "Gold",
-      "price": 3718.6,
-      "change_pct": 0.79
+      "price": 3716.2,
+      "change_pct": 0.72
     },
     {
       "label": "Nasdaq100",

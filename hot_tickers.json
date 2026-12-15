@@ -1,43 +1,10 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-15T00:56:31+00:00",
+  "as_of": "2026-12-15T04:21:40+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
  },
- "hot_tickers": [
-  {
-   "rank": 1,
-   "ticker": "SNOW",
-   "company": "Snowflake Inc",
-   "move_pct": 6.2,
-   "price": 281.42,
-   "volume": 8415800,
-   "volume_vs_avg": "~1.3x",
-   "heat_score": 43,
-   "direction": "up",
-   "why": "Snowflake (SNOW) Is One of AI\u2019s Clearest Software Winners",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/technology/ai/articles/snowflake-snow-one-ai-clearest-211900319.html",
-   "published": "2026-12-14T21:19:00+00:00",
-   "sector": "AI Applications & Data Software"
-  },
-  {
-   "rank": 2,
-   "ticker": "NET",
-   "company": "Cloudflare Inc",
-   "move_pct": 5.06,
-   "price": 325.1,
-   "volume": 7495356,
-   "volume_vs_avg": "~1.4x",
-   "heat_score": 40,
-   "direction": "up",
-   "why": "Cloudflare Lands Record $8.6 Billion AI Deal With Mystery Customer",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/technology/ai/articles/cloudflare-lands-record-8-6-001310769.html",
-   "published": "2026-12-15T00:13:10+00:00",
-   "sector": "Cybersecurity"
-  }
- ]
+ "hot_tickers": []
 }

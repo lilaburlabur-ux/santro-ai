@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-15T13:25:01+00:00",
-  "as_of_local": "2026-12-15 13:25:01 UTC",
+  "as_of_utc": "2026-12-15T13:30:00+00:00",
+  "as_of_local": "2026-12-15 13:30:00 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "MRVL"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -25,10 +27,10 @@
           "published": "2026-12-14T22:30:10Z"
         },
         {
-          "title": "How China's DeepSeek is moving the AI goalposts",
-          "url": "https://finance.yahoo.com/video/how-chinas-deepseek-is-moving-the-ai-goalposts-212733345.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-14T21:27:33Z"
+          "title": "European shares retreat, US futures attempt rebound ahead of inflation data",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-near-3-week-020207579.html",
+          "publisher": "Reuters",
+          "published": "2026-12-15T13:19:00Z"
         }
       ]
     },
@@ -225,34 +227,6 @@
           "url": "https://finance.yahoo.com/technology/articles/qualcomm-mediatek-already-designing-around-130612786.html",
           "publisher": "TIKR",
           "published": "2026-12-14T13:06:12Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MRVL",
-      "name": "Marvell Technology",
-      "price": 147.51,
-      "previous_close": 148.86,
-      "change_pct": -0.91,
-      "market_cap": 132755749836.2732,
-      "headlines": [
-        {
-          "title": "5 Stocks Where Analyst Downgrades May Have Created Buying Opportunities",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-where-analyst-downgrades-131000923.html",
-          "publisher": "MarketBeat",
-          "published": "2026-12-15T13:10:00Z"
-        },
-        {
-          "title": "8 Stocks' Growth Is About To Boom For The Next Five Years",
-          "url": "https://www.investors.com/etfs-and-funds/sectors/sp500-stocks-growth-is-about-to-take-off-for-the-next-five-years/?src=A00220&yptr=yahoo",
-          "publisher": "Investor's Business Daily",
-          "published": "2026-12-15T12:24:58Z"
-        },
-        {
-          "title": "Jim Cramer: \u201cEstimate Cuts Are Why the Multiple Keeps Shrinking.\u201d Nvidia\u2019s Cheap Stock Just Got Less Cheap",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-estimate-cuts-why-122103043.html",
-          "publisher": "TIKR",
-          "published": "2026-12-15T12:21:03Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 45707.65,
-      "change_pct": 0.02
+      "price": 45765.84,
+      "change_pct": 0.15
     },
     {
       "label": "Gold",
-      "price": 3730.2,
-      "change_pct": 1.1
+      "price": 3732.1,
+      "change_pct": 1.15
     },
     {
       "label": "Nasdaq100",

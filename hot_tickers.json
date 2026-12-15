@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-15T08:46:09+00:00",
+  "as_of": "2026-12-15T09:01:05+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -9,19 +9,19 @@
  "hot_tickers": [
   {
    "rank": 1,
-   "ticker": "INTC",
-   "company": "Intel Corp",
-   "move_pct": -5.11,
-   "price": 51.86,
-   "volume": 88169500,
-   "volume_vs_avg": "~0.6x",
-   "heat_score": 36,
-   "direction": "down",
-   "why": "NBIS, CRWV, SNDK, INTC Tumble Over 50% In Q4 \u2014 Retail Traders Say AI Pullback Is A Buying Opportunity",
+   "ticker": "NET",
+   "company": "Cloudflare Inc",
+   "move_pct": 6.56,
+   "price": 331.99,
+   "volume": 7628000,
+   "volume_vs_avg": "~1.4x",
+   "heat_score": 45,
+   "direction": "up",
+   "why": "Cloudflare (NET) Signed A $8.6 Billion AI Infrastructure Agreement",
    "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/nbis-crwv-sndk-intc-tumble-062523663.html",
-   "published": "2026-12-15T06:25:23+00:00",
-   "sector": "AI Chips & Compute"
+   "source_url": "https://finance.yahoo.com/technology/ai/articles/cloudflare-net-signed-8-6-080733271.html",
+   "published": "2026-12-15T08:07:33+00:00",
+   "sector": "Cybersecurity"
   }
  ]
 }

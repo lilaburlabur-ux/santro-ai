@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-15T06:44:08+00:00",
-  "as_of_local": "2026-12-15 06:44:08 UTC",
+  "as_of_utc": "2026-12-15T06:49:18+00:00",
+  "as_of_local": "2026-12-15 06:49:18 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "INTC"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -141,34 +143,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/bloom-energy-draws-fresh-institutional-012249308.html",
           "publisher": "Simply Wall St.",
           "published": "2026-12-15T01:22:49Z"
-        }
-      ]
-    },
-    {
-      "symbol": "INTC",
-      "name": "Intel",
-      "price": 51.86,
-      "previous_close": 54.65,
-      "change_pct": -5.11,
-      "market_cap": 275635903244.01855,
-      "headlines": [
-        {
-          "title": "NBIS, CRWV, SNDK, INTC Tumble Over 50% In Q4 \u2014 Retail Traders Say AI Pullback Is A Buying Opportunity",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nbis-crwv-sndk-intc-tumble-062523663.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-15T06:25:23Z"
-        },
-        {
-          "title": "SK Hynix Reportedly Plans a Chip Plant in Ohio. Here's My Take on Micron Stock Now.",
-          "url": "https://finance.yahoo.com/technology/articles/sk-hynix-reportedly-plans-chip-010102780.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-15T01:01:02Z"
-        },
-        {
-          "title": "Oracle, Nvidia, Anthropic, Bristol Myers, Boeing, Meta, DJT, and More Stocks That Explain Today\u2019s Market",
-          "url": "https://www.barrons.com/articles/stock-movers-4b141823?siteid=yhoof2&yptr=yahoo",
-          "publisher": "Barrons.com",
-          "published": "2026-12-14T21:36:00Z"
         }
       ]
     },
@@ -436,8 +410,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -1.09,
-          "price": 8724.0,
+          "change_pct": -1.34,
+          "price": 8702.0,
           "currency": "JPY"
         },
         {
@@ -526,8 +500,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -1.09,
-        "price": 8724.0,
+        "change_pct": -1.34,
+        "price": 8702.0,
         "currency": "JPY"
       },
       {
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 43861.89,
-      "change_pct": -7.83
+      "price": 43666.08,
+      "change_pct": -8.24
     },
     {
       "label": "Gold",
-      "price": 3718.6,
-      "change_pct": 0.79
+      "price": 3718.0,
+      "change_pct": 0.77
     },
     {
       "label": "Nasdaq100",

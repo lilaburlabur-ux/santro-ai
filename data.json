@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-15T23:35:16+00:00",
-  "as_of_local": "2026-12-15 23:35:16 UTC",
+  "as_of_utc": "2026-12-15T23:40:24+00:00",
+  "as_of_local": "2026-12-15 23:40:24 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AMD"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -115,6 +113,34 @@
           "url": "https://www.barrons.com/articles/stock-movers-8909fb64?siteid=yhoof2&yptr=yahoo",
           "publisher": "Barrons.com",
           "published": "2026-12-15T21:27:00Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AMD",
+      "name": "AMD",
+      "price": 415.79,
+      "previous_close": 408.5,
+      "change_pct": 1.78,
+      "market_cap": 688159728740.076,
+      "headlines": [
+        {
+          "title": "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-15-221135684.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-15T22:11:35Z"
+        },
+        {
+          "title": "Marvell\u2019s (MRVL) Growth Has More Room to Run",
+          "url": "https://finance.yahoo.com/technology/articles/marvell-mrvl-growth-more-room-211000245.html",
+          "publisher": "TipRanks",
+          "published": "2026-12-15T21:10:00Z"
+        },
+        {
+          "title": "AMD Is Up 97% This Year but Has Tumbled 21% in the Past Month. Can AMD Stock Climb to $500 Before the End of 2027?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/amd-97-tumbled-21-past-190225234.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-15T19:02:25Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 44243.65,
+      "price": 44244.89,
       "change_pct": -3.18
     },
     {
       "label": "Gold",
-      "price": 3716.9,
-      "change_pct": 0.74
+      "price": 3719.4,
+      "change_pct": 0.81
     },
     {
       "label": "Nasdaq100",

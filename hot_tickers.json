@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-16T03:24:52+00:00",
+  "as_of": "2026-12-16T08:13:52+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -17,10 +17,10 @@
    "volume_vs_avg": "~3x",
    "heat_score": 72,
    "direction": "up",
-   "why": "Oracle Holders Pay \u201cAbout the Same Multiple\u201d for 30% Growth Instead of 3%, per Tyler Radke. Time to Buy?",
+   "why": "Oracle (ORCL) Gets 10% Boost. What Fueled The Rally?",
    "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/oracle-holders-pay-same-multiple-000656177.html",
-   "published": "2026-12-16T00:06:56+00:00",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/oracle-orcl-gets-10-boost-053645962.html",
+   "published": "2026-12-16T05:36:45+00:00",
    "sector": "AI Software & Cloud Infrastructure"
   },
   {
@@ -33,11 +33,59 @@
    "volume_vs_avg": "~2x",
    "heat_score": 72,
    "direction": "up",
-   "why": "Dow Jones Futures: Techs Rise After Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise",
+   "why": "Cloudflare (NET) Gets Boost From New Multi-Billion-Dollar Deal",
    "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/m/b6d32695-5725-3fdd-affc-b5d61500670b/dow-jones-futures%3A-techs-rise.html",
-   "published": "2026-12-16T03:03:45+00:00",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/cloudflare-net-gets-boost-multi-053546952.html",
+   "published": "2026-12-16T05:35:46+00:00",
    "sector": "Cybersecurity"
+  },
+  {
+   "rank": 3,
+   "ticker": "CBRS",
+   "company": "Cerebras Systems Inc",
+   "move_pct": 6.8,
+   "price": 108.97,
+   "volume": 9824822,
+   "volume_vs_avg": "~0.8x",
+   "heat_score": 43,
+   "direction": "up",
+   "why": "Cerebras Systems (CBRS) Soars 7%. This Tech Giant May Hold The Reason",
+   "catalyst_type": "momentum_narrative",
+   "source_url": "https://finance.yahoo.com/technology/ai/articles/cerebras-systems-cbrs-soars-7-052419903.html",
+   "published": "2026-12-16T05:24:19+00:00",
+   "sector": "AI Chips & Compute"
+  },
+  {
+   "rank": 4,
+   "ticker": "DDOG",
+   "company": "Datadog Inc",
+   "move_pct": 6.27,
+   "price": 187.03,
+   "volume": 6826655,
+   "volume_vs_avg": "~1.2x",
+   "heat_score": 43,
+   "direction": "up",
+   "why": "Datadog (DDOG) Gets an Unexpected Ally. What Just Happened?",
+   "catalyst_type": "momentum_narrative",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/datadog-ddog-gets-unexpected-ally-052057777.html",
+   "published": "2026-12-16T05:20:57+00:00",
+   "sector": "AI Applications & Data Software"
+  },
+  {
+   "rank": 5,
+   "ticker": "SKHY",
+   "company": "SK hynix Inc (ADR)",
+   "move_pct": -5.38,
+   "price": 117.46,
+   "volume": 19125016,
+   "volume_vs_avg": "~0.9x",
+   "heat_score": 38,
+   "direction": "down",
+   "why": "MU, SKHY, SNDK Rise Overnight Ahead Of Micron Earnings: Sam Altman Says AI Could Make \u2018Lots Of Cheap RAM\u2019",
+   "catalyst_type": "earnings",
+   "source_url": "https://finance.yahoo.com/technology/ai/articles/mu-skhy-sndk-rise-overnight-055647848.html",
+   "published": "2026-12-16T05:56:47+00:00",
+   "sector": "Chip Equipment & AI Hardware"
   }
  ]
 }

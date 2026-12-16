@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-16T13:54:27+00:00",
-  "as_of_local": "2026-12-16 13:54:27 UTC",
+  "as_of_utc": "2026-12-16T13:59:28+00:00",
+  "as_of_local": "2026-12-16 13:59:28 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AMD"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -12,6 +14,12 @@
       "change_pct": -3.56,
       "market_cap": 2861280029296.875,
       "headlines": [
+        {
+          "title": "Jensen Huang admits to more affairs: Where the cracks are forming for Nvidia",
+          "url": "https://finance.yahoo.com/video/jensen-huang-admits-to-more-affairs-where-the-cracks-are-forming-for-nvidia-135240720.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-16T13:52:40Z"
+        },
         {
           "title": "Semiconductor stocks rise after China says Trump vowed to 'cooperate' in chip sector",
           "url": "https://finance.yahoo.com/markets/article/semiconductor-stocks-rise-after-china-says-trump-vows-to-cooperate-in-chip-sector-134537489.html",
@@ -23,12 +31,6 @@
           "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-16T09:36:40Z"
-        },
-        {
-          "title": "Nvidia, Micron lead stocks' bid to claw back $4 trillion December wipeout: Chart of the Day",
-          "url": "https://finance.yahoo.com/markets/article/nvidia-micron-lead-stocks-bid-to-claw-back-4-trillion-december-wipeout-chart-of-the-day-130225048.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-16T13:02:25Z"
         }
       ]
     },
@@ -113,34 +115,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-micron-2026-27-cash-133715437.html",
           "publisher": "TIKR",
           "published": "2026-12-16T13:37:15Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AMD",
-      "name": "AMD",
-      "price": 415.79,
-      "previous_close": 408.5,
-      "change_pct": 1.78,
-      "market_cap": 688159728740.076,
-      "headlines": [
-        {
-          "title": "Semiconductor stocks rise after China says Trump vowed to 'cooperate' in chip sector",
-          "url": "https://finance.yahoo.com/markets/article/semiconductor-stocks-rise-after-china-says-trump-vows-to-cooperate-in-chip-sector-134537489.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-16T13:45:37Z"
-        },
-        {
-          "title": "Nvidia, Micron lead stocks' bid to claw back $4 trillion December wipeout: Chart of the Day",
-          "url": "https://finance.yahoo.com/markets/article/nvidia-micron-lead-stocks-bid-to-claw-back-4-trillion-december-wipeout-chart-of-the-day-130225048.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-16T13:02:25Z"
-        },
-        {
-          "title": "AMD's One-Month 22% Drop: What Would Its CEO Say?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/amds-one-month-22-drop-130041121.html",
-          "publisher": "Trefis",
-          "published": "2026-12-16T13:00:41Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 43727.43,
-      "change_pct": -1.15
+      "price": 43731.03,
+      "change_pct": -1.14
     },
     {
       "label": "Gold",
-      "price": 3651.7,
-      "change_pct": -2.31
+      "price": 3659.5,
+      "change_pct": -2.1
     },
     {
       "label": "Nasdaq100",

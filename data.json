@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-16T04:28:29+00:00",
-  "as_of_local": "2026-12-16 04:28:29 UTC",
+  "as_of_utc": "2026-12-16T04:43:34+00:00",
+  "as_of_local": "2026-12-16 04:43:34 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "LSCC"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -287,6 +285,34 @@
       ]
     },
     {
+      "symbol": "LSCC",
+      "name": "Lattice Semiconductor",
+      "price": 153.72,
+      "previous_close": 149.03,
+      "change_pct": 3.15,
+      "market_cap": 22356456368.29,
+      "headlines": [
+        {
+          "title": "Dow Jones Futures: Techs Signal Another Strong Open After Dow, Nvidia Hit New Lows",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-dow-nvidia-hit-new-lows-anthropic-spacex-cloudflare/?src=A00220&yptr=yahoo",
+          "publisher": "Investor's Business Daily",
+          "published": "2026-12-16T04:09:47Z"
+        },
+        {
+          "title": "3 AI Chip Stocks Investors May Watch Outside China",
+          "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-investors-221201301.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-15T22:12:01Z"
+        },
+        {
+          "title": "Lattice Semiconductor Is Up 109% in 2026: Take Profits, or Buy More?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-109-2026-profits-123837713.html",
+          "publisher": "TIKR",
+          "published": "2026-12-15T12:38:37Z"
+        }
+      ]
+    },
+    {
       "symbol": "AVAV",
       "name": "AeroVironment",
       "price": 130.22,
@@ -392,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 2.25,
-          "price": 1181000.0,
+          "change_pct": 2.77,
+          "price": 1187000.0,
           "currency": "KRW"
         },
         {
@@ -401,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 1.11,
-          "price": 173600.0,
+          "change_pct": 1.28,
+          "price": 173900.0,
           "currency": "KRW"
         },
         {
@@ -410,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -0.2,
-          "price": 8685.0,
+          "change_pct": -0.93,
+          "price": 8621.0,
           "currency": "JPY"
         },
         {
@@ -446,8 +472,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": 8.08,
-          "price": 301.0,
+          "change_pct": 9.16,
+          "price": 304.0,
           "currency": "TWD"
         },
         {
@@ -482,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 2.25,
-        "price": 1181000.0,
+        "change_pct": 2.77,
+        "price": 1187000.0,
         "currency": "KRW"
       },
       {
@@ -491,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 1.11,
-        "price": 173600.0,
+        "change_pct": 1.28,
+        "price": 173900.0,
         "currency": "KRW"
       },
       {
@@ -500,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -0.2,
-        "price": 8685.0,
+        "change_pct": -0.93,
+        "price": 8621.0,
         "currency": "JPY"
       },
       {
@@ -536,8 +562,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": 8.08,
-        "price": 301.0,
+        "change_pct": 9.16,
+        "price": 304.0,
         "currency": "TWD"
       },
       {
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 45038.57,
-      "change_pct": -1.44
+      "price": 44894.16,
+      "change_pct": -1.76
     },
     {
       "label": "Gold",
-      "price": 3710.9,
-      "change_pct": 0.58
+      "price": 3708.2,
+      "change_pct": 0.5
     },
     {
       "label": "Nasdaq100",

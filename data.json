@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-16T00:46:24+00:00",
-  "as_of_local": "2026-12-16 00:46:24 UTC",
+  "as_of_utc": "2026-12-16T00:51:31+00:00",
+  "as_of_local": "2026-12-16 00:51:31 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "INTC"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -141,34 +143,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/amd-97-tumbled-21-past-190225234.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-15T19:02:25Z"
-        }
-      ]
-    },
-    {
-      "symbol": "INTC",
-      "name": "Intel",
-      "price": 51.32,
-      "previous_close": 51.86,
-      "change_pct": -1.04,
-      "market_cap": 272765798377.99072,
-      "headlines": [
-        {
-          "title": "He Finds Hedge Funds Buried in the Default Fund of His $1.1 Million 401(k) and Takes His Employer to Court Over Missed Returns. The Supreme Court Decides by June Whether Cases Like His Even Get Heard",
-          "url": "https://finance.yahoo.com/markets/options/articles/finds-hedge-funds-buried-default-201110757.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-15T20:11:10Z"
-        },
-        {
-          "title": "AMD Is Up 97% This Year but Has Tumbled 21% in the Past Month. Can AMD Stock Climb to $500 Before the End of 2027?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/amd-97-tumbled-21-past-190225234.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-15T19:02:25Z"
-        },
-        {
-          "title": "Intel Stock Could Have a Second Chance at Becoming a Wall Street Favorite",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/intel-stock-could-second-chance-184636817.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-15T18:46:36Z"
         }
       ]
     },
@@ -418,8 +392,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": -3.03,
-          "price": 1120000.0,
+          "change_pct": -3.2,
+          "price": 1118000.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +410,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -4.94,
-          "price": 8272.0,
+          "change_pct": -5.08,
+          "price": 8260.0,
           "currency": "JPY"
         },
         {
@@ -508,8 +482,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": -3.03,
-        "price": 1120000.0,
+        "change_pct": -3.2,
+        "price": 1118000.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +500,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -4.94,
-        "price": 8272.0,
+        "change_pct": -5.08,
+        "price": 8260.0,
         "currency": "JPY"
       },
       {
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 44499.85,
-      "change_pct": -2.62
+      "price": 44373.79,
+      "change_pct": -2.89
     },
     {
       "label": "Gold",
-      "price": 3715.4,
-      "change_pct": 0.7
+      "price": 3720.9,
+      "change_pct": 0.85
     },
     {
       "label": "Nasdaq100",

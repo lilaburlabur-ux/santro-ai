@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-16T11:31:47+00:00",
-  "as_of_local": "2026-12-16 11:31:47 UTC",
+  "as_of_utc": "2026-12-16T11:36:47+00:00",
+  "as_of_local": "2026-12-16 11:36:47 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "LSCC"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -69,22 +71,22 @@
       "market_cap": 1646238393025.54,
       "headlines": [
         {
+          "title": "TSMC Stock Rises After $22.6 Billion Texas Chipmaking Expansion Plan",
+          "url": "https://finance.yahoo.com/technology/articles/tsmc-stock-rises-22-6-111722636.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-12-16T11:17:22Z"
+        },
+        {
+          "title": "3 Semiconductor Stocks to Watch After TSMC\u2019s $22.6b Texas Chip Campus Move",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/3-semiconductor-stocks-watch-tsmc-111048176.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-16T11:10:48Z"
+        },
+        {
           "title": "Opinion: Fast Custom Chips \u201cCould Be Very Bad for TSMC,\u201d per a Podcast Guest. Its Moat Rests on Slow Design",
           "url": "https://finance.yahoo.com/technology/articles/opinion-fast-custom-chips-could-090345496.html",
           "publisher": "TIKR",
           "published": "2026-12-16T09:03:45Z"
-        },
-        {
-          "title": "TSMC Selects Texas Site for $22.6 Billion Chipmaking Campus",
-          "url": "https://www.wsj.com/tech/tsmc-selects-texas-site-for-22-6-billion-chipmaking-campus-63148ce9?siteid=yhoof2&yptr=yahoo",
-          "publisher": "The Wall Street Journal",
-          "published": "2026-12-16T08:59:00Z"
-        },
-        {
-          "title": "TSMC A Stronger Buy After AI Selloff, Goldman Sachs Says, As Chip Stocks Rally On US-China Cooperation Hopes",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stronger-buy-ai-selloff-081652185.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-16T08:16:52Z"
         }
       ]
     },
@@ -281,34 +283,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/neighbors-tesla-robot-physical-ai-114142907.html",
           "publisher": "Trefis",
           "published": "2026-12-14T11:41:42Z"
-        }
-      ]
-    },
-    {
-      "symbol": "LSCC",
-      "name": "Lattice Semiconductor",
-      "price": 153.72,
-      "previous_close": 149.03,
-      "change_pct": 3.15,
-      "market_cap": 22356456368.29,
-      "headlines": [
-        {
-          "title": "Dow Jones Futures: Techs Signal Another Strong Open After Dow, Nvidia Hit New Lows",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-dow-nvidia-hit-new-lows-anthropic-spacex-cloudflare/?src=A00220&yptr=yahoo",
-          "publisher": "Investor's Business Daily",
-          "published": "2026-12-16T04:09:47Z"
-        },
-        {
-          "title": "3 AI Chip Stocks Investors May Watch Outside China",
-          "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-investors-221201301.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-15T22:12:01Z"
-        },
-        {
-          "title": "Lattice Semiconductor Is Up 109% in 2026: Take Profits, or Buy More?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-109-2026-profits-123837713.html",
-          "publisher": "TIKR",
-          "published": "2026-12-15T12:38:37Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 43960.01,
-      "change_pct": -0.62
+      "price": 43918.14,
+      "change_pct": -0.71
     },
     {
       "label": "Gold",
-      "price": 3671.9,
-      "change_pct": -1.77
+      "price": 3675.3,
+      "change_pct": -1.68
     },
     {
       "label": "Nasdaq100",

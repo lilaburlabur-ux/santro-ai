@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-16T03:53:01+00:00",
-  "as_of_local": "2026-12-16 03:53:01 UTC",
+  "as_of_utc": "2026-12-16T03:58:15+00:00",
+  "as_of_local": "2026-12-16 03:58:15 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AVAV"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -313,34 +315,6 @@
       ]
     },
     {
-      "symbol": "AVAV",
-      "name": "AeroVironment",
-      "price": 130.22,
-      "previous_close": 135.82,
-      "change_pct": -4.12,
-      "market_cap": 6480779878.17,
-      "headlines": [
-        {
-          "title": "Kratos Is Down 57% in 2026: Noble Says It Could Triple From Here",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/kratos-down-57-2026-noble-195047053.html",
-          "publisher": "TIKR",
-          "published": "2026-12-15T19:50:47Z"
-        },
-        {
-          "title": "Can Archer's Korean Air Deal Expand Its Autonomous Aircraft Business?",
-          "url": "https://finance.yahoo.com/technology/articles/archers-korean-air-deal-expand-145200187.html",
-          "publisher": "Zacks",
-          "published": "2026-12-15T14:52:00Z"
-        },
-        {
-          "title": "3 Drone Technology Stocks to Watch as Industry Momentum Builds",
-          "url": "https://finance.yahoo.com/technology/articles/3-drone-technology-stocks-watch-140200788.html",
-          "publisher": "Zacks",
-          "published": "2026-12-15T14:02:00Z"
-        }
-      ]
-    },
-    {
       "symbol": "SYNA",
       "name": "Synaptics",
       "price": 116.0,
@@ -418,8 +392,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 2.6,
-          "price": 1185000.0,
+          "change_pct": 2.68,
+          "price": 1186000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +401,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 1.11,
-          "price": 173600.0,
+          "change_pct": 1.57,
+          "price": 174400.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +410,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -2.1,
-          "price": 8519.0,
+          "change_pct": -2.94,
+          "price": 8446.0,
           "currency": "JPY"
         },
         {
@@ -454,8 +428,8 @@
           "name": "Seagate Technology Holdings",
           "short": "Seagate",
           "weight_pct": 4.09,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 3.17,
+          "price": 525.71,
           "currency": "USD"
         },
         {
@@ -472,8 +446,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": 6.28,
-          "price": 296.0,
+          "change_pct": 9.16,
+          "price": 304.0,
           "currency": "TWD"
         },
         {
@@ -481,8 +455,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": 8.56,
-          "price": 101.5,
+          "change_pct": 9.63,
+          "price": 102.5,
           "currency": "TWD"
         }
       ]
@@ -508,8 +482,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 2.6,
-        "price": 1185000.0,
+        "change_pct": 2.68,
+        "price": 1186000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +491,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 1.11,
-        "price": 173600.0,
+        "change_pct": 1.57,
+        "price": 174400.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +500,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -2.1,
-        "price": 8519.0,
+        "change_pct": -2.94,
+        "price": 8446.0,
         "currency": "JPY"
       },
       {
@@ -544,8 +518,8 @@
         "name": "Seagate Technology Holdings",
         "short": "Seagate",
         "weight_pct": 4.09,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 3.17,
+        "price": 525.71,
         "currency": "USD"
       },
       {
@@ -562,8 +536,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": 6.28,
-        "price": 296.0,
+        "change_pct": 9.16,
+        "price": 304.0,
         "currency": "TWD"
       },
       {
@@ -571,8 +545,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": 8.56,
-        "price": 101.5,
+        "change_pct": 9.63,
+        "price": 102.5,
         "currency": "TWD"
       }
     ]
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 44796.0,
-      "change_pct": -1.97
+      "price": 44781.26,
+      "change_pct": -2.0
     },
     {
       "label": "Gold",
-      "price": 3705.5,
-      "change_pct": 0.43
+      "price": 3705.2,
+      "change_pct": 0.42
     },
     {
       "label": "Nasdaq100",

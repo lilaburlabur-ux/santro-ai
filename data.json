@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-16T12:43:02+00:00",
-  "as_of_local": "2026-12-16 12:43:02 UTC",
+  "as_of_utc": "2026-12-16T12:48:06+00:00",
+  "as_of_local": "2026-12-16 12:48:06 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -97,6 +97,12 @@
       "market_cap": 843551277480.38,
       "headlines": [
         {
+          "title": "Micron\u2019s AI Memory Prices Could Double in 2027. Can MU Stock Do the Same?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-ai-memory-prices-could-124341567.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-16T12:43:41Z"
+        },
+        {
           "title": "S&P 500, Nasdaq futures gain as AI trade picks up ahead of economic data",
           "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-110731765.html",
           "publisher": "Reuters",
@@ -107,12 +113,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/micron-vs-sandisk-memory-stock-122702535.html",
           "publisher": "Motley Fool",
           "published": "2026-12-16T12:27:02Z"
-        },
-        {
-          "title": "The Chip Fund That Made Early Retirees Rich Just Lost 37%, About What the S&P 500 Lost in All of 2008",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/chip-fund-made-early-retirees-122600709.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-16T12:26:00Z"
         }
       ]
     },
@@ -296,7 +296,7 @@
           "title": "Dow Jones Futures: Techs Signal Strong Open Again, What Could Go Wrong? Anthropic, Nvidia Rise",
           "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-dow-nvidia-hit-new-lows-anthropic-spacex-cloudflare/?src=A00220&yptr=yahoo",
           "publisher": "Investor's Business Daily",
-          "published": "2026-12-16T12:27:55Z"
+          "published": "2026-12-16T12:38:26Z"
         },
         {
           "title": "5 stocks poised to gain from data center post-quantum cryptography upgrades",
@@ -401,8 +401,8 @@
     {
       "symbol": "DRAM",
       "name": "Roundhill Memory ETF",
-      "price": null,
-      "change_pct": 0.0,
+      "price": 39.39,
+      "change_pct": -2.38,
       "holdings": [
         {
           "symbol": "MU",
@@ -491,8 +491,8 @@
   "etf": {
     "symbol": "DRAM",
     "name": "Roundhill Memory ETF",
-    "price": null,
-    "change_pct": 0.0,
+    "price": 39.39,
+    "change_pct": -2.38,
     "holdings": [
       {
         "symbol": "MU",
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 44195.06,
-      "change_pct": -0.09
+      "price": 44183.3,
+      "change_pct": -0.12
     },
     {
       "label": "Gold",
-      "price": 3677.4,
-      "change_pct": -1.62
+      "price": 3680.3,
+      "change_pct": -1.55
     },
     {
       "label": "Nasdaq100",

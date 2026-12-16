@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-16T21:54:26+00:00",
-  "as_of_local": "2026-12-16 21:54:26 UTC",
+  "as_of_utc": "2026-12-16T21:59:27+00:00",
+  "as_of_local": "2026-12-16 21:59:27 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AMD"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -115,6 +113,34 @@
           "url": "https://finance.yahoo.com/markets/article/3-reasons-apples-85-billion-micron-deal-is-great-news-for-apple-stock-172636622.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-16T17:26:36Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AMD",
+      "name": "AMD",
+      "price": 454.45,
+      "previous_close": 415.79,
+      "change_pct": 9.3,
+      "market_cap": 752144569853.2871,
+      "headlines": [
+        {
+          "title": "Micron and SK Hynix Stocks Are \u201cAbsurdly Cheap\u201d Now. Time to Buy?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-sk-hynix-stocks-absurdly-212109008.html",
+          "publisher": "TIKR",
+          "published": "2026-12-16T21:21:09Z"
+        },
+        {
+          "title": "3 AI Chip Stocks Investors Are Considering Beyond Nvidia Stock",
+          "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-investors-211441698.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-16T21:14:41Z"
+        },
+        {
+          "title": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector",
+          "url": "https://finance.yahoo.com/markets/article/semiconductor-stocks-rise-after-china-says-trump-vows-to-cooperate-in-chip-sector-134537489.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-16T13:45:37Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 43979.38,
-      "change_pct": -0.58
+      "price": 43909.62,
+      "change_pct": -0.73
     },
     {
       "label": "Gold",
-      "price": 3679.0,
-      "change_pct": -1.58
+      "price": 3678.4,
+      "change_pct": -1.6
     },
     {
       "label": "Nasdaq100",

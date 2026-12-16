@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-16T03:25:51+00:00",
-  "as_of_local": "2026-12-16 03:25:51 UTC",
+  "as_of_utc": "2026-12-16T03:38:00+00:00",
+  "as_of_local": "2026-12-16 03:38:00 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -69,6 +69,12 @@
       "market_cap": 1646238393025.54,
       "headlines": [
         {
+          "title": "TSMC picks Texas for new $22.6 billion chip campus, governor says",
+          "url": "https://finance.yahoo.com/technology/articles/tsmc-picks-texas-22-6-032253288.html",
+          "publisher": "Reuters",
+          "published": "2026-12-16T03:22:53Z"
+        },
+        {
           "title": "Taiwan Semiconductor Manufacturing (TSM) Hits Record 74% Foundry Share On AI Demand",
           "url": "https://finance.yahoo.com/technology/articles/taiwan-semiconductor-manufacturing-tsm-hits-200945147.html",
           "publisher": "Simply Wall St.",
@@ -79,12 +85,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/beyond-big-tech-investment-opportunities-195200786.html",
           "publisher": "Zacks",
           "published": "2026-12-15T19:52:00Z"
-        },
-        {
-          "title": "TSMC Stocks Fall 1.21% as Nvidia China Shipment Report Hits Taiwan Chip Shares",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-fall-1-21-185734818.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-15T18:57:34Z"
         }
       ]
     },
@@ -296,7 +296,7 @@
           "title": "Dow Jones Futures Rise After Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise",
           "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-dow-nvidia-hit-new-lows-anthropic-spacex-cloudflare/?src=A00220&yptr=yahoo",
           "publisher": "Investor's Business Daily",
-          "published": "2026-12-16T03:10:17Z"
+          "published": "2026-12-16T03:24:47Z"
         },
         {
           "title": "3 AI Chip Stocks Investors May Watch Outside China",
@@ -418,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 2.16,
-          "price": 1180000.0,
+          "change_pct": 2.68,
+          "price": 1186000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 0.64,
-          "price": 172800.0,
+          "change_pct": 1.22,
+          "price": 173800.0,
           "currency": "KRW"
         },
         {
@@ -472,8 +472,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": 6.28,
-          "price": 296.0,
+          "change_pct": 5.92,
+          "price": 295.0,
           "currency": "TWD"
         },
         {
@@ -481,8 +481,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": 9.09,
-          "price": 102.0,
+          "change_pct": 8.02,
+          "price": 101.0,
           "currency": "TWD"
         }
       ]
@@ -508,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 2.16,
-        "price": 1180000.0,
+        "change_pct": 2.68,
+        "price": 1186000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 0.64,
-        "price": 172800.0,
+        "change_pct": 1.22,
+        "price": 173800.0,
         "currency": "KRW"
       },
       {
@@ -562,8 +562,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": 6.28,
-        "price": 296.0,
+        "change_pct": 5.92,
+        "price": 295.0,
         "currency": "TWD"
       },
       {
@@ -571,8 +571,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": 9.09,
-        "price": 102.0,
+        "change_pct": 8.02,
+        "price": 101.0,
         "currency": "TWD"
       }
     ]
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 44684.82,
-      "change_pct": -2.21
+      "price": 44779.5,
+      "change_pct": -2.01
     },
     {
       "label": "Gold",
-      "price": 3712.3,
-      "change_pct": 0.62
+      "price": 3702.3,
+      "change_pct": 0.34
     },
     {
       "label": "Nasdaq100",

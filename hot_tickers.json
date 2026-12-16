@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-16T13:19:04+00:00",
+  "as_of": "2026-12-16T13:34:12+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -11,9 +11,9 @@
    "rank": 1,
    "ticker": "CBRS",
    "company": "Cerebras Systems Inc",
-   "move_pct": 7.56,
-   "price": 117.21,
-   "volume": 9824822,
+   "move_pct": 7.3,
+   "price": 116.93,
+   "volume": 9968400,
    "volume_vs_avg": "~0.8x",
    "heat_score": 45,
    "direction": "up",
@@ -27,16 +27,16 @@
    "rank": 2,
    "ticker": "AMD",
    "company": "Advanced Micro Devices Inc",
-   "move_pct": 6.98,
-   "price": 444.8,
-   "volume": 23622400,
+   "move_pct": 6.59,
+   "price": 443.2,
+   "volume": 23753300,
    "volume_vs_avg": "~0.6x",
-   "heat_score": 42,
+   "heat_score": 41,
    "direction": "up",
-   "why": "AMD Is Up 100% in a Year on Gigawatt GPU Deals. Take Profits, or Buy More?",
+   "why": "AMD's One-Month 22% Drop: What Would Its CEO Say?",
    "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/amd-100-gigawatt-gpu-deals-122026870.html",
-   "published": "2026-12-16T12:20:26+00:00",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/amds-one-month-22-drop-130041121.html",
+   "published": "2026-12-16T13:00:41+00:00",
    "sector": "AI Chips & Compute"
   }
  ]

@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-16T23:16:16+00:00",
-  "as_of_local": "2026-12-16 23:16:16 UTC",
+  "as_of_utc": "2026-12-16T23:21:10+00:00",
+  "as_of_local": "2026-12-16 23:21:10 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AMD"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -15,10 +13,10 @@
       "market_cap": 2958719970703.125,
       "headlines": [
         {
-          "title": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector",
-          "url": "https://finance.yahoo.com/markets/article/semiconductor-stocks-rise-after-china-says-trump-vows-to-cooperate-in-chip-sector-134537489.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-16T13:45:37Z"
+          "title": "What's being misread about Nvidia's chip financing as GPU prices rise",
+          "url": "https://finance.yahoo.com/video/whats-being-misread-about-nvidias-chip-financing-as-gpu-prices-rise-220011592.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-16T22:00:11Z"
         },
         {
           "title": "Cantor Fitzgerald releases 'fact sheet' defending its deals ahead of Lutnick's testimony",
@@ -119,6 +117,34 @@
       ]
     },
     {
+      "symbol": "AMD",
+      "name": "AMD",
+      "price": 454.45,
+      "previous_close": 415.79,
+      "change_pct": 9.3,
+      "market_cap": 752144569853.2871,
+      "headlines": [
+        {
+          "title": "Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-16-221653070.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-16T22:16:53Z"
+        },
+        {
+          "title": "Stock Market Today, Dec. 16: Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-16-221536834.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-16T22:15:36Z"
+        },
+        {
+          "title": "Stocks to Watch Recap: Anthropic, Jabil, Nvidia, AMD",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-16-2026/card/stocks-to-watch-anthropic-nvidia-amd-AecfO24XBlrv2feVIK0o?siteid=yhoof2&yptr=yahoo",
+          "publisher": "The Wall Street Journal",
+          "published": "2026-12-16T21:46:01Z"
+        }
+      ]
+    },
+    {
       "symbol": "INTC",
       "name": "Intel",
       "price": 53.65,
@@ -126,12 +152,6 @@
       "change_pct": 4.54,
       "market_cap": 285149758110.0464,
       "headlines": [
-        {
-          "title": "US stocks rally, powered by tech shares",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-110731765.html",
-          "publisher": "Reuters",
-          "published": "2026-12-16T21:24:23Z"
-        },
         {
           "title": "Tech Stocks Bounce Back",
           "url": "https://www.wsj.com/finance/currencies/tech-stocks-bounce-back-b99008c0?siteid=yhoof2&yptr=yahoo",
@@ -143,6 +163,12 @@
           "url": "https://finance.yahoo.com/markets/article/semiconductor-stocks-rise-after-china-says-trump-vows-to-cooperate-in-chip-sector-134537489.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-16T13:45:37Z"
+        },
+        {
+          "title": "Cantor Fitzgerald releases 'fact sheet' defending its deals ahead of Lutnick's testimony",
+          "url": "https://finance.yahoo.com/markets/article/cantor-fitzgerald-releases-fact-sheet-defending-its-deals-ahead-of-lutnicks-testimony-202808988.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-16T20:28:08Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 43881.76,
-      "change_pct": -0.8
+      "price": 43993.1,
+      "change_pct": -0.55
     },
     {
       "label": "Gold",
-      "price": 3679.1,
-      "change_pct": -1.58
+      "price": 3681.5,
+      "change_pct": -1.51
     },
     {
       "label": "Nasdaq100",

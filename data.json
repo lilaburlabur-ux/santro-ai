@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-16T14:19:53+00:00",
-  "as_of_local": "2026-12-16 14:19:53 UTC",
+  "as_of_utc": "2026-12-16T14:24:49+00:00",
+  "as_of_local": "2026-12-16 14:24:49 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -13,6 +13,12 @@
       "market_cap": 2861280029296.875,
       "headlines": [
         {
+          "title": "Trump at G20: 'Certainly Nvidia hurt the economy'",
+          "url": "https://finance.yahoo.com/video/trump-at-g20-certainly-nvidia-hurt-the-economy-141742003.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-16T14:17:42Z"
+        },
+        {
           "title": "Jensen Huang admits to more affairs: Where the cracks are forming for Nvidia",
           "url": "https://finance.yahoo.com/video/jensen-huang-admits-to-more-affairs-where-the-cracks-are-forming-for-nvidia-135240720.html",
           "publisher": "Yahoo Finance Video",
@@ -23,12 +29,6 @@
           "url": "https://finance.yahoo.com/markets/article/semiconductor-stocks-rise-after-china-says-trump-vows-to-cooperate-in-chip-sector-134537489.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-16T13:45:37Z"
-        },
-        {
-          "title": "Stock market today: Dow, S&P 500, Nasdaq futures drift higher, Nvidia stock rises",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-16T09:36:40Z"
         }
       ]
     },
@@ -463,8 +463,8 @@
           "name": "Western Digital",
           "short": "Western",
           "weight_pct": 3.67,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": -0.69,
+          "price": 313.16,
           "currency": "USD"
         },
         {
@@ -553,8 +553,8 @@
         "name": "Western Digital",
         "short": "Western",
         "weight_pct": 3.67,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": -0.69,
+        "price": 313.16,
         "currency": "USD"
       },
       {
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 43482.86,
-      "change_pct": -1.7
+      "price": 43304.68,
+      "change_pct": -2.1
     },
     {
       "label": "Gold",
-      "price": 3659.6,
-      "change_pct": -2.1
+      "price": 3656.4,
+      "change_pct": -2.19
     },
     {
       "label": "Nasdaq100",

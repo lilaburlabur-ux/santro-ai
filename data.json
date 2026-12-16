@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-16T01:42:01+00:00",
-  "as_of_local": "2026-12-16 01:42:01 UTC",
+  "as_of_utc": "2026-12-16T01:57:09+00:00",
+  "as_of_local": "2026-12-16 01:57:09 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "MU"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -85,34 +87,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-fall-1-21-185734818.html",
           "publisher": "GuruFocus.com",
           "published": "2026-12-15T18:57:34Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "price": 739.65,
-      "previous_close": 756.75,
-      "change_pct": -2.26,
-      "market_cap": 843551277480.38,
-      "headlines": [
-        {
-          "title": "Buy Alphabet & Micron? 5 stocks to watch after the AI sell-off",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/buy-alphabet-micron-5-stocks-003154421.html",
-          "publisher": "TheStreet",
-          "published": "2026-12-16T00:31:54Z"
-        },
-        {
-          "title": "Why Sandisk Stock Fell Today",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/why-sandisk-stock-fell-today-235002365.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-15T23:50:02Z"
-        },
-        {
-          "title": "Stock Market Today, Dec. 15: Oracle's Gains Aren't Enough to Overcome Sticky Inflation Data",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-15-223817737.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-15T22:38:17Z"
         }
       ]
     },
@@ -296,7 +270,7 @@
           "title": "Dow Jones Futures Fall After Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise",
           "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-dow-nvidia-hit-new-lows-anthropic-spacex-cloudflare/?src=A00220&yptr=yahoo",
           "publisher": "Investor's Business Daily",
-          "published": "2026-12-16T01:09:27Z"
+          "published": "2026-12-16T01:43:14Z"
         },
         {
           "title": "3 AI Chip Stocks Investors May Watch Outside China",
@@ -409,8 +383,8 @@
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": -2.26,
-          "price": 739.65,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -436,8 +410,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -5.04,
-          "price": 8263.0,
+          "change_pct": -6.15,
+          "price": 8167.0,
           "currency": "JPY"
         },
         {
@@ -481,8 +455,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": -4.6,
-          "price": 89.2,
+          "change_pct": -3.96,
+          "price": 89.8,
           "currency": "TWD"
         }
       ]
@@ -499,8 +473,8 @@
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": -2.26,
-        "price": 739.65,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -526,8 +500,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -5.04,
-        "price": 8263.0,
+        "change_pct": -6.15,
+        "price": 8167.0,
         "currency": "JPY"
       },
       {
@@ -571,8 +545,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": -4.6,
-        "price": 89.2,
+        "change_pct": -3.96,
+        "price": 89.8,
         "currency": "TWD"
       }
     ]
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 44370.96,
-      "change_pct": -2.9
+      "price": 44594.28,
+      "change_pct": -2.41
     },
     {
       "label": "Gold",
-      "price": 3707.1,
-      "change_pct": 0.47
+      "price": 3700.5,
+      "change_pct": 0.3
     },
     {
       "label": "Nasdaq100",

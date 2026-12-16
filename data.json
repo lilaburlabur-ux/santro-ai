@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-16T05:39:17+00:00",
-  "as_of_local": "2026-12-16 05:39:17 UTC",
+  "as_of_utc": "2026-12-16T05:54:21+00:00",
+  "as_of_local": "2026-12-16 05:54:21 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "QCOM"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -203,6 +201,34 @@
       ]
     },
     {
+      "symbol": "QCOM",
+      "name": "Qualcomm",
+      "price": 148.35,
+      "previous_close": 155.65,
+      "change_pct": -4.69,
+      "market_cap": 156198600000.0,
+      "headlines": [
+        {
+          "title": "The AI Boom Has an Unexpected Casualty: Affordable Smartphones",
+          "url": "https://finance.yahoo.com/technology/articles/ai-boom-unexpected-casualty-affordable-013004652.html",
+          "publisher": "Benzinga",
+          "published": "2026-12-16T01:30:04Z"
+        },
+        {
+          "title": "Musk Wants Starlink to Be a \u201cMajor Mobile Provider.\u201d That\u2019s Good News for Qualcomm",
+          "url": "https://finance.yahoo.com/technology/articles/musk-wants-starlink-major-mobile-211012362.html",
+          "publisher": "TIKR",
+          "published": "2026-12-15T21:10:12Z"
+        },
+        {
+          "title": "Qualcomm Stock Hits Its Lowest Since July",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-stock-hits-lowest-since-171322477.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-15T17:13:22Z"
+        }
+      ]
+    },
+    {
       "symbol": "MRVL",
       "name": "Marvell Technology",
       "price": 147.51,
@@ -392,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 3.55,
-          "price": 1196000.0,
+          "change_pct": 2.86,
+          "price": 1188000.0,
           "currency": "KRW"
         },
         {
@@ -401,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 1.81,
-          "price": 174800.0,
+          "change_pct": 1.57,
+          "price": 174400.0,
           "currency": "KRW"
         },
         {
@@ -410,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 3.22,
-          "price": 8982.0,
+          "change_pct": 1.63,
+          "price": 8844.0,
           "currency": "JPY"
         },
         {
@@ -446,8 +472,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": 8.08,
-          "price": 301.0,
+          "change_pct": 7.72,
+          "price": 300.0,
           "currency": "TWD"
         },
         {
@@ -482,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 3.55,
-        "price": 1196000.0,
+        "change_pct": 2.86,
+        "price": 1188000.0,
         "currency": "KRW"
       },
       {
@@ -491,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 1.81,
-        "price": 174800.0,
+        "change_pct": 1.57,
+        "price": 174400.0,
         "currency": "KRW"
       },
       {
@@ -500,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 3.22,
-        "price": 8982.0,
+        "change_pct": 1.63,
+        "price": 8844.0,
         "currency": "JPY"
       },
       {
@@ -536,8 +562,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": 8.08,
-        "price": 301.0,
+        "change_pct": 7.72,
+        "price": 300.0,
         "currency": "TWD"
       },
       {
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 44964.37,
-      "change_pct": -1.6
+      "price": 44752.97,
+      "change_pct": -2.07
     },
     {
       "label": "Gold",
-      "price": 3708.9,
-      "change_pct": -0.78
+      "price": 3706.0,
+      "change_pct": -0.86
     },
     {
       "label": "Nasdaq100",

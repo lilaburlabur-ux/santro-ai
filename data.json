@@ -1,37 +1,11 @@
 {
-  "as_of_utc": "2026-12-16T11:11:23+00:00",
-  "as_of_local": "2026-12-16 11:11:23 UTC",
+  "as_of_utc": "2026-12-16T11:16:18+00:00",
+  "as_of_local": "2026-12-16 11:16:18 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "NVDA"
+  ],
   "stocks": [
-    {
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "price": 123.62,
-      "previous_close": 127.53,
-      "change_pct": -3.07,
-      "market_cap": 2861280000000.0,
-      "headlines": [
-        {
-          "title": "Stock market today: Dow, S&P 500, Nasdaq futures drift higher, Nvidia stock rises",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-16T09:36:40Z"
-        },
-        {
-          "title": "Nvidia's $3 trillion wipeout in just 49 sessions is one for the history books",
-          "url": "https://finance.yahoo.com/markets/article/nvidias-3-trillion-wipeout-in-just-49-sessions-is-one-for-the-history-books-102422016.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-16T10:24:22Z"
-        },
-        {
-          "title": "Nvidia stock hits lowest level since May 2025",
-          "url": "https://finance.yahoo.com/video/nvidia-stock-hits-lowest-level-since-may-2025-215840343.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-15T21:58:40Z"
-        }
-      ]
-    },
     {
       "symbol": "AVGO",
       "name": "Broadcom",
@@ -277,10 +251,10 @@
           "published": "2026-12-14T23:30:01Z"
         },
         {
-          "title": "Your Neighbor's Tesla Is A Robot. Physical AI Chips Just Hit $25 Billion",
-          "url": "https://finance.yahoo.com/technology/ai/articles/neighbors-tesla-robot-physical-ai-114142907.html",
-          "publisher": "Trefis",
-          "published": "2026-12-14T11:41:42Z"
+          "title": "These 3 Chip Stocks Yield Less Than 3%, but Dividend Growth Is the Bigger Story",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/3-chip-stocks-yield-less-140742743.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-13T14:07:42Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 43871.37,
-      "change_pct": -0.82
+      "price": 43752.89,
+      "change_pct": -1.09
     },
     {
       "label": "Gold",
-      "price": 3670.2,
-      "change_pct": -1.82
+      "price": 3670.4,
+      "change_pct": -1.81
     },
     {
       "label": "Nasdaq100",

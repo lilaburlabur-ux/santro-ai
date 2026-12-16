@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-16T22:19:57+00:00",
-  "as_of_local": "2026-12-16 22:19:57 UTC",
+  "as_of_utc": "2026-12-16T22:24:59+00:00",
+  "as_of_local": "2026-12-16 22:24:59 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AVGO"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -59,6 +57,34 @@
           "url": "https://finance.yahoo.com/technology/articles/tsmc-bringing-23-billion-chip-211117645.html",
           "publisher": "Moby",
           "published": "2026-12-16T21:11:17Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "price": 360.68,
+      "previous_close": 349.95,
+      "change_pct": 3.07,
+      "market_cap": 1721752784745.0906,
+      "headlines": [
+        {
+          "title": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector",
+          "url": "https://finance.yahoo.com/markets/article/semiconductor-stocks-rise-after-china-says-trump-vows-to-cooperate-in-chip-sector-134537489.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-16T13:45:37Z"
+        },
+        {
+          "title": "Stocks to Watch Recap: Anthropic, Jabil, Nvidia, AMD",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-16-2026/card/stocks-to-watch-anthropic-nvidia-amd-AecfO24XBlrv2feVIK0o?siteid=yhoof2&yptr=yahoo",
+          "publisher": "The Wall Street Journal",
+          "published": "2026-12-16T21:46:01Z"
+        },
+        {
+          "title": "Alphabet\u2019s AI Chip Business Could Send GOOGL Stock Back Above $400",
+          "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-ai-chip-business-could-210544139.html",
+          "publisher": "TipRanks",
+          "published": "2026-12-16T21:05:44Z"
         }
       ]
     },
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 43963.97,
-      "change_pct": -0.61
+      "price": 43960.48,
+      "change_pct": -0.62
     },
     {
       "label": "Gold",

@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-16T03:58:15+00:00",
-  "as_of_local": "2026-12-16 03:58:15 UTC",
+  "as_of_utc": "2026-12-16T04:13:20+00:00",
+  "as_of_local": "2026-12-16 04:13:20 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AVAV"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -295,12 +293,6 @@
       "market_cap": 22356456368.29,
       "headlines": [
         {
-          "title": "Dow Jones Futures Rise, Techs Jump After Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Lead",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-dow-nvidia-hit-new-lows-anthropic-spacex-cloudflare/?src=A00220&yptr=yahoo",
-          "publisher": "Investor's Business Daily",
-          "published": "2026-12-16T03:45:51Z"
-        },
-        {
           "title": "3 AI Chip Stocks Investors May Watch Outside China",
           "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-investors-221201301.html",
           "publisher": "Simply Wall St.",
@@ -311,6 +303,40 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-109-2026-profits-123837713.html",
           "publisher": "TIKR",
           "published": "2026-12-15T12:38:37Z"
+        },
+        {
+          "title": "IBD Stock Of The Day Lattice Semi Flirts With Breakout. Its Chips Can Protect AI From Future Hackers.",
+          "url": "https://www.investors.com/research/ibd-stock-of-the-day/lattice-semiconductor-lscc-stock-analyst-upgrade/?src=A00220&yptr=yahoo",
+          "publisher": "Investor's Business Daily",
+          "published": "2026-12-14T22:33:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AVAV",
+      "name": "AeroVironment",
+      "price": 130.22,
+      "previous_close": 135.82,
+      "change_pct": -4.12,
+      "market_cap": 6480779878.17,
+      "headlines": [
+        {
+          "title": "Kratos Is Down 57% in 2026: Noble Says It Could Triple From Here",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/kratos-down-57-2026-noble-195047053.html",
+          "publisher": "TIKR",
+          "published": "2026-12-15T19:50:47Z"
+        },
+        {
+          "title": "Can Archer's Korean Air Deal Expand Its Autonomous Aircraft Business?",
+          "url": "https://finance.yahoo.com/technology/articles/archers-korean-air-deal-expand-145200187.html",
+          "publisher": "Zacks",
+          "published": "2026-12-15T14:52:00Z"
+        },
+        {
+          "title": "3 Drone Technology Stocks to Watch as Industry Momentum Builds",
+          "url": "https://finance.yahoo.com/technology/articles/3-drone-technology-stocks-watch-140200788.html",
+          "publisher": "Zacks",
+          "published": "2026-12-15T14:02:00Z"
         }
       ]
     },
@@ -392,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 2.68,
-          "price": 1186000.0,
+          "change_pct": 2.25,
+          "price": 1181000.0,
           "currency": "KRW"
         },
         {
@@ -401,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 1.57,
-          "price": 174400.0,
+          "change_pct": 0.99,
+          "price": 173400.0,
           "currency": "KRW"
         },
         {
@@ -410,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -2.94,
-          "price": 8446.0,
+          "change_pct": -0.71,
+          "price": 8640.0,
           "currency": "JPY"
         },
         {
@@ -446,8 +472,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": 9.16,
-          "price": 304.0,
+          "change_pct": 7.72,
+          "price": 300.0,
           "currency": "TWD"
         },
         {
@@ -482,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 2.68,
-        "price": 1186000.0,
+        "change_pct": 2.25,
+        "price": 1181000.0,
         "currency": "KRW"
       },
       {
@@ -491,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 1.57,
-        "price": 174400.0,
+        "change_pct": 0.99,
+        "price": 173400.0,
         "currency": "KRW"
       },
       {
@@ -500,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -2.94,
-        "price": 8446.0,
+        "change_pct": -0.71,
+        "price": 8640.0,
         "currency": "JPY"
       },
       {
@@ -536,8 +562,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": 9.16,
-        "price": 304.0,
+        "change_pct": 7.72,
+        "price": 300.0,
         "currency": "TWD"
       },
       {
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 44781.26,
-      "change_pct": -2.0
+      "price": 44924.47,
+      "change_pct": -1.69
     },
     {
       "label": "Gold",
-      "price": 3705.2,
-      "change_pct": 0.42
+      "price": 3708.6,
+      "change_pct": 0.51
     },
     {
       "label": "Nasdaq100",

@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-16T22:55:19+00:00",
-  "as_of_local": "2026-12-16 22:55:19 UTC",
+  "as_of_utc": "2026-12-16T23:00:23+00:00",
+  "as_of_local": "2026-12-16 23:00:23 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "MU"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -85,34 +87,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/spacex-partners-broadcom-develop-custom-223311851.html",
           "publisher": "Investing.com",
           "published": "2026-12-16T22:33:11Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "price": 801.79,
-      "previous_close": 743.26,
-      "change_pct": 7.87,
-      "market_cap": 909978957882.7485,
-      "headlines": [
-        {
-          "title": "Micron stock surges on expanded deal with Apple ahead of highly anticipated earnings",
-          "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-surges-on-expanded-deal-with-apple-ahead-of-highly-anticipated-earnings-180652688.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-16T18:06:52Z"
-        },
-        {
-          "title": "What the latest VIX spike may be trying to tell investors",
-          "url": "https://finance.yahoo.com/video/what-the-latest-vix-spike-may-be-trying-to-tell-investors-175831474.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-16T17:58:31Z"
-        },
-        {
-          "title": "3 reasons Apple's $8.5 billion Micron deal is great news for Apple stock",
-          "url": "https://finance.yahoo.com/markets/article/3-reasons-apples-85-billion-micron-deal-is-great-news-for-apple-stock-172636622.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-16T17:26:36Z"
         }
       ]
     },
@@ -409,8 +383,8 @@
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": 7.87,
-          "price": 801.79,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -499,8 +473,8 @@
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": 7.87,
-        "price": 801.79,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 43847.75,
-      "change_pct": -0.87
+      "price": 43854.6,
+      "change_pct": -0.86
     },
     {
       "label": "Gold",

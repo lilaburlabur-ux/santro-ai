@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-16T00:16:05+00:00",
-  "as_of_local": "2026-12-16 00:16:05 UTC",
+  "as_of_utc": "2026-12-16T00:21:04+00:00",
+  "as_of_local": "2026-12-16 00:21:04 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "MRVL"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -231,6 +229,34 @@
       ]
     },
     {
+      "symbol": "MRVL",
+      "name": "Marvell Technology",
+      "price": 149.16,
+      "previous_close": 147.51,
+      "change_pct": 1.12,
+      "market_cap": 134240721775.81787,
+      "headlines": [
+        {
+          "title": "Bank of America Sees Deeper Chip Selloff, Names 5 Stocks for 2027 Recovery",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-sees-deeper-chip-213000746.html",
+          "publisher": "BeInCrypto",
+          "published": "2026-12-15T21:30:00Z"
+        },
+        {
+          "title": "Nvidia Stock Hits New Low On Relaxed Chip Financing",
+          "url": "https://www.investors.com/news/technology/nvidia-stock-new-low-relaxed-chip-financing/?src=A00220&yptr=yahoo",
+          "publisher": "Investor's Business Daily",
+          "published": "2026-12-15T21:16:23Z"
+        },
+        {
+          "title": "Marvell\u2019s (MRVL) Growth Has More Room to Run",
+          "url": "https://finance.yahoo.com/technology/articles/marvell-mrvl-growth-more-room-211000245.html",
+          "publisher": "TipRanks",
+          "published": "2026-12-15T21:10:00Z"
+        }
+      ]
+    },
+    {
       "symbol": "NXPI",
       "name": "NXP Semiconductors",
       "price": 241.66,
@@ -392,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": -3.02,
-          "price": 1155000.0,
+          "change_pct": -4.16,
+          "price": 1107000.0,
           "currency": "KRW"
         },
         {
@@ -401,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": -2.17,
-          "price": 171700.0,
+          "change_pct": -2.56,
+          "price": 167300.0,
           "currency": "KRW"
         },
         {
@@ -410,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -1.34,
-          "price": 8702.0,
+          "change_pct": -3.56,
+          "price": 8392.0,
           "currency": "JPY"
         },
         {
@@ -482,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": -3.02,
-        "price": 1155000.0,
+        "change_pct": -4.16,
+        "price": 1107000.0,
         "currency": "KRW"
       },
       {
@@ -491,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": -2.17,
-        "price": 171700.0,
+        "change_pct": -2.56,
+        "price": 167300.0,
         "currency": "KRW"
       },
       {
@@ -500,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -1.34,
-        "price": 8702.0,
+        "change_pct": -3.56,
+        "price": 8392.0,
         "currency": "JPY"
       },
       {
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 44231.3,
-      "change_pct": -3.21
+      "price": 44224.92,
+      "change_pct": -3.22
     },
     {
       "label": "Gold",
-      "price": 3712.6,
-      "change_pct": 0.62
+      "price": 3709.0,
+      "change_pct": 0.53
     },
     {
       "label": "Nasdaq100",

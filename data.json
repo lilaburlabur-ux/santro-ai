@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-16T09:19:25+00:00",
-  "as_of_local": "2026-12-16 09:19:25 UTC",
+  "as_of_utc": "2026-12-16T09:24:41+00:00",
+  "as_of_local": "2026-12-16 09:24:41 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AVAV"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -71,6 +69,12 @@
       "market_cap": 1646238393025.54,
       "headlines": [
         {
+          "title": "Opinion: Fast Custom Chips \u201cCould Be Very Bad for TSMC,\u201d per a Podcast Guest. Its Moat Rests on Slow Design",
+          "url": "https://finance.yahoo.com/technology/articles/opinion-fast-custom-chips-could-090345496.html",
+          "publisher": "TIKR",
+          "published": "2026-12-16T09:03:45Z"
+        },
+        {
           "title": "TSMC A Stronger Buy After AI Selloff, Goldman Sachs Says, As Chip Stocks Rally On US-China Cooperation Hopes",
           "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stronger-buy-ai-selloff-081652185.html",
           "publisher": "Stocktwits",
@@ -81,12 +85,6 @@
           "url": "https://finance.yahoo.com/technology/articles/tsmc-picks-texas-22-6-032253288.html",
           "publisher": "Reuters",
           "published": "2026-12-16T03:22:53Z"
-        },
-        {
-          "title": "Taiwan Semiconductor Manufacturing (TSM) Hits Record 74% Foundry Share On AI Demand",
-          "url": "https://finance.yahoo.com/technology/articles/taiwan-semiconductor-manufacturing-tsm-hits-200945147.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-15T20:09:45Z"
         }
       ]
     },
@@ -311,6 +309,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-109-2026-profits-123837713.html",
           "publisher": "TIKR",
           "published": "2026-12-15T12:38:37Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AVAV",
+      "name": "AeroVironment",
+      "price": 130.22,
+      "previous_close": 135.82,
+      "change_pct": -4.12,
+      "market_cap": 6480779878.17,
+      "headlines": [
+        {
+          "title": "AeroVironment (AVAV) P550 Passed Third Party Army Verification",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/aerovironment-avav-p550-passed-third-080911898.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-16T08:09:11Z"
+        },
+        {
+          "title": "Kratos Is Down 57% in 2026: Noble Says It Could Triple From Here",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/kratos-down-57-2026-noble-195047053.html",
+          "publisher": "TIKR",
+          "published": "2026-12-15T19:50:47Z"
+        },
+        {
+          "title": "Can Archer's Korean Air Deal Expand Its Autonomous Aircraft Business?",
+          "url": "https://finance.yahoo.com/technology/articles/archers-korean-air-deal-expand-145200187.html",
+          "publisher": "Zacks",
+          "published": "2026-12-15T14:52:00Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 43564.51,
-      "change_pct": -1.51
+      "price": 43640.65,
+      "change_pct": -1.34
     },
     {
       "label": "Gold",
-      "price": 3682.7,
-      "change_pct": -1.48
+      "price": 3681.0,
+      "change_pct": -1.53
     },
     {
       "label": "Nasdaq100",

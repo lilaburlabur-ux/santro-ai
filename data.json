@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-16T09:45:06+00:00",
-  "as_of_local": "2026-12-16 09:45:06 UTC",
+  "as_of_utc": "2026-12-16T09:50:18+00:00",
+  "as_of_local": "2026-12-16 09:50:18 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AMD"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -115,6 +113,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-nvidia-073600464.html",
           "publisher": "Zacks",
           "published": "2026-12-16T07:36:00Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AMD",
+      "name": "AMD",
+      "price": 408.5,
+      "previous_close": 420.28,
+      "change_pct": -2.8,
+      "market_cap": 688159714597.67,
+      "headlines": [
+        {
+          "title": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports \u2014 Nvidia Misses BofA\u2019s Top 5 For 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-avgo-mu-amd-jump-074436172.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-16T07:44:36Z"
+        },
+        {
+          "title": "The Zacks Analyst Blog Highlights NVIDIA, AMD, Micron Technology and Sandisk",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-nvidia-073600464.html",
+          "publisher": "Zacks",
+          "published": "2026-12-16T07:36:00Z"
+        },
+        {
+          "title": "Oracle\u2019s CEO Sees a \u201cHigher Demand Environment\u201d Than Ever as Cloud Infrastructure Revenue More Than Doubles",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-ceo-sees-higher-demand-022558252.html",
+          "publisher": "TIKR",
+          "published": "2026-12-16T02:25:58Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 43809.07,
-      "change_pct": -0.96
+      "price": 43814.83,
+      "change_pct": -0.95
     },
     {
       "label": "Gold",
-      "price": 3683.3,
-      "change_pct": -1.47
+      "price": 3678.9,
+      "change_pct": -1.58
     },
     {
       "label": "Nasdaq100",

@@ -1,9 +1,9 @@
 {
-  "as_of_utc": "2026-12-16T23:11:00+00:00",
-  "as_of_local": "2026-12-16 23:11:00 UTC",
+  "as_of_utc": "2026-12-16T23:16:16+00:00",
+  "as_of_local": "2026-12-16 23:16:16 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [
-    "MRVL"
+    "AMD"
   ],
   "stocks": [
     {
@@ -119,34 +119,6 @@
       ]
     },
     {
-      "symbol": "AMD",
-      "name": "AMD",
-      "price": 454.45,
-      "previous_close": 415.79,
-      "change_pct": 9.3,
-      "market_cap": 752144569853.2871,
-      "headlines": [
-        {
-          "title": "Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-16-221653070.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-16T22:16:53Z"
-        },
-        {
-          "title": "Stock Market Today, Dec. 16: Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-16-221536834.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-16T22:15:36Z"
-        },
-        {
-          "title": "Stocks to Watch Recap: Anthropic, Jabil, Nvidia, AMD",
-          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-16-2026/card/stocks-to-watch-anthropic-nvidia-amd-AecfO24XBlrv2feVIK0o?siteid=yhoof2&yptr=yahoo",
-          "publisher": "The Wall Street Journal",
-          "published": "2026-12-16T21:46:01Z"
-        }
-      ]
-    },
-    {
       "symbol": "INTC",
       "name": "Intel",
       "price": 53.65,
@@ -227,6 +199,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-tune-coming-fab-says-175119083.html",
           "publisher": "TIKR",
           "published": "2026-12-16T17:51:19Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MRVL",
+      "name": "Marvell Technology",
+      "price": 159.15,
+      "previous_close": 149.16,
+      "change_pct": 6.7,
+      "market_cap": 143231493206.9702,
+      "headlines": [
+        {
+          "title": "Lumentum Soars 8% With Marvell as China Says Trump Is \u201cWilling to Export More Chips\u201d",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-soars-8-marvell-china-230303548.html",
+          "publisher": "TIKR",
+          "published": "2026-12-16T23:03:03Z"
+        },
+        {
+          "title": "Nvidia, Micron, GE Vernova, Caterpillar, Jabil, Rocket Lab, and More Stocks That Explain Today\u2019s Market",
+          "url": "https://www.barrons.com/articles/stock-movers-399fd6c0?siteid=yhoof2&yptr=yahoo",
+          "publisher": "Barrons.com",
+          "published": "2026-12-16T21:33:00Z"
+        },
+        {
+          "title": "\u2018The Robust Growth Continues in Q1 2027,\u2019 Says Broadcom CEO Hock Tan. The Stock Just Rose 4%, Extending a 17% One-Week Rally",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/robust-growth-continues-q1-2027-205731537.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-16T20:57:31Z"
         }
       ]
     },
@@ -559,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 43936.96,
-      "change_pct": -0.67
+      "price": 43881.76,
+      "change_pct": -0.8
     },
     {
       "label": "Gold",
-      "price": 3676.3,
-      "change_pct": -1.65
+      "price": 3679.1,
+      "change_pct": -1.58
     },
     {
       "label": "Nasdaq100",

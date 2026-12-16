@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-16T23:05:57+00:00",
-  "as_of_local": "2026-12-16 23:05:57 UTC",
+  "as_of_utc": "2026-12-16T23:11:00+00:00",
+  "as_of_local": "2026-12-16 23:11:00 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "MRVL"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -229,34 +231,6 @@
       ]
     },
     {
-      "symbol": "MRVL",
-      "name": "Marvell Technology",
-      "price": 159.15,
-      "previous_close": 149.16,
-      "change_pct": 6.7,
-      "market_cap": 143231493206.9702,
-      "headlines": [
-        {
-          "title": "Nvidia, Micron, GE Vernova, Caterpillar, Jabil, Rocket Lab, and More Stocks That Explain Today\u2019s Market",
-          "url": "https://www.barrons.com/articles/stock-movers-399fd6c0?siteid=yhoof2&yptr=yahoo",
-          "publisher": "Barrons.com",
-          "published": "2026-12-16T21:33:00Z"
-        },
-        {
-          "title": "\u2018The Robust Growth Continues in Q1 2027,\u2019 Says Broadcom CEO Hock Tan. The Stock Just Rose 4%, Extending a 17% One-Week Rally",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/robust-growth-continues-q1-2027-205731537.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-16T20:57:31Z"
-        },
-        {
-          "title": "Could Applied Optoelectronics Actually Climb 42%? Or Is Piper Sandler Totally Wrong?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/could-applied-optoelectronics-actually-climb-185043832.html",
-          "publisher": "TIKR",
-          "published": "2026-12-16T18:50:43Z"
-        }
-      ]
-    },
-    {
       "symbol": "NXPI",
       "name": "NXP Semiconductors",
       "price": 252.66,
@@ -472,8 +446,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 7.72,
+          "price": 300.0,
           "currency": "TWD"
         },
         {
@@ -562,8 +536,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 7.72,
+        "price": 300.0,
         "currency": "TWD"
       },
       {
@@ -585,12 +559,12 @@
     },
     {
       "label": "BTC",
-      "price": 43921.12,
-      "change_pct": -0.71
+      "price": 43936.96,
+      "change_pct": -0.67
     },
     {
       "label": "Gold",
-      "price": 3676.5,
+      "price": 3676.3,
       "change_pct": -1.65
     },
     {

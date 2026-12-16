@@ -37,9 +37,9 @@ Intel Corporation designs, develops, manufactures, markets, sells, and services 
 | Headline | Source | Date |
 |---|---|---|
 | Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector | Yahoo Finance | 2026-12-16 |
+| US stocks rally, powered by tech shares | Reuters | 2026-12-16 |
 | Cantor Fitzgerald releases 'fact sheet' defending its deals ahead of Lutnick's testimony | Yahoo Finance | 2026-12-16 |
 | S&P 500 Faces a Shocking Reality as 2026 Gains Shrink to Just 1% | GuruFocus.com | 2026-12-16 |
-| U.S. Stocks Rise as Tech Bounces Back | The Wall Street Journal | 2026-12-16 |
 
 ## 3. Technical Analysis
 | Technical item | Read |

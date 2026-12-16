@@ -68,7 +68,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Revenue (ttm) | $106.53B | Revenue growth 96.70% y/y |
 | Profitability | Gross 74.15%, operating 51.74%, net 42.68% | ROA 18.41%, ROE 46.92% |
 | Balance sheet | Cash $28.62B, debt $57.22B | Current ratio 2.94, debt/equity 50.87 |
-| Valuation | P/E 38.74, forward P/E 11.75, P/S 16.16, P/B 15.32 | EV/Sales 15.97, EV/EBITDA 26.63 |
+| Valuation | P/E 38.53, forward P/E 11.75, P/S 16.16, P/B 15.32 | EV/Sales 15.97, EV/EBITDA 26.63 |
 | Growth expectations | Earnings growth 84.60%, EPS q/q 84.50% | Analyst mean target $502.07 (47 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -120,7 +120,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | SMA200 dist | -1.68% | Revenue (ttm) | $106.53B |
 | 52W high | $479.94 | Revenue growth y/y | 96.70% |
 | 52W low | $291.53 | Inst. ownership | 79.74% |
-| P/E (ttm) | 38.74 | Insider ownership | 1.96% |
+| P/E (ttm) | 38.53 | Insider ownership | 1.96% |
 | Forward P/E | 11.75 | Short float | 1.29% |
 | PEG (trailing) | — | Avg volume | 27,477,485 |
 | P/S | 16.16 | Employees | 0 |

@@ -18,7 +18,7 @@ Signed file: `MRVL.research.16.12.2026`
 | Technical momentum | Moderate | 1Y +nan%; price +nan% vs SMA200. |
 | Fresh setup quality | Moderate / wait | +nan% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Mixed | Profit margin 13.59%, revenue growth 52.10%. |
-| Value attractiveness | Reasonable | Forward P/E 17.04, EV/Sales 12.57. |
+| Value attractiveness | Reasonable | Forward P/E 17.24, EV/Sales 12.57. |
 | Risk level | High | Beta 2.40, ATR nan% of price, short float 4.79%. |
 
 **Bottom line:** Moderate technical momentum, mixed fundamentals, value: reasonable, risk: high.
@@ -68,7 +68,7 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 | Revenue (ttm) | $10.53B | Revenue growth 52.10% y/y |
 | Profitability | Gross 52.53%, operating 18.00%, net 13.59% | ROA 4.73%, ROE 8.64% |
 | Balance sheet | Cash $3.92B, debt $5.30B | Current ratio 3.02, debt/equity 27.78 |
-| Valuation | P/E 46.32, forward P/E 17.04, P/S 12.75, P/B 8.83 | EV/Sales 12.57, EV/EBITDA 41.97 |
+| Valuation | P/E 93.22, forward P/E 17.24, P/S 12.75, P/B 6.87 | EV/Sales 12.57, EV/EBITDA 41.97 |
 | Growth expectations | Earnings growth -65.90%, EPS q/q -63.50% | Analyst mean target $254.86 (38 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -120,11 +120,11 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 | SMA200 dist | +nan% | Revenue (ttm) | $10.53B |
 | 52W high | $316.28 | Revenue growth y/y | 52.10% |
 | 52W low | $73.66 | Inst. ownership | 80.88% |
-| P/E (ttm) | 46.32 | Insider ownership | 0.50% |
-| Forward P/E | 17.04 | Short float | 4.79% |
+| P/E (ttm) | 93.22 | Insider ownership | 0.50% |
+| Forward P/E | 17.24 | Short float | 4.79% |
 | PEG (trailing) | — | Avg volume | 26,111,246 |
 | P/S | 12.75 | Employees | 7,480 |
-| P/B | 8.83 | Analyst rec (1=buy..5=sell) | 1.4 |
+| P/B | 6.87 | Analyst rec (1=buy..5=sell) | 1.4 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

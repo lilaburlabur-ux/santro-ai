@@ -36,10 +36,10 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 
 | Headline | Source | Date |
 |---|---|---|
+| Opinion: Fast Custom Chips “Could Be Very Bad for TSMC,” per a Podcast Guest. Its Moat Rests on Slow Design | TIKR | 2026-12-16 |
 | TSMC A Stronger Buy After AI Selloff, Goldman Sachs Says, As Chip Stocks Rally On US-China Cooperation Hopes | Stocktwits | 2026-12-16 |
 | TSMC picks Texas for new $22.6 billion chip campus, governor says | Reuters | 2026-12-16 |
 | Taiwan Semiconductor Manufacturing (TSM) Hits Record 74% Foundry Share On AI Demand | Simply Wall St. | 2026-12-15 |
-| Beyond Big Tech: Investment Opportunities for 2027 | Zacks | 2026-12-15 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
@@ -68,7 +68,7 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 | Revenue (ttm) | $4.94T | Revenue growth 50.90% y/y |
 | Profitability | Gross 65.85%, operating 57.96%, net 51.12% | ROA 20.58%, ROE 41.86% |
 | Balance sheet | Cash $4.02T, debt $1.07T | Current ratio 2.58, debt/equity 15.19 |
-| Valuation | P/E 20.57, forward P/E 13.55, P/S 0.33, P/B 60.97 | EV/Sales 2.08, EV/EBITDA 2.85 |
+| Valuation | P/E 20.94, forward P/E 13.55, P/S 0.33, P/B 60.97 | EV/Sales 2.08, EV/EBITDA 2.85 |
 | Growth expectations | Earnings growth 68.70%, EPS q/q 68.70% | Analyst mean target $592.09 (20 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -120,7 +120,7 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 | SMA200 dist | +nan% | Revenue (ttm) | $4.94T |
 | 52W high | $484.29 | Revenue growth y/y | 50.90% |
 | 52W low | $273.95 | Inst. ownership | 15.42% |
-| P/E (ttm) | 20.57 | Insider ownership | 0.02% |
+| P/E (ttm) | 20.94 | Insider ownership | 0.02% |
 | Forward P/E | 13.55 | Short float | 0.67% |
 | PEG (trailing) | — | Avg volume | 14,141,425 |
 | P/S | 0.33 | Employees | 76,907 |

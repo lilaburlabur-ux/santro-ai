@@ -39,7 +39,7 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 | Nvidia stock hits lowest level since May 2025 | Yahoo Finance Video | 2026-12-15 |
 | Nvidia stock sinks further, erases 50% of its market cap value since October peak | Yahoo Finance | 2026-12-15 |
 | Investors weigh 2027 price targets, Nvidia buy-now- pay-later chips, tech leaders at G20 | Yahoo Finance Video | 2026-12-15 |
-| European shares slide for 5th session to 2-week lows amid AI woes | Investing.com | 2026-12-16 |
+| Tom Lee Says Wall Street Is ‘Over-Correcting’ On Fed Rate Hike Fears — He Is Still ‘Buying The AI Dip’ | Stocktwits | 2026-12-16 |
 
 ## 3. Technical Analysis
 | Technical item | Read |

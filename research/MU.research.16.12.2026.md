@@ -36,10 +36,10 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 
 | Headline | Source | Date |
 |---|---|---|
+| Tom Lee Says Wall Street Is ‘Over-Correcting’ On Fed Rate Hike Fears — He Is Still ‘Buying The AI Dip’ | Stocktwits | 2026-12-16 |
 | NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027 | Stocktwits | 2026-12-16 |
 | The Zacks Analyst Blog Highlights NVIDIA, AMD, Micron Technology and Sandisk | Zacks | 2026-12-16 |
 | MU, SKHY, SNDK Rise Overnight Ahead Of Micron Earnings: Sam Altman Says AI Could Make ‘Lots Of Cheap RAM’ | Stocktwits | 2026-12-16 |
-| Micron Results: Analysts Cut Price Targets Ahead Of Q1 Report As Memory Boom Faces Durability Test | Stocktwits | 2026-12-16 |
 
 ## 3. Technical Analysis
 | Technical item | Read |

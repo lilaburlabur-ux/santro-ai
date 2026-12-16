@@ -4,7 +4,7 @@ Signed file: `NVDA.research.16.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $123.54 (2026-12-16, ~15-min delayed) |
+| Current price | $123.28 (2026-12-16, ~15-min delayed) |
 | Market cap | $2.96T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
@@ -15,10 +15,10 @@ Signed file: `NVDA.research.16.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-37.87%) with negative half-year (-39.47%). |
-| Fresh setup quality | Poor / broken | -48.28% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-38.00%) with negative half-year (-39.60%). |
+| Fresh setup quality | Poor / broken | -48.39% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 62.53%, revenue growth 103.20%. |
-| Value attractiveness | Reasonable | Forward P/E 7.43, EV/Sales 7.80. |
+| Value attractiveness | Reasonable | Forward P/E 7.42, EV/Sales 7.80. |
 | Risk level | High | Beta 2.32, ATR 7.4% of price, short float 1.44%. |
 
 **Bottom line:** Low technical momentum, strong fundamentals, value: reasonable, risk: high.
@@ -36,30 +36,30 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 
 | Headline | Source | Date |
 |---|---|---|
-| Semiconductor stocks rise after China says Trump vowed to 'cooperate' in chip sector | Yahoo Finance | 2026-12-16 |
+| Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector | Yahoo Finance | 2026-12-16 |
+| Cantor Fitzgerald releases 'fact sheet' defending its deals ahead of Lutnick's testimony | Yahoo Finance | 2026-12-16 |
 | Nvidia's board faces growing scrutiny over the decision to reinstate Jensen Huang | Yahoo Finance | 2026-12-16 |
-| Nvidia stock is down 42%: Can it stage a comeback? | Yahoo Finance Video | 2026-12-16 |
-| Half of all AI companies could fail in the next 5 years, former Cisco CEO warns | Yahoo Finance | 2026-12-16 |
+| Volatility and stagflation ahead for markets, Nvidia pares back all gains from Huang's return | Yahoo Finance Video | 2026-12-16 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $123.54; 52w high $238.86 (-48.28%); 52w low $119.22 (+3.62%) |
-| Trend | -37.87% vs SMA200, -30.47% vs SMA50, -11.88% vs SMA20 |
-| Momentum | RSI(14) 33.2 (neutral) |
-| Volatility | ATR(14) 9.14 (~7.4% of price); beta 2.32 |
-| Setup perspective | -48.28% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $123.28; 52w high $238.86 (-48.39%); 52w low $119.22 (+3.41%) |
+| Trend | -38.00% vs SMA200, -30.62% vs SMA50, -12.06% vs SMA20 |
+| Momentum | RSI(14) 33.0 (neutral) |
+| Volatility | ATR(14) 9.18 (~7.4% of price); beta 2.32 |
+| Setup perspective | -48.39% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | -7.0% |
-| Month | -20.8% |
-| Quarter | -43.6% |
-| Half Y | -39.5% |
-| 1Y | -29.6% |
-| YTD | -34.3% |
+| Week | -7.2% |
+| Month | -20.9% |
+| Quarter | -43.7% |
+| Half Y | -39.6% |
+| 1Y | -29.8% |
+| YTD | -34.5% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 | Revenue (ttm) | $361.81B | Revenue growth 103.20% y/y |
 | Profitability | Gross 74.92%, operating 66.08%, net 62.53% | ROA 56.04%, ROE 117.36% |
 | Balance sheet | Cash $76.73B, debt $38.71B | Current ratio 4.08, debt/equity 14.52 |
-| Valuation | P/E 13.76, forward P/E 7.43, P/S 8.19, P/B 11.15 | EV/Sales 7.80, EV/EBITDA 11.61 |
+| Valuation | P/E 13.73, forward P/E 7.42, P/S 8.18, P/B 11.12 | EV/Sales 7.80, EV/EBITDA 11.61 |
 | Growth expectations | Earnings growth 107.70%, EPS q/q 104.60% | Analyst mean target $232.07 (58 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -111,21 +111,21 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $123.54 | EV/Sales | 7.80 |
+| Price | $123.28 | EV/Sales | 7.80 |
 | Market cap | $2.96T | EV/EBITDA | 11.61 |
 | Beta | 2.32 | Gross margin | 74.92% |
-| RSI(14) | 33.2 | Operating margin | 66.08% |
-| ATR(14) | 9.14 | Profit margin | 62.53% |
-| SMA20 dist | -11.88% | ROA | 56.04% |
-| SMA50 dist | -30.47% | ROE | 117.36% |
-| SMA200 dist | -37.87% | Revenue (ttm) | $361.81B |
+| RSI(14) | 33.0 | Operating margin | 66.08% |
+| ATR(14) | 9.18 | Profit margin | 62.53% |
+| SMA20 dist | -12.06% | ROA | 56.04% |
+| SMA50 dist | -30.62% | ROE | 117.36% |
+| SMA200 dist | -38.00% | Revenue (ttm) | $361.81B |
 | 52W high | $238.86 | Revenue growth y/y | 103.20% |
 | 52W low | $119.22 | Inst. ownership | 71.96% |
-| P/E (ttm) | 13.76 | Insider ownership | 4.05% |
-| Forward P/E | 7.43 | Short float | 1.44% |
+| P/E (ttm) | 13.73 | Insider ownership | 4.05% |
+| Forward P/E | 7.42 | Short float | 1.44% |
 | PEG (trailing) | — | Avg volume | 213,764,359 |
-| P/S | 8.19 | Employees | 42,000 |
-| P/B | 11.15 | Analyst rec (1=buy..5=sell) | 1.7 |
+| P/S | 8.18 | Employees | 42,000 |
+| P/B | 11.12 | Analyst rec (1=buy..5=sell) | 1.7 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

@@ -4,19 +4,19 @@
 | Ticker | Mkt cap | 1Y | Fwd P/E | Net margin | Momentum | Value | Risk |
 |---|---|---|---|---|---|---|---|
 | NVDA | $2.96T | -30% | 7.4 | 63% | Low | Reasonable | High |
-| TSM | $1.73T | +18% | 14.3 | 51% | Low | Reasonable | High |
-| AVGO | $1.74T | +8% | 11.9 | 43% | Low | Reasonable | High |
-| MU | $913.18B | +239% | 3.9 | 64% | High | Reasonable | High |
-| AMD | $755.83B | +120% | 25.9 | 17% | High | Fair-to-demanding | High |
-| INTC | $288.55B | +45% | 30.3 | -20% | Low | Fair-to-demanding | High |
-| ARM | $185.22B | +39% | 55.9 | 17% | Low | Low (expensive) | High |
-| MRVL | $144.56B | +91% | 18.6 | 14% | High | Reasonable | High |
-| QCOM | $168.02B | -11% | 12.9 | 32% | Low | Reasonable | High |
-| NXPI | $64.18B | +12% | 13.9 | 23% | Moderate | Reasonable | High |
-| LSCC | $24.47B | +126% | 39.2 | 6% | High | Low (expensive) | High |
+| TSM | $1.73T | +17% | 14.2 | 51% | Low | Reasonable | High |
+| AVGO | $1.72T | +7% | 11.8 | 43% | Low | Reasonable | High |
+| MU | $909.98B | +238% | 3.9 | 64% | High | Reasonable | High |
+| AMD | $752.14B | +119% | 25.8 | 17% | High | Fair-to-demanding | High |
+| INTC | $285.15B | +43% | 29.9 | -20% | Low | Fair-to-demanding | High |
+| ARM | $182.75B | +37% | 55.2 | 17% | Low | Low (expensive) | High |
+| MRVL | $143.23B | +89% | 18.2 | 14% | High | Reasonable | High |
+| QCOM | $168.21B | -10% | 12.9 | 32% | Low | Reasonable | High |
+| NXPI | $63.68B | +11% | 13.8 | 23% | Moderate | Reasonable | High |
+| LSCC | $24.25B | +124% | 38.8 | 6% | High | Low (expensive) | High |
 | SYNA | $4.65B | +55% | 18.0 | -41% | Moderate | Reasonable | High |
-| CEVA | $737.57M | +21% | 34.4 | -9% | Low | Fair-to-demanding | High |
-| AVAV | $6.33B | -47% | 28.2 | -8% | Low | Fair-to-demanding | High |
+| CEVA | $735.43M | +21% | 34.3 | -9% | Low | Fair-to-demanding | High |
+| AVAV | $6.27B | -48% | 27.8 | -8% | Low | Fair-to-demanding | High |
 
 14 reports generated; failed: none.
 

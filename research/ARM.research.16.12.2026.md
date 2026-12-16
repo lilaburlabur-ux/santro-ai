@@ -4,8 +4,8 @@ Signed file: `ARM.research.16.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $173.10 (2026-12-16, ~15-min delayed) |
-| Market cap | $185.22B |
+| Current price | $170.79 (2026-12-16, ~15-min delayed) |
+| Market cap | $182.75B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, strong fundamentals, value: low (expensive), risk: high. |
@@ -15,11 +15,11 @@ Signed file: `ARM.research.16.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-27.20%) with negative half-year (-58.68%). |
-| Fresh setup quality | Poor / broken | -60.61% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-28.17%) with negative half-year (-59.23%). |
+| Fresh setup quality | Poor / broken | -61.14% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 17.13%, revenue growth 27.10%. |
-| Value attractiveness | Low (expensive) | Forward P/E 55.94, EV/Sales 30.06. |
-| Risk level | High | Beta 3.98, ATR 7.9% of price, short float 13.11%. |
+| Value attractiveness | Low (expensive) | Forward P/E 55.20, EV/Sales 30.06. |
+| Risk level | High | Beta 3.98, ATR 8.0% of price, short float 13.11%. |
 
 **Bottom line:** Low technical momentum, strong fundamentals, value: low (expensive), risk: high.
 
@@ -44,22 +44,22 @@ Arm Holdings plc researches, develops, licenses, and markets central processing 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $173.10; 52w high $439.46 (-60.61%); 52w low $104.55 (+65.57%) |
-| Trend | -27.20% vs SMA200, -11.99% vs SMA50, +4.66% vs SMA20 |
-| Momentum | RSI(14) 49.5 (neutral) |
-| Volatility | ATR(14) 13.72 (~7.9% of price); beta 3.98 |
-| Setup perspective | -60.61% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $170.79; 52w high $439.46 (-61.14%); 52w low $104.55 (+63.36%) |
+| Trend | -28.17% vs SMA200, -13.14% vs SMA50, +3.33% vs SMA20 |
+| Momentum | RSI(14) 48.6 (neutral) |
+| Volatility | ATR(14) 13.73 (~8.0% of price); beta 3.98 |
+| Setup perspective | -61.14% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +7.4% |
-| Month | -1.1% |
-| Quarter | -34.7% |
-| Half Y | -58.7% |
-| 1Y | +39.2% |
-| YTD | +50.9% |
+| Week | +6.0% |
+| Month | -2.4% |
+| Quarter | -35.5% |
+| Half Y | -59.2% |
+| 1Y | +37.3% |
+| YTD | +48.9% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Arm Holdings plc researches, develops, licenses, and markets central processing 
 | Revenue (ttm) | $5.46B | Revenue growth 27.10% y/y |
 | Profitability | Gross 97.44%, operating 17.02%, net 17.13% | ROA 5.50%, ROE 11.35% |
 | Balance sheet | Cash $3.62B, debt $500.00M | Current ratio 6.35, debt/equity 5.50 |
-| Valuation | P/E 198.97, forward P/E 55.94, P/S 33.90, P/B 20.38 | EV/Sales 30.06, EV/EBITDA 145.67 |
+| Valuation | P/E 196.31, forward P/E 55.20, P/S 33.45, P/B 20.11 | EV/Sales 30.06, EV/EBITDA 145.67 |
 | Growth expectations | Earnings growth -45.50%, EPS q/q -45.40% | Analyst mean target $267.73 (40 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,8 +95,8 @@ Arm Holdings plc researches, develops, licenses, and markets central processing 
 | Capital International Investors | 2,048,256 | 0.19% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Valuation risk:** Forward P/E 55.94, EV/Sales 30.06. Multiple compression is the main downside if growth disappoints.
-- **Volatility risk:** Beta 3.98, ATR 7.9% of price, short float 13.11%. Size positions accordingly.
+- **Valuation risk:** Forward P/E 55.20, EV/Sales 30.06. Multiple compression is the main downside if growth disappoints.
+- **Volatility risk:** Beta 3.98, ATR 8.0% of price, short float 13.11%. Size positions accordingly.
 - **Short interest risk:** short float 13.11% can fuel squeezes both ways around news.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
@@ -113,21 +113,21 @@ Arm Holdings plc researches, develops, licenses, and markets central processing 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $173.10 | EV/Sales | 30.06 |
-| Market cap | $185.22B | EV/EBITDA | 145.67 |
+| Price | $170.79 | EV/Sales | 30.06 |
+| Market cap | $182.75B | EV/EBITDA | 145.67 |
 | Beta | 3.98 | Gross margin | 97.44% |
-| RSI(14) | 49.5 | Operating margin | 17.02% |
-| ATR(14) | 13.72 | Profit margin | 17.13% |
-| SMA20 dist | +4.66% | ROA | 5.50% |
-| SMA50 dist | -11.99% | ROE | 11.35% |
-| SMA200 dist | -27.20% | Revenue (ttm) | $5.46B |
+| RSI(14) | 48.6 | Operating margin | 17.02% |
+| ATR(14) | 13.73 | Profit margin | 17.13% |
+| SMA20 dist | +3.33% | ROA | 5.50% |
+| SMA50 dist | -13.14% | ROE | 11.35% |
+| SMA200 dist | -28.17% | Revenue (ttm) | $5.46B |
 | 52W high | $439.46 | Revenue growth y/y | 27.10% |
 | 52W low | $104.55 | Inst. ownership | 95.82% |
-| P/E (ttm) | 198.97 | Insider ownership | 0.08% |
-| Forward P/E | 55.94 | Short float | 13.11% |
+| P/E (ttm) | 196.31 | Insider ownership | 0.08% |
+| Forward P/E | 55.20 | Short float | 13.11% |
 | PEG (trailing) | — | Avg volume | 5,888,358 |
-| P/S | 33.90 | Employees | 9,584 |
-| P/B | 20.38 | Analyst rec (1=buy..5=sell) | 1.9 |
+| P/S | 33.45 | Employees | 9,584 |
+| P/B | 20.11 | Analyst rec (1=buy..5=sell) | 1.9 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

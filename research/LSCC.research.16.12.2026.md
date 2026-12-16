@@ -4,8 +4,8 @@ Signed file: `LSCC.research.16.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $172.05 (2026-12-16, ~15-min delayed) |
-| Market cap | $24.47B |
+| Current price | $170.50 (2026-12-16, ~15-min delayed) |
+| Market cap | $24.25B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | High technical momentum, mixed fundamentals, value: low (expensive), risk: high. |
@@ -15,11 +15,11 @@ Signed file: `LSCC.research.16.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | High | 1Y +126.23%; price +42.56% vs SMA200. |
+| Technical momentum | High | 1Y +124.19%; price +41.29% vs SMA200. |
 | Fresh setup quality | Moderate / wait | +0.00% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Mixed | Profit margin 5.53%, revenue growth 118.30%. |
-| Value attractiveness | Low (expensive) | Forward P/E 39.19, EV/Sales 28.63. |
-| Risk level | High | Beta 1.81, ATR 6.4% of price, short float 10.54%. |
+| Value attractiveness | Low (expensive) | Forward P/E 38.84, EV/Sales 28.63. |
+| Risk level | High | Beta 1.81, ATR 6.5% of price, short float 10.54%. |
 
 **Bottom line:** High technical momentum, mixed fundamentals, value: low (expensive), risk: high.
 
@@ -36,30 +36,30 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 
 | Headline | Source | Date |
 |---|---|---|
+| This Unsung Semiconductor Stock Keeps Rallying Higher While the Market Falls | Motley Fool | 2026-12-16 |
 | ASE Technology Poised for Healthy Growth: Should You Buy the Stock? | Zacks | 2026-12-16 |
 | Dow Jones Futures: Techs Signal Strong Open Again. Anthropic, Nvidia, Cloudflare Are Early Movers. | Investor's Business Daily | 2026-12-16 |
 | Is Buying Lattice Stock At Its High A Mistake? | Trefis | 2026-12-16 |
-| 5 stocks poised to gain from data center post-quantum cryptography upgrades | Investing.com | 2026-12-16 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $172.05; 52w high $172.05 (+0.00%); 52w low $71.86 (+139.42%) |
-| Trend | +42.56% vs SMA200, +47.10% vs SMA50, +33.94% vs SMA20 |
-| Momentum | RSI(14) 75.4 (overbought) |
-| Volatility | ATR(14) 11.09 (~6.4% of price); beta 1.81 |
+| Price vs 52-week range | Close $170.50; 52w high $170.50 (+0.00%); 52w low $71.86 (+137.27%) |
+| Trend | +41.29% vs SMA200, +45.81% vs SMA50, +32.81% vs SMA20 |
+| Momentum | RSI(14) 75.0 (overbought) |
+| Volatility | ATR(14) 11.09 (~6.5% of price); beta 1.81 |
 | Setup perspective | +0.00% from 52w high; no clean fresh pivot by default. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +23.4% |
-| Month | +59.1% |
-| Quarter | +58.5% |
-| Half Y | +23.0% |
-| 1Y | +126.2% |
-| YTD | +118.8% |
+| Week | +22.3% |
+| Month | +57.6% |
+| Quarter | +57.1% |
+| Half Y | +21.9% |
+| 1Y | +124.2% |
+| YTD | +116.8% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 | Revenue (ttm) | $808.80M | Revenue growth 118.30% y/y |
 | Profitability | Gross 69.49%, operating 13.09%, net 5.53% | ROA 3.83%, ROE 4.21% |
 | Balance sheet | Cash $128.28M, debt $925.31M | Current ratio 1.92, debt/equity 65.29 |
-| Valuation | P/E 537.66, forward P/E 39.19, P/S 30.25, P/B 17.25 | EV/Sales 28.63, EV/EBITDA 146.10 |
+| Valuation | P/E 532.81, forward P/E 38.84, P/S 29.98, P/B 17.10 | EV/Sales 28.63, EV/EBITDA 146.10 |
 | Growth expectations | Earnings growth 297.80%, EPS q/q 301.10% | Analyst mean target $159.88 (13 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,8 +95,8 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 | Thomas H Lee Partners LP | 4,713,306 | 3.31% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Valuation risk:** Forward P/E 39.19, EV/Sales 28.63. Multiple compression is the main downside if growth disappoints.
-- **Volatility risk:** Beta 1.81, ATR 6.4% of price, short float 10.54%. Size positions accordingly.
+- **Valuation risk:** Forward P/E 38.84, EV/Sales 28.63. Multiple compression is the main downside if growth disappoints.
+- **Volatility risk:** Beta 1.81, ATR 6.5% of price, short float 10.54%. Size positions accordingly.
 - **Short interest risk:** short float 10.54% can fuel squeezes both ways around news.
 - **Technical trap:** near 52-week highs — do not confuse an old breakout that already worked with a fresh entry.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
@@ -113,21 +113,21 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $172.05 | EV/Sales | 28.63 |
-| Market cap | $24.47B | EV/EBITDA | 146.10 |
+| Price | $170.50 | EV/Sales | 28.63 |
+| Market cap | $24.25B | EV/EBITDA | 146.10 |
 | Beta | 1.81 | Gross margin | 69.49% |
-| RSI(14) | 75.4 | Operating margin | 13.09% |
+| RSI(14) | 75.0 | Operating margin | 13.09% |
 | ATR(14) | 11.09 | Profit margin | 5.53% |
-| SMA20 dist | +33.94% | ROA | 3.83% |
-| SMA50 dist | +47.10% | ROE | 4.21% |
-| SMA200 dist | +42.56% | Revenue (ttm) | $808.80M |
-| 52W high | $172.05 | Revenue growth y/y | 118.30% |
+| SMA20 dist | +32.81% | ROA | 3.83% |
+| SMA50 dist | +45.81% | ROE | 4.21% |
+| SMA200 dist | +41.29% | Revenue (ttm) | $808.80M |
+| 52W high | $170.50 | Revenue growth y/y | 118.30% |
 | 52W low | $71.86 | Inst. ownership | 108.74% |
-| P/E (ttm) | 537.66 | Insider ownership | 0.58% |
-| Forward P/E | 39.19 | Short float | 10.54% |
+| P/E (ttm) | 532.81 | Insider ownership | 0.58% |
+| Forward P/E | 38.84 | Short float | 10.54% |
 | PEG (trailing) | — | Avg volume | 2,967,787 |
-| P/S | 30.25 | Employees | 1,174 |
-| P/B | 17.25 | Analyst rec (1=buy..5=sell) | 1.4 |
+| P/S | 29.98 | Employees | 1,174 |
+| P/B | 17.10 | Analyst rec (1=buy..5=sell) | 1.4 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

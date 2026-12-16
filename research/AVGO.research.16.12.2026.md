@@ -4,8 +4,8 @@ Signed file: `AVGO.research.16.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $364.30 (2026-12-16, ~15-min delayed) |
-| Market cap | $1.74T |
+| Current price | $360.68 (2026-12-16, ~15-min delayed) |
+| Market cap | $1.72T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, strong fundamentals, value: reasonable, risk: high. |
@@ -15,11 +15,11 @@ Signed file: `AVGO.research.16.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-0.70%) with negative half-year (-6.96%). |
-| Fresh setup quality | Moderate / wait | -24.09% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | Low | Below SMA200 (-1.68%) with negative half-year (-7.89%). |
+| Fresh setup quality | Moderate / wait | -24.85% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Strong | Profit margin 42.68%, revenue growth 96.70%. |
-| Value attractiveness | Reasonable | Forward P/E 11.87, EV/Sales 15.97. |
-| Risk level | High | Beta 1.50, ATR 5.1% of price, short float 1.29%. |
+| Value attractiveness | Reasonable | Forward P/E 11.75, EV/Sales 15.97. |
+| Risk level | High | Beta 1.50, ATR 5.2% of price, short float 1.29%. |
 
 **Bottom line:** Low technical momentum, strong fundamentals, value: reasonable, risk: high.
 
@@ -36,30 +36,30 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 
 | Headline | Source | Date |
 |---|---|---|
-| Semiconductor stocks rise after China says Trump vowed to 'cooperate' in chip sector | Yahoo Finance | 2026-12-16 |
-| The “Safe” VYM Dividend Fund Retirees Love Has 6% of Its Money in One Chip Stock That’s Already Fallen 27% | 24/7 Wall St. | 2026-12-16 |
-| S&P 500 Faces a Shocking Reality as 2026 Gains Shrink to Just 1% | GuruFocus.com | 2026-12-16 |
-| Broadcom Just Raised 2027 Guidance. Here's Why This Could Kickstart a Monster Rally. | Motley Fool | 2026-12-16 |
+| Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector | Yahoo Finance | 2026-12-16 |
+| Alphabet’s AI Chip Business Could Send GOOGL Stock Back Above $400 | TipRanks | 2026-12-16 |
+| ‘The Robust Growth Continues in Q1 2027,’ Says Broadcom CEO Hock Tan. The Stock Just Rose 4%, Extending a 17% One-Week Rally | 24/7 Wall St. | 2026-12-16 |
+| Michael Burry Swapped His Last NVIDIA Puts for Long-Dated Calls. Today NVDA Stock Is Up 4%, Even as Burry Warns of an ‘Extended Bear Market’ | 24/7 Wall St. | 2026-12-16 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $364.30; 52w high $479.94 (-24.09%); 52w low $291.53 (+24.96%) |
-| Trend | -0.70% vs SMA200, +9.08% vs SMA50, +10.81% vs SMA20 |
-| Momentum | RSI(14) 61.1 (neutral) |
-| Volatility | ATR(14) 18.40 (~5.1% of price); beta 1.50 |
-| Setup perspective | -24.09% from 52w high; no clean fresh pivot by default. |
+| Price vs 52-week range | Close $360.68; 52w high $479.94 (-24.85%); 52w low $291.53 (+23.72%) |
+| Trend | -1.68% vs SMA200, +8.02% vs SMA50, +9.77% vs SMA20 |
+| Momentum | RSI(14) 60.1 (neutral) |
+| Volatility | ATR(14) 18.62 (~5.2% of price); beta 1.50 |
+| Setup perspective | -24.85% from 52w high; no clean fresh pivot by default. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +15.1% |
-| Month | +9.3% |
-| Quarter | +5.1% |
-| Half Y | -7.0% |
-| 1Y | +8.0% |
-| YTD | +5.4% |
+| Week | +14.0% |
+| Month | +8.2% |
+| Quarter | +4.0% |
+| Half Y | -7.9% |
+| 1Y | +6.9% |
+| YTD | +4.3% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Revenue (ttm) | $106.53B | Revenue growth 96.70% y/y |
 | Profitability | Gross 74.15%, operating 51.74%, net 42.68% | ROA 18.41%, ROE 46.92% |
 | Balance sheet | Cash $28.62B, debt $57.22B | Current ratio 2.94, debt/equity 50.87 |
-| Valuation | P/E 38.92, forward P/E 11.87, P/S 16.32, P/B 15.48 | EV/Sales 15.97, EV/EBITDA 26.63 |
+| Valuation | P/E 38.74, forward P/E 11.75, P/S 16.16, P/B 15.32 | EV/Sales 15.97, EV/EBITDA 26.63 |
 | Growth expectations | Earnings growth 84.60%, EPS q/q 84.50% | Analyst mean target $502.07 (47 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Capital International Investors | 82,221,573 | 1.72% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 1.50, ATR 5.1% of price, short float 1.29%. Size positions accordingly.
+- **Volatility risk:** Beta 1.50, ATR 5.2% of price, short float 1.29%. Size positions accordingly.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
 ### Setup checklist for your journal
@@ -110,21 +110,21 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $364.30 | EV/Sales | 15.97 |
-| Market cap | $1.74T | EV/EBITDA | 26.63 |
+| Price | $360.68 | EV/Sales | 15.97 |
+| Market cap | $1.72T | EV/EBITDA | 26.63 |
 | Beta | 1.50 | Gross margin | 74.15% |
-| RSI(14) | 61.1 | Operating margin | 51.74% |
-| ATR(14) | 18.40 | Profit margin | 42.68% |
-| SMA20 dist | +10.81% | ROA | 18.41% |
-| SMA50 dist | +9.08% | ROE | 46.92% |
-| SMA200 dist | -0.70% | Revenue (ttm) | $106.53B |
+| RSI(14) | 60.1 | Operating margin | 51.74% |
+| ATR(14) | 18.62 | Profit margin | 42.68% |
+| SMA20 dist | +9.77% | ROA | 18.41% |
+| SMA50 dist | +8.02% | ROE | 46.92% |
+| SMA200 dist | -1.68% | Revenue (ttm) | $106.53B |
 | 52W high | $479.94 | Revenue growth y/y | 96.70% |
 | 52W low | $291.53 | Inst. ownership | 79.74% |
-| P/E (ttm) | 38.92 | Insider ownership | 1.96% |
-| Forward P/E | 11.87 | Short float | 1.29% |
+| P/E (ttm) | 38.74 | Insider ownership | 1.96% |
+| Forward P/E | 11.75 | Short float | 1.29% |
 | PEG (trailing) | — | Avg volume | 27,477,485 |
-| P/S | 16.32 | Employees | 0 |
-| P/B | 15.48 | Analyst rec (1=buy..5=sell) | 1.3 |
+| P/S | 16.16 | Employees | 0 |
+| P/B | 15.32 | Analyst rec (1=buy..5=sell) | 1.3 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

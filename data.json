@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-17T21:47:53+00:00",
-  "as_of_local": "2026-12-17 21:47:53 UTC",
+  "as_of_utc": "2026-12-17T21:52:39+00:00",
+  "as_of_local": "2026-12-17 21:52:39 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AMD"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -107,34 +109,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-falls-despite-handily-topping-estimates-amid-high-expectations-212103405.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-17T21:21:03Z"
-        },
-        {
-          "title": "Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites",
-          "url": "https://finance.yahoo.com/markets/article/nvidia-stock-jumps-as-investors-eye-lutnick-hearing-micron-earnings-145240840.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-17T13:36:46Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AMD",
-      "name": "AMD",
-      "price": 507.18,
-      "previous_close": 454.45,
-      "change_pct": 11.6,
-      "market_cap": 839416145192.0776,
-      "headlines": [
-        {
-          "title": "Could Nvidia be 'dead money' for a while?",
-          "url": "https://finance.yahoo.com/video/could-nvidia-be-dead-money-for-a-while-181234305.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-17T18:12:34Z"
-        },
-        {
-          "title": "Lutnick: Nvidia and AMD can't be let 'off the hook' over chip exports",
-          "url": "https://finance.yahoo.com/video/lutnick-nvidia-and-amd-cant-be-let-off-the-hook-over-chip-exports-172729963.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-17T17:27:29Z"
         },
         {
           "title": "Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites",
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 45898.27,
-      "change_pct": 4.34
+      "price": 45930.88,
+      "change_pct": 4.42
     },
     {
       "label": "Gold",
-      "price": 3714.0,
-      "change_pct": 2.07
+      "price": 3712.7,
+      "change_pct": 2.03
     },
     {
       "label": "Nasdaq100",

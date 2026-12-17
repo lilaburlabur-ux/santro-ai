@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-17T12:09:08+00:00",
-  "as_of_local": "2026-12-17 12:09:08 UTC",
+  "as_of_utc": "2026-12-17T12:14:11+00:00",
+  "as_of_local": "2026-12-17 12:14:11 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -125,6 +125,12 @@
       "market_cap": 752144569853.2871,
       "headlines": [
         {
+          "title": "Nvidia Has Lost Half Its Value -- Wall Street Still Expects 73% Revenue Growth",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-lost-half-value-wall-115720307.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-12-17T11:57:20Z"
+        },
+        {
           "title": "Nvidia's Top Chip Supplier Makes Major $22.6 Billion Move",
           "url": "https://finance.yahoo.com/technology/articles/nvidias-top-chip-supplier-makes-113750249.html",
           "publisher": "GuruFocus.com",
@@ -135,12 +141,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/scott-wapner-says-ai-bubble-111750744.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-17T11:17:50Z"
-        },
-        {
-          "title": "Bessent: U.S. won\u2019t sell China AI chips more advanced than Nvidia\u2019s H200",
-          "url": "https://finance.yahoo.com/technology/ai/articles/bessent-u-won-t-sell-105754002.html",
-          "publisher": "Investing.com",
-          "published": "2026-12-17T10:57:54Z"
         }
       ]
     },
@@ -454,8 +454,8 @@
           "name": "Seagate Technology Holdings",
           "short": "Seagate",
           "weight_pct": 4.09,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 11.14,
+          "price": 567.56,
           "currency": "USD"
         },
         {
@@ -544,8 +544,8 @@
         "name": "Seagate Technology Holdings",
         "short": "Seagate",
         "weight_pct": 4.09,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 11.14,
+        "price": 567.56,
         "currency": "USD"
       },
       {
@@ -579,19 +579,14 @@
   },
   "tape": [
     {
-      "label": "SPX",
-      "price": 6974.08,
-      "change_pct": 1.17
-    },
-    {
       "label": "BTC",
-      "price": 45666.4,
-      "change_pct": 3.81
+      "price": 45679.92,
+      "change_pct": 3.85
     },
     {
       "label": "Gold",
-      "price": 3696.7,
-      "change_pct": 1.59
+      "price": 3697.1,
+      "change_pct": 1.6
     },
     {
       "label": "Nasdaq100",

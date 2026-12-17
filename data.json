@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-17T09:16:18+00:00",
-  "as_of_local": "2026-12-17 09:16:18 UTC",
+  "as_of_utc": "2026-12-17T09:21:42+00:00",
+  "as_of_local": "2026-12-17 09:21:42 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "TSM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -29,34 +31,6 @@
           "url": "https://finance.yahoo.com/video/ai-and-cybersecurity-are-on-a-collision-course-anthropic-investor-talks-cyber-risks-221308193.html",
           "publisher": "Yahoo Finance Video",
           "published": "2026-12-16T22:13:08Z"
-        }
-      ]
-    },
-    {
-      "symbol": "TSM",
-      "name": "Taiwan Semiconductor (TSMC)",
-      "price": 333.4,
-      "previous_close": 317.41,
-      "change_pct": 5.04,
-      "market_cap": 1729170064543.881,
-      "headlines": [
-        {
-          "title": "Anthropic PBC (ANT) Raises $26 Billion In Post IPO Private Placement",
-          "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-pbc-ant-raises-26-081020250.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-17T08:10:20Z"
-        },
-        {
-          "title": "Elon Musk Denies SpaceX-Broadcom Chip Report \u2014 Cathie Wood\u2019s ARK Picks SpaceX Over Microsoft In AI Race",
-          "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-denies-spacex-broadcom-075118789.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-17T07:51:18Z"
-        },
-        {
-          "title": "Nvidia chip deal beneficiaries: TSMC, SK Hynix and memory suppliers",
-          "url": "https://finance.yahoo.com/technology/articles/nvidia-chip-deal-beneficiaries-tsmc-055158994.html",
-          "publisher": "Investing.com",
-          "published": "2026-12-17T05:51:58Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 44876.74,
-      "change_pct": 2.02
+      "price": 44871.33,
+      "change_pct": 2.01
     },
     {
       "label": "Gold",
-      "price": 3696.0,
-      "change_pct": 1.57
+      "price": 3695.7,
+      "change_pct": 1.56
     },
     {
       "label": "Nasdaq100",

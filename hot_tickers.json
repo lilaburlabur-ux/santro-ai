@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-17T10:43:03+00:00",
+  "as_of": "2026-12-17T10:58:27+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -9,6 +9,22 @@
  "hot_tickers": [
   {
    "rank": 1,
+   "ticker": "NVDA",
+   "company": "NVIDIA Corp",
+   "move_pct": 5.16,
+   "price": 129.64,
+   "volume": 309337100,
+   "volume_vs_avg": "~0.9x",
+   "heat_score": 38,
+   "direction": "up",
+   "why": "\u2018I don\u2019t bet on the wrong horse\u2019: Trump sticks to his decision to reinstall billionaire Jensen Huang atop Nvidia",
+   "catalyst_type": "momentum_narrative",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/don-t-bet-wrong-horse-103000369.html",
+   "published": "2026-12-17T10:30:00+00:00",
+   "sector": "AI Chips & Compute"
+  },
+  {
+   "rank": 2,
    "ticker": "TER",
    "company": "Teradyne Inc",
    "move_pct": 5.09,
@@ -22,22 +38,6 @@
    "source_url": "https://finance.yahoo.com/markets/stocks/articles/earnings-upgrades-might-change-case-100914586.html",
    "published": "2026-12-17T10:09:14+00:00",
    "sector": "Chip Equipment & AI Hardware"
-  },
-  {
-   "rank": 2,
-   "ticker": "NVDA",
-   "company": "NVIDIA Corp",
-   "move_pct": 5.01,
-   "price": 129.46,
-   "volume": 309337100,
-   "volume_vs_avg": "~0.9x",
-   "heat_score": 37,
-   "direction": "up",
-   "why": "Anthropic in talks to buy $17 billion in Nvidia chips",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/markets/stocks/article/anthropic-in-talks-to-buy-17-billion-in-nvidia-chips-171327710.html",
-   "published": "2026-12-17T09:38:17+00:00",
-   "sector": "AI Chips & Compute"
   }
  ]
 }

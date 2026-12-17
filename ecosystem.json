@@ -3,58 +3,19 @@
   "label": "NVIDIA Ecosystem",
   "count": 31,
   "as_of": "2026-12-17 20:57 UTC",
-  "failed": [],
-  "session": "regular"
+  "failed": []
  },
  "tickers": [
-  {
-   "ticker": "ANT",
-   "company": "Anthropic, PBC",
-   "industry": "Software - Application",
-   "price": 138.02,
-   "change_pct": 5.04,
-   "market_cap_b": 1844.55,
-   "pe": null,
-   "fwd_eps": -0.44,
-   "volume": 118493691,
-   "perf": {
-    "1W": 18.8,
-    "1M": null,
-    "1Y": null
-   },
-   "spark": [
-    97.17,
-    88.91,
-    87.64,
-    81.91,
-    82.79,
-    91.88,
-    106.45,
-    110.76,
-    111.78,
-    121.04,
-    126.0,
-    115.68,
-    116.8,
-    118.47,
-    116.2,
-    121.64,
-    123.21,
-    129.22,
-    131.4,
-    138.29
-   ]
-  },
   {
    "ticker": "TSM",
    "company": "Taiwan Semiconductor Manufacturing Company Limited",
    "industry": "Semiconductors",
-   "price": 357.16,
+   "price": 357.15,
    "change_pct": 7.13,
-   "market_cap_b": 1852.29,
-   "pe": 22.99,
+   "market_cap_b": 1852.37,
+   "pe": 23.15,
    "fwd_eps": 23.42,
-   "volume": 12837142,
+   "volume": 12866368,
    "perf": {
     "1W": 10.1,
     "1M": -0.4,
@@ -90,19 +51,57 @@
     340.37,
     330.97,
     317.41,
-    354.68
+    357.15
+   ]
+  },
+  {
+   "ticker": "ANT",
+   "company": "Anthropic, PBC",
+   "industry": "Software - Application",
+   "price": 138.0,
+   "change_pct": 5.02,
+   "market_cap_b": 1844.6,
+   "pe": null,
+   "fwd_eps": -0.44,
+   "volume": 118569798,
+   "perf": {
+    "1W": 19.5,
+    "1M": null,
+    "1Y": null
+   },
+   "spark": [
+    97.17,
+    88.91,
+    87.64,
+    81.91,
+    82.79,
+    91.88,
+    106.45,
+    110.76,
+    111.78,
+    121.04,
+    126.0,
+    115.68,
+    116.8,
+    118.47,
+    116.2,
+    121.64,
+    123.21,
+    129.22,
+    131.4,
+    138.0
    ]
   },
   {
    "ticker": "MU",
    "company": "Micron Technology, Inc.",
    "industry": "Semiconductors",
-   "price": 850.1,
-   "change_pct": 6.03,
-   "market_cap_b": 964.82,
-   "pe": 11.25,
-   "fwd_eps": 203.79,
-   "volume": 36147315,
+   "price": 851.27,
+   "change_pct": 6.17,
+   "market_cap_b": 966.13,
+   "pe": 11.45,
+   "fwd_eps": 203.49,
+   "volume": 36223214,
    "perf": {
     "1W": 19.8,
     "1M": 19.3,
@@ -138,19 +137,19 @@
     739.08,
     756.75,
     743.26,
-    836.56
+    851.27
    ]
   },
   {
    "ticker": "ASML",
    "company": "ASML Holding N.V.",
    "industry": "Semiconductor Equipment & Materials",
-   "price": 1395.92,
-   "change_pct": 5.0,
-   "market_cap_b": 538.02,
-   "pe": 34.29,
-   "fwd_eps": 64.0,
-   "volume": 1504609,
+   "price": 1397.02,
+   "change_pct": 5.08,
+   "market_cap_b": 538.43,
+   "pe": 34.48,
+   "fwd_eps": 64.02,
+   "volume": 1513898,
    "perf": {
     "1W": 11.9,
     "1M": 0.9,
@@ -186,19 +185,19 @@
     1309.24,
     1313.11,
     1271.99,
-    1389.47
+    1397.02
    ]
   },
   {
    "ticker": "INTC",
    "company": "Intel Corporation",
    "industry": "Semiconductors",
-   "price": 58.47,
-   "change_pct": 8.99,
-   "market_cap_b": 310.74,
+   "price": 58.56,
+   "change_pct": 9.16,
+   "market_cap_b": 311.27,
    "pe": null,
    "fwd_eps": 1.79,
-   "volume": 78970235,
+   "volume": 79200281,
    "perf": {
     "1W": 9.8,
     "1M": 6.0,
@@ -234,19 +233,19 @@
     57.55,
     54.65,
     51.32,
-    57.94
+    58.56
    ]
   },
   {
    "ticker": "LRCX",
    "company": "Lam Research Corporation",
    "industry": "Semiconductor Equipment & Materials",
-   "price": 199.16,
-   "change_pct": 7.73,
-   "market_cap_b": 248.78,
-   "pe": 29.48,
+   "price": 199.43,
+   "change_pct": 7.88,
+   "market_cap_b": 249.12,
+   "pe": 29.72,
    "fwd_eps": 12.26,
-   "volume": 8613708,
+   "volume": 8655884,
    "perf": {
     "1W": 12.0,
     "1M": -5.3,
@@ -282,19 +281,19 @@
     191.72,
     182.15,
     171.27,
-    197.79
+    199.43
    ]
   },
   {
    "ticker": "DELL",
    "company": "Dell Technologies Inc.",
    "industry": "Computer Hardware",
-   "price": 348.8,
-   "change_pct": 8.09,
-   "market_cap_b": 217.52,
-   "pe": 14.74,
-   "fwd_eps": 34.76,
-   "volume": 5377016,
+   "price": 348.84,
+   "change_pct": 8.1,
+   "market_cap_b": 217.51,
+   "pe": 14.71,
+   "fwd_eps": 34.77,
+   "volume": 5380018,
    "perf": {
     "1W": 5.7,
     "1M": 8.1,
@@ -330,19 +329,19 @@
     354.01,
     300.8,
     298.3,
-    349.54
+    348.84
    ]
   },
   {
    "ticker": "ARM",
    "company": "Arm Holdings plc",
    "industry": "Semiconductors",
-   "price": 192.05,
-   "change_pct": 12.45,
-   "market_cap_b": 205.5,
-   "pe": 216.79,
-   "fwd_eps": 3.09,
-   "volume": 9761565,
+   "price": 192.33,
+   "change_pct": 12.61,
+   "market_cap_b": 205.79,
+   "pe": 221.07,
+   "fwd_eps": 3.1,
+   "volume": 9781806,
    "perf": {
     "1W": 26.2,
     "1M": 4.7,
@@ -378,19 +377,19 @@
     161.14,
     156.95,
     156.44,
-    188.6
+    192.33
    ]
   },
   {
    "ticker": "KLAC",
    "company": "KLA Corporation",
    "industry": "Semiconductor Equipment & Materials",
-   "price": 151.21,
-   "change_pct": 7.31,
-   "market_cap_b": 197.03,
-   "pe": 37.47,
+   "price": 151.39,
+   "change_pct": 7.44,
+   "market_cap_b": 197.26,
+   "pe": 38.04,
    "fwd_eps": 7.11,
-   "volume": 6963448,
+   "volume": 6984702,
    "perf": {
     "1W": 11.0,
     "1M": 4.6,
@@ -426,19 +425,19 @@
     143.6,
     142.1,
     132.71,
-    149.12
+    151.39
    ]
   },
   {
    "ticker": "ADI",
    "company": "Analog Devices, Inc.",
    "industry": "Semiconductors",
-   "price": 362.21,
-   "change_pct": 6.77,
-   "market_cap_b": 174.83,
-   "pe": 35.06,
+   "price": 362.43,
+   "change_pct": 6.84,
+   "market_cap_b": 174.94,
+   "pe": 35.5,
    "fwd_eps": 19.8,
-   "volume": 2629192,
+   "volume": 2643973,
    "perf": {
     "1W": 10.5,
     "1M": -5.3,
@@ -474,19 +473,19 @@
     345.51,
     338.61,
     323.19,
-    357.96
+    362.43
    ]
   },
   {
    "ticker": "WDC",
    "company": "Western Digital Corporation",
    "industry": "Computer Hardware",
-   "price": 379.73,
-   "change_pct": 9.18,
-   "market_cap_b": 142.14,
+   "price": 379.61,
+   "change_pct": 9.15,
+   "market_cap_b": 142.1,
    "pe": 13.35,
-   "fwd_eps": 39.7,
-   "volume": 6913664,
+   "fwd_eps": 39.68,
+   "volume": 6930742,
    "perf": {
     "1W": 28.0,
     "1M": 34.1,
@@ -522,19 +521,19 @@
     315.12,
     303.89,
     313.16,
-    379.67
+    379.61
    ]
   },
   {
    "ticker": "ETN",
    "company": "Eaton Corporation plc",
    "industry": "Specialty Industrial Machinery",
-   "price": 331.35,
-   "change_pct": 5.11,
-   "market_cap_b": 128.72,
-   "pe": 33.0,
-   "fwd_eps": 16.3,
-   "volume": 2647470,
+   "price": 331.37,
+   "change_pct": 5.12,
+   "market_cap_b": 128.74,
+   "pe": 33.1,
+   "fwd_eps": 16.29,
+   "volume": 2650631,
    "perf": {
     "1W": 3.6,
     "1M": -1.7,
@@ -570,19 +569,19 @@
     336.56,
     320.37,
     306.34,
-    330.31
+    331.37
    ]
   },
   {
    "ticker": "SNDK",
    "company": "Sandisk Corporation",
    "industry": "Computer Hardware",
-   "price": 96.19,
-   "change_pct": 4.54,
-   "market_cap_b": 109.49,
-   "pe": 6.19,
+   "price": 96.33,
+   "change_pct": 4.7,
+   "market_cap_b": 109.65,
+   "pe": 6.16,
    "fwd_eps": 35.48,
-   "volume": 91212403,
+   "volume": 91382477,
    "perf": {
     "1W": 12.6,
     "1M": -3.5,
@@ -618,19 +617,19 @@
     93.42,
     85.59,
     82.25,
-    96.82
+    96.33
    ]
   },
   {
    "ticker": "GLW",
    "company": "Corning Incorporated",
    "industry": "Electronic Components",
-   "price": 111.74,
-   "change_pct": 5.82,
-   "market_cap_b": 96.24,
-   "pe": 45.0,
+   "price": 111.7,
+   "change_pct": 5.79,
+   "market_cap_b": 96.22,
+   "pe": 45.22,
    "fwd_eps": 4.55,
-   "volume": 5069470,
+   "volume": 5079655,
    "perf": {
     "1W": 10.6,
     "1M": 3.0,
@@ -666,67 +665,19 @@
     108.51,
     101.88,
     99.16,
-    111.15
-   ]
-  },
-  {
-   "ticker": "ASX",
-   "company": "ASE Technology Holding Co., Ltd.",
-   "industry": "Semiconductors",
-   "price": 33.96,
-   "change_pct": 9.13,
-   "market_cap_b": 74.94,
-   "pe": 32.42,
-   "fwd_eps": 2.43,
-   "volume": 7752186,
-   "perf": {
-    "1W": 8.8,
-    "1M": 6.7,
-    "1Y": 132.6
-   },
-   "spark": [
-    44.31,
-    45.31,
-    44.73,
-    47.53,
-    45.76,
-    46.43,
-    47.6,
-    41.89,
-    40.8,
-    42.41,
-    38.69,
-    42.06,
-    44.55,
-    39.17,
-    37.51,
-    31.63,
-    35.48,
-    36.29,
-    32.8,
-    32.52,
-    26.27,
-    29.33,
-    31.34,
-    35.33,
-    35.69,
-    32.16,
-    32.98,
-    31.2,
-    28.81,
-    33.72
+    111.7
    ]
   },
   {
    "ticker": "MPWR",
    "company": "Monolithic Power Systems, Inc.",
    "industry": "Semiconductors",
-   "price": 1538.82,
-   "change_pct": 11.29,
-   "market_cap_b": 75.04,
-   "pe": 84.02,
-   "fwd_eps": 46.64,
-   "volume": 680056,
+   "price": 1539.54,
+   "change_pct": 11.35,
+   "market_cap_b": 75.08,
+   "pe": 84.92,
+   "fwd_eps": 46.68,
+   "volume": 681791,
    "perf": {
     "1W": 19.3,
     "1M": 16.8,
@@ -762,7 +713,55 @@
     1357.8,
     1361.21,
     1280.33,
-    1523.2
+    1539.54
+   ]
+  },
+  {
+   "ticker": "ASX",
+   "company": "ASE Technology Holding Co., Ltd.",
+   "industry": "Semiconductors",
+   "price": 33.96,
+   "change_pct": 9.11,
+   "market_cap_b": 74.96,
+   "pe": 32.65,
+   "fwd_eps": 2.43,
+   "volume": 7767529,
+   "perf": {
+    "1W": 8.0,
+    "1M": 5.9,
+    "1Y": 130.8
+   },
+   "spark": [
+    44.31,
+    45.31,
+    44.73,
+    47.53,
+    45.76,
+    46.43,
+    47.6,
+    41.89,
+    40.8,
+    42.41,
+    38.69,
+    42.06,
+    44.55,
+    39.17,
+    37.51,
+    31.63,
+    35.48,
+    36.29,
+    32.8,
+    32.52,
+    26.27,
+    29.33,
+    31.34,
+    35.33,
+    35.69,
+    32.16,
+    32.98,
+    31.2,
+    28.81,
+    33.96
    ]
   },
   {
@@ -772,9 +771,9 @@
    "price": 189.88,
    "change_pct": 4.83,
    "market_cap_b": 73.11,
-   "pe": 35.76,
+   "pe": 35.49,
    "fwd_eps": 9.87,
-   "volume": 5317116,
+   "volume": 5329373,
    "perf": {
     "1W": 11.4,
     "1M": -0.2,
@@ -810,19 +809,19 @@
     185.03,
     172.29,
     168.22,
-    191.32
+    189.88
    ]
   },
   {
    "ticker": "LITE",
    "company": "Lumentum Holdings Inc.",
    "industry": "Communication Equipment",
-   "price": 698.39,
-   "change_pct": 10.78,
-   "market_cap_b": 63.37,
+   "price": 698.7,
+   "change_pct": 10.83,
+   "market_cap_b": 63.36,
    "pe": null,
-   "fwd_eps": 40.1,
-   "volume": 3429345,
+   "fwd_eps": 40.08,
+   "volume": 3437652,
    "perf": {
     "1W": 26.4,
     "1M": 24.7,
@@ -858,19 +857,19 @@
     582.62,
     574.78,
     585.28,
-    688.05
+    698.7
    ]
   },
   {
    "ticker": "COHR",
    "company": "Coherent Corp.",
    "industry": "Scientific & Technical Instruments",
-   "price": 286.95,
-   "change_pct": 10.8,
-   "market_cap_b": 56.5,
-   "pe": 59.03,
-   "fwd_eps": 15.78,
-   "volume": 6377300,
+   "price": 286.8,
+   "change_pct": 10.74,
+   "market_cap_b": 56.49,
+   "pe": 59.38,
+   "fwd_eps": 15.77,
+   "volume": 6386168,
    "perf": {
     "1W": 20.0,
     "1M": 36.1,
@@ -906,19 +905,19 @@
     240.76,
     255.83,
     251.19,
-    285.1
+    286.8
    ]
   },
   {
    "ticker": "KEYS",
    "company": "Keysight Technologies, Inc.",
    "industry": "Scientific & Technical Instruments",
-   "price": 330.74,
-   "change_pct": 5.06,
-   "market_cap_b": 56.21,
-   "pe": 37.14,
+   "price": 330.92,
+   "change_pct": 5.11,
+   "market_cap_b": 56.22,
+   "pe": 37.22,
    "fwd_eps": 17.29,
-   "volume": 1088360,
+   "volume": 1092032,
    "perf": {
     "1W": 14.9,
     "1M": 16.3,
@@ -954,7 +953,7 @@
     300.67,
     295.84,
     302.61,
-    330.2
+    330.92
    ]
   },
   {
@@ -962,11 +961,11 @@
    "company": "Nokia Oyj",
    "industry": "Communication Equipment",
    "price": 8.16,
-   "change_pct": 6.18,
-   "market_cap_b": 46.27,
-   "pe": 50.52,
+   "change_pct": 6.11,
+   "market_cap_b": 46.18,
+   "pe": 51.0,
    "fwd_eps": 0.48,
-   "volume": 49927476,
+   "volume": 50071159,
    "perf": {
     "1W": 8.3,
     "1M": 7.6,
@@ -1002,19 +1001,19 @@
     7.99,
     7.47,
     7.45,
-    8.08
+    8.16
    ]
   },
   {
    "ticker": "STM",
    "company": "STMicroelectronics N.V.",
    "industry": "Semiconductors",
-   "price": 46.54,
-   "change_pct": 6.17,
-   "market_cap_b": 41.5,
-   "pe": 81.18,
+   "price": 46.53,
+   "change_pct": 6.12,
+   "market_cap_b": 41.51,
+   "pe": 81.62,
    "fwd_eps": 2.77,
-   "volume": 9347344,
+   "volume": 9372997,
    "perf": {
     "1W": 17.7,
     "1M": 5.5,
@@ -1050,19 +1049,19 @@
     41.73,
     41.2,
     39.96,
-    46.27
+    46.53
    ]
   },
   {
    "ticker": "FLEX",
    "company": "Flex Ltd.",
    "industry": "Electronic Components",
-   "price": 87.25,
-   "change_pct": 7.05,
-   "market_cap_b": 32.24,
-   "pe": 31.1,
-   "fwd_eps": 7.99,
-   "volume": 5559045,
+   "price": 87.31,
+   "change_pct": 7.12,
+   "market_cap_b": 32.26,
+   "pe": 31.41,
+   "fwd_eps": 7.98,
+   "volume": 5572130,
    "perf": {
     "1W": 31.0,
     "1M": 19.4,
@@ -1098,19 +1097,19 @@
     71.66,
     70.91,
     74.68,
-    86.44
+    87.31
    ]
   },
   {
    "ticker": "JBL",
    "company": "Jabil Inc.",
    "industry": "Electronic Components",
-   "price": 308.33,
-   "change_pct": 7.28,
+   "price": 308.02,
+   "change_pct": 7.17,
    "market_cap_b": 31.62,
-   "pe": 24.91,
-   "fwd_eps": 27.51,
-   "volume": 2369817,
+   "pe": 25.06,
+   "fwd_eps": 27.5,
+   "volume": 2375107,
    "perf": {
     "1W": 33.4,
     "1M": 26.6,
@@ -1146,19 +1145,19 @@
     240.19,
     233.01,
     237.56,
-    306.11
+    308.02
    ]
   },
   {
    "ticker": "NBIS",
    "company": "NBIS",
    "industry": "Internet Content & Information",
-   "price": 102.4,
-   "change_pct": 9.64,
-   "market_cap_b": 30.0,
+   "price": 102.53,
+   "change_pct": 9.78,
+   "market_cap_b": 30.03,
    "pe": null,
    "fwd_eps": -2.91,
-   "volume": 23453038,
+   "volume": 23474221,
    "perf": {
     "1W": 13.5,
     "1M": -3.4,
@@ -1194,19 +1193,19 @@
     100.11,
     84.29,
     85.57,
-    103.2
+    102.53
    ]
   },
   {
    "ticker": "CRWV",
    "company": "CoreWeave, Inc.",
    "industry": "Software - Infrastructure",
-   "price": 51.73,
-   "change_pct": 9.69,
-   "market_cap_b": 29.13,
+   "price": 51.78,
+   "change_pct": 9.8,
+   "market_cap_b": 29.16,
    "pe": null,
-   "fwd_eps": -1.6,
-   "volume": 57559820,
+   "fwd_eps": -1.61,
+   "volume": 57634164,
    "perf": {
     "1W": 17.8,
     "1M": 3.7,
@@ -1242,19 +1241,19 @@
     46.94,
     40.75,
     41.24,
-    51.55
+    51.78
    ]
   },
   {
    "ticker": "ON",
    "company": "ON Semiconductor Corporation",
    "industry": "Semiconductors",
-   "price": 70.77,
-   "change_pct": 9.47,
-   "market_cap_b": 27.55,
-   "pe": 41.06,
-   "fwd_eps": 4.73,
-   "volume": 7116406,
+   "price": 70.82,
+   "change_pct": 9.55,
+   "market_cap_b": 27.57,
+   "pe": 41.91,
+   "fwd_eps": 4.74,
+   "volume": 7173601,
    "perf": {
     "1W": 14.8,
     "1M": 4.2,
@@ -1290,19 +1289,19 @@
     64.49,
     63.77,
     60.61,
-    69.39
+    70.82
    ]
   },
   {
    "ticker": "FN",
    "company": "Fabrinet",
    "industry": "Electronic Components",
-   "price": 391.55,
-   "change_pct": 8.35,
-   "market_cap_b": 13.98,
-   "pe": 29.5,
-   "fwd_eps": 24.0,
-   "volume": 1030228,
+   "price": 391.24,
+   "change_pct": 8.26,
+   "market_cap_b": 13.97,
+   "pe": 29.53,
+   "fwd_eps": 23.98,
+   "volume": 1031634,
    "perf": {
     "1W": 20.2,
     "1M": 24.4,
@@ -1338,19 +1337,19 @@
     336.56,
     332.9,
     326.59,
-    390.85
+    391.24
    ]
   },
   {
    "ticker": "AMKR",
    "company": "Amkor Technology, Inc.",
    "industry": "Semiconductor Equipment & Materials",
-   "price": 33.52,
-   "change_pct": 8.2,
+   "price": 33.54,
+   "change_pct": 8.26,
    "market_cap_b": 8.31,
-   "pe": 13.49,
-   "fwd_eps": 2.77,
-   "volume": 2400555,
+   "pe": 13.52,
+   "fwd_eps": 2.76,
+   "volume": 2409890,
    "perf": {
     "1W": 11.8,
     "1M": -1.3,
@@ -1386,19 +1385,19 @@
     32.03,
     30.55,
     28.96,
-    33.46
+    33.54
    ]
   },
   {
    "ticker": "CAMT",
    "company": "Camtek Ltd.",
    "industry": "Semiconductor Equipment & Materials",
-   "price": 93.03,
-   "change_pct": 7.36,
-   "market_cap_b": 4.36,
-   "pe": 35.1,
+   "price": 93.14,
+   "change_pct": 7.48,
+   "market_cap_b": 4.35,
+   "pe": 35.01,
    "fwd_eps": 5.13,
-   "volume": 662436,
+   "volume": 663026,
    "perf": {
     "1W": 11.7,
     "1M": -2.0,
@@ -1434,7 +1433,7 @@
     87.5,
     84.89,
     82.88,
-    93.36
+    93.14
    ]
   },
   {
@@ -1443,10 +1442,10 @@
    "industry": "Semiconductors",
    "price": 7.66,
    "change_pct": 10.62,
-   "market_cap_b": 2.05,
+   "market_cap_b": 2.06,
    "pe": null,
    "fwd_eps": -0.23,
-   "volume": 9762978,
+   "volume": 9800967,
    "perf": {
     "1W": 10.9,
     "1M": 0.7,
@@ -1482,7 +1481,7 @@
     7.33,
     6.96,
     6.68,
-    7.57
+    7.66
    ]
   }
  ]

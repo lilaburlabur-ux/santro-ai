@@ -1,10 +1,27 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-17T12:04:09+00:00",
+  "as_of": "2026-12-17T12:09:29+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
  },
- "hot_tickers": []
+ "hot_tickers": [
+  {
+   "rank": 1,
+   "ticker": "TER",
+   "company": "Teradyne Inc",
+   "move_pct": 5.18,
+   "price": 250.0,
+   "volume": 3753900,
+   "volume_vs_avg": "~1.0x",
+   "heat_score": 38,
+   "direction": "up",
+   "why": "Why Is Teradyne (TER) Robotics Profitability A Bigger AI Growth Signal?",
+   "catalyst_type": "momentum_narrative",
+   "source_url": "https://finance.yahoo.com/technology/ai/articles/why-teradyne-ter-robotics-profitability-111641138.html",
+   "published": "2026-12-17T11:16:41+00:00",
+   "sector": "Chip Equipment & AI Hardware"
+  }
+ ]
 }

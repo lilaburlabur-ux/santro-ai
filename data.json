@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-17T01:38:05+00:00",
-  "as_of_local": "2026-12-17 01:38:05 UTC",
+  "as_of_utc": "2026-12-17T01:43:31+00:00",
+  "as_of_local": "2026-12-17 01:43:31 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "INTC"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -83,10 +81,10 @@
           "published": "2026-12-16T13:45:37Z"
         },
         {
-          "title": "S&P 500, Nasdaq Futures Gain Amid Uptick In Chipmaker Stocks \u2014 META, ANT, NVDA, AVGO In Focus",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-futures-gain-003419663.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-17T00:34:19Z"
+          "title": "UBS has strong words for Broadcom stock market investors",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ubs-strong-words-broadcom-stock-013700191.html",
+          "publisher": "TheStreet",
+          "published": "2026-12-17T01:37:00Z"
         }
       ]
     },
@@ -143,6 +141,34 @@
           "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-16-2026/card/stocks-to-watch-anthropic-nvidia-amd-AecfO24XBlrv2feVIK0o?siteid=yhoof2&yptr=yahoo",
           "publisher": "The Wall Street Journal",
           "published": "2026-12-16T21:46:01Z"
+        }
+      ]
+    },
+    {
+      "symbol": "INTC",
+      "name": "Intel",
+      "price": 51.32,
+      "previous_close": 51.86,
+      "change_pct": -1.04,
+      "market_cap": 285149750000.0,
+      "headlines": [
+        {
+          "title": "US stocks rally, powered by tech shares",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-110731765.html",
+          "publisher": "Reuters",
+          "published": "2026-12-16T21:24:23Z"
+        },
+        {
+          "title": "Tech Stocks Bounce Back",
+          "url": "https://www.wsj.com/finance/currencies/tech-stocks-bounce-back-b99008c0?siteid=yhoof2&yptr=yahoo",
+          "publisher": "The Wall Street Journal",
+          "published": "2026-12-16T21:13:00Z"
+        },
+        {
+          "title": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector",
+          "url": "https://finance.yahoo.com/markets/article/semiconductor-stocks-rise-after-china-says-trump-vows-to-cooperate-in-chip-sector-134537489.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-16T13:45:37Z"
         }
       ]
     },
@@ -392,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 3.06,
-          "price": 1212000.0,
+          "change_pct": 3.4,
+          "price": 1216000.0,
           "currency": "KRW"
         },
         {
@@ -401,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 1.49,
-          "price": 176600.0,
+          "change_pct": 1.55,
+          "price": 176700.0,
           "currency": "KRW"
         },
         {
@@ -410,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 8.19,
-          "price": 9469.0,
+          "change_pct": 8.46,
+          "price": 9492.0,
           "currency": "JPY"
         },
         {
@@ -446,8 +472,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": 5.5,
-          "price": 316.5,
+          "change_pct": 4.83,
+          "price": 314.5,
           "currency": "TWD"
         },
         {
@@ -455,8 +481,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": 3.9,
-          "price": 106.5,
+          "change_pct": 2.93,
+          "price": 105.5,
           "currency": "TWD"
         }
       ]
@@ -482,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 3.06,
-        "price": 1212000.0,
+        "change_pct": 3.4,
+        "price": 1216000.0,
         "currency": "KRW"
       },
       {
@@ -491,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 1.49,
-        "price": 176600.0,
+        "change_pct": 1.55,
+        "price": 176700.0,
         "currency": "KRW"
       },
       {
@@ -500,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 8.19,
-        "price": 9469.0,
+        "change_pct": 8.46,
+        "price": 9492.0,
         "currency": "JPY"
       },
       {
@@ -536,8 +562,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": 5.5,
-        "price": 316.5,
+        "change_pct": 4.83,
+        "price": 314.5,
         "currency": "TWD"
       },
       {
@@ -545,8 +571,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": 3.9,
-        "price": 106.5,
+        "change_pct": 2.93,
+        "price": 105.5,
         "currency": "TWD"
       }
     ]
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 45087.5,
-      "change_pct": 1.93
+      "price": 45079.93,
+      "change_pct": 1.91
     },
     {
       "label": "Gold",
-      "price": 3682.8,
-      "change_pct": -1.48
+      "price": 3684.9,
+      "change_pct": -1.42
     },
     {
       "label": "Nasdaq100",

@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-17T00:22:05+00:00",
-  "as_of_local": "2026-12-17 00:22:05 UTC",
+  "as_of_utc": "2026-12-17T00:27:04+00:00",
+  "as_of_local": "2026-12-17 00:27:04 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -153,6 +153,12 @@
       "market_cap": 285149758110.0464,
       "headlines": [
         {
+          "title": "US stocks rally, powered by tech shares",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-110731765.html",
+          "publisher": "Reuters",
+          "published": "2026-12-16T21:24:23Z"
+        },
+        {
           "title": "Tech Stocks Bounce Back",
           "url": "https://www.wsj.com/finance/currencies/tech-stocks-bounce-back-b99008c0?siteid=yhoof2&yptr=yahoo",
           "publisher": "The Wall Street Journal",
@@ -163,12 +169,6 @@
           "url": "https://finance.yahoo.com/markets/article/semiconductor-stocks-rise-after-china-says-trump-vows-to-cooperate-in-chip-sector-134537489.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-16T13:45:37Z"
-        },
-        {
-          "title": "Cantor Fitzgerald releases 'fact sheet' defending its deals ahead of Lutnick's testimony",
-          "url": "https://finance.yahoo.com/markets/article/cantor-fitzgerald-releases-fact-sheet-defending-its-deals-ahead-of-lutnicks-testimony-202808988.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-16T20:28:08Z"
         }
       ]
     },
@@ -427,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 3.33,
-          "price": 179800.0,
+          "change_pct": 3.1,
+          "price": 179400.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 5.62,
-          "price": 9244.0,
+          "change_pct": 5.19,
+          "price": 9206.0,
           "currency": "JPY"
         },
         {
@@ -517,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 3.33,
-        "price": 179800.0,
+        "change_pct": 3.1,
+        "price": 179400.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 5.62,
-        "price": 9244.0,
+        "change_pct": 5.19,
+        "price": 9206.0,
         "currency": "JPY"
       },
       {
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 43900.6,
-      "change_pct": -0.75
+      "price": 43871.16,
+      "change_pct": -0.82
     },
     {
       "label": "Gold",
-      "price": 3682.1,
-      "change_pct": -1.5
+      "price": 3682.6,
+      "change_pct": -1.48
     },
     {
       "label": "Nasdaq100",

@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-17T07:00:50+00:00",
-  "as_of_local": "2026-12-17 07:00:50 UTC",
+  "as_of_utc": "2026-12-17T07:04:50+00:00",
+  "as_of_local": "2026-12-17 07:04:50 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "MU"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -91,6 +89,34 @@
       ]
     },
     {
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "price": 801.79,
+      "previous_close": 743.26,
+      "change_pct": 7.87,
+      "market_cap": 909978957882.7485,
+      "headlines": [
+        {
+          "title": "Micron stock surges on expanded deal with Apple ahead of highly anticipated earnings",
+          "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-surges-on-expanded-deal-with-apple-ahead-of-highly-anticipated-earnings-180652688.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-16T18:06:52Z"
+        },
+        {
+          "title": "What the latest VIX spike may be trying to tell investors",
+          "url": "https://finance.yahoo.com/video/what-the-latest-vix-spike-may-be-trying-to-tell-investors-175831474.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-16T17:58:31Z"
+        },
+        {
+          "title": "3 reasons Apple's $8.5 billion Micron deal is great news for Apple stock",
+          "url": "https://finance.yahoo.com/markets/article/3-reasons-apples-85-billion-micron-deal-is-great-news-for-apple-stock-172636622.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-16T17:26:36Z"
+        }
+      ]
+    },
+    {
       "symbol": "AMD",
       "name": "AMD",
       "price": 454.45,
@@ -133,16 +159,16 @@
           "published": "2026-12-17T05:12:50Z"
         },
         {
+          "title": "US stocks rally, powered by tech shares",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-110731765.html",
+          "publisher": "Reuters",
+          "published": "2026-12-16T21:24:23Z"
+        },
+        {
           "title": "Tech Stocks Bounce Back",
           "url": "https://www.wsj.com/finance/currencies/tech-stocks-bounce-back-b99008c0?siteid=yhoof2&yptr=yahoo",
           "publisher": "The Wall Street Journal",
           "published": "2026-12-16T21:13:00Z"
-        },
-        {
-          "title": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector",
-          "url": "https://finance.yahoo.com/markets/article/semiconductor-stocks-rise-after-china-says-trump-vows-to-cooperate-in-chip-sector-134537489.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-16T13:45:37Z"
         }
       ]
     },
@@ -383,8 +409,8 @@
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 7.87,
+          "price": 801.79,
           "currency": "USD"
         },
         {
@@ -473,8 +499,8 @@
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 7.87,
+        "price": 801.79,
         "currency": "USD"
       },
       {
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 45031.64,
-      "change_pct": 1.8
+      "price": 45016.18,
+      "change_pct": 1.77
     },
     {
       "label": "Gold",
-      "price": 3702.2,
-      "change_pct": 1.74
+      "price": 3701.7,
+      "change_pct": 1.73
     },
     {
       "label": "Nasdaq100",

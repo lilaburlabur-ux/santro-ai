@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-17T11:33:30+00:00",
-  "as_of_local": "2026-12-17 11:33:30 UTC",
+  "as_of_utc": "2026-12-17T11:38:35+00:00",
+  "as_of_local": "2026-12-17 11:38:35 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "MU"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -41,6 +43,12 @@
       "market_cap": 1729170064543.881,
       "headlines": [
         {
+          "title": "Scott Wapner Says the AI Bubble May Have Already Burst With Some Chip Stocks Down 50% to 60%",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/scott-wapner-says-ai-bubble-111750744.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-17T11:17:50Z"
+        },
+        {
           "title": "SpaceX Is Reportedly Building an AI Chip With Broadcom. Elon Musk Says That's 'Not True.' Is Broadcom Stock a Buy?",
           "url": "https://finance.yahoo.com/technology/ai/articles/spacex-reportedly-building-ai-chip-102918706.html",
           "publisher": "Motley Fool",
@@ -51,12 +59,6 @@
           "url": "https://www.barrons.com/articles/asml-stock-price-chip-chip-equipment-monopoly-d7a20de0?siteid=yhoof2&yptr=yahoo",
           "publisher": "Barrons.com",
           "published": "2026-12-17T10:15:00Z"
-        },
-        {
-          "title": "Anthropic PBC (ANT) Raises $26 Billion In Post IPO Private Placement",
-          "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-pbc-ant-raises-26-081020250.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-17T08:10:20Z"
         }
       ]
     },
@@ -89,34 +91,6 @@
       ]
     },
     {
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "price": 801.79,
-      "previous_close": 743.26,
-      "change_pct": 7.87,
-      "market_cap": 909978957882.7485,
-      "headlines": [
-        {
-          "title": "Stock market today: Dow, S&P 500, Nasdaq rise for second day with Lutnick hearing, Micron earnings on deck",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-17T09:15:48Z"
-        },
-        {
-          "title": "Micron Stock Remains Under Pressure Despite Surging Revenue",
-          "url": "https://www.barrons.com/articles/micron-technology-earnings-stock-price-6d6b6ed0?siteid=yhoof2&yptr=yahoo",
-          "publisher": "Barrons.com",
-          "published": "2026-12-17T11:15:00Z"
-        },
-        {
-          "title": "Apple Just Sent Micron Up 8% the Day Before Earnings. The Last 5 Times the Stock Rose Into a Report, It Fell the Next Day",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/apple-just-sent-micron-8-104300420.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-17T10:43:00Z"
-        }
-      ]
-    },
-    {
       "symbol": "AMD",
       "name": "AMD",
       "price": 454.45,
@@ -124,6 +98,12 @@
       "change_pct": 9.3,
       "market_cap": 752144569853.2871,
       "headlines": [
+        {
+          "title": "Scott Wapner Says the AI Bubble May Have Already Burst With Some Chip Stocks Down 50% to 60%",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/scott-wapner-says-ai-bubble-111750744.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-17T11:17:50Z"
+        },
         {
           "title": "Bessent: U.S. won\u2019t sell China AI chips more advanced than Nvidia\u2019s H200",
           "url": "https://finance.yahoo.com/technology/ai/articles/bessent-u-won-t-sell-105754002.html",
@@ -135,12 +115,6 @@
           "url": "https://www.barrons.com/articles/nvidia-stock-price-lutnick-hearing-64bcc9f1?siteid=yhoof2&yptr=yahoo",
           "publisher": "Barrons.com",
           "published": "2026-12-17T09:57:00Z"
-        },
-        {
-          "title": "Anthropic PBC (ANT) Raises $26 Billion In Post IPO Private Placement",
-          "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-pbc-ant-raises-26-081020250.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-17T08:10:20Z"
         }
       ]
     },
@@ -409,8 +383,8 @@
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": 7.87,
-          "price": 801.79,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -499,8 +473,8 @@
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": 7.87,
-        "price": 801.79,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 45644.4,
-      "change_pct": 3.76
+      "price": 45689.84,
+      "change_pct": 3.87
     },
     {
       "label": "Gold",
-      "price": 3694.2,
-      "change_pct": 1.52
+      "price": 3694.4,
+      "change_pct": 1.53
     },
     {
       "label": "Nasdaq100",

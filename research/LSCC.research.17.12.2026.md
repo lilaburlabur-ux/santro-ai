@@ -124,7 +124,7 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 | 52W low | $71.86 | Inst. ownership | 108.74% |
 | P/E (ttm) | 532.81 | Insider ownership | 0.58% |
 | Forward P/E | 38.84 | Short float | 10.54% |
-| PEG (trailing) | — | Avg volume | 2,967,787 |
+| PEG (trailing) | — | Avg volume | 2,994,519 |
 | P/S | 29.98 | Employees | 1,174 |
 | P/B | 17.10 | Analyst rec (1=buy..5=sell) | 1.4 |
 

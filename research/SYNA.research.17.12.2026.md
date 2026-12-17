@@ -124,7 +124,7 @@ Synaptics Incorporated develops, markets, and sells semiconductor products world
 | 52W low | $65.08 | Inst. ownership | 100.75% |
 | P/E (ttm) | — | Insider ownership | 1.03% |
 | Forward P/E | 17.98 | Short float | 18.35% |
-| PEG (trailing) | — | Avg volume | 1,306,230 |
+| PEG (trailing) | — | Avg volume | 1,302,433 |
 | P/S | 3.88 | Employees | 1,700 |
 | P/B | 5.06 | Analyst rec (1=buy..5=sell) | — |
 

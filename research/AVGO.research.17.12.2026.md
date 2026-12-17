@@ -38,8 +38,8 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 |---|---|---|
 | Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers | Yahoo Finance | 2026-12-16 |
 | Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector | Yahoo Finance | 2026-12-16 |
+| UBS has strong words for Broadcom stock market investors | TheStreet | 2026-12-17 |
 | S&P 500, Nasdaq Futures Gain Amid Uptick In Chipmaker Stocks — META, ANT, NVDA, AVGO In Focus | Stocktwits | 2026-12-17 |
-| SpaceX And Broadcom Are Reportedly Building AI Chip That Could Arrive As Early As 2028 In Fresh Blow To Nvidia | Stocktwits | 2026-12-16 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
@@ -122,7 +122,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | 52W low | $291.53 | Inst. ownership | 79.74% |
 | P/E (ttm) | 38.53 | Insider ownership | 1.96% |
 | Forward P/E | 11.75 | Short float | 1.29% |
-| PEG (trailing) | — | Avg volume | 27,477,485 |
+| PEG (trailing) | — | Avg volume | 27,562,933 |
 | P/S | 16.16 | Employees | 0 |
 | P/B | 15.32 | Analyst rec (1=buy..5=sell) | 1.3 |
 

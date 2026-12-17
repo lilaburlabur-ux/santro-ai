@@ -122,7 +122,7 @@ NXP Semiconductors N.V. provides semiconductor products in the United States, Ge
 | 52W low | $185.18 | Inst. ownership | 101.13% |
 | P/E (ttm) | 19.79 | Insider ownership | 0.39% |
 | Forward P/E | 13.77 | Short float | 3.20% |
-| PEG (trailing) | — | Avg volume | 4,739,237 |
+| PEG (trailing) | — | Avg volume | 4,709,088 |
 | P/S | 4.62 | Employees | 32,169 |
 | P/B | 5.27 | Analyst rec (1=buy..5=sell) | 1.9 |
 

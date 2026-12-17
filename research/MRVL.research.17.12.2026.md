@@ -122,7 +122,7 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 | 52W low | $73.66 | Inst. ownership | 80.88% |
 | P/E (ttm) | 99.47 | Insider ownership | 0.50% |
 | Forward P/E | 18.39 | Short float | 4.79% |
-| PEG (trailing) | — | Avg volume | 26,268,243 |
+| PEG (trailing) | — | Avg volume | 26,164,642 |
 | P/S | 13.60 | Employees | 7,480 |
 | P/B | 7.33 | Analyst rec (1=buy..5=sell) | 1.4 |
 

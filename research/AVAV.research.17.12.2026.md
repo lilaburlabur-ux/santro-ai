@@ -125,7 +125,7 @@ AeroVironment, Inc., a defense technology provider, designs, develops, produces,
 | 52W low | $86.79 | Inst. ownership | 91.46% |
 | P/E (ttm) | — | Insider ownership | 0.90% |
 | Forward P/E | 28.01 | Short float | 14.87% |
-| PEG (trailing) | — | Avg volume | 1,536,995 |
+| PEG (trailing) | — | Avg volume | 1,533,771 |
 | P/S | 3.02 | Employees | 3,991 |
 | P/B | 1.42 | Analyst rec (1=buy..5=sell) | 1.6 |
 

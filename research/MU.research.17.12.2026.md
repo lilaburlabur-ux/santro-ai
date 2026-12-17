@@ -4,8 +4,8 @@ Signed file: `MU.research.17.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $845.46 (2026-12-17, ~15-min delayed) |
-| Market cap | $959.54B |
+| Current price | $845.57 (2026-12-17, ~15-min delayed) |
+| Market cap | $959.66B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | High technical momentum, strong fundamentals, value: reasonable, risk: high. |
@@ -15,8 +15,8 @@ Signed file: `MU.research.17.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | High | 1Y +264.04%; price +5.66% vs SMA200. |
-| Fresh setup quality | Poor / broken | -30.31% from 52w high — base needs to rebuild. |
+| Technical momentum | High | 1Y +264.08%; price +5.68% vs SMA200. |
+| Fresh setup quality | Poor / broken | -30.30% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 63.80%, revenue growth 379.30%. |
 | Value attractiveness | Reasonable | Forward P/E 4.15, EV/Sales 6.52. |
 | Risk level | High | Beta 2.46, ATR 7.1% of price, short float 2.16%. |
@@ -44,11 +44,11 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $845.46; 52w high $1,213.18 (-30.31%); 52w low $225.26 (+275.32%) |
-| Trend | +5.66% vs SMA200, +6.20% vs SMA50, +19.25% vs SMA20 |
+| Price vs 52-week range | Close $845.57; 52w high $1,213.18 (-30.30%); 52w low $225.26 (+275.37%) |
+| Trend | +5.68% vs SMA200, +6.21% vs SMA50, +19.27% vs SMA20 |
 | Momentum | RSI(14) 59.2 (neutral) |
 | Volatility | ATR(14) 60.43 (~7.1% of price); beta 2.46 |
-| Setup perspective | -30.31% from 52w high — base needs to rebuild. |
+| Setup perspective | -30.30% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
@@ -56,10 +56,10 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 |---|---|
 | Week | +19.1% |
 | Month | +18.7% |
-| Quarter | -16.8% |
+| Quarter | -16.7% |
 | Half Y | -25.4% |
-| 1Y | +264.0% |
-| YTD | +168.2% |
+| 1Y | +264.1% |
+| YTD | +168.3% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 | Revenue (ttm) | $133.19B | Revenue growth 379.30% y/y |
 | Profitability | Gross 80.72%, operating 74.59%, net 63.80% | ROA 44.56%, ROE 88.26% |
 | Balance sheet | Cash $43.43B, debt $5.18B | Current ratio 3.31, debt/equity 3.74 |
-| Valuation | P/E 11.37, forward P/E 4.15, P/S 7.20, P/B 6.91 | EV/Sales 6.52, EV/EBITDA 7.98 |
+| Valuation | P/E 11.38, forward P/E 4.15, P/S 7.21, P/B 6.91 | EV/Sales 6.52, EV/EBITDA 7.98 |
 | Growth expectations | Earnings growth 1059.50%, EPS q/q 1077.80% | Analyst mean target $1,394.58 (45 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -111,20 +111,20 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $845.46 | EV/Sales | 6.52 |
-| Market cap | $959.54B | EV/EBITDA | 7.98 |
+| Price | $845.57 | EV/Sales | 6.52 |
+| Market cap | $959.66B | EV/EBITDA | 7.98 |
 | Beta | 2.46 | Gross margin | 80.72% |
 | RSI(14) | 59.2 | Operating margin | 74.59% |
 | ATR(14) | 60.43 | Profit margin | 63.80% |
-| SMA20 dist | +19.25% | ROA | 44.56% |
-| SMA50 dist | +6.20% | ROE | 88.26% |
-| SMA200 dist | +5.66% | Revenue (ttm) | $133.19B |
+| SMA20 dist | +19.27% | ROA | 44.56% |
+| SMA50 dist | +6.21% | ROE | 88.26% |
+| SMA200 dist | +5.68% | Revenue (ttm) | $133.19B |
 | 52W high | $1,213.18 | Revenue growth y/y | 379.30% |
 | 52W low | $225.26 | Inst. ownership | 70.56% |
-| P/E (ttm) | 11.37 | Insider ownership | 0.24% |
+| P/E (ttm) | 11.38 | Insider ownership | 0.24% |
 | Forward P/E | 4.15 | Short float | 2.16% |
 | PEG (trailing) | — | Avg volume | 32,505,339 |
-| P/S | 7.20 | Employees | 61,000 |
+| P/S | 7.21 | Employees | 61,000 |
 | P/B | 6.91 | Analyst rec (1=buy..5=sell) | 1.4 |
 
 ## 8. Analyst Actions

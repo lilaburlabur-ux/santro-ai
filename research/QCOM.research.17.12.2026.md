@@ -4,8 +4,8 @@ Signed file: `QCOM.research.17.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $166.05 (2026-12-17, ~15-min delayed) |
-| Market cap | $177.67B |
+| Current price | $166.20 (2026-12-17, ~15-min delayed) |
+| Market cap | $177.83B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, mixed fundamentals, value: reasonable, risk: high. |
@@ -15,10 +15,10 @@ Signed file: `QCOM.research.17.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-2.74%) with negative half-year (-25.75%). |
-| Fresh setup quality | Poor / broken | -32.87% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-2.66%) with negative half-year (-25.69%). |
+| Fresh setup quality | Poor / broken | -32.81% from 52w high — base needs to rebuild. |
 | Fundamental quality | Mixed | Profit margin 31.61%, revenue growth -8.40%. |
-| Value attractiveness | Reasonable | Forward P/E 13.67, EV/Sales 4.09. |
+| Value attractiveness | Reasonable | Forward P/E 13.69, EV/Sales 4.09. |
 | Risk level | High | Beta 1.73, ATR 5.1% of price, short float 3.65%. |
 
 **Bottom line:** Low technical momentum, mixed fundamentals, value: reasonable, risk: high.
@@ -44,22 +44,22 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $166.05; 52w high $247.37 (-32.87%); 52w low $122.27 (+35.81%) |
-| Trend | -2.74% vs SMA200, -0.90% vs SMA50, +3.14% vs SMA20 |
-| Momentum | RSI(14) 52.6 (neutral) |
+| Price vs 52-week range | Close $166.20; 52w high $247.37 (-32.81%); 52w low $122.27 (+35.93%) |
+| Trend | -2.66% vs SMA200, -0.81% vs SMA50, +3.23% vs SMA20 |
+| Momentum | RSI(14) 52.7 (neutral) |
 | Volatility | ATR(14) 8.44 (~5.1% of price); beta 1.73 |
-| Setup perspective | -32.87% from 52w high — base needs to rebuild. |
+| Setup perspective | -32.81% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +9.3% |
-| Month | +0.2% |
+| Week | +9.4% |
+| Month | +0.3% |
 | Quarter | -6.0% |
-| Half Y | -25.8% |
-| 1Y | -3.7% |
-| YTD | -2.0% |
+| Half Y | -25.7% |
+| 1Y | -3.6% |
+| YTD | -1.9% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 | Revenue (ttm) | $43.12B | Revenue growth -8.40% y/y |
 | Profitability | Gross 53.10%, operating 20.85%, net 31.61% | ROA 10.13%, ROE 52.81% |
 | Balance sheet | Cash $7.68B, debt $15.99B | Current ratio 1.86, debt/equity 52.60 |
-| Valuation | P/E 13.07, forward P/E 13.67, P/S 4.12, P/B 5.86 | EV/Sales 4.09, EV/EBITDA 16.62 |
+| Valuation | P/E 13.09, forward P/E 13.69, P/S 4.12, P/B 5.86 | EV/Sales 4.09, EV/EBITDA 16.62 |
 | Growth expectations | Earnings growth —, EPS q/q — | Analyst mean target $185.43 (28 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -111,18 +111,18 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $166.05 | EV/Sales | 4.09 |
-| Market cap | $177.67B | EV/EBITDA | 16.62 |
+| Price | $166.20 | EV/Sales | 4.09 |
+| Market cap | $177.83B | EV/EBITDA | 16.62 |
 | Beta | 1.73 | Gross margin | 53.10% |
-| RSI(14) | 52.6 | Operating margin | 20.85% |
+| RSI(14) | 52.7 | Operating margin | 20.85% |
 | ATR(14) | 8.44 | Profit margin | 31.61% |
-| SMA20 dist | +3.14% | ROA | 10.13% |
-| SMA50 dist | -0.90% | ROE | 52.81% |
-| SMA200 dist | -2.74% | Revenue (ttm) | $43.12B |
+| SMA20 dist | +3.23% | ROA | 10.13% |
+| SMA50 dist | -0.81% | ROE | 52.81% |
+| SMA200 dist | -2.66% | Revenue (ttm) | $43.12B |
 | 52W high | $247.37 | Revenue growth y/y | -8.40% |
 | 52W low | $122.27 | Inst. ownership | 82.23% |
-| P/E (ttm) | 13.07 | Insider ownership | 0.14% |
-| Forward P/E | 13.67 | Short float | 3.65% |
+| P/E (ttm) | 13.09 | Insider ownership | 0.14% |
+| Forward P/E | 13.69 | Short float | 3.65% |
 | PEG (trailing) | — | Avg volume | 12,894,119 |
 | P/S | 4.12 | Employees | 57,000 |
 | P/B | 5.86 | Analyst rec (1=buy..5=sell) | 2.6 |

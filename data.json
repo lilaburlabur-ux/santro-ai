@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-17T13:25:21+00:00",
-  "as_of_local": "2026-12-17 13:25:21 UTC",
+  "as_of_utc": "2026-12-17T13:30:29+00:00",
+  "as_of_local": "2026-12-17 13:30:29 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -13,16 +13,16 @@
       "market_cap": 2958719970703.125,
       "headlines": [
         {
-          "title": "Lutnick hearing live updates: Commerce Secretary  to face bipartisan grilling over Nvidia chip scandal",
-          "url": "https://finance.yahoo.com/technology/live/lutnick-hearing-live-updates-commerce-secretary-to-face-bipartisan-grilling-over-nvidia-chip-scandal-120000792.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-17T12:00:00Z"
-        },
-        {
           "title": "Stock market today: Dow, S&P 500, Nasdaq rise for second day with Lutnick hearing, Micron earnings on deck",
           "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-17T09:15:48Z"
+        },
+        {
+          "title": "Lutnick hearing live updates: Commerce Secretary  to face bipartisan grilling over Nvidia chip scandal",
+          "url": "https://finance.yahoo.com/technology/live/lutnick-hearing-live-updates-commerce-secretary-to-face-bipartisan-grilling-over-nvidia-chip-scandal-120000792.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-17T12:00:00Z"
         },
         {
           "title": "Lutnick to tout 'augmented and enhanced' export controls in opening remarks to the Senate",
@@ -103,16 +103,16 @@
           "published": "2026-12-17T09:15:48Z"
         },
         {
+          "title": "Stock Market Today: Dow Rallies Ahead Of Lutnick Testimony; Micron Jumps With Earnings On Tap (Live Coverage)",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-howard-lutnick-micron-stock-mu-earnings/?src=A00220&yptr=yahoo",
+          "publisher": "Investor's Business Daily",
+          "published": "2026-12-17T13:14:37Z"
+        },
+        {
           "title": "Premarket movers: CarMax jumps; Lennar, MillerKnoll fall",
           "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-carmax-jumps-lennar-131311768.html",
           "publisher": "Investing.com",
           "published": "2026-12-17T13:13:11Z"
-        },
-        {
-          "title": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-ai-stocks-micron-earnings-lutnick-testimony-tesla-california/?src=A00220&yptr=yahoo",
-          "publisher": "Investor's Business Daily",
-          "published": "2026-12-17T13:09:40Z"
         }
       ]
     },
@@ -579,14 +579,19 @@
   },
   "tape": [
     {
+      "label": "SPX",
+      "price": 6974.08,
+      "change_pct": 1.17
+    },
+    {
       "label": "BTC",
-      "price": 45449.53,
-      "change_pct": 3.32
+      "price": 45505.74,
+      "change_pct": 3.45
     },
     {
       "label": "Gold",
-      "price": 3708.5,
-      "change_pct": 1.92
+      "price": 3706.6,
+      "change_pct": 1.86
     },
     {
       "label": "Nasdaq100",

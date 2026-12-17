@@ -18,7 +18,7 @@ Signed file: `AMD.research.17.12.2026`
 | Technical momentum | High | 1Y +142.47%; price +12.51% vs SMA200. |
 | Fresh setup quality | Moderate / wait | -21.90% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Strong | Profit margin 16.77%, revenue growth 44.70%. |
-| Value attractiveness | Fair-to-demanding | Forward P/E 28.81, EV/Sales 16.26. |
+| Value attractiveness | Fair-to-demanding | Forward P/E 28.75, EV/Sales 16.26. |
 | Risk level | High | Beta 2.57, ATR 7.4% of price, short float 2.73%. |
 
 **Bottom line:** High technical momentum, strong fundamentals, value: fair-to-demanding, risk: high.
@@ -68,7 +68,7 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 | Revenue (ttm) | $45.44B | Revenue growth 44.70% y/y |
 | Profitability | Gross 56.00%, operating 17.82%, net 16.77% | ROA 5.90%, ROE 11.96% |
 | Balance sheet | Cash $15.78B, debt $9.21B | Current ratio 2.73, debt/equity 13.47 |
-| Valuation | P/E 108.37, forward P/E 28.81, P/S 18.47, P/B 12.16 | EV/Sales 16.26, EV/EBITDA 66.30 |
+| Valuation | P/E 108.37, forward P/E 28.75, P/S 18.47, P/B 12.16 | EV/Sales 16.26, EV/EBITDA 66.30 |
 | Growth expectations | Earnings growth 93.80%, EPS q/q 95.30% | Analyst mean target $643.13 (49 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 | Morgan Stanley | 24,001,499 | 1.45% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Valuation risk:** Forward P/E 28.81, EV/Sales 16.26. Multiple compression is the main downside if growth disappoints.
+- **Valuation risk:** Forward P/E 28.75, EV/Sales 16.26. Multiple compression is the main downside if growth disappoints.
 - **Volatility risk:** Beta 2.57, ATR 7.4% of price, short float 2.73%. Size positions accordingly.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
@@ -122,7 +122,7 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 | 52W high | $649.42 | Revenue growth y/y | 44.70% |
 | 52W low | $190.95 | Inst. ownership | 75.32% |
 | P/E (ttm) | 108.37 | Insider ownership | 0.44% |
-| Forward P/E | 28.81 | Short float | 2.73% |
+| Forward P/E | 28.75 | Short float | 2.73% |
 | PEG (trailing) | — | Avg volume | 30,361,746 |
 | P/S | 18.47 | Employees | 31,000 |
 | P/B | 12.16 | Analyst rec (1=buy..5=sell) | 1.3 |

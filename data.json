@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-17T22:48:36+00:00",
-  "as_of_local": "2026-12-17 22:48:36 UTC",
+  "as_of_utc": "2026-12-17T22:53:27+00:00",
+  "as_of_local": "2026-12-17 22:53:27 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "LSCC"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -285,34 +287,6 @@
       ]
     },
     {
-      "symbol": "LSCC",
-      "name": "Lattice Semiconductor",
-      "price": 181.36,
-      "previous_close": 170.5,
-      "change_pct": 6.37,
-      "market_cap": 25794051406.567673,
-      "headlines": [
-        {
-          "title": "Lattice (LSCC) Surges 8.5%: Is This an Indication of Further Gains?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-lscc-surges-8-5-134500370.html",
-          "publisher": "Zacks",
-          "published": "2026-12-17T13:45:00Z"
-        },
-        {
-          "title": "This Unsung Semiconductor Stock Keeps Rallying Higher While the Market Falls",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/unsung-semiconductor-stock-keeps-rallying-203702548.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-16T20:37:02Z"
-        },
-        {
-          "title": "ASE Technology Poised for Healthy Growth: Should You Buy the Stock?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ase-technology-poised-healthy-growth-145900967.html",
-          "publisher": "Zacks",
-          "published": "2026-12-16T14:59:00Z"
-        }
-      ]
-    },
-    {
       "symbol": "AVAV",
       "name": "AeroVironment",
       "price": 133.92,
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 45736.95,
-      "change_pct": 3.97
+      "price": 45746.03,
+      "change_pct": 4.0
     },
     {
       "label": "Gold",

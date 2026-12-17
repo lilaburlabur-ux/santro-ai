@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-17T12:34:33+00:00",
-  "as_of_local": "2026-12-17 12:34:33 UTC",
+  "as_of_utc": "2026-12-17T12:39:33+00:00",
+  "as_of_local": "2026-12-17 12:39:33 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "NXPI"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -21,15 +19,15 @@
           "published": "2026-12-17T12:26:59Z"
         },
         {
-          "title": "Why Wall Street can't fund AI's $1.8 trillion bill: Apollo's Reed Rayman",
-          "url": "https://finance.yahoo.com/video/why-wall-street-cant-fund-120000478.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-17T12:00:00Z"
-        },
-        {
           "title": "Lutnick hearing live updates: Commerce Secretary  to face bipartisan grilling over Nvidia chip scandal",
           "url": "https://finance.yahoo.com/technology/live/lutnick-hearing-live-updates-commerce-secretary-to-face-bipartisan-grilling-over-nvidia-chip-scandal-120000792.html",
           "publisher": "Yahoo Finance",
+          "published": "2026-12-17T12:00:00Z"
+        },
+        {
+          "title": "Why Wall Street can't fund AI's $1.8 trillion bill: Apollo's Reed Rayman",
+          "url": "https://finance.yahoo.com/video/why-wall-street-cant-fund-120000478.html",
+          "publisher": "Yahoo Finance Video",
           "published": "2026-12-17T12:00:00Z"
         }
       ]
@@ -255,6 +253,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-soars-8-marvell-china-230303548.html",
           "publisher": "TIKR",
           "published": "2026-12-16T23:03:03Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NXPI",
+      "name": "NXP Semiconductors",
+      "price": 252.66,
+      "previous_close": 241.66,
+      "change_pct": 4.55,
+      "market_cap": 63683708871.12561,
+      "headlines": [
+        {
+          "title": "Top Bank Names AMD, Broadcom and Micron Its Top Chip Stocks for 2027",
+          "url": "https://finance.yahoo.com/technology/articles/top-bank-names-amd-broadcom-121609989.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-12-17T12:16:09Z"
+        },
+        {
+          "title": "Can QCOM's aiMotive Deal Accelerate Its Autonomous Driving Business?",
+          "url": "https://finance.yahoo.com/technology/ai/articles/qcoms-aimotive-deal-accelerate-autonomous-145800273.html",
+          "publisher": "Zacks",
+          "published": "2026-12-16T14:58:00Z"
+        },
+        {
+          "title": "3 US Chip Stocks Investors Are Watching For Export Limits And Reshoring",
+          "url": "https://finance.yahoo.com/technology/articles/3-us-chip-stocks-investors-191210025.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-15T19:12:10Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 45822.59,
-      "change_pct": 4.17
+      "price": 45709.9,
+      "change_pct": 3.91
     },
     {
       "label": "Gold",
-      "price": 3702.6,
-      "change_pct": 1.75
+      "price": 3703.5,
+      "change_pct": 1.78
     },
     {
       "label": "Nasdaq100",

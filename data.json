@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-17T03:03:56+00:00",
-  "as_of_local": "2026-12-17 03:03:56 UTC",
+  "as_of_utc": "2026-12-17T03:19:00+00:00",
+  "as_of_local": "2026-12-17 03:19:00 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "LSCC"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -285,34 +287,6 @@
       ]
     },
     {
-      "symbol": "LSCC",
-      "name": "Lattice Semiconductor",
-      "price": 170.5,
-      "previous_close": 157.19,
-      "change_pct": 8.47,
-      "market_cap": 24249480315.5,
-      "headlines": [
-        {
-          "title": "This Unsung Semiconductor Stock Keeps Rallying Higher While the Market Falls",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/unsung-semiconductor-stock-keeps-rallying-203702548.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-16T20:37:02Z"
-        },
-        {
-          "title": "ASE Technology Poised for Healthy Growth: Should You Buy the Stock?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ase-technology-poised-healthy-growth-145900967.html",
-          "publisher": "Zacks",
-          "published": "2026-12-16T14:59:00Z"
-        },
-        {
-          "title": "Dow Jones Futures: Techs Signal Strong Open Again. Anthropic, Nvidia, Cloudflare Are Early Movers.",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-dow-nvidia-hit-new-lows-anthropic-spacex-cloudflare/?src=A00220&yptr=yahoo",
-          "publisher": "Investor's Business Daily",
-          "published": "2026-12-16T13:16:30Z"
-        }
-      ]
-    },
-    {
       "symbol": "AVAV",
       "name": "AeroVironment",
       "price": 123.46,
@@ -418,8 +392,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 4.46,
-          "price": 1228500.0,
+          "change_pct": 4.25,
+          "price": 1226000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +401,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 2.53,
-          "price": 178400.0,
+          "change_pct": 2.3,
+          "price": 178000.0,
           "currency": "KRW"
         },
         {
@@ -472,8 +446,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": 2.83,
-          "price": 308.5,
+          "change_pct": 2.67,
+          "price": 308.0,
           "currency": "TWD"
         },
         {
@@ -508,8 +482,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 4.46,
-        "price": 1228500.0,
+        "change_pct": 4.25,
+        "price": 1226000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +491,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 2.53,
-        "price": 178400.0,
+        "change_pct": 2.3,
+        "price": 178000.0,
         "currency": "KRW"
       },
       {
@@ -562,8 +536,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": 2.83,
-        "price": 308.5,
+        "change_pct": 2.67,
+        "price": 308.0,
         "currency": "TWD"
       },
       {
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 44712.19,
-      "change_pct": 1.08
+      "price": 44782.8,
+      "change_pct": 1.24
     },
     {
       "label": "Gold",
-      "price": 3691.9,
-      "change_pct": -1.24
+      "price": 3693.5,
+      "change_pct": -1.19
     },
     {
       "label": "Nasdaq100",

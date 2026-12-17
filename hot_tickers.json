@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-17T12:39:53+00:00",
+  "as_of": "2026-12-17T12:55:25+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -9,34 +9,34 @@
  "hot_tickers": [
   {
    "rank": 1,
-   "ticker": "LRCX",
-   "company": "Lam Research Corp",
-   "move_pct": 5.23,
-   "price": 194.54,
-   "volume": 14190500,
+   "ticker": "TER",
+   "company": "Teradyne Inc",
+   "move_pct": 5.33,
+   "price": 250.35,
+   "volume": 3753900,
    "volume_vs_avg": "~1.0x",
    "heat_score": 39,
    "direction": "up",
-   "why": "Lam Research\u2019s 18% One Month Downturn: An Opportunity for 80% Lies Ahead Says This Wall Street Pro",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/lam-research-18-one-month-120752116.html",
-   "published": "2026-12-17T12:07:52+00:00",
+   "why": "Susquehanna Adjusts Teradyne Price Target to $500 From $550",
+   "catalyst_type": "analyst_action",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/susquehanna-adjusts-teradyne-price-target-123609044.html",
+   "published": "2026-12-17T12:36:09+00:00",
    "sector": "Chip Equipment & AI Hardware"
   },
   {
    "rank": 2,
-   "ticker": "TER",
-   "company": "Teradyne Inc",
+   "ticker": "LRCX",
+   "company": "Lam Research Corp",
    "move_pct": 5.09,
-   "price": 249.78,
-   "volume": 3753900,
+   "price": 194.28,
+   "volume": 14190500,
    "volume_vs_avg": "~1.0x",
    "heat_score": 38,
    "direction": "up",
-   "why": "Why Is Teradyne (TER) Robotics Profitability A Bigger AI Growth Signal?",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/technology/ai/articles/why-teradyne-ter-robotics-profitability-111641138.html",
-   "published": "2026-12-17T11:16:41+00:00",
+   "why": "Susquehanna Adjusts Lam Research Price Target to $435 From $475",
+   "catalyst_type": "analyst_action",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/susquehanna-adjusts-lam-research-price-123619505.html",
+   "published": "2026-12-17T12:36:19+00:00",
    "sector": "Chip Equipment & AI Hardware"
   }
  ]

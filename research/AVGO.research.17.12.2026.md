@@ -4,8 +4,8 @@ Signed file: `AVGO.research.17.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $385.91 (2026-12-17, ~15-min delayed) |
-| Market cap | $1.84T |
+| Current price | $389.05 (2026-12-17, ~15-min delayed) |
+| Market cap | $1.86T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Moderate technical momentum, strong fundamentals, value: reasonable, risk: elevated. |
@@ -15,10 +15,10 @@ Signed file: `AVGO.research.17.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Moderate | 1Y +13.91%; price +5.10% vs SMA200. |
-| Fresh setup quality | Moderate / wait | -19.59% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | Moderate | 1Y +14.84%; price +5.95% vs SMA200. |
+| Fresh setup quality | Moderate / wait | -18.94% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Strong | Profit margin 42.68%, revenue growth 96.70%. |
-| Value attractiveness | Reasonable | Forward P/E 12.58, EV/Sales 16.45. |
+| Value attractiveness | Reasonable | Forward P/E 12.68, EV/Sales 16.45. |
 | Risk level | Elevated | Beta 1.50, ATR 5.0% of price, short float 1.29%. |
 
 **Bottom line:** Moderate technical momentum, strong fundamentals, value: reasonable, risk: elevated.
@@ -36,7 +36,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 
 | Headline | Source | Date |
 |---|---|---|
-| Nvidia stock jumps 11% on cloud business model report as investors weigh Lutnick testimony, Micron earnings loom | Yahoo Finance | 2026-12-17 |
+| Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites | Yahoo Finance | 2026-12-17 |
 | Could Nvidia be 'dead money' for a while? | Yahoo Finance Video | 2026-12-17 |
 | Musk disputes SpaceX chip report as Broadcom says 5 customers drive half its sales | Yahoo Finance | 2026-12-17 |
 | Why Wall Street can't fund AI's $1.8 trillion bill: Apollo's Reed Rayman | Yahoo Finance Video | 2026-12-17 |
@@ -44,22 +44,22 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $385.91; 52w high $479.94 (-19.59%); 52w low $291.53 (+32.37%) |
-| Trend | +5.10% vs SMA200, +15.51% vs SMA50, +16.88% vs SMA20 |
-| Momentum | RSI(14) 66.4 (neutral) |
-| Volatility | ATR(14) 19.21 (~5.0% of price); beta 1.50 |
-| Setup perspective | -19.59% from 52w high; no clean fresh pivot by default. |
+| Price vs 52-week range | Close $389.05; 52w high $479.94 (-18.94%); 52w low $291.53 (+33.45%) |
+| Trend | +5.95% vs SMA200, +16.43% vs SMA50, +17.78% vs SMA20 |
+| Momentum | RSI(14) 67.1 (neutral) |
+| Volatility | ATR(14) 19.36 (~5.0% of price); beta 1.50 |
+| Setup perspective | -18.94% from 52w high; no clean fresh pivot by default. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +19.6% |
-| Month | +13.0% |
-| Quarter | +8.1% |
-| Half Y | -5.9% |
-| 1Y | +13.9% |
-| YTD | +11.6% |
+| Week | +20.6% |
+| Month | +13.9% |
+| Quarter | +9.0% |
+| Half Y | -5.1% |
+| 1Y | +14.8% |
+| YTD | +12.5% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Revenue (ttm) | $106.53B | Revenue growth 96.70% y/y |
 | Profitability | Gross 74.15%, operating 51.74%, net 42.68% | ROA 18.41%, ROE 46.92% |
 | Balance sheet | Cash $28.62B, debt $57.22B | Current ratio 2.94, debt/equity 50.87 |
-| Valuation | P/E 41.23, forward P/E 12.58, P/S 17.29, P/B 16.40 | EV/Sales 16.45, EV/EBITDA 27.43 |
+| Valuation | P/E 41.57, forward P/E 12.68, P/S 17.43, P/B 16.53 | EV/Sales 16.45, EV/EBITDA 27.43 |
 | Growth expectations | Earnings growth 84.60%, EPS q/q 84.50% | Analyst mean target $502.07 (47 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -110,21 +110,21 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $385.91 | EV/Sales | 16.45 |
-| Market cap | $1.84T | EV/EBITDA | 27.43 |
+| Price | $389.05 | EV/Sales | 16.45 |
+| Market cap | $1.86T | EV/EBITDA | 27.43 |
 | Beta | 1.50 | Gross margin | 74.15% |
-| RSI(14) | 66.4 | Operating margin | 51.74% |
-| ATR(14) | 19.21 | Profit margin | 42.68% |
-| SMA20 dist | +16.88% | ROA | 18.41% |
-| SMA50 dist | +15.51% | ROE | 46.92% |
-| SMA200 dist | +5.10% | Revenue (ttm) | $106.53B |
+| RSI(14) | 67.1 | Operating margin | 51.74% |
+| ATR(14) | 19.36 | Profit margin | 42.68% |
+| SMA20 dist | +17.78% | ROA | 18.41% |
+| SMA50 dist | +16.43% | ROE | 46.92% |
+| SMA200 dist | +5.95% | Revenue (ttm) | $106.53B |
 | 52W high | $479.94 | Revenue growth y/y | 96.70% |
 | 52W low | $291.53 | Inst. ownership | 79.73% |
-| P/E (ttm) | 41.23 | Insider ownership | 1.96% |
-| Forward P/E | 12.58 | Short float | 1.29% |
+| P/E (ttm) | 41.57 | Insider ownership | 1.96% |
+| Forward P/E | 12.68 | Short float | 1.29% |
 | PEG (trailing) | — | Avg volume | 27,774,419 |
-| P/S | 17.29 | Employees | 0 |
-| P/B | 16.40 | Analyst rec (1=buy..5=sell) | 1.3 |
+| P/S | 17.43 | Employees | 0 |
+| P/B | 16.53 | Analyst rec (1=buy..5=sell) | 1.3 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

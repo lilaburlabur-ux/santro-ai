@@ -36,10 +36,10 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 
 | Headline | Source | Date |
 |---|---|---|
+| Cisco's Jeetu Patel explains Nvidia's plan to rent chips abroad | Yahoo Finance Video | 2026-12-17 |
+| The AI trade is back as funding fears ease | Yahoo Finance Video | 2026-12-17 |
 | Bipartisan senators slam Lutnick's testimony, vow to expand probe into AI chip sales to China | Yahoo Finance | 2026-12-17 |
 | Takeaways from Lutnick testimony, economic warning signs on Wall Street | Yahoo Finance Video | 2026-12-17 |
-| Sen. Banks calls for Department of Justice to investigate Nvidia CEO Jensen Huang | Yahoo Finance | 2026-12-17 |
-| Could Nvidia be 'dead money' for a while? | Yahoo Finance Video | 2026-12-17 |
 
 ## 3. Technical Analysis
 | Technical item | Read |

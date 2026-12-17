@@ -36,10 +36,10 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 
 | Headline | Source | Date |
 |---|---|---|
+| Better Dividend Stock for Retirees: Qualcomm vs. Cummins | TIKR | 2026-12-17 |
 | Qualcomm Climbs 6% as Chip Rally Extends on Trump’s Reported Offer to Export More Chips to China | TIKR | 2026-12-17 |
 | What Is Driving Qualcomm Stock? | Trefis | 2026-12-17 |
 | Qualcomm Is Caught Between Patent Cash and a Smartphone Slump. Buy, Sell, or Hold the Stock? | 24/7 Wall St. | 2026-12-17 |
-| Qualcomm (QCOM) Completed AiMotive Acquisition For Snapdragon Ride Integration | Simply Wall St. | 2026-12-17 |
 
 ## 3. Technical Analysis
 | Technical item | Read |

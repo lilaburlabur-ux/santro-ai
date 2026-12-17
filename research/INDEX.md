@@ -10,13 +10,13 @@
 | AMD | $839.42B | +142% | 28.8 | 17% | High | Fair-to-demanding | High |
 | INTC | $311.41B | +57% | 32.7 | -20% | Low | Fair-to-demanding | High |
 | ARM | $206.08B | +59% | 62.2 | 17% | Low | Low (expensive) | High |
-| MRVL | $159.01B | +111% | 20.2 | 14% | High | Fair-to-demanding | High |
+| MRVL | $159.01B | +111% | 20.4 | 14% | High | Fair-to-demanding | High |
 | QCOM | $179.77B | -3% | 13.8 | 32% | Low | Reasonable | High |
 | NXPI | $68.75B | +21% | 14.9 | 23% | Moderate | Reasonable | High |
 | LSCC | $25.79B | +143% | 41.3 | 6% | High | Low (expensive) | High |
 | SYNA | $4.68B | +60% | 18.1 | -41% | Moderate | Reasonable | High |
 | CEVA | $783.64M | +29% | 36.6 | -9% | Low | Low (expensive) | High |
-| AVAV | $6.81B | -43% | 30.1 | -8% | Low | Fair-to-demanding | High |
+| AVAV | $6.81B | -43% | 30.4 | -8% | Low | Fair-to-demanding | High |
 
 14 reports generated; failed: none.
 

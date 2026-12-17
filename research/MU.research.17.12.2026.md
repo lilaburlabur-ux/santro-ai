@@ -36,10 +36,10 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 
 | Headline | Source | Date |
 |---|---|---|
+| Micron earnings: What they reveal about the AI boom | Yahoo Finance Video | 2026-12-17 |
+| Micron stock falls despite handily topping estimates amid high expectations | Yahoo Finance | 2026-12-17 |
 | Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites | Yahoo Finance | 2026-12-17 |
 | Stock market today: Nasdaq soars 4%, Dow and S&P 500 jump as Nvidia leads tech rally | Yahoo Finance | 2026-12-17 |
-| Is Micron's $35B buyback program enough to jumpstart the stock? | Yahoo Finance Video | 2026-12-17 |
-| Could Nvidia be 'dead money' for a while? | Yahoo Finance Video | 2026-12-17 |
 
 ## 3. Technical Analysis
 | Technical item | Read |

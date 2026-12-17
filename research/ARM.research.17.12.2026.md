@@ -36,10 +36,10 @@ Arm Holdings plc researches, develops, licenses, and markets central processing 
 
 | Headline | Source | Date |
 |---|---|---|
-| Oracle Soars 7% as Chip Export Relief Revives AI Trade and Stargate Pipeline Wins Approval | TIKR | 2026-12-17 |
-| Arm Holdings Stocks Jump 10.19% as UK Puts AI and Chips at Core of 10-Year Plan | GuruFocus.com | 2026-12-17 |
-| Wolfspeed Soars 36% on $600 Million Micron Deal: “A Defining Step” | TIKR | 2026-12-17 |
-| Oklo Soars 6% on Expanded Lightbridge Fuel Pact as AI Rally Lifts Nuclear Stocks | TIKR | 2026-12-17 |
+| Arm Holdings (ARM) Backs Open Source AI Hardware Standard For Robotics | Simply Wall St. | 2026-12-17 |
+| Stock Market Today, Dec. 17: Stocks Surge as Nvidia Jumps Nearly 12%. Is Wall Street's AI Sell-Off Over? | Motley Fool | 2026-12-17 |
+| Update: US Equity Indexes Jump as Semiconductor Mega-Caps Rally Amid Gains in Treasury Yields, Crude Oil | MT Newswires | 2026-12-17 |
+| Palantir Soars 6% in AI Rally as Karp Says Sovereign AI Copycats’ Products “Will Never Work” | TIKR | 2026-12-17 |
 
 ## 3. Technical Analysis
 | Technical item | Read |

@@ -38,8 +38,8 @@ Intel Corporation designs, develops, manufactures, markets, sells, and services 
 |---|---|---|
 | Why Wall Street can't fund AI's $1.8 trillion bill: Apollo's Reed Rayman | Yahoo Finance Video | 2026-12-17 |
 | Apollo's $44B SpaceX deal and the 'anti-AI trade': Reed Rayman | Yahoo Finance Video | 2026-12-17 |
-| Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites | Yahoo Finance | 2026-12-17 |
-| Takeaways from Lutnick testimony, economic warning signs on Wall Street | Yahoo Finance Video | 2026-12-17 |
+| Stocks to Watch Recap: Moderna, Nvidia, Micron | The Wall Street Journal | 2026-12-17 |
+| Cloudflare CEO Thomas Seifert Just Delivered Great News for Intel, AMD, and Arm | Motley Fool | 2026-12-17 |
 
 ## 3. Technical Analysis
 | Technical item | Read |

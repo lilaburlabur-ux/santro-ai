@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-17T11:38:35+00:00",
-  "as_of_local": "2026-12-17 11:38:35 UTC",
+  "as_of_utc": "2026-12-17T11:43:35+00:00",
+  "as_of_local": "2026-12-17 11:43:35 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "MU"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -87,6 +85,34 @@
           "url": "https://finance.yahoo.com/markets/article/semiconductor-stocks-rise-after-china-says-trump-vows-to-cooperate-in-chip-sector-134537489.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-16T13:45:37Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "price": 801.79,
+      "previous_close": 743.26,
+      "change_pct": 7.87,
+      "market_cap": 909978957882.7485,
+      "headlines": [
+        {
+          "title": "Stock market today: Dow, S&P 500, Nasdaq rise for second day with Lutnick hearing, Micron earnings on deck",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-17T09:15:48Z"
+        },
+        {
+          "title": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-ai-stocks-micron-earnings-lutnick-testimony-tesla-california/?src=A00220&yptr=yahoo",
+          "publisher": "Investor's Business Daily",
+          "published": "2026-12-17T11:39:11Z"
+        },
+        {
+          "title": "Scott Wapner Says the AI Bubble May Have Already Burst With Some Chip Stocks Down 50% to 60%",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/scott-wapner-says-ai-bubble-111750744.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-17T11:17:50Z"
         }
       ]
     },
@@ -383,8 +409,8 @@
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 7.87,
+          "price": 801.79,
           "currency": "USD"
         },
         {
@@ -473,8 +499,8 @@
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 7.87,
+        "price": 801.79,
         "currency": "USD"
       },
       {
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 45689.84,
-      "change_pct": 3.87
+      "price": 45645.03,
+      "change_pct": 3.77
     },
     {
       "label": "Gold",
-      "price": 3694.4,
-      "change_pct": 1.53
+      "price": 3693.4,
+      "change_pct": 1.5
     },
     {
       "label": "Nasdaq100",

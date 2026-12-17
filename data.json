@@ -1,16 +1,16 @@
 {
-  "as_of_utc": "2026-12-17T15:34:29+00:00",
-  "as_of_local": "2026-12-17 15:34:29 UTC",
+  "as_of_utc": "2026-12-17T15:39:36+00:00",
+  "as_of_local": "2026-12-17 15:39:36 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
       "name": "NVIDIA",
-      "price": 132.96,
+      "price": 133.2,
       "previous_close": 123.28,
-      "change_pct": 7.85,
-      "market_cap": 3190799926757.8125,
+      "change_pct": 8.05,
+      "market_cap": 3196560058593.75,
       "headlines": [
         {
           "title": "Lutnick hearing live updates: Commerce Secretary  faces Senate grilling over Nvidia chip scandal",
@@ -35,11 +35,17 @@
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
-      "price": 350.48,
+      "price": 350.51,
       "previous_close": 333.4,
-      "change_pct": 5.12,
-      "market_cap": 1817780911328.3645,
+      "change_pct": 5.13,
+      "market_cap": 1817910699776.0903,
       "headlines": [
+        {
+          "title": "Nvidia Soars 8% as Chip Stocks Rally Before Lutnick Hearing: Trump Reportedly Says Huang Is \u201cTen Years Ahead\u201d",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-soars-8-chip-stocks-152700563.html",
+          "publisher": "TIKR",
+          "published": "2026-12-17T15:27:00Z"
+        },
         {
           "title": "Jim Cramer: Make Jensen Huang Chief Scientist, Name a New CEO, and Nvidia Stock \u201cWould Soar\u201d",
           "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-jensen-huang-chief-145939719.html",
@@ -51,22 +57,16 @@
           "url": "https://finance.yahoo.com/technology/articles/tsmc-takes-2nm-chips-texas-144643935.html",
           "publisher": "GuruFocus.com",
           "published": "2026-12-17T14:46:43Z"
-        },
-        {
-          "title": "Lutnick makes opening statement before Senate Banking Committee",
-          "url": "https://finance.yahoo.com/video/lutnick-makes-opening-statement-before-senate-banking-committee-144339459.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-17T14:43:39Z"
         }
       ]
     },
     {
       "symbol": "AVGO",
       "name": "Broadcom",
-      "price": 379.76,
+      "price": 378.5,
       "previous_close": 360.68,
-      "change_pct": 5.29,
-      "market_cap": 1812881944104.8752,
+      "change_pct": 4.94,
+      "market_cap": 1807320187482.989,
       "headlines": [
         {
           "title": "Nvidia stock jumps as investors eye Lutnick hearing, Micron earnings",
@@ -91,10 +91,10 @@
     {
       "symbol": "MU",
       "name": "Micron Technology",
-      "price": 827.36,
+      "price": 825.24,
       "previous_close": 801.79,
-      "change_pct": 3.19,
-      "market_cap": 938829037994.2515,
+      "change_pct": 2.92,
+      "market_cap": 936315128011.7635,
       "headlines": [
         {
           "title": "Micron stock gains after unveiling $25 billion investment in New York manufacturing",
@@ -119,11 +119,17 @@
     {
       "symbol": "AMD",
       "name": "AMD",
-      "price": 485.06,
+      "price": 484.75,
       "previous_close": 454.45,
-      "change_pct": 6.74,
-      "market_cap": 802509011255.1017,
+      "change_pct": 6.67,
+      "market_cap": 802491636299.1351,
       "headlines": [
+        {
+          "title": "AMD Is the Quiet Winner as Oracle Says Its AI Build Is \u201cFully Funded\u201d",
+          "url": "https://finance.yahoo.com/technology/ai/articles/amd-quiet-winner-oracle-says-151905758.html",
+          "publisher": "TIKR",
+          "published": "2026-12-17T15:19:05Z"
+        },
         {
           "title": "Is Meta's $875 Billion Off-Balance-Sheet Bill Alarming?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/metas-875-billion-off-balance-151438852.html",
@@ -135,22 +141,16 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-jensen-huang-chief-145939719.html",
           "publisher": "TIKR",
           "published": "2026-12-17T14:59:39Z"
-        },
-        {
-          "title": "Nvidia stock jumps as investors eye Lutnick hearing, Micron earnings",
-          "url": "https://finance.yahoo.com/markets/article/nvidia-stock-jumps-as-investors-eye-lutnick-hearing-micron-earnings-145240840.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-17T13:36:46Z"
         }
       ]
     },
     {
       "symbol": "INTC",
       "name": "Intel",
-      "price": 57.15,
+      "price": 57.06,
       "previous_close": 53.65,
-      "change_pct": 6.51,
-      "market_cap": 303725677433.0139,
+      "change_pct": 6.36,
+      "market_cap": 303327048377.9907,
       "headlines": [
         {
           "title": "Why Wall Street can't fund AI's $1.8 trillion bill: Apollo's Reed Rayman",
@@ -175,10 +175,10 @@
     {
       "symbol": "ARM",
       "name": "Arm Holdings",
-      "price": 188.83,
+      "price": 188.35,
       "previous_close": 170.79,
-      "change_pct": 10.56,
-      "market_cap": 202315601959.22852,
+      "change_pct": 10.28,
+      "market_cap": 201539845428.4668,
       "headlines": [
         {
           "title": "Will Synopsys' IP Portfolio Benefit From the Rise of Physical AI?",
@@ -203,10 +203,10 @@
     {
       "symbol": "QCOM",
       "name": "Qualcomm",
-      "price": 165.05,
+      "price": 164.72,
       "previous_close": 157.21,
-      "change_pct": 4.99,
-      "market_cap": 176558032836.91406,
+      "change_pct": 4.78,
+      "market_cap": 176150888824.4629,
       "headlines": [
         {
           "title": "What Is Driving Qualcomm Stock?",
@@ -231,10 +231,10 @@
     {
       "symbol": "MRVL",
       "name": "Marvell Technology",
-      "price": 169.72,
+      "price": 169.8,
       "previous_close": 159.15,
-      "change_pct": 6.64,
-      "market_cap": 152744267258.60596,
+      "change_pct": 6.69,
+      "market_cap": 152762270663.7268,
       "headlines": [
         {
           "title": "Astera Labs Soars 9% as Chip Rally Extends on Anthropic\u2019s $17 Billion Nvidia Chip Debt Talks",
@@ -259,10 +259,10 @@
     {
       "symbol": "NXPI",
       "name": "NXP Semiconductors",
-      "price": 267.92,
+      "price": 267.2,
       "previous_close": 252.66,
-      "change_pct": 6.04,
-      "market_cap": 67550200784.0,
+      "change_pct": 5.75,
+      "market_cap": 67348561470.4187,
       "headlines": [
         {
           "title": "Roth bullish on NXP Semiconductors, sees 20% annual EPS growth to 2028",
@@ -287,10 +287,10 @@
     {
       "symbol": "LSCC",
       "name": "Lattice Semiconductor",
-      "price": 181.11,
+      "price": 180.76,
       "previous_close": 170.5,
-      "change_pct": 6.22,
-      "market_cap": 25757783160.90129,
+      "change_pct": 6.02,
+      "market_cap": 25742850071.0,
       "headlines": [
         {
           "title": "Lattice (LSCC) Surges 8.5%: Is This an Indication of Further Gains?",
@@ -315,10 +315,10 @@
     {
       "symbol": "AVAV",
       "name": "AeroVironment",
-      "price": 127.79,
+      "price": 128.21,
       "previous_close": 123.46,
-      "change_pct": 3.51,
-      "market_cap": 6494129772.53727,
+      "change_pct": 3.85,
+      "market_cap": 6515336247.873215,
       "headlines": [
         {
           "title": "Ondas Jumps 9% as Hegseth Says Pentagon Drone Buying Is \u201cMoving in Weeks\u201d",
@@ -343,10 +343,10 @@
     {
       "symbol": "SYNA",
       "name": "Synaptics",
-      "price": 117.65,
+      "price": 117.69,
       "previous_close": 117.0,
-      "change_pct": 0.56,
-      "market_cap": 4674059968.020905,
+      "change_pct": 0.59,
+      "market_cap": 4675649145.033447,
       "headlines": [
         {
           "title": "onsemi Sees AI Data Center Revenue Doubling in 2027 as Industrial Demand Improves",
@@ -371,10 +371,10 @@
     {
       "symbol": "CEVA",
       "name": "CEVA",
-      "price": 26.73,
+      "price": 26.58,
       "previous_close": 25.78,
-      "change_pct": 3.69,
-      "market_cap": 762534020.9612503,
+      "change_pct": 3.1,
+      "market_cap": 758254940.7435417,
       "headlines": [
         {
           "title": "CEVA: 3 Key Takeaways for Long-Term Investors",
@@ -401,16 +401,16 @@
     {
       "symbol": "DRAM",
       "name": "Roundhill Memory ETF",
-      "price": 42.94,
-      "change_pct": 3.73,
+      "price": 42.87,
+      "change_pct": 3.55,
       "holdings": [
         {
           "symbol": "MU",
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": 3.19,
-          "price": 827.36,
+          "change_pct": 2.92,
+          "price": 825.24,
           "currency": "USD"
         },
         {
@@ -445,8 +445,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 3.39,
-          "price": 95.13,
+          "change_pct": 2.64,
+          "price": 94.44,
           "currency": "USD"
         },
         {
@@ -454,8 +454,8 @@
           "name": "Seagate Technology Holdings",
           "short": "Seagate",
           "weight_pct": 4.09,
-          "change_pct": 8.18,
-          "price": 613.97,
+          "change_pct": 7.66,
+          "price": 611.02,
           "currency": "USD"
         },
         {
@@ -463,8 +463,8 @@
           "name": "Western Digital",
           "short": "Western",
           "weight_pct": 3.67,
-          "change_pct": 7.72,
-          "price": 374.65,
+          "change_pct": 7.36,
+          "price": 373.39,
           "currency": "USD"
         },
         {
@@ -491,16 +491,16 @@
   "etf": {
     "symbol": "DRAM",
     "name": "Roundhill Memory ETF",
-    "price": 42.94,
-    "change_pct": 3.73,
+    "price": 42.87,
+    "change_pct": 3.55,
     "holdings": [
       {
         "symbol": "MU",
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": 3.19,
-        "price": 827.36,
+        "change_pct": 2.92,
+        "price": 825.24,
         "currency": "USD"
       },
       {
@@ -535,8 +535,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 3.39,
-        "price": 95.13,
+        "change_pct": 2.64,
+        "price": 94.44,
         "currency": "USD"
       },
       {
@@ -544,8 +544,8 @@
         "name": "Seagate Technology Holdings",
         "short": "Seagate",
         "weight_pct": 4.09,
-        "change_pct": 8.18,
-        "price": 613.97,
+        "change_pct": 7.66,
+        "price": 611.02,
         "currency": "USD"
       },
       {
@@ -553,8 +553,8 @@
         "name": "Western Digital",
         "short": "Western",
         "weight_pct": 3.67,
-        "change_pct": 7.72,
-        "price": 374.65,
+        "change_pct": 7.36,
+        "price": 373.39,
         "currency": "USD"
       },
       {
@@ -580,23 +580,23 @@
   "tape": [
     {
       "label": "SPX",
-      "price": 7122.94,
-      "change_pct": 2.13
+      "price": 7124.12,
+      "change_pct": 2.15
     },
     {
       "label": "BTC",
-      "price": 45249.64,
-      "change_pct": 2.87
+      "price": 45242.25,
+      "change_pct": 2.85
     },
     {
       "label": "Gold",
-      "price": 3685.3,
-      "change_pct": 1.28
+      "price": 3690.3,
+      "change_pct": 1.42
     },
     {
       "label": "Nasdaq100",
-      "price": 27030.6,
-      "change_pct": 2.96
+      "price": 27020.92,
+      "change_pct": 2.93
     }
   ]
 }

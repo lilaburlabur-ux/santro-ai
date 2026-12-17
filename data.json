@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-17T21:57:52+00:00",
-  "as_of_local": "2026-12-17 21:57:52 UTC",
+  "as_of_utc": "2026-12-17T22:02:54+00:00",
+  "as_of_local": "2026-12-17 22:02:54 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AMD"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -109,6 +107,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-falls-despite-handily-topping-estimates-amid-high-expectations-212103405.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-17T21:21:03Z"
+        },
+        {
+          "title": "Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-stock-jumps-as-investors-eye-lutnick-hearing-micron-earnings-145240840.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-17T13:36:46Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AMD",
+      "name": "AMD",
+      "price": 507.18,
+      "previous_close": 454.45,
+      "change_pct": 11.6,
+      "market_cap": 839416145192.0776,
+      "headlines": [
+        {
+          "title": "Could Nvidia be 'dead money' for a while?",
+          "url": "https://finance.yahoo.com/video/could-nvidia-be-dead-money-for-a-while-181234305.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-17T18:12:34Z"
+        },
+        {
+          "title": "Lutnick: Nvidia and AMD can't be let 'off the hook' over chip exports",
+          "url": "https://finance.yahoo.com/video/lutnick-nvidia-and-amd-cant-be-let-off-the-hook-over-chip-exports-172729963.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-17T17:27:29Z"
         },
         {
           "title": "Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites",
@@ -455,8 +481,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": 9.76,
-          "price": 112.5,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "TWD"
         }
       ]
@@ -545,8 +571,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": 9.76,
-        "price": 112.5,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "TWD"
       }
     ]
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 45915.66,
-      "change_pct": 4.38
+      "price": 45887.26,
+      "change_pct": 4.32
     },
     {
       "label": "Gold",
-      "price": 3713.2,
-      "change_pct": 2.04
+      "price": 3715.6,
+      "change_pct": 2.11
     },
     {
       "label": "Nasdaq100",

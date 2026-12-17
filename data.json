@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-17T21:01:59+00:00",
-  "as_of_local": "2026-12-17 21:01:59 UTC",
+  "as_of_utc": "2026-12-17T21:06:51+00:00",
+  "as_of_local": "2026-12-17 21:06:51 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "SYNA"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -63,10 +65,10 @@
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
-      "price": 356.91,
+      "price": 357.11,
       "previous_close": 333.4,
-      "change_pct": 7.05,
-      "market_cap": 1851441228688.869,
+      "change_pct": 7.11,
+      "market_cap": 1852141294913.6145,
       "headlines": [
         {
           "title": "Prediction: Taiwan Semiconductor's Stock Will Be Worth This Much by 2030",
@@ -147,10 +149,10 @@
     {
       "symbol": "INTC",
       "name": "Intel",
-      "price": 58.6,
+      "price": 58.59,
       "previous_close": 53.65,
-      "change_pct": 9.22,
-      "market_cap": 311448367729.187,
+      "change_pct": 9.21,
+      "market_cap": 311405850811.00464,
       "headlines": [
         {
           "title": "Why Wall Street can't fund AI's $1.8 trillion bill: Apollo's Reed Rayman",
@@ -287,10 +289,10 @@
     {
       "symbol": "LSCC",
       "name": "Lattice Semiconductor",
-      "price": 181.57,
+      "price": 181.36,
       "previous_close": 170.5,
-      "change_pct": 6.49,
-      "market_cap": 25786939687.97931,
+      "change_pct": 6.37,
+      "market_cap": 25794051406.567673,
       "headlines": [
         {
           "title": "Lattice (LSCC) Surges 8.5%: Is This an Indication of Further Gains?",
@@ -341,39 +343,11 @@
       ]
     },
     {
-      "symbol": "SYNA",
-      "name": "Synaptics",
-      "price": 117.92,
-      "previous_close": 117.0,
-      "change_pct": 0.79,
-      "market_cap": 4684786533.974915,
-      "headlines": [
-        {
-          "title": "onsemi Sees AI Data Center Revenue Doubling in 2027 as Industrial Demand Improves",
-          "url": "https://finance.yahoo.com/technology/ai/articles/onsemi-sees-ai-data-center-131314669.html",
-          "publisher": "MarketBeat",
-          "published": "2026-12-09T13:13:14Z"
-        },
-        {
-          "title": "This Overlooked Technology Stock Could Deliver Surprising Growth Through 2030",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/overlooked-technology-stock-could-deliver-180313265.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-03T18:03:13Z"
-        },
-        {
-          "title": "Oil And Natural Gas (NSEI:ONGC) Stock Fair Value Edges Lower On Mixed Analyst Views",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/oil-natural-gas-nsei-ongc-232246901.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-02T23:22:46Z"
-        }
-      ]
-    },
-    {
       "symbol": "CEVA",
       "name": "CEVA",
-      "price": 27.5,
+      "price": 27.47,
       "previous_close": 25.78,
-      "change_pct": 6.67,
+      "change_pct": 6.56,
       "market_cap": 783644197.1918755,
       "headlines": [
         {
@@ -401,8 +375,8 @@
     {
       "symbol": "DRAM",
       "name": "Roundhill Memory ETF",
-      "price": 44.24,
-      "change_pct": 6.85,
+      "price": 44.35,
+      "change_pct": 7.13,
       "holdings": [
         {
           "symbol": "MU",
@@ -491,8 +465,8 @@
   "etf": {
     "symbol": "DRAM",
     "name": "Roundhill Memory ETF",
-    "price": 44.24,
-    "change_pct": 6.85,
+    "price": 44.35,
+    "change_pct": 7.13,
     "holdings": [
       {
         "symbol": "MU",
@@ -580,18 +554,18 @@
   "tape": [
     {
       "label": "SPX",
-      "price": 7196.82,
+      "price": 7196.6,
       "change_pct": 3.19
     },
     {
       "label": "BTC",
-      "price": 46079.67,
-      "change_pct": 4.75
+      "price": 46150.3,
+      "change_pct": 4.91
     },
     {
       "label": "Gold",
-      "price": 3723.5,
-      "change_pct": 2.33
+      "price": 3725.1,
+      "change_pct": 2.37
     },
     {
       "label": "Nasdaq100",

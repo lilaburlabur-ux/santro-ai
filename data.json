@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-17T13:15:44+00:00",
-  "as_of_local": "2026-12-17 13:15:44 UTC",
+  "as_of_utc": "2026-12-17T13:21:05+00:00",
+  "as_of_local": "2026-12-17 13:21:05 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "SYNA"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -209,6 +211,12 @@
       "market_cap": 168214707183.8379,
       "headlines": [
         {
+          "title": "Qualcomm Is Caught Between Patent Cash and a Smartphone Slump. Buy, Sell, or Hold the Stock?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-caught-between-patent-cash-130409683.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-17T13:04:09Z"
+        },
+        {
           "title": "Qualcomm (QCOM) Completed AiMotive Acquisition For Snapdragon Ride Integration",
           "url": "https://finance.yahoo.com/technology/ai/articles/qualcomm-qcom-completed-aimotive-acquisition-001739009.html",
           "publisher": "Simply Wall St.",
@@ -219,12 +227,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/apple-commits-8-5-billion-204430292.html",
           "publisher": "TIKR",
           "published": "2026-12-16T20:44:30Z"
-        },
-        {
-          "title": "Qualcomm Could Be the Sleeper AI Winner Nobody Saw Coming",
-          "url": "https://finance.yahoo.com/technology/ai/articles/qualcomm-could-sleeper-ai-winner-180648903.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-16T18:06:48Z"
         }
       ]
     },
@@ -341,34 +343,6 @@
       ]
     },
     {
-      "symbol": "SYNA",
-      "name": "Synaptics",
-      "price": 117.0,
-      "previous_close": 116.57,
-      "change_pct": 0.37,
-      "market_cap": 4648236372.0,
-      "headlines": [
-        {
-          "title": "onsemi Sees AI Data Center Revenue Doubling in 2027 as Industrial Demand Improves",
-          "url": "https://finance.yahoo.com/technology/ai/articles/onsemi-sees-ai-data-center-131314669.html",
-          "publisher": "MarketBeat",
-          "published": "2026-12-09T13:13:14Z"
-        },
-        {
-          "title": "This Overlooked Technology Stock Could Deliver Surprising Growth Through 2030",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/overlooked-technology-stock-could-deliver-180313265.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-03T18:03:13Z"
-        },
-        {
-          "title": "Oil And Natural Gas (NSEI:ONGC) Stock Fair Value Edges Lower On Mixed Analyst Views",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/oil-natural-gas-nsei-ongc-232246901.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-02T23:22:46Z"
-        }
-      ]
-    },
-    {
       "symbol": "CEVA",
       "name": "CEVA",
       "price": 25.78,
@@ -472,8 +446,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 5.83,
+          "price": 317.5,
           "currency": "TWD"
         },
         {
@@ -562,8 +536,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 5.83,
+        "price": 317.5,
         "currency": "TWD"
       },
       {
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 45544.5,
+      "price": 45547.11,
       "change_pct": 3.54
     },
     {
       "label": "Gold",
-      "price": 3710.0,
-      "change_pct": 1.96
+      "price": 3713.0,
+      "change_pct": 2.04
     },
     {
       "label": "Nasdaq100",

@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-17T06:45:48+00:00",
-  "as_of_local": "2026-12-17 06:45:48 UTC",
+  "as_of_utc": "2026-12-17T07:00:50+00:00",
+  "as_of_local": "2026-12-17 07:00:50 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "MU"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -47,16 +49,16 @@
           "published": "2026-12-16T15:07:15Z"
         },
         {
+          "title": "Nvidia chip deal beneficiaries: TSMC, SK Hynix and memory suppliers",
+          "url": "https://finance.yahoo.com/technology/articles/nvidia-chip-deal-beneficiaries-tsmc-055158994.html",
+          "publisher": "Investing.com",
+          "published": "2026-12-17T05:51:58Z"
+        },
+        {
           "title": "Asian shares advance, led by tech stocks after Wall Street rallies to its best day in weeks",
           "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-advance-led-tech-050624415.html",
           "publisher": "Associated Press",
           "published": "2026-12-17T05:06:24Z"
-        },
-        {
-          "title": "Elon Musk Went All In on Nvidia, But Now SpaceX Is Reportedly Developing an AI Chip With Broadcom",
-          "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-went-nvidia-now-014900571.html",
-          "publisher": "Benzinga",
-          "published": "2026-12-17T01:49:00Z"
         }
       ]
     },
@@ -85,34 +87,6 @@
           "url": "https://finance.yahoo.com/technology/articles/does-broadcom-avgo-truesource-security-031508873.html",
           "publisher": "Simply Wall St.",
           "published": "2026-12-17T03:15:08Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "price": 801.79,
-      "previous_close": 743.26,
-      "change_pct": 7.87,
-      "market_cap": 909978957882.7485,
-      "headlines": [
-        {
-          "title": "Micron stock surges on expanded deal with Apple ahead of highly anticipated earnings",
-          "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-surges-on-expanded-deal-with-apple-ahead-of-highly-anticipated-earnings-180652688.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-16T18:06:52Z"
-        },
-        {
-          "title": "What the latest VIX spike may be trying to tell investors",
-          "url": "https://finance.yahoo.com/video/what-the-latest-vix-spike-may-be-trying-to-tell-investors-175831474.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-16T17:58:31Z"
-        },
-        {
-          "title": "3 reasons Apple's $8.5 billion Micron deal is great news for Apple stock",
-          "url": "https://finance.yahoo.com/markets/article/3-reasons-apples-85-billion-micron-deal-is-great-news-for-apple-stock-172636622.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-16T17:26:36Z"
         }
       ]
     },
@@ -409,8 +383,8 @@
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": 7.87,
-          "price": 801.79,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -418,8 +392,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 4.0,
-          "price": 1223000.0,
+          "change_pct": 4.08,
+          "price": 1224000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +401,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 2.93,
-          "price": 179100.0,
+          "change_pct": 2.87,
+          "price": 179000.0,
           "currency": "KRW"
         },
         {
@@ -499,8 +473,8 @@
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": 7.87,
-        "price": 801.79,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -508,8 +482,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 4.0,
-        "price": 1223000.0,
+        "change_pct": 4.08,
+        "price": 1224000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +491,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 2.93,
-        "price": 179100.0,
+        "change_pct": 2.87,
+        "price": 179000.0,
         "currency": "KRW"
       },
       {
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 45173.87,
-      "change_pct": 2.12
+      "price": 45031.64,
+      "change_pct": 1.8
     },
     {
       "label": "Gold",
-      "price": 3703.2,
-      "change_pct": 1.77
+      "price": 3702.2,
+      "change_pct": 1.74
     },
     {
       "label": "Nasdaq100",

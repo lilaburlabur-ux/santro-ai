@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-17T02:28:30+00:00",
-  "as_of_local": "2026-12-17 02:28:30 UTC",
+  "as_of_utc": "2026-12-17T02:33:38+00:00",
+  "as_of_local": "2026-12-17 02:33:38 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "MRVL"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -155,6 +153,12 @@
       "market_cap": 285149758110.0464,
       "headlines": [
         {
+          "title": "US stocks rally, powered by tech shares",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-110731765.html",
+          "publisher": "Reuters",
+          "published": "2026-12-16T21:24:23Z"
+        },
+        {
           "title": "Tech Stocks Bounce Back",
           "url": "https://www.wsj.com/finance/currencies/tech-stocks-bounce-back-b99008c0?siteid=yhoof2&yptr=yahoo",
           "publisher": "The Wall Street Journal",
@@ -165,12 +169,6 @@
           "url": "https://finance.yahoo.com/markets/article/semiconductor-stocks-rise-after-china-says-trump-vows-to-cooperate-in-chip-sector-134537489.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-16T13:45:37Z"
-        },
-        {
-          "title": "Cantor Fitzgerald releases 'fact sheet' defending its deals ahead of Lutnick's testimony",
-          "url": "https://finance.yahoo.com/markets/article/cantor-fitzgerald-releases-fact-sheet-defending-its-deals-ahead-of-lutnicks-testimony-202808988.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-16T20:28:08Z"
         }
       ]
     },
@@ -227,6 +225,34 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/qualcomm-could-sleeper-ai-winner-180648903.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-16T18:06:48Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MRVL",
+      "name": "Marvell Technology",
+      "price": 159.15,
+      "previous_close": 149.16,
+      "change_pct": 6.7,
+      "market_cap": 143231493206.9702,
+      "headlines": [
+        {
+          "title": "Memory Card Launch Could Change The Case For Penguin Solutions Stock",
+          "url": "https://finance.yahoo.com/technology/ai/articles/memory-card-launch-could-change-232336713.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-16T23:23:36Z"
+        },
+        {
+          "title": "Lumentum Soars 8% With Marvell as China Says Trump Is \u201cWilling to Export More Chips\u201d",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-soars-8-marvell-china-230303548.html",
+          "publisher": "TIKR",
+          "published": "2026-12-16T23:03:03Z"
+        },
+        {
+          "title": "Nvidia, Micron, GE Vernova, Caterpillar, Jabil, Rocket Lab, and More Stocks That Explain Today\u2019s Market",
+          "url": "https://www.barrons.com/articles/stock-movers-399fd6c0?siteid=yhoof2&yptr=yahoo",
+          "publisher": "Barrons.com",
+          "published": "2026-12-16T21:33:00Z"
         }
       ]
     },
@@ -392,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 4.34,
-          "price": 1227000.0,
+          "change_pct": 4.25,
+          "price": 1226000.0,
           "currency": "KRW"
         },
         {
@@ -401,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 2.36,
-          "price": 178100.0,
+          "change_pct": 2.47,
+          "price": 178300.0,
           "currency": "KRW"
         },
         {
@@ -410,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 9.05,
-          "price": 9544.0,
+          "change_pct": 9.73,
+          "price": 9604.0,
           "currency": "JPY"
         },
         {
@@ -446,8 +472,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": 4.0,
-          "price": 312.0,
+          "change_pct": 3.5,
+          "price": 310.5,
           "currency": "TWD"
         },
         {
@@ -482,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 4.34,
-        "price": 1227000.0,
+        "change_pct": 4.25,
+        "price": 1226000.0,
         "currency": "KRW"
       },
       {
@@ -491,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 2.36,
-        "price": 178100.0,
+        "change_pct": 2.47,
+        "price": 178300.0,
         "currency": "KRW"
       },
       {
@@ -500,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 9.05,
-        "price": 9544.0,
+        "change_pct": 9.73,
+        "price": 9604.0,
         "currency": "JPY"
       },
       {
@@ -536,8 +562,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": 4.0,
-        "price": 312.0,
+        "change_pct": 3.5,
+        "price": 310.5,
         "currency": "TWD"
       },
       {
@@ -559,12 +585,12 @@
     },
     {
       "label": "BTC",
-      "price": 44798.78,
-      "change_pct": 1.28
+      "price": 44752.78,
+      "change_pct": 1.17
     },
     {
       "label": "Gold",
-      "price": 3698.7,
+      "price": 3699.0,
       "change_pct": -1.05
     },
     {

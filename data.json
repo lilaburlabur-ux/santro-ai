@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-17T23:06:20+00:00",
-  "as_of_local": "2026-12-17 23:06:20 UTC",
+  "as_of_utc": "2026-12-17T23:11:24+00:00",
+  "as_of_local": "2026-12-17 23:11:24 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -181,6 +181,12 @@
       "market_cap": 206082006530.76172,
       "headlines": [
         {
+          "title": "Stock Market Today, Dec. 17: Stocks Surge as Nvidia Jumps Nearly 12%. Is Wall Street's AI Sell-Off Over?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-17-225415656.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-17T22:54:15Z"
+        },
+        {
           "title": "Update: US Equity Indexes Jump as Semiconductor Mega-Caps Rally Amid Gains in Treasury Yields, Crude Oil",
           "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-jump-semiconductor-221258722.html",
           "publisher": "MT Newswires",
@@ -191,12 +197,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-soars-6-ai-rally-220445903.html",
           "publisher": "TIKR",
           "published": "2026-12-17T22:04:45Z"
-        },
-        {
-          "title": "Nebius Soars 10% as Anthropic\u2019s $17 Billion Chip Loan Talks Lift Neoclouds",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-soars-10-anthropic-17-220400731.html",
-          "publisher": "TIKR",
-          "published": "2026-12-17T22:04:00Z"
         }
       ]
     },
@@ -436,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 10.72,
-          "price": 9690.0,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "JPY"
         },
         {
@@ -526,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 10.72,
-        "price": 9690.0,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "JPY"
       },
       {
@@ -585,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 45531.99,
-      "change_pct": 3.51
+      "price": 45483.54,
+      "change_pct": 3.4
     },
     {
       "label": "Gold",

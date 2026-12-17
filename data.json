@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-17T14:18:29+00:00",
-  "as_of_local": "2026-12-17 14:18:29 UTC",
+  "as_of_utc": "2026-12-17T14:23:20+00:00",
+  "as_of_local": "2026-12-17 14:23:20 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AMD"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -119,6 +117,34 @@
       ]
     },
     {
+      "symbol": "AMD",
+      "name": "AMD",
+      "price": 454.45,
+      "previous_close": 415.79,
+      "change_pct": 9.3,
+      "market_cap": 752144569853.2871,
+      "headlines": [
+        {
+          "title": "Wall St set to rise at open as chip rally rolls on; Lutnick Nvidia testimony awaited",
+          "url": "https://finance.yahoo.com/news/wall-st-set-rise-open-135625127.html",
+          "publisher": "Reuters",
+          "published": "2026-12-17T13:56:25Z"
+        },
+        {
+          "title": "Nvidia and other chipmaker stocks gain as investors eye Lutnick hearing, Micron earnings",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-and-other-chipmaker-stocks-gain-as-investors-eye-lutnick-hearing-micron-earnings-133646597.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-17T13:36:46Z"
+        },
+        {
+          "title": "A $1.8 Billion Fund Bought These 3 Stocks Last Quarter",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/1-8-billion-fund-bought-132751208.html",
+          "publisher": "TIKR",
+          "published": "2026-12-17T13:27:51Z"
+        }
+      ]
+    },
+    {
       "symbol": "INTC",
       "name": "Intel",
       "price": 53.65,
@@ -134,7 +160,7 @@
         },
         {
           "title": "Apollo's $44B SpaceX deal and the 'anti-AI trade': Reed Rayman",
-          "url": "https://finance.yahoo.com/video/apollos-44b-spacex-deal-anti-110000618.html",
+          "url": "https://finance.yahoo.com/video/apollos-44b-spacex-deal-and-the-anti-ai-trade-reed-rayman-142214512.html",
           "publisher": "Yahoo Finance Video",
           "published": "2026-12-17T11:00:00Z"
         },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 45345.39,
-      "change_pct": 3.08
+      "price": 45219.03,
+      "change_pct": 2.8
     },
     {
       "label": "Gold",
-      "price": 3685.6,
-      "change_pct": 1.29
+      "price": 3687.9,
+      "change_pct": 1.35
     },
     {
       "label": "Nasdaq100",

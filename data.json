@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-18T12:02:05+00:00",
-  "as_of_local": "2026-12-18 12:02:05 UTC",
+  "as_of_utc": "2026-12-18T12:06:55+00:00",
+  "as_of_local": "2026-12-18 12:06:55 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "INTC"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -38,7 +40,7 @@
       "price": 389.05,
       "previous_close": 360.68,
       "change_pct": 7.87,
-      "market_cap": 1857180640706.4011,
+      "market_cap": 1861205922284.0017,
       "headlines": [
         {
           "title": "Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites",
@@ -141,34 +143,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/not-know-trump-commerce-chief-110435559.html",
           "publisher": "TIKR",
           "published": "2026-12-18T11:04:35Z"
-        }
-      ]
-    },
-    {
-      "symbol": "INTC",
-      "name": "Intel",
-      "price": 58.59,
-      "previous_close": 53.65,
-      "change_pct": 9.21,
-      "market_cap": 311405850811.00464,
-      "headlines": [
-        {
-          "title": "ASML Holding vs. Dell Technologies: Which AI-Driven Company Is Seeing Stronger Revenue Trends?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/asml-holding-vs-dell-technologies-115001523.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-18T11:50:01Z"
-        },
-        {
-          "title": "Nvidia vs. Broadcom vs. Micron: Which Is the Best Chip Stock to Buy for 2027?",
-          "url": "https://finance.yahoo.com/technology/articles/nvidia-vs-broadcom-vs-micron-114002617.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-18T11:40:02Z"
-        },
-        {
-          "title": "US stock futures dip as chip rally pauses; Micron, Nike slide after results",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-chip-105339330.html",
-          "publisher": "Reuters",
-          "published": "2026-12-18T10:53:39Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 44496.14,
-      "change_pct": -0.62
+      "price": 44463.85,
+      "change_pct": -0.69
     },
     {
       "label": "Gold",
-      "price": 3665.4,
-      "change_pct": -1.85
+      "price": 3669.0,
+      "change_pct": -1.76
     },
     {
       "label": "Nasdaq100",

@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-18T01:33:22+00:00",
-  "as_of_local": "2026-12-18 01:33:22 UTC",
+  "as_of_utc": "2026-12-18T01:48:31+00:00",
+  "as_of_local": "2026-12-18 01:48:31 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -69,6 +69,12 @@
       "market_cap": 1851933911967.58,
       "headlines": [
         {
+          "title": "Top 5 Debt Free Stocks to Buy for 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/top-5-debt-free-stocks-013508325.html",
+          "publisher": "Insider Monkey",
+          "published": "2026-12-18T01:35:08Z"
+        },
+        {
           "title": "Tech Stocks Gain Footing, Micron Earnings, Howard Lutnick's Senate Hearing",
           "url": "https://finance.yahoo.com/video/tech-stocks-gain-footing-micron-earnings-howard-lutnicks-senate-hearing-220924631.html",
           "publisher": "Yahoo Finance Video",
@@ -79,12 +85,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-taiwan-semiconductors-stock-worth-203001533.html",
           "publisher": "Motley Fool",
           "published": "2026-12-17T20:30:01Z"
-        },
-        {
-          "title": "Taiwan Semi Locks in on Texas County For $22.6 Billion Project",
-          "url": "https://finance.yahoo.com/technology/articles/taiwan-semi-locks-texas-county-193419816.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-17T19:34:19Z"
         }
       ]
     },
@@ -165,10 +165,10 @@
           "published": "2026-12-17T11:00:00Z"
         },
         {
-          "title": "Nvidia Sold $6.5 Billion of Intel Stock and Bought More SpaceX Stock. Here\u2019s Which One I\u2019d Buy.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-sold-6-5-billion-002601128.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-18T00:26:01Z"
+          "title": "Top 5 Debt Free Stocks to Buy for 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/top-5-debt-free-stocks-013508325.html",
+          "publisher": "Insider Monkey",
+          "published": "2026-12-18T01:35:08Z"
         }
       ]
     },
@@ -418,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 1.39,
-          "price": 1241000.0,
+          "change_pct": 0.25,
+          "price": 1227000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": -0.06,
-          "price": 178900.0,
+          "change_pct": -0.59,
+          "price": 177950.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 0.11,
-          "price": 9701.0,
+          "change_pct": -1.73,
+          "price": 9522.0,
           "currency": "JPY"
         },
         {
@@ -472,8 +472,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": -3.62,
-          "price": 306.0,
+          "change_pct": -4.57,
+          "price": 303.0,
           "currency": "TWD"
         },
         {
@@ -481,8 +481,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": -3.56,
-          "price": 108.5,
+          "change_pct": -4.89,
+          "price": 107.0,
           "currency": "TWD"
         }
       ]
@@ -508,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 1.39,
-        "price": 1241000.0,
+        "change_pct": 0.25,
+        "price": 1227000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": -0.06,
-        "price": 178900.0,
+        "change_pct": -0.59,
+        "price": 177950.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 0.11,
-        "price": 9701.0,
+        "change_pct": -1.73,
+        "price": 9522.0,
         "currency": "JPY"
       },
       {
@@ -562,8 +562,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": -3.62,
-        "price": 306.0,
+        "change_pct": -4.57,
+        "price": 303.0,
         "currency": "TWD"
       },
       {
@@ -571,8 +571,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": -3.56,
-        "price": 108.5,
+        "change_pct": -4.89,
+        "price": 107.0,
         "currency": "TWD"
       }
     ]
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 45396.14,
-      "change_pct": 3.2
+      "price": 45304.05,
+      "change_pct": 2.99
     },
     {
       "label": "Gold",
-      "price": 3723.1,
-      "change_pct": 2.32
+      "price": 3723.6,
+      "change_pct": 2.33
     },
     {
       "label": "Nasdaq100",

@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-18T21:42:07+00:00",
-  "as_of_local": "2026-12-18 21:42:07 UTC",
+  "as_of_utc": "2026-12-18T21:47:11+00:00",
+  "as_of_local": "2026-12-18 21:47:11 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "TSM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -12,6 +14,12 @@
       "change_pct": 2.5,
       "market_cap": 3389280029296.875,
       "headlines": [
+        {
+          "title": "Nvidia board talked to administration on Huang return day after removal: NYT",
+          "url": "https://finance.yahoo.com/video/nvidia-board-talked-to-administration-on-huang-return-day-after-removal-nyt-213710445.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-18T21:37:10Z"
+        },
         {
           "title": "Wall Street isn't buying Micron's earnings, Anthropic setting pace for AI model revenues",
           "url": "https://finance.yahoo.com/video/wall-street-isnt-buying-microns-earnings-anthropic-setting-pace-for-ai-model-revenues-183832070.html",
@@ -23,12 +31,6 @@
           "url": "https://finance.yahoo.com/technology/article/letter-raises-questions-about-when-nvidia-board-decided-to-bring-back-jensen-huang-as-ceo-report-181307711.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-18T18:13:07Z"
-        },
-        {
-          "title": "Nvidia reportedly upping chip compliance controls amid smuggling scandal",
-          "url": "https://finance.yahoo.com/technology/article/nvidia-reportedly-upping-chip-compliance-controls-amid-smuggling-scandal-152203156.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-18T15:22:03Z"
         }
       ]
     },
@@ -57,34 +59,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/explains-move-broadcom-stock-195051518.html",
           "publisher": "Trefis",
           "published": "2026-12-18T19:50:51Z"
-        }
-      ]
-    },
-    {
-      "symbol": "TSM",
-      "name": "Taiwan Semiconductor (TSMC)",
-      "price": 355.06,
-      "previous_close": 357.07,
-      "change_pct": -0.56,
-      "market_cap": 1841509088587.3525,
-      "headlines": [
-        {
-          "title": "Taiwan Semiconductor Manufacturing (TSM) Plans $23 Billion Texas Chip Campus With State Grants",
-          "url": "https://finance.yahoo.com/technology/articles/taiwan-semiconductor-manufacturing-tsm-plans-211042899.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-18T21:10:42Z"
-        },
-        {
-          "title": "Top Research Reports for TSMC, Berkshire Hathaway & AstraZeneca",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/top-research-reports-tsmc-berkshire-201500720.html",
-          "publisher": "Zacks",
-          "published": "2026-12-18T20:15:00Z"
-        },
-        {
-          "title": "America Is \u201cOn Track to Manufacture 40-50%\u201d of Its Advanced Chips, Says Trump\u2019s Commerce Chief. TSMC Is Footing $288 Billion",
-          "url": "https://finance.yahoo.com/technology/articles/america-track-manufacture-40-50-194102438.html",
-          "publisher": "TIKR",
-          "published": "2026-12-18T19:41:02Z"
         }
       ]
     },
@@ -436,8 +410,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 10.72,
-          "price": 9690.0,
+          "change_pct": -0.69,
+          "price": 9623.0,
           "currency": "JPY"
         },
         {
@@ -526,8 +500,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 10.72,
-        "price": 9690.0,
+        "change_pct": -0.69,
+        "price": 9623.0,
         "currency": "JPY"
       },
       {
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 45548.53,
-      "change_pct": 1.73
+      "price": 45683.02,
+      "change_pct": 2.03
     },
     {
       "label": "Gold",
-      "price": 3670.4,
-      "change_pct": -1.72
+      "price": 3672.0,
+      "change_pct": -1.68
     },
     {
       "label": "Nasdaq100",

@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-18T22:58:00+00:00",
+  "as_of": "2026-12-18T22:58:55+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -75,8 +75,8 @@
    "rank": 5,
    "ticker": "CRWD",
    "company": "Crowdstrike Holdings Inc",
-   "move_pct": 6.59,
-   "price": 257.0,
+   "move_pct": 6.7,
+   "price": 257.25,
    "volume": 25327680,
    "volume_vs_avg": "~2x",
    "heat_score": 49,
@@ -86,6 +86,38 @@
    "source_url": "https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures%3A-stock.html",
    "published": "2026-12-18T21:41:58+00:00",
    "sector": "Cybersecurity"
+  },
+  {
+   "rank": 6,
+   "ticker": "CSCO",
+   "company": "Cisco Systems Inc",
+   "move_pct": 4.61,
+   "price": 130.99,
+   "volume": 80802919,
+   "volume_vs_avg": "~3x",
+   "heat_score": 47,
+   "direction": "up",
+   "why": "How Investors Are Reacting To Cisco Stock AI Infrastructure Demand",
+   "catalyst_type": "momentum_narrative",
+   "source_url": "https://finance.yahoo.com/technology/ai/articles/investors-reacting-cisco-stock-ai-221001314.html",
+   "published": "2026-12-18T22:10:01+00:00",
+   "sector": "Chip Equipment & AI Hardware"
+  },
+  {
+   "rank": 7,
+   "ticker": "MU",
+   "company": "Micron Technology Inc",
+   "move_pct": -6.48,
+   "price": 804.12,
+   "volume": 69795882,
+   "volume_vs_avg": "~2x",
+   "heat_score": 46,
+   "direction": "down",
+   "why": "Why Goldman Sachs Upgraded Micron (MU) Despite a Lower Target",
+   "catalyst_type": "analyst_action",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/why-goldman-sachs-upgraded-micron-223733229.html",
+   "published": "2026-12-18T22:37:33+00:00",
+   "sector": "AI Chips & Compute"
   },
   {
    "rank": 6,

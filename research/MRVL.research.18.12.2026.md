@@ -4,8 +4,8 @@ Signed file: `MRVL.research.18.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $173.20 (2026-12-18, ~15-min delayed) |
-| Market cap | $155.87B |
+| Current price | $175.20 (2026-12-18, ~15-min delayed) |
+| Market cap | $157.68B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | High technical momentum, mixed fundamentals, value: fair-to-demanding, risk: high. |
@@ -15,11 +15,11 @@ Signed file: `MRVL.research.18.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | High | 1Y +112.35%; price -11.31% vs SMA200. |
-| Fresh setup quality | Poor / broken | -45.24% from 52w high — base needs to rebuild. |
+| Technical momentum | High | 1Y +114.80%; price -10.29% vs SMA200. |
+| Fresh setup quality | Poor / broken | -44.61% from 52w high — base needs to rebuild. |
 | Fundamental quality | Mixed | Profit margin 13.59%, revenue growth 52.10%. |
-| Value attractiveness | Fair-to-demanding | Forward P/E 20.01, EV/Sales 14.87. |
-| Risk level | High | Beta 2.40, ATR 7.2% of price, short float 4.79%. |
+| Value attractiveness | Fair-to-demanding | Forward P/E 20.25, EV/Sales 14.87. |
+| Risk level | High | Beta 2.40, ATR 7.1% of price, short float 4.79%. |
 
 **Bottom line:** High technical momentum, mixed fundamentals, value: fair-to-demanding, risk: high.
 
@@ -44,22 +44,22 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $173.20; 52w high $316.28 (-45.24%); 52w low $73.66 (+135.13%) |
-| Trend | -11.31% vs SMA200, -3.57% vs SMA50, +16.12% vs SMA20 |
-| Momentum | RSI(14) 56.7 (neutral) |
-| Volatility | ATR(14) 12.52 (~7.2% of price); beta 2.40 |
-| Setup perspective | -45.24% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $175.20; 52w high $316.28 (-44.61%); 52w low $73.66 (+137.85%) |
+| Trend | -10.29% vs SMA200, -2.47% vs SMA50, +17.38% vs SMA20 |
+| Momentum | RSI(14) 57.8 (neutral) |
+| Volatility | ATR(14) 12.52 (~7.1% of price); beta 2.40 |
+| Setup perspective | -44.61% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +16.3% |
-| Month | +19.0% |
-| Quarter | -32.7% |
-| Half Y | -43.7% |
-| 1Y | +112.3% |
-| YTD | +94.1% |
+| Week | +17.7% |
+| Month | +20.4% |
+| Quarter | -31.9% |
+| Half Y | -43.1% |
+| 1Y | +114.8% |
+| YTD | +96.3% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 | Revenue (ttm) | $10.53B | Revenue growth 52.10% y/y |
 | Profitability | Gross 52.53%, operating 18.00%, net 13.59% | ROA 4.73%, ROE 8.64% |
 | Balance sheet | Cash $3.92B, debt $5.30B | Current ratio 3.02, debt/equity 27.78 |
-| Valuation | P/E 108.25, forward P/E 20.01, P/S 14.80, P/B 7.98 | EV/Sales 14.87, EV/EBITDA 49.63 |
+| Valuation | P/E 109.50, forward P/E 20.25, P/S 14.97, P/B 8.07 | EV/Sales 14.87, EV/EBITDA 49.63 |
 | Growth expectations | Earnings growth -65.90%, EPS q/q -63.50% | Analyst mean target $254.86 (38 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,8 +95,8 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 | Van Eck Associates Corporation | 13,574,478 | 1.55% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Valuation risk:** Forward P/E 20.01, EV/Sales 14.87. Multiple compression is the main downside if growth disappoints.
-- **Volatility risk:** Beta 2.40, ATR 7.2% of price, short float 4.79%. Size positions accordingly.
+- **Valuation risk:** Forward P/E 20.25, EV/Sales 14.87. Multiple compression is the main downside if growth disappoints.
+- **Volatility risk:** Beta 2.40, ATR 7.1% of price, short float 4.79%. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
@@ -112,21 +112,21 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $173.20 | EV/Sales | 14.87 |
-| Market cap | $155.87B | EV/EBITDA | 49.63 |
+| Price | $175.20 | EV/Sales | 14.87 |
+| Market cap | $157.68B | EV/EBITDA | 49.63 |
 | Beta | 2.40 | Gross margin | 52.53% |
-| RSI(14) | 56.7 | Operating margin | 18.00% |
+| RSI(14) | 57.8 | Operating margin | 18.00% |
 | ATR(14) | 12.52 | Profit margin | 13.59% |
-| SMA20 dist | +16.12% | ROA | 4.73% |
-| SMA50 dist | -3.57% | ROE | 8.64% |
-| SMA200 dist | -11.31% | Revenue (ttm) | $10.53B |
+| SMA20 dist | +17.38% | ROA | 4.73% |
+| SMA50 dist | -2.47% | ROE | 8.64% |
+| SMA200 dist | -10.29% | Revenue (ttm) | $10.53B |
 | 52W high | $316.28 | Revenue growth y/y | 52.10% |
 | 52W low | $73.66 | Inst. ownership | 80.72% |
-| P/E (ttm) | 108.25 | Insider ownership | 0.50% |
-| Forward P/E | 20.01 | Short float | 4.79% |
+| P/E (ttm) | 109.50 | Insider ownership | 0.50% |
+| Forward P/E | 20.25 | Short float | 4.79% |
 | PEG (trailing) | — | Avg volume | 26,357,219 |
-| P/S | 14.80 | Employees | 7,480 |
-| P/B | 7.98 | Analyst rec (1=buy..5=sell) | 1.4 |
+| P/S | 14.97 | Employees | 7,480 |
+| P/B | 8.07 | Analyst rec (1=buy..5=sell) | 1.4 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

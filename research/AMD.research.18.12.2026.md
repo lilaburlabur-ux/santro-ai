@@ -4,8 +4,8 @@ Signed file: `AMD.research.18.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $510.95 (2026-12-18, ~15-min delayed) |
-| Market cap | $845.66B |
+| Current price | $512.84 (2026-12-18, ~15-min delayed) |
+| Market cap | $848.78B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | High technical momentum, strong fundamentals, value: fair-to-demanding, risk: high. |
@@ -15,11 +15,11 @@ Signed file: `AMD.research.18.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | High | 1Y +157.91%; price +12.96% vs SMA200. |
-| Fresh setup quality | Moderate / wait | -21.32% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | High | 1Y +158.87%; price +13.37% vs SMA200. |
+| Fresh setup quality | Moderate / wait | -21.03% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Strong | Profit margin 16.77%, revenue growth 44.70%. |
-| Value attractiveness | Fair-to-demanding | Forward P/E 29.02, EV/Sales 18.16. |
-| Risk level | High | Beta 2.57, ATR 7.2% of price, short float 2.73%. |
+| Value attractiveness | Fair-to-demanding | Forward P/E 29.13, EV/Sales 18.16. |
+| Risk level | High | Beta 2.57, ATR 7.1% of price, short float 2.73%. |
 
 **Bottom line:** High technical momentum, strong fundamentals, value: fair-to-demanding, risk: high.
 
@@ -44,22 +44,22 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $510.95; 52w high $649.42 (-21.32%); 52w low $190.95 (+167.58%) |
-| Trend | +12.96% vs SMA200, +3.43% vs SMA50, +15.83% vs SMA20 |
-| Momentum | RSI(14) 57.4 (neutral) |
-| Volatility | ATR(14) 36.65 (~7.2% of price); beta 2.57 |
-| Setup perspective | -21.32% from 52w high; no clean fresh pivot by default. |
+| Price vs 52-week range | Close $512.84; 52w high $649.42 (-21.03%); 52w low $190.95 (+168.57%) |
+| Trend | +13.37% vs SMA200, +3.81% vs SMA50, +16.23% vs SMA20 |
+| Momentum | RSI(14) 57.6 (neutral) |
+| Volatility | ATR(14) 36.65 (~7.1% of price); beta 2.57 |
+| Setup perspective | -21.03% from 52w high; no clean fresh pivot by default. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +21.6% |
-| Month | -3.6% |
-| Quarter | -17.0% |
-| Half Y | -7.4% |
-| 1Y | +157.9% |
-| YTD | +128.6% |
+| Week | +22.0% |
+| Month | -3.3% |
+| Quarter | -16.7% |
+| Half Y | -7.0% |
+| 1Y | +158.9% |
+| YTD | +129.5% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 | Revenue (ttm) | $45.44B | Revenue growth 44.70% y/y |
 | Profitability | Gross 56.00%, operating 17.82%, net 16.77% | ROA 5.90%, ROE 11.96% |
 | Balance sheet | Cash $15.78B, debt $9.21B | Current ratio 2.73, debt/equity 13.47 |
-| Valuation | P/E 109.18, forward P/E 29.02, P/S 18.61, P/B 12.25 | EV/Sales 18.16, EV/EBITDA 74.06 |
+| Valuation | P/E 109.58, forward P/E 29.13, P/S 18.68, P/B 12.30 | EV/Sales 18.16, EV/EBITDA 74.06 |
 | Growth expectations | Earnings growth 93.80%, EPS q/q 95.30% | Analyst mean target $643.13 (49 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,8 +95,8 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 | Morgan Stanley | 24,001,499 | 1.45% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Valuation risk:** Forward P/E 29.02, EV/Sales 18.16. Multiple compression is the main downside if growth disappoints.
-- **Volatility risk:** Beta 2.57, ATR 7.2% of price, short float 2.73%. Size positions accordingly.
+- **Valuation risk:** Forward P/E 29.13, EV/Sales 18.16. Multiple compression is the main downside if growth disappoints.
+- **Volatility risk:** Beta 2.57, ATR 7.1% of price, short float 2.73%. Size positions accordingly.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
 ### Setup checklist for your journal
@@ -111,21 +111,21 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $510.95 | EV/Sales | 18.16 |
-| Market cap | $845.66B | EV/EBITDA | 74.06 |
+| Price | $512.84 | EV/Sales | 18.16 |
+| Market cap | $848.78B | EV/EBITDA | 74.06 |
 | Beta | 2.57 | Gross margin | 56.00% |
-| RSI(14) | 57.4 | Operating margin | 17.82% |
+| RSI(14) | 57.6 | Operating margin | 17.82% |
 | ATR(14) | 36.65 | Profit margin | 16.77% |
-| SMA20 dist | +15.83% | ROA | 5.90% |
-| SMA50 dist | +3.43% | ROE | 11.96% |
-| SMA200 dist | +12.96% | Revenue (ttm) | $45.44B |
+| SMA20 dist | +16.23% | ROA | 5.90% |
+| SMA50 dist | +3.81% | ROE | 11.96% |
+| SMA200 dist | +13.37% | Revenue (ttm) | $45.44B |
 | 52W high | $649.42 | Revenue growth y/y | 44.70% |
 | 52W low | $190.95 | Inst. ownership | 75.32% |
-| P/E (ttm) | 109.18 | Insider ownership | 0.44% |
-| Forward P/E | 29.02 | Short float | 2.73% |
+| P/E (ttm) | 109.58 | Insider ownership | 0.44% |
+| Forward P/E | 29.13 | Short float | 2.73% |
 | PEG (trailing) | — | Avg volume | 30,353,104 |
-| P/S | 18.61 | Employees | 31,000 |
-| P/B | 12.25 | Analyst rec (1=buy..5=sell) | 1.3 |
+| P/S | 18.68 | Employees | 31,000 |
+| P/B | 12.30 | Analyst rec (1=buy..5=sell) | 1.3 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

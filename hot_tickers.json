@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-18T13:38:51+00:00",
+  "as_of": "2026-12-18T13:54:04+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -27,16 +27,16 @@
    "rank": 2,
    "ticker": "MU",
    "company": "Micron Technology Inc",
-   "move_pct": -6.28,
-   "price": 805.8,
+   "move_pct": -6.89,
+   "price": 800.6,
    "volume": 50559100,
    "volume_vs_avg": "~1.3x",
-   "heat_score": 43,
+   "heat_score": 46,
    "direction": "down",
-   "why": "Micron's Record Quarter Wasn't Enough",
+   "why": "Micron's monster quarter came with a nasty surprise for AI investors",
    "catalyst_type": "earnings",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/microns-record-quarter-wasnt-enough-132149720.html",
-   "published": "2026-12-18T13:21:49+00:00",
+   "source_url": "https://finance.yahoo.com/markets/stocks/article/microns-monster-quarter-came-with-a-nasty-surprise-for-ai-investors-133516135.html",
+   "published": "2026-12-18T13:35:16+00:00",
    "sector": "AI Chips & Compute"
   }
  ]

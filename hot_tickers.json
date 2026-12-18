@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-18T14:15:14+00:00",
+  "as_of": "2026-12-18T14:30:08+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -9,34 +9,18 @@
  "hot_tickers": [
   {
    "rank": 1,
-   "ticker": "CEVA",
-   "company": "Ceva Inc",
-   "move_pct": -8.99,
-   "price": 25.0,
-   "volume": 367300,
-   "volume_vs_avg": "~0.7x",
-   "heat_score": 60,
-   "direction": "down",
-   "why": "Ceva-Waves UWB Wins OFweek 2026 AIoT Core Technology Breakthrough Award",
-   "catalyst_type": "contract_win",
-   "source_url": "https://finance.yahoo.com/technology/ai/articles/ceva-waves-uwb-wins-ofweek-120000695.html",
-   "published": "2026-12-18T12:00:00+00:00",
-   "sector": "AI Chips & Compute"
-  },
-  {
-   "rank": 2,
    "ticker": "MU",
    "company": "Micron Technology Inc",
-   "move_pct": -6.49,
-   "price": 804.0,
+   "move_pct": -7.16,
+   "price": 798.28,
    "volume": 50559100,
    "volume_vs_avg": "~1.3x",
-   "heat_score": 44,
+   "heat_score": 47,
    "direction": "down",
-   "why": "Micron's disappointing guidance drags down Nvidia, Sandisk, and other chip stocks",
+   "why": "Stock market today: Dow, S&P 500, Nasdaq futures mixed after Micron earnings",
    "catalyst_type": "earnings",
-   "source_url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-as-micron-guidance-dissapoints-135518820.html",
-   "published": "2026-12-18T13:55:18+00:00",
+   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+   "published": "2026-12-18T14:13:21+00:00",
    "sector": "AI Chips & Compute"
   }
  ]

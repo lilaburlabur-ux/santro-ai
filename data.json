@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-18T14:04:26+00:00",
-  "as_of_local": "2026-12-18 14:04:26 UTC",
+  "as_of_utc": "2026-12-18T14:09:20+00:00",
+  "as_of_local": "2026-12-18 14:09:20 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "NXPI"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -97,6 +99,12 @@
       "market_cap": 975827868889.6943,
       "headlines": [
         {
+          "title": "Are memory price agreements weighing down Micron in the long run?",
+          "url": "https://finance.yahoo.com/video/are-memory-price-agreements-weighing-down-micron-in-the-long-run-135930946.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-18T13:59:30Z"
+        },
+        {
           "title": "Micron's disappointing guidance drags down Nvidia, Sandisk, and other chip stocks",
           "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-as-micron-guidance-dissapoints-135518820.html",
           "publisher": "Yahoo Finance",
@@ -107,12 +115,6 @@
           "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-18T09:15:24Z"
-        },
-        {
-          "title": "Micron stock slides as weak sales outlook overshadows Q1 earnings beat",
-          "url": "https://finance.yahoo.com/video/micron-stock-slides-as-weak-sales-outlook-overshadows-q1-earnings-beat-134756242.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-18T13:47:11Z"
         }
       ]
     },
@@ -253,34 +255,6 @@
           "url": "https://www.barrons.com/articles/stock-movers-3e361d68?siteid=yhoof2&yptr=yahoo",
           "publisher": "Barrons.com",
           "published": "2026-12-18T12:18:00Z"
-        }
-      ]
-    },
-    {
-      "symbol": "NXPI",
-      "name": "NXP Semiconductors",
-      "price": 272.76,
-      "previous_close": 252.66,
-      "change_pct": 7.96,
-      "market_cap": 68749975468.33496,
-      "headlines": [
-        {
-          "title": "Arm Holdings (ARM) Backs Open Source AI Hardware Standard For Robotics",
-          "url": "https://finance.yahoo.com/technology/ai/articles/arm-holdings-arm-backs-open-231629441.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-17T23:16:29Z"
-        },
-        {
-          "title": "Can TXN's Robotics & Energy Exposure Fuel Industrial Revenue Growth?",
-          "url": "https://finance.yahoo.com/technology/articles/txns-robotics-energy-exposure-fuel-154800416.html",
-          "publisher": "Zacks",
-          "published": "2026-12-17T15:48:00Z"
-        },
-        {
-          "title": "Roth bullish on NXP Semiconductors, sees 20% annual EPS growth to 2028",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/roth-bullish-nxp-semiconductors-sees-151310394.html",
-          "publisher": "Investing.com",
-          "published": "2026-12-17T15:13:10Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 43956.89,
-      "change_pct": -1.82
+      "price": 43973.45,
+      "change_pct": -1.78
     },
     {
       "label": "Gold",
-      "price": 3659.0,
-      "change_pct": -2.02
+      "price": 3657.5,
+      "change_pct": -2.06
     },
     {
       "label": "Nasdaq100",

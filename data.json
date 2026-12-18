@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-18T02:05:10+00:00",
-  "as_of_local": "2026-12-18 02:05:10 UTC",
+  "as_of_utc": "2026-12-18T02:20:18+00:00",
+  "as_of_local": "2026-12-18 02:20:18 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "MU"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -87,6 +85,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-taiwan-semiconductors-stock-worth-203001533.html",
           "publisher": "Motley Fool",
           "published": "2026-12-17T20:30:01Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "price": 801.79,
+      "previous_close": 743.26,
+      "change_pct": 7.87,
+      "market_cap": 975827871660.5299,
+      "headlines": [
+        {
+          "title": "Tech Stocks Gain Footing, Micron Earnings, Howard Lutnick's Senate Hearing",
+          "url": "https://finance.yahoo.com/video/tech-stocks-gain-footing-micron-earnings-howard-lutnicks-senate-hearing-220924631.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-17T22:09:24Z"
+        },
+        {
+          "title": "Micron earnings: What they reveal about the AI boom",
+          "url": "https://finance.yahoo.com/video/micron-earnings-what-they-reveal-about-the-ai-boom-213443400.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-17T21:34:43Z"
+        },
+        {
+          "title": "Micron stock falls despite handily topping estimates amid high expectations",
+          "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-falls-despite-handily-topping-estimates-amid-high-expectations-212103405.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-17T21:21:03Z"
         }
       ]
     },
@@ -383,8 +409,8 @@
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 7.87,
+          "price": 801.79,
           "currency": "USD"
         },
         {
@@ -392,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 0.74,
-          "price": 1233000.0,
+          "change_pct": 0.57,
+          "price": 1231000.0,
           "currency": "KRW"
         },
         {
@@ -401,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": -0.06,
-          "price": 178900.0,
+          "change_pct": -0.17,
+          "price": 178700.0,
           "currency": "KRW"
         },
         {
@@ -410,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -2.08,
-          "price": 9488.0,
+          "change_pct": -2.44,
+          "price": 9454.0,
           "currency": "JPY"
         },
         {
@@ -446,8 +472,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": -2.68,
-          "price": 309.0,
+          "change_pct": -2.83,
+          "price": 308.5,
           "currency": "TWD"
         },
         {
@@ -455,8 +481,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": -4.44,
-          "price": 107.5,
+          "change_pct": -4.0,
+          "price": 108.0,
           "currency": "TWD"
         }
       ]
@@ -473,8 +499,8 @@
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 7.87,
+        "price": 801.79,
         "currency": "USD"
       },
       {
@@ -482,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 0.74,
-        "price": 1233000.0,
+        "change_pct": 0.57,
+        "price": 1231000.0,
         "currency": "KRW"
       },
       {
@@ -491,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": -0.06,
-        "price": 178900.0,
+        "change_pct": -0.17,
+        "price": 178700.0,
         "currency": "KRW"
       },
       {
@@ -500,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -2.08,
-        "price": 9488.0,
+        "change_pct": -2.44,
+        "price": 9454.0,
         "currency": "JPY"
       },
       {
@@ -536,8 +562,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": -2.68,
-        "price": 309.0,
+        "change_pct": -2.83,
+        "price": 308.5,
         "currency": "TWD"
       },
       {
@@ -545,8 +571,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": -4.44,
-        "price": 107.5,
+        "change_pct": -4.0,
+        "price": 108.0,
         "currency": "TWD"
       }
     ]
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 45060.16,
-      "change_pct": 2.44
+      "price": 44764.16,
+      "change_pct": 1.76
     },
     {
       "label": "Gold",
-      "price": 3724.6,
-      "change_pct": 2.36
+      "price": 3720.7,
+      "change_pct": 2.25
     },
     {
       "label": "Nasdaq100",

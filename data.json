@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-18T23:14:13+00:00",
-  "as_of_local": "2026-12-18 23:14:13 UTC",
+  "as_of_utc": "2026-12-18T23:18:56+00:00",
+  "as_of_local": "2026-12-18 23:18:56 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "NXPI"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -253,34 +255,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/top-research-reports-tsmc-berkshire-201500720.html",
           "publisher": "Zacks",
           "published": "2026-12-18T20:15:00Z"
-        }
-      ]
-    },
-    {
-      "symbol": "NXPI",
-      "name": "NXP Semiconductors",
-      "price": 273.59,
-      "previous_close": 272.76,
-      "change_pct": 0.3,
-      "market_cap": 68959176063.87439,
-      "headlines": [
-        {
-          "title": "Can STM's New Lumiere and Almae Deal Strengthen Its Market Position?",
-          "url": "https://finance.yahoo.com/technology/articles/stms-lumiere-almae-deal-strengthen-135300455.html",
-          "publisher": "Zacks",
-          "published": "2026-12-18T13:53:00Z"
-        },
-        {
-          "title": "Arm Holdings (ARM) Backs Open Source AI Hardware Standard For Robotics",
-          "url": "https://finance.yahoo.com/technology/ai/articles/arm-holdings-arm-backs-open-231629441.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-17T23:16:29Z"
-        },
-        {
-          "title": "Can TXN's Robotics & Energy Exposure Fuel Industrial Revenue Growth?",
-          "url": "https://finance.yahoo.com/technology/articles/txns-robotics-energy-exposure-fuel-154800416.html",
-          "publisher": "Zacks",
-          "published": "2026-12-17T15:48:00Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 45692.78,
-      "change_pct": 2.06
+      "price": 45651.7,
+      "change_pct": 1.96
     },
     {
       "label": "Gold",

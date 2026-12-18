@@ -36,10 +36,10 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 
 | Headline | Source | Date |
 |---|---|---|
+| Wells Fargo Names 8 Semiconductor “Top Picks” for 2027, Expects 42% Industry Growth | TipRanks | 2026-12-18 |
 | Broadcom vs. SK hynix: Two AI Powerhouses, but One Looks Like a Bargain for 2027 | Motley Fool | 2026-12-18 |
 | What Explains The Move In Broadcom Stock? | Trefis | 2026-12-18 |
 | Nvidia “Has Now Been Removed From the Broader Semi-Trade,” per Ted Mortonson. Its Troubles Won’t Sink Broadcom and AMD | TIKR | 2026-12-18 |
-| Broadcom CEO Delivers Fresh Challenge to Nvidia as Custom AI Chips Gain Ground | GuruFocus.com | 2026-12-18 |
 
 ## 3. Technical Analysis
 | Technical item | Read |

@@ -36,10 +36,10 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 
 | Headline | Source | Date |
 |---|---|---|
+| Wells Fargo Names 8 Semiconductor “Top Picks” for 2027, Expects 42% Industry Growth | TipRanks | 2026-12-18 |
 | “22% of Communist Chinese Compute Is Our Chips,” Says Sen. Ricketts. Nvidia’s Export Fight Just Got Harder | TIKR | 2026-12-18 |
 | GOP Lawmakers Thinking About Lutnick Replacement, Says Allen | Bloomberg | 2026-12-18 |
 | Wall Street isn't buying Micron's earnings, Anthropic setting pace for AI model revenues | Yahoo Finance Video | 2026-12-18 |
-| Nvidia “Has Now Been Removed From the Broader Semi-Trade,” per Ted Mortonson. Its Troubles Won’t Sink Broadcom and AMD | TIKR | 2026-12-18 |
 
 ## 3. Technical Analysis
 | Technical item | Read |

@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-18T12:57:39+00:00",
-  "as_of_local": "2026-12-18 12:57:39 UTC",
+  "as_of_utc": "2026-12-18T13:03:00+00:00",
+  "as_of_local": "2026-12-18 13:03:00 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "MU"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -49,16 +47,16 @@
           "published": "2026-12-17T13:36:46Z"
         },
         {
-          "title": "S&P 500, Nasdaq futures muted after chip-led rally; Micron, Nike slide",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-chip-105339330.html",
-          "publisher": "Reuters",
-          "published": "2026-12-18T12:38:14Z"
-        },
-        {
           "title": "Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys",
           "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-nvidia-palantir-micron-earnings/?src=A00220&yptr=yahoo",
           "publisher": "Investor's Business Daily",
-          "published": "2026-12-18T12:35:11Z"
+          "published": "2026-12-18T12:58:37Z"
+        },
+        {
+          "title": "Big Tech Relief Rallies Inside a Selloff Usually Go One of Two Ways",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/big-tech-relief-rallies-inside-124847095.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-18T12:48:47Z"
         }
       ]
     },
@@ -87,6 +85,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-citi-sees-anthropic-070943721.html",
           "publisher": "TIKR",
           "published": "2026-12-18T07:09:43Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "price": 859.81,
+      "previous_close": 801.79,
+      "change_pct": 7.24,
+      "market_cap": 975827868889.6943,
+      "headlines": [
+        {
+          "title": "Stock market today: Dow, S&P 500, Nasdaq futures mixed after Micron earnings",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-18T09:15:24Z"
+        },
+        {
+          "title": "Chip stocks' blistering $1.6 trillion rally has a dot-com echo \u2014 here's what history says comes next: Chart of the Day",
+          "url": "https://finance.yahoo.com/technology/article/chip-stocks-blistering-16-trillion-rally-has-a-dot-com-echo--heres-what-history-says-comes-next-chart-of-the-day-110000159.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-18T11:00:00Z"
+        },
+        {
+          "title": "Micron stock falls despite handily topping estimates amid high expectations",
+          "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-falls-despite-handily-topping-estimates-amid-high-expectations-212103405.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-17T21:21:03Z"
         }
       ]
     },
@@ -383,8 +409,8 @@
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 7.24,
+          "price": 859.81,
           "currency": "USD"
         },
         {
@@ -473,8 +499,8 @@
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 7.24,
+        "price": 859.81,
         "currency": "USD"
       },
       {
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 44278.04,
-      "change_pct": -1.1
+      "price": 44276.59,
+      "change_pct": -1.11
     },
     {
       "label": "Gold",
-      "price": 3674.8,
-      "change_pct": -1.6
+      "price": 3675.6,
+      "change_pct": -1.58
     },
     {
       "label": "Nasdaq100",

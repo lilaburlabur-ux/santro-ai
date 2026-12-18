@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-18T23:45:27+00:00",
-  "as_of_local": "2026-12-18 23:45:27 UTC",
+  "as_of_utc": "2026-12-18T23:48:32+00:00",
+  "as_of_local": "2026-12-18 23:48:32 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AMD"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -113,34 +115,6 @@
           "url": "https://finance.yahoo.com/video/wall-street-isnt-buying-microns-earnings-anthropic-setting-pace-for-ai-model-revenues-183832070.html",
           "publisher": "Yahoo Finance Video",
           "published": "2026-12-18T18:38:32Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AMD",
-      "name": "AMD",
-      "price": 512.84,
-      "previous_close": 507.18,
-      "change_pct": 1.12,
-      "market_cap": 848783872904.8818,
-      "headlines": [
-        {
-          "title": "Nvidia\u2019s Pricing Power Is \u201cShrinking Before Our Eyes,\u201d Investors Expect. AMD and Broadcom Get the Opening",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-pricing-power-shrinking-eyes-215022457.html",
-          "publisher": "TIKR",
-          "published": "2026-12-18T21:50:22Z"
-        },
-        {
-          "title": "Wells Fargo Names 8 Semiconductor \u201cTop Picks\u201d for 2027, Expects 42% Industry Growth",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-names-8-semiconductor-211525851.html",
-          "publisher": "TipRanks",
-          "published": "2026-12-18T21:15:25Z"
-        },
-        {
-          "title": "\u201c22% of Communist Chinese Compute Is Our Chips,\u201d Says Sen. Ricketts. Nvidia\u2019s Export Fight Just Got Harder",
-          "url": "https://finance.yahoo.com/technology/ai/articles/22-communist-chinese-compute-chips-200517694.html",
-          "publisher": "TIKR",
-          "published": "2026-12-18T20:05:17Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 45786.03,
-      "change_pct": 2.26
+      "price": 45749.23,
+      "change_pct": 2.18
     },
     {
       "label": "Gold",

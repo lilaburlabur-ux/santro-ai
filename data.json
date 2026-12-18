@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-18T21:22:54+00:00",
-  "as_of_local": "2026-12-18 21:22:54 UTC",
+  "as_of_utc": "2026-12-18T21:26:53+00:00",
+  "as_of_local": "2026-12-18 21:26:53 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "TSM"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -71,6 +69,12 @@
       "market_cap": 1841509088587.3525,
       "headlines": [
         {
+          "title": "Taiwan Semiconductor Manufacturing (TSM) Plans $23 Billion Texas Chip Campus With State Grants",
+          "url": "https://finance.yahoo.com/technology/articles/taiwan-semiconductor-manufacturing-tsm-plans-211042899.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-18T21:10:42Z"
+        },
+        {
           "title": "Top Research Reports for TSMC, Berkshire Hathaway & AstraZeneca",
           "url": "https://finance.yahoo.com/markets/stocks/articles/top-research-reports-tsmc-berkshire-201500720.html",
           "publisher": "Zacks",
@@ -81,12 +85,6 @@
           "url": "https://finance.yahoo.com/technology/articles/america-track-manufacture-40-50-194102438.html",
           "publisher": "TIKR",
           "published": "2026-12-18T19:41:02Z"
-        },
-        {
-          "title": "Opinion: A Watched AI Bubble \u201cNever Pops.\u201d All the Worry May Keep Nvidia and Microsoft Afloat",
-          "url": "https://finance.yahoo.com/technology/ai/articles/opinion-watched-ai-bubble-never-184733410.html",
-          "publisher": "TIKR",
-          "published": "2026-12-18T18:47:33Z"
         }
       ]
     },
@@ -587,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 45567.12,
-      "change_pct": 1.77
+      "price": 45500.0,
+      "change_pct": 1.62
     },
     {
       "label": "Gold",
-      "price": 3670.8,
-      "change_pct": -1.71
+      "price": 3670.2,
+      "change_pct": -1.72
     },
     {
       "label": "Nasdaq100",

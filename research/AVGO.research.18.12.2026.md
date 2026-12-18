@@ -4,8 +4,8 @@ Signed file: `AVGO.research.18.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $390.16 (2026-12-18, ~15-min delayed) |
-| Market cap | $1.87T |
+| Current price | $389.55 (2026-12-18, ~15-min delayed) |
+| Market cap | $1.86T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Moderate technical momentum, strong fundamentals, value: reasonable, risk: elevated. |
@@ -15,10 +15,10 @@ Signed file: `AVGO.research.18.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Moderate | 1Y +20.56%; price +6.16% vs SMA200. |
-| Fresh setup quality | Moderate / wait | -18.71% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | Moderate | 1Y +20.37%; price +6.00% vs SMA200. |
+| Fresh setup quality | Moderate / wait | -18.83% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Strong | Profit margin 42.68%, revenue growth 96.70%. |
-| Value attractiveness | Reasonable | Forward P/E 12.71, EV/Sales 17.74. |
+| Value attractiveness | Reasonable | Forward P/E 12.70, EV/Sales 17.74. |
 | Risk level | Elevated | Beta 1.50, ATR 4.8% of price, short float 1.29%. |
 
 **Bottom line:** Moderate technical momentum, strong fundamentals, value: reasonable, risk: elevated.
@@ -44,22 +44,22 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $390.16; 52w high $479.94 (-18.71%); 52w low $291.53 (+33.83%) |
-| Trend | +6.16% vs SMA200, +16.55% vs SMA50, +17.34% vs SMA20 |
-| Momentum | RSI(14) 67.3 (neutral) |
+| Price vs 52-week range | Close $389.55; 52w high $479.94 (-18.83%); 52w low $291.53 (+33.62%) |
+| Trend | +6.00% vs SMA200, +16.37% vs SMA50, +17.17% vs SMA20 |
+| Momentum | RSI(14) 67.2 (neutral) |
 | Volatility | ATR(14) 18.81 (~4.8% of price); beta 1.50 |
-| Setup perspective | -18.71% from 52w high; no clean fresh pivot by default. |
+| Setup perspective | -18.83% from 52w high; no clean fresh pivot by default. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +11.2% |
-| Month | +10.2% |
-| Quarter | +7.6% |
-| Half Y | -0.3% |
-| 1Y | +20.6% |
-| YTD | +12.9% |
+| Week | +11.0% |
+| Month | +10.0% |
+| Quarter | +7.4% |
+| Half Y | -0.5% |
+| 1Y | +20.4% |
+| YTD | +12.7% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Revenue (ttm) | $106.53B | Revenue growth 96.70% y/y |
 | Profitability | Gross 74.15%, operating 51.74%, net 42.68% | ROA 18.41%, ROE 46.92% |
 | Balance sheet | Cash $29.61B, debt $58.38B | Current ratio 2.94, debt/equity 51.90 |
-| Valuation | P/E 41.68, forward P/E 12.71, P/S 17.52, P/B 16.58 | EV/Sales 17.74, EV/EBITDA 29.59 |
+| Valuation | P/E 41.62, forward P/E 12.70, P/S 17.49, P/B 16.55 | EV/Sales 17.74, EV/EBITDA 29.59 |
 | Growth expectations | Earnings growth 84.50%, EPS q/q 84.50% | Analyst mean target $502.07 (47 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -110,21 +110,21 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $390.16 | EV/Sales | 17.74 |
-| Market cap | $1.87T | EV/EBITDA | 29.59 |
+| Price | $389.55 | EV/Sales | 17.74 |
+| Market cap | $1.86T | EV/EBITDA | 29.59 |
 | Beta | 1.50 | Gross margin | 74.15% |
-| RSI(14) | 67.3 | Operating margin | 51.74% |
+| RSI(14) | 67.2 | Operating margin | 51.74% |
 | ATR(14) | 18.81 | Profit margin | 42.68% |
-| SMA20 dist | +17.34% | ROA | 18.41% |
-| SMA50 dist | +16.55% | ROE | 46.92% |
-| SMA200 dist | +6.16% | Revenue (ttm) | $106.53B |
+| SMA20 dist | +17.17% | ROA | 18.41% |
+| SMA50 dist | +16.37% | ROE | 46.92% |
+| SMA200 dist | +6.00% | Revenue (ttm) | $106.53B |
 | 52W high | $479.94 | Revenue growth y/y | 96.70% |
 | 52W low | $291.53 | Inst. ownership | 79.56% |
-| P/E (ttm) | 41.68 | Insider ownership | 1.96% |
-| Forward P/E | 12.71 | Short float | 1.29% |
+| P/E (ttm) | 41.62 | Insider ownership | 1.96% |
+| Forward P/E | 12.70 | Short float | 1.29% |
 | PEG (trailing) | — | Avg volume | 27,751,512 |
-| P/S | 17.52 | Employees | 31,000 |
-| P/B | 16.58 | Analyst rec (1=buy..5=sell) | 1.3 |
+| P/S | 17.49 | Employees | 31,000 |
+| P/B | 16.55 | Analyst rec (1=buy..5=sell) | 1.3 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

@@ -4,7 +4,7 @@ Signed file: `NVDA.research.18.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $139.91 (2026-12-18, ~15-min delayed) |
+| Current price | $139.99 (2026-12-18, ~15-min delayed) |
 | Market cap | $3.36T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
@@ -15,8 +15,8 @@ Signed file: `NVDA.research.18.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-29.48%) with negative half-year (-32.76%). |
-| Fresh setup quality | Poor / broken | -41.43% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-29.44%) with negative half-year (-32.72%). |
+| Fresh setup quality | Poor / broken | -41.39% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 62.53%, revenue growth 103.20%. |
 | Value attractiveness | Reasonable | Forward P/E 8.42, EV/Sales 9.03. |
 | Risk level | High | Beta 2.32, ATR 6.7% of price, short float 1.44%. |
@@ -44,20 +44,20 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $139.91; 52w high $238.86 (-41.43%); 52w low $119.22 (+17.35%) |
-| Trend | -29.48% vs SMA200, -19.54% vs SMA50, +0.48% vs SMA20 |
-| Momentum | RSI(14) 45.3 (neutral) |
+| Price vs 52-week range | Close $139.99; 52w high $238.86 (-41.39%); 52w low $119.22 (+17.43%) |
+| Trend | -29.44% vs SMA200, -19.49% vs SMA50, +0.54% vs SMA20 |
+| Momentum | RSI(14) 45.4 (neutral) |
 | Volatility | ATR(14) 9.33 (~6.7% of price); beta 2.32 |
-| Setup perspective | -41.43% from 52w high — base needs to rebuild. |
+| Setup perspective | -41.39% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +9.7% |
-| Month | -7.2% |
-| Quarter | -38.4% |
-| Half Y | -32.8% |
+| Week | +9.8% |
+| Month | -7.1% |
+| Quarter | -38.3% |
+| Half Y | -32.7% |
 | 1Y | -17.8% |
 | YTD | -25.6% |
 
@@ -68,7 +68,7 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 | Revenue (ttm) | $361.81B | Revenue growth 103.20% y/y |
 | Profitability | Gross 74.92%, operating 66.08%, net 62.53% | ROA 56.04%, ROE 117.36% |
 | Balance sheet | Cash $76.73B, debt $38.71B | Current ratio 4.08, debt/equity 14.52 |
-| Valuation | P/E 15.03, forward P/E 8.42, P/S 9.28, P/B 12.62 | EV/Sales 9.03, EV/EBITDA 13.44 |
+| Valuation | P/E 15.04, forward P/E 8.42, P/S 9.29, P/B 12.63 | EV/Sales 9.03, EV/EBITDA 13.44 |
 | Growth expectations | Earnings growth 107.70%, EPS q/q 104.60% | Analyst mean target $232.07 (58 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -111,21 +111,21 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $139.91 | EV/Sales | 9.03 |
+| Price | $139.99 | EV/Sales | 9.03 |
 | Market cap | $3.36T | EV/EBITDA | 13.44 |
 | Beta | 2.32 | Gross margin | 74.92% |
-| RSI(14) | 45.3 | Operating margin | 66.08% |
+| RSI(14) | 45.4 | Operating margin | 66.08% |
 | ATR(14) | 9.33 | Profit margin | 62.53% |
-| SMA20 dist | +0.48% | ROA | 56.04% |
-| SMA50 dist | -19.54% | ROE | 117.36% |
-| SMA200 dist | -29.48% | Revenue (ttm) | $361.81B |
+| SMA20 dist | +0.54% | ROA | 56.04% |
+| SMA50 dist | -19.49% | ROE | 117.36% |
+| SMA200 dist | -29.44% | Revenue (ttm) | $361.81B |
 | 52W high | $238.86 | Revenue growth y/y | 103.20% |
 | 52W low | $119.22 | Inst. ownership | 71.95% |
-| P/E (ttm) | 15.03 | Insider ownership | 4.05% |
+| P/E (ttm) | 15.04 | Insider ownership | 4.05% |
 | Forward P/E | 8.42 | Short float | 1.44% |
 | PEG (trailing) | — | Avg volume | 221,778,720 |
-| P/S | 9.28 | Employees | 42,000 |
-| P/B | 12.62 | Analyst rec (1=buy..5=sell) | 1.7 |
+| P/S | 9.29 | Employees | 42,000 |
+| P/B | 12.63 | Analyst rec (1=buy..5=sell) | 1.7 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

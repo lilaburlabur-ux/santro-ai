@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-18T11:15:49+00:00",
-  "as_of_local": "2026-12-18 11:15:49 UTC",
+  "as_of_utc": "2026-12-18T11:21:03+00:00",
+  "as_of_local": "2026-12-18 11:21:03 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "QCOM"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -199,6 +197,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-jump-semiconductor-221258722.html",
           "publisher": "MT Newswires",
           "published": "2026-12-17T22:12:58Z"
+        }
+      ]
+    },
+    {
+      "symbol": "QCOM",
+      "name": "Qualcomm",
+      "price": 168.01,
+      "previous_close": 157.21,
+      "change_pct": 6.87,
+      "market_cap": 179770694122.31445,
+      "headlines": [
+        {
+          "title": "Qualcomm Is the Real Loser in Apple\u2019s $8.5 Billion Micron Deal \u201cFor Its Own 5G Modems\u201d",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-real-loser-apple-8-104056648.html",
+          "publisher": "TIKR",
+          "published": "2026-12-18T10:40:56Z"
+        },
+        {
+          "title": "Chip Stocks Enter Bull Market \u2013 CRDO, LSCC, COHR, MRVL Lead Year-End Rebound",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/chip-stocks-enter-bull-market-055450731.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-18T05:54:50Z"
+        },
+        {
+          "title": "BlackBerry Sees New Growth Beyond Cars \u2013 CEO Says \u2018Stay Tuned\u2019 On Nvidia, Qualcomm-Led Opportunities",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/blackberry-sees-growth-beyond-cars-031140447.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-18T03:11:40Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 44543.73,
-      "change_pct": -0.51
+      "price": 44528.97,
+      "change_pct": -0.54
     },
     {
       "label": "Gold",
-      "price": 3670.9,
-      "change_pct": -1.71
+      "price": 3669.1,
+      "change_pct": -1.75
     },
     {
       "label": "Nasdaq100",

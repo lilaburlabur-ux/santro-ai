@@ -36,10 +36,10 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 
 | Headline | Source | Date |
 |---|---|---|
+| Markets close out a roller-coaster week as chip stocks rebound | Yahoo Finance Video | 2026-12-18 |
 | Stock market today: Dow, S&P 500, Nasdaq extend gains for third day, easing December losses | Yahoo Finance | 2026-12-18 |
 | Wall Street isn't buying Micron's earnings, Anthropic setting pace for AI model revenues | Yahoo Finance Video | 2026-12-18 |
 | Micron delivers monster earnings, but Wall Street isn't buying it | Yahoo Finance Video | 2026-12-18 |
-| Micron's monster quarter came with a nasty surprise for AI investors | Yahoo Finance | 2026-12-18 |
 
 ## 3. Technical Analysis
 | Technical item | Read |

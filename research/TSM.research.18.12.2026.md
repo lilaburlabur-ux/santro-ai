@@ -36,10 +36,10 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 
 | Headline | Source | Date |
 |---|---|---|
-| America Is “On Track to Manufacture 40-50%” of Its Advanced Chips, Says Trump’s Commerce Chief. TSMC Is Footing $288 Billion | TIKR | 2026-12-18 |
-| Opinion: A Watched AI Bubble “Never Pops.” All the Worry May Keep Nvidia and Microsoft Afloat | TIKR | 2026-12-18 |
-| Nvidia “Has Now Been Removed From the Broader Semi-Trade,” per Ted Mortonson. Its Troubles Won’t Sink Broadcom and AMD | TIKR | 2026-12-18 |
-| This Underappreciated Growth Stock Has a Potentially Massive Runway Through 2030 | 24/7 Wall St. | 2026-12-18 |
+| Anthropic market cap tops $2 trillion as stock soars to record high | Yahoo Finance | 2026-12-18 |
+| What Stands Out in TSMC’s (TSM) 63.5% Sales Jump | Insider Monkey | 2026-12-18 |
+| Nvidia’s Pricing Power Is “Shrinking Before Our Eyes,” Investors Expect. AMD and Broadcom Get the Opening | TIKR | 2026-12-18 |
+| Taiwan Semiconductor Manufacturing (TSM) Plans $23 Billion Texas Chip Campus With State Grants | Simply Wall St. | 2026-12-18 |
 
 ## 3. Technical Analysis
 | Technical item | Read |

@@ -36,10 +36,10 @@ Intel Corporation designs, develops, manufactures, markets, sells, and services 
 
 | Headline | Source | Date |
 |---|---|---|
+| What Intel (INTC) Told UBS About Server Chip Demand | Insider Monkey | 2026-12-18 |
+| Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market | Barrons.com | 2026-12-18 |
 | Cathie Wood’s ARK Trimmed Its Joby Stake in the Third Quarter. Now the Stock Is Rising 7% Alongside Archer, Though It’s Still Down 73% in 2026 | 24/7 Wall St. | 2026-12-18 |
 | America Is “On Track to Manufacture 40-50%” of Its Advanced Chips, Says Trump’s Commerce Chief. TSMC Is Footing $288 Billion | TIKR | 2026-12-18 |
-| Intel Stocks Fall 4.31% as GF Securities Cuts Target on PC Weakness | GuruFocus.com | 2026-12-18 |
-| Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market | Barrons.com | 2026-12-18 |
 
 ## 3. Technical Analysis
 | Technical item | Read |

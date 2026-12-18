@@ -18,7 +18,7 @@ Signed file: `AMD.research.18.12.2026`
 | Technical momentum | High | 1Y +158.87%; price +13.37% vs SMA200. |
 | Fresh setup quality | Moderate / wait | -21.03% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Strong | Profit margin 16.77%, revenue growth 44.70%. |
-| Value attractiveness | Fair-to-demanding | Forward P/E 29.13, EV/Sales 18.16. |
+| Value attractiveness | Fair-to-demanding | Forward P/E 29.07, EV/Sales 18.16. |
 | Risk level | High | Beta 2.57, ATR 7.1% of price, short float 2.73%. |
 
 **Bottom line:** High technical momentum, strong fundamentals, value: fair-to-demanding, risk: high.
@@ -36,10 +36,10 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 
 | Headline | Source | Date |
 |---|---|---|
+| Nvidia’s Pricing Power Is “Shrinking Before Our Eyes,” Investors Expect. AMD and Broadcom Get the Opening | TIKR | 2026-12-18 |
 | Wells Fargo Names 8 Semiconductor “Top Picks” for 2027, Expects 42% Industry Growth | TipRanks | 2026-12-18 |
 | “22% of Communist Chinese Compute Is Our Chips,” Says Sen. Ricketts. Nvidia’s Export Fight Just Got Harder | TIKR | 2026-12-18 |
 | GOP Lawmakers Thinking About Lutnick Replacement, Says Allen | Bloomberg | 2026-12-18 |
-| Wall Street isn't buying Micron's earnings, Anthropic setting pace for AI model revenues | Yahoo Finance Video | 2026-12-18 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
@@ -68,7 +68,7 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 | Revenue (ttm) | $45.44B | Revenue growth 44.70% y/y |
 | Profitability | Gross 56.00%, operating 17.82%, net 16.77% | ROA 5.90%, ROE 11.96% |
 | Balance sheet | Cash $15.78B, debt $9.21B | Current ratio 2.73, debt/equity 13.47 |
-| Valuation | P/E 109.58, forward P/E 29.13, P/S 18.68, P/B 12.30 | EV/Sales 18.16, EV/EBITDA 74.06 |
+| Valuation | P/E 109.58, forward P/E 29.07, P/S 18.68, P/B 12.30 | EV/Sales 18.16, EV/EBITDA 74.06 |
 | Growth expectations | Earnings growth 93.80%, EPS q/q 95.30% | Analyst mean target $643.13 (49 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 | Morgan Stanley | 24,001,499 | 1.45% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Valuation risk:** Forward P/E 29.13, EV/Sales 18.16. Multiple compression is the main downside if growth disappoints.
+- **Valuation risk:** Forward P/E 29.07, EV/Sales 18.16. Multiple compression is the main downside if growth disappoints.
 - **Volatility risk:** Beta 2.57, ATR 7.1% of price, short float 2.73%. Size positions accordingly.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
@@ -122,7 +122,7 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 | 52W high | $649.42 | Revenue growth y/y | 44.70% |
 | 52W low | $190.95 | Inst. ownership | 75.32% |
 | P/E (ttm) | 109.58 | Insider ownership | 0.44% |
-| Forward P/E | 29.13 | Short float | 2.73% |
+| Forward P/E | 29.07 | Short float | 2.73% |
 | PEG (trailing) | — | Avg volume | 30,353,104 |
 | P/S | 18.68 | Employees | 31,000 |
 | P/B | 12.30 | Analyst rec (1=buy..5=sell) | 1.3 |

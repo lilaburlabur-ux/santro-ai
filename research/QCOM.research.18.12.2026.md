@@ -36,8 +36,8 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 
 | Headline | Source | Date |
 |---|---|---|
-| Qualcomm Layoffs Are the Least of the Stock’s Worries | Barrons.com | 2026-12-18 |
 | Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market | Barrons.com | 2026-12-18 |
+| Qualcomm Layoffs Are the Least of the Stock’s Worries | Barrons.com | 2026-12-18 |
 | BlackBerry Soars 12% on Record QNX Quarter as CEO Sees “Compounding Waves of Growth” | TIKR | 2026-12-18 |
 | Better Dividend Stock for Retirees: Qualcomm vs. Home Depot | TIKR | 2026-12-18 |
 

@@ -36,10 +36,10 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 
 | Headline | Source | Date |
 |---|---|---|
+| Letter raises questions about when Nvidia board decided to bring back Jensen Huang as CEO | Yahoo Finance | 2026-12-18 |
+| Nvidia board talked to administration on Huang return day after removal: NYT | Yahoo Finance Video | 2026-12-18 |
 | Wall Street isn't buying Micron's earnings, Anthropic setting pace for AI model revenues | Yahoo Finance Video | 2026-12-18 |
-| Letter raises questions about when Nvidia board decided to bring back Jensen Huang as CEO: Report | Yahoo Finance | 2026-12-18 |
 | Nvidia reportedly upping chip compliance controls amid smuggling scandal | Yahoo Finance | 2026-12-18 |
-| Micron's disappointing guidance drags down Nvidia, Sandisk, and other chip stocks | Yahoo Finance | 2026-12-18 |
 
 ## 3. Technical Analysis
 | Technical item | Read |

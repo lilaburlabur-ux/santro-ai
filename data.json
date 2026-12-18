@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-18T04:43:23+00:00",
-  "as_of_local": "2026-12-18 04:43:23 UTC",
+  "as_of_utc": "2026-12-18T04:51:47+00:00",
+  "as_of_local": "2026-12-18 04:51:47 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "QCOM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -201,34 +203,6 @@
       ]
     },
     {
-      "symbol": "QCOM",
-      "name": "Qualcomm",
-      "price": 168.01,
-      "previous_close": 157.21,
-      "change_pct": 6.87,
-      "market_cap": 179770694122.31445,
-      "headlines": [
-        {
-          "title": "BlackBerry Sees New Growth Beyond Cars \u2013 CEO Says \u2018Stay Tuned\u2019 On Nvidia, Qualcomm-Led Opportunities",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/blackberry-sees-growth-beyond-cars-031140447.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-18T03:11:40Z"
-        },
-        {
-          "title": "Better Dividend Stock for Retirees: Qualcomm vs. Cummins",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/better-dividend-stock-retirees-qualcomm-215021524.html",
-          "publisher": "TIKR",
-          "published": "2026-12-17T21:50:21Z"
-        },
-        {
-          "title": "Qualcomm Climbs 6% as Chip Rally Extends on Trump\u2019s Reported Offer to Export More Chips to China",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-climbs-6-chip-rally-174436666.html",
-          "publisher": "TIKR",
-          "published": "2026-12-17T17:44:36Z"
-        }
-      ]
-    },
-    {
       "symbol": "MRVL",
       "name": "Marvell Technology",
       "price": 176.69,
@@ -249,10 +223,10 @@
           "published": "2026-12-17T23:17:23Z"
         },
         {
-          "title": "Marvell Technology Stocks Surge 8.5% as Custom AI Chip Makers Lead Rally",
-          "url": "https://finance.yahoo.com/technology/ai/articles/marvell-technology-stocks-surge-8-175527017.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-17T17:55:27Z"
+          "title": "Down 39% in the Past 6 Months, Bank of America Says It\u2019s Time to Buy the Dip in Marvell Stock",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/down-39-past-6-months-223507357.html",
+          "publisher": "Barchart",
+          "published": "2026-12-17T22:35:07Z"
         }
       ]
     },
@@ -418,8 +392,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 0.41,
-          "price": 1229000.0,
+          "change_pct": 0.08,
+          "price": 1225000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +401,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": -0.45,
-          "price": 178200.0,
+          "change_pct": -0.73,
+          "price": 177700.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +410,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -1.9,
-          "price": 9506.0,
+          "change_pct": -2.22,
+          "price": 9475.0,
           "currency": "JPY"
         },
         {
@@ -481,8 +455,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": -8.0,
-          "price": 103.5,
+          "change_pct": -7.56,
+          "price": 104.0,
           "currency": "TWD"
         }
       ]
@@ -508,8 +482,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 0.41,
-        "price": 1229000.0,
+        "change_pct": 0.08,
+        "price": 1225000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +491,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": -0.45,
-        "price": 178200.0,
+        "change_pct": -0.73,
+        "price": 177700.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +500,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -1.9,
-        "price": 9506.0,
+        "change_pct": -2.22,
+        "price": 9475.0,
         "currency": "JPY"
       },
       {
@@ -571,8 +545,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": -8.0,
-        "price": 103.5,
+        "change_pct": -7.56,
+        "price": 104.0,
         "currency": "TWD"
       }
     ]
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 44642.01,
-      "change_pct": 1.49
+      "price": 44470.32,
+      "change_pct": 1.1
     },
     {
       "label": "Gold",
-      "price": 3690.2,
-      "change_pct": 1.41
+      "price": 3692.0,
+      "change_pct": 1.46
     },
     {
       "label": "Nasdaq100",

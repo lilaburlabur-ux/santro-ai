@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-18T12:52:41+00:00",
-  "as_of_local": "2026-12-18 12:52:41 UTC",
+  "as_of_utc": "2026-12-18T12:57:39+00:00",
+  "as_of_local": "2026-12-18 12:57:39 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "MU"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -85,34 +87,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-citi-sees-anthropic-070943721.html",
           "publisher": "TIKR",
           "published": "2026-12-18T07:09:43Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "price": 859.81,
-      "previous_close": 801.79,
-      "change_pct": 7.24,
-      "market_cap": 975827868889.6943,
-      "headlines": [
-        {
-          "title": "Stock market today: Dow, S&P 500, Nasdaq futures mixed after Micron earnings",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-18T09:15:24Z"
-        },
-        {
-          "title": "Chip stocks' blistering $1.6 trillion rally has a dot-com echo \u2014 here's what history says comes next: Chart of the Day",
-          "url": "https://finance.yahoo.com/technology/article/chip-stocks-blistering-16-trillion-rally-has-a-dot-com-echo--heres-what-history-says-comes-next-chart-of-the-day-110000159.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-18T11:00:00Z"
-        },
-        {
-          "title": "Micron stock falls despite handily topping estimates amid high expectations",
-          "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-falls-despite-handily-topping-estimates-amid-high-expectations-212103405.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-17T21:21:03Z"
         }
       ]
     },
@@ -409,8 +383,8 @@
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": 7.24,
-          "price": 859.81,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -499,8 +473,8 @@
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": 7.24,
-        "price": 859.81,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 44348.96,
-      "change_pct": -0.95
+      "price": 44278.04,
+      "change_pct": -1.1
     },
     {
       "label": "Gold",
-      "price": 3675.7,
-      "change_pct": -1.58
+      "price": 3674.8,
+      "change_pct": -1.6
     },
     {
       "label": "Nasdaq100",

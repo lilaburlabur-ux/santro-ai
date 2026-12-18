@@ -1,37 +1,11 @@
 {
-  "as_of_utc": "2026-12-18T13:23:16+00:00",
-  "as_of_local": "2026-12-18 13:23:16 UTC",
+  "as_of_utc": "2026-12-18T13:28:11+00:00",
+  "as_of_local": "2026-12-18 13:28:11 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "NVDA"
+  ],
   "stocks": [
-    {
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "price": 137.77,
-      "previous_close": 123.28,
-      "change_pct": 11.75,
-      "market_cap": 3306480102539.0625,
-      "headlines": [
-        {
-          "title": "The stock market just staged a monster rally. Don't believe the hype.",
-          "url": "https://finance.yahoo.com/markets/article/the-stock-market-just-staged-a-monster-rally-dont-believe-the-hype-104926888.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-18T10:49:26Z"
-        },
-        {
-          "title": "Cisco's Jeetu Patel explains Nvidia's plan to rent chips abroad",
-          "url": "https://finance.yahoo.com/video/ciscos-jeetu-patel-explains-nvidias-plan-to-rent-chips-abroad-221008350.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-17T22:10:08Z"
-        },
-        {
-          "title": "Tech Stocks Gain Footing, Micron Earnings, Howard Lutnick's Senate Hearing",
-          "url": "https://finance.yahoo.com/video/tech-stocks-gain-footing-micron-earnings-howard-lutnicks-senate-hearing-220924631.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-17T22:09:24Z"
-        }
-      ]
-    },
     {
       "symbol": "AVGO",
       "name": "Broadcom",
@@ -40,6 +14,12 @@
       "change_pct": 7.87,
       "market_cap": 1861205922284.0017,
       "headlines": [
+        {
+          "title": "Prediction: Broadcom Will Become a $5 Trillion Company by 2029. Here\u2019s the Math.",
+          "url": "https://finance.yahoo.com/technology/ai/articles/prediction-broadcom-become-5-trillion-132002159.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-18T13:20:02Z"
+        },
         {
           "title": "Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys",
           "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-nvidia-palantir-micron-earnings/?src=A00220&yptr=yahoo",
@@ -51,12 +31,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-sees-amd-stock-130312105.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-18T13:03:12Z"
-        },
-        {
-          "title": "Big Tech Relief Rallies Inside a Selloff Usually Go One of Two Ways",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/big-tech-relief-rallies-inside-124847095.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-18T12:48:47Z"
         }
       ]
     },
@@ -585,12 +559,12 @@
     },
     {
       "label": "BTC",
-      "price": 44025.49,
-      "change_pct": -1.67
+      "price": 43907.21,
+      "change_pct": -1.93
     },
     {
       "label": "Gold",
-      "price": 3672.9,
+      "price": 3673.0,
       "change_pct": -1.65
     },
     {

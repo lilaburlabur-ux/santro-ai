@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-18T23:48:32+00:00",
-  "as_of_local": "2026-12-18 23:48:32 UTC",
+  "as_of_utc": "2026-12-18T23:53:23+00:00",
+  "as_of_local": "2026-12-18 23:53:23 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AMD"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -43,6 +41,12 @@
       "market_cap": 1870773874890.0017,
       "headlines": [
         {
+          "title": "Should You Sell Broadcom Stock After a 20% Rally Since Its Earnings Report?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/sell-broadcom-stock-20-rally-233702784.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-18T23:37:02Z"
+        },
+        {
           "title": "This TSX stock may have 75% upside despite a recent rocky run, analyst says",
           "url": "https://finance.yahoo.com/news/tsx-stock-may-75-upside-223706140.html",
           "publisher": "Financial Post",
@@ -53,12 +57,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-18-222329808.html",
           "publisher": "Motley Fool",
           "published": "2026-12-18T22:23:29Z"
-        },
-        {
-          "title": "Anthropic market cap tops $2 trillion as stock soars to record high",
-          "url": "https://finance.yahoo.com/markets/article/anthropic-market-cap-tops-2-trillion-as-stock-soars-to-record-high-221009618.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-18T22:10:09Z"
         }
       ]
     },
@@ -115,6 +113,34 @@
           "url": "https://finance.yahoo.com/video/wall-street-isnt-buying-microns-earnings-anthropic-setting-pace-for-ai-model-revenues-183832070.html",
           "publisher": "Yahoo Finance Video",
           "published": "2026-12-18T18:38:32Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AMD",
+      "name": "AMD",
+      "price": 512.84,
+      "previous_close": 507.18,
+      "change_pct": 1.12,
+      "market_cap": 848783872904.8818,
+      "headlines": [
+        {
+          "title": "Nvidia\u2019s Pricing Power Is \u201cShrinking Before Our Eyes,\u201d Investors Expect. AMD and Broadcom Get the Opening",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-pricing-power-shrinking-eyes-215022457.html",
+          "publisher": "TIKR",
+          "published": "2026-12-18T21:50:22Z"
+        },
+        {
+          "title": "Wells Fargo Names 8 Semiconductor \u201cTop Picks\u201d for 2027, Expects 42% Industry Growth",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-names-8-semiconductor-211525851.html",
+          "publisher": "TipRanks",
+          "published": "2026-12-18T21:15:25Z"
+        },
+        {
+          "title": "\u201c22% of Communist Chinese Compute Is Our Chips,\u201d Says Sen. Ricketts. Nvidia\u2019s Export Fight Just Got Harder",
+          "url": "https://finance.yahoo.com/technology/ai/articles/22-communist-chinese-compute-chips-200517694.html",
+          "publisher": "TIKR",
+          "published": "2026-12-18T20:05:17Z"
         }
       ]
     },
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 45749.23,
-      "change_pct": 2.18
+      "price": 45792.36,
+      "change_pct": 2.28
     },
     {
       "label": "Gold",

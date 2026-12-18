@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-18T08:33:38+00:00",
+  "as_of": "2026-12-18T08:48:58+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -9,6 +9,22 @@
  "hot_tickers": [
   {
    "rank": 1,
+   "ticker": "NVDA",
+   "company": "NVIDIA Corp",
+   "move_pct": 11.75,
+   "price": 137.77,
+   "volume": 386340900,
+   "volume_vs_avg": "~1.1x",
+   "heat_score": 72,
+   "direction": "up",
+   "why": "Broadcom CEO Hock Tan Just Delivered Terrible News for Nvidia Stock Investors",
+   "catalyst_type": "momentum_narrative",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-ceo-hock-tan-just-082001515.html",
+   "published": "2026-12-18T08:20:01+00:00",
+   "sector": "AI Chips & Compute"
+  },
+  {
+   "rank": 2,
    "ticker": "AMD",
    "company": "Advanced Micro Devices Inc",
    "move_pct": 11.6,
@@ -24,7 +40,7 @@
    "sector": "AI Chips & Compute"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "ticker": "MRVL",
    "company": "Marvell Technology Inc",
    "move_pct": 11.02,
@@ -40,7 +56,7 @@
    "sector": "AI Chips & Compute"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "ticker": "OKLO",
    "company": "Oklo Inc",
    "move_pct": 8.71,
@@ -56,7 +72,39 @@
    "sector": "Data Center, Power & Energy"
   },
   {
-   "rank": 4,
+   "rank": 5,
+   "ticker": "AVGO",
+   "company": "Broadcom Inc",
+   "move_pct": 7.87,
+   "price": 389.05,
+   "volume": 42499900,
+   "volume_vs_avg": "~1.3x",
+   "heat_score": 49,
+   "direction": "up",
+   "why": "Broadcom CEO Hock Tan Just Delivered Terrible News for Nvidia Stock Investors",
+   "catalyst_type": "momentum_narrative",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-ceo-hock-tan-just-082001515.html",
+   "published": "2026-12-18T08:20:01+00:00",
+   "sector": "AI Chips & Compute"
+  },
+  {
+   "rank": 6,
+   "ticker": "LRCX",
+   "company": "Lam Research Corp",
+   "move_pct": 7.99,
+   "price": 199.65,
+   "volume": 13804200,
+   "volume_vs_avg": "~1.0x",
+   "heat_score": 48,
+   "direction": "up",
+   "why": "Lam Research (LRCX) Expands University Partnerships With New Semiconductor Training Push",
+   "catalyst_type": "momentum_narrative",
+   "source_url": "https://finance.yahoo.com/technology/articles/lam-research-lrcx-expands-university-081127180.html",
+   "published": "2026-12-18T08:11:27+00:00",
+   "sector": "Chip Equipment & AI Hardware"
+  },
+  {
+   "rank": 7,
    "ticker": "MU",
    "company": "Micron Technology Inc",
    "move_pct": 7.24,
@@ -72,7 +120,7 @@
    "sector": "AI Chips & Compute"
   },
   {
-   "rank": 5,
+   "rank": 8,
    "ticker": "LSCC",
    "company": "Lattice Semiconductor Corp",
    "move_pct": 6.37,
@@ -86,38 +134,6 @@
    "source_url": "https://finance.yahoo.com/markets/stocks/articles/chip-stocks-enter-bull-market-055450731.html",
    "published": "2026-12-18T05:54:50+00:00",
    "sector": "AI Chips & Compute"
-  },
-  {
-   "rank": 6,
-   "ticker": "PLTR",
-   "company": "Palantir Technologies Inc",
-   "move_pct": 6.47,
-   "price": 194.8,
-   "volume": 20264500,
-   "volume_vs_avg": "~1.0x",
-   "heat_score": 42,
-   "direction": "up",
-   "why": "Should You Sell Palantir Stock After Michael Burry's Latest Bubble Warning?",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/sell-palantir-stock-michael-burrys-071201646.html",
-   "published": "2026-12-18T07:12:01+00:00",
-   "sector": "AI Software & Cloud Infrastructure"
-  },
-  {
-   "rank": 7,
-   "ticker": "GOOGL",
-   "company": "Alphabet Inc",
-   "move_pct": 5.23,
-   "price": 279.92,
-   "volume": 36221400,
-   "volume_vs_avg": "~1.0x",
-   "heat_score": 38,
-   "direction": "up",
-   "why": "Gene Munster Is Now 'Cautiously Optimistic' About Google After Move to Restrict Muse and Grok",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/technology/ai/articles/gene-munster-now-cautiously-optimistic-050757517.html",
-   "published": "2026-12-18T05:07:57+00:00",
-   "sector": "AI Platforms, Internet & AdTech"
   }
  ]
 }

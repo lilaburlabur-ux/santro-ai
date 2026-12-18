@@ -4,8 +4,8 @@ Signed file: `NVDA.research.18.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $137.77 (2026-12-18, ~15-min delayed) |
-| Market cap | $3.31T |
+| Current price | $139.91 (2026-12-18, ~15-min delayed) |
+| Market cap | $3.36T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, strong fundamentals, value: reasonable, risk: high. |
@@ -15,11 +15,11 @@ Signed file: `NVDA.research.18.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-30.63%) with negative half-year (-34.43%). |
-| Fresh setup quality | Poor / broken | -42.32% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-29.48%) with negative half-year (-32.76%). |
+| Fresh setup quality | Poor / broken | -41.43% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 62.53%, revenue growth 103.20%. |
-| Value attractiveness | Reasonable | Forward P/E 8.29, EV/Sales 9.03. |
-| Risk level | High | Beta 2.32, ATR 7.0% of price, short float 1.44%. |
+| Value attractiveness | Reasonable | Forward P/E 8.42, EV/Sales 9.03. |
+| Risk level | High | Beta 2.32, ATR 6.7% of price, short float 1.44%. |
 
 **Bottom line:** Low technical momentum, strong fundamentals, value: reasonable, risk: high.
 
@@ -36,30 +36,30 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 
 | Headline | Source | Date |
 |---|---|---|
-| Cisco's Jeetu Patel explains Nvidia's plan to rent chips abroad | Yahoo Finance Video | 2026-12-17 |
-| Tech Stocks Gain Footing, Micron Earnings, Howard Lutnick's Senate Hearing | Yahoo Finance Video | 2026-12-17 |
-| The AI trade is back as funding fears ease | Yahoo Finance Video | 2026-12-17 |
-| Bipartisan senators slam Lutnick's testimony, vow to expand probe into AI chip sales to China | Yahoo Finance | 2026-12-17 |
+| Wall Street isn't buying Micron's earnings, Anthropic setting pace for AI model revenues | Yahoo Finance Video | 2026-12-18 |
+| Letter raises questions about when Nvidia board decided to bring back Jensen Huang as CEO: Report | Yahoo Finance | 2026-12-18 |
+| Nvidia reportedly upping chip compliance controls amid smuggling scandal | Yahoo Finance | 2026-12-18 |
+| Micron's disappointing guidance drags down Nvidia, Sandisk, and other chip stocks | Yahoo Finance | 2026-12-18 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $137.77; 52w high $238.86 (-42.32%); 52w low $119.22 (+15.56%) |
-| Trend | -30.63% vs SMA200, -21.59% vs SMA50, -1.26% vs SMA20 |
-| Momentum | RSI(14) 43.9 (neutral) |
-| Volatility | ATR(14) 9.61 (~7.0% of price); beta 2.32 |
-| Setup perspective | -42.32% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $139.91; 52w high $238.86 (-41.43%); 52w low $119.22 (+17.35%) |
+| Trend | -29.48% vs SMA200, -19.54% vs SMA50, +0.48% vs SMA20 |
+| Momentum | RSI(14) 45.3 (neutral) |
+| Volatility | ATR(14) 9.33 (~6.7% of price); beta 2.32 |
+| Setup perspective | -41.43% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
 | Week | +9.7% |
-| Month | -11.2% |
-| Quarter | -37.9% |
-| Half Y | -34.4% |
-| 1Y | -22.2% |
-| YTD | -26.8% |
+| Month | -7.2% |
+| Quarter | -38.4% |
+| Half Y | -32.8% |
+| 1Y | -17.8% |
+| YTD | -25.6% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 | Revenue (ttm) | $361.81B | Revenue growth 103.20% y/y |
 | Profitability | Gross 74.92%, operating 66.08%, net 62.53% | ROA 56.04%, ROE 117.36% |
 | Balance sheet | Cash $76.73B, debt $38.71B | Current ratio 4.08, debt/equity 14.52 |
-| Valuation | P/E 14.80, forward P/E 8.29, P/S 9.14, P/B 12.43 | EV/Sales 9.03, EV/EBITDA 13.44 |
+| Valuation | P/E 15.03, forward P/E 8.42, P/S 9.28, P/B 12.62 | EV/Sales 9.03, EV/EBITDA 13.44 |
 | Growth expectations | Earnings growth 107.70%, EPS q/q 104.60% | Analyst mean target $232.07 (58 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 | NORGES BANK | 325,951,734 | 1.36% | 2026-06-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 2.32, ATR 7.0% of price, short float 1.44%. Size positions accordingly.
+- **Volatility risk:** Beta 2.32, ATR 6.7% of price, short float 1.44%. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
@@ -111,21 +111,21 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $137.77 | EV/Sales | 9.03 |
-| Market cap | $3.31T | EV/EBITDA | 13.44 |
+| Price | $139.91 | EV/Sales | 9.03 |
+| Market cap | $3.36T | EV/EBITDA | 13.44 |
 | Beta | 2.32 | Gross margin | 74.92% |
-| RSI(14) | 43.9 | Operating margin | 66.08% |
-| ATR(14) | 9.61 | Profit margin | 62.53% |
-| SMA20 dist | -1.26% | ROA | 56.04% |
-| SMA50 dist | -21.59% | ROE | 117.36% |
-| SMA200 dist | -30.63% | Revenue (ttm) | $361.81B |
+| RSI(14) | 45.3 | Operating margin | 66.08% |
+| ATR(14) | 9.33 | Profit margin | 62.53% |
+| SMA20 dist | +0.48% | ROA | 56.04% |
+| SMA50 dist | -19.54% | ROE | 117.36% |
+| SMA200 dist | -29.48% | Revenue (ttm) | $361.81B |
 | 52W high | $238.86 | Revenue growth y/y | 103.20% |
 | 52W low | $119.22 | Inst. ownership | 71.95% |
-| P/E (ttm) | 14.80 | Insider ownership | 4.05% |
-| Forward P/E | 8.29 | Short float | 1.44% |
-| PEG (trailing) | — | Avg volume | 218,611,239 |
-| P/S | 9.14 | Employees | 42,000 |
-| P/B | 12.43 | Analyst rec (1=buy..5=sell) | 1.7 |
+| P/E (ttm) | 15.03 | Insider ownership | 4.05% |
+| Forward P/E | 8.42 | Short float | 1.44% |
+| PEG (trailing) | — | Avg volume | 221,778,720 |
+| P/S | 9.28 | Employees | 42,000 |
+| P/B | 12.62 | Analyst rec (1=buy..5=sell) | 1.7 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

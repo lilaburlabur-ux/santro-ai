@@ -4,8 +4,8 @@ Signed file: `MU.research.18.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $859.81 (2026-12-18, ~15-min delayed) |
-| Market cap | $975.83B |
+| Current price | $802.90 (2026-12-18, ~15-min delayed) |
+| Market cap | $910.99B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | High technical momentum, strong fundamentals, value: reasonable, risk: high. |
@@ -15,11 +15,11 @@ Signed file: `MU.research.18.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | High | 1Y +270.21%; price +7.45% vs SMA200. |
-| Fresh setup quality | Poor / broken | -29.13% from 52w high — base needs to rebuild. |
+| Technical momentum | High | 1Y +256.43%; price +0.08% vs SMA200. |
+| Fresh setup quality | Poor / broken | -33.82% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 63.80%, revenue growth 379.30%. |
-| Value attractiveness | Reasonable | Forward P/E 4.22, EV/Sales 7.02. |
-| Risk level | High | Beta 2.46, ATR 7.2% of price, short float 2.16%. |
+| Value attractiveness | Reasonable | Forward P/E 3.90, EV/Sales 7.02. |
+| Risk level | High | Beta 2.46, ATR 8.1% of price, short float 2.16%. |
 
 **Bottom line:** High technical momentum, strong fundamentals, value: reasonable, risk: high.
 
@@ -36,40 +36,40 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 
 | Headline | Source | Date |
 |---|---|---|
-| Tech Stocks Gain Footing, Micron Earnings, Howard Lutnick's Senate Hearing | Yahoo Finance Video | 2026-12-17 |
-| Micron earnings: What they reveal about the AI boom | Yahoo Finance Video | 2026-12-17 |
-| Micron stock falls despite handily topping estimates amid high expectations | Yahoo Finance | 2026-12-17 |
-| Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites | Yahoo Finance | 2026-12-17 |
+| Stock market today: Dow, S&P 500, Nasdaq rally for third day after Micron earnings | Yahoo Finance | 2026-12-18 |
+| Wall Street isn't buying Micron's earnings, Anthropic setting pace for AI model revenues | Yahoo Finance Video | 2026-12-18 |
+| Micron delivers monster earnings, but Wall Street isn't buying it | Yahoo Finance Video | 2026-12-18 |
+| Micron's monster quarter came with a nasty surprise for AI investors | Yahoo Finance | 2026-12-18 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $859.81; 52w high $1,213.18 (-29.13%); 52w low $225.26 (+281.69%) |
-| Trend | +7.45% vs SMA200, +7.96% vs SMA50, +21.15% vs SMA20 |
-| Momentum | RSI(14) 60.2 (neutral) |
-| Volatility | ATR(14) 61.60 (~7.2% of price); beta 2.46 |
-| Setup perspective | -29.13% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $802.90; 52w high $1,213.18 (-33.82%); 52w low $248.27 (+223.40%) |
+| Trend | +0.08% vs SMA200, +1.41% vs SMA50, +12.24% vs SMA20 |
+| Momentum | RSI(14) 54.4 (neutral) |
+| Volatility | ATR(14) 64.90 (~8.1% of price); beta 2.46 |
+| Setup perspective | -33.82% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +21.1% |
-| Month | +20.7% |
-| Quarter | -15.3% |
-| Half Y | -24.2% |
-| 1Y | +270.2% |
-| YTD | +172.8% |
+| Week | +6.1% |
+| Month | +13.8% |
+| Quarter | -23.1% |
+| Half Y | -33.7% |
+| 1Y | +256.4% |
+| YTD | +154.7% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
 |---|---|---|
-| Next earnings | 2026-12-17 | Next scheduled report (Yahoo estimate) |
+| Next earnings | 2027-03-24 | Next scheduled report (Yahoo estimate) |
 | Revenue (ttm) | $133.19B | Revenue growth 379.30% y/y |
 | Profitability | Gross 80.72%, operating 74.59%, net 63.80% | ROA 44.56%, ROE 88.26% |
 | Balance sheet | Cash $43.43B, debt $5.18B | Current ratio 3.31, debt/equity 3.74 |
-| Valuation | P/E 11.57, forward P/E 4.22, P/S 7.33, P/B 7.03 | EV/Sales 7.02, EV/EBITDA 8.59 |
-| Growth expectations | Earnings growth 1059.50%, EPS q/q 1077.80% | Analyst mean target $1,394.58 (45 analysts) |
+| Valuation | P/E 7.24, forward P/E 3.90, P/S 6.84, P/B 6.56 | EV/Sales 7.02, EV/EBITDA 8.59 |
+| Growth expectations | Earnings growth 1059.50%, EPS q/q 1077.80% | Analyst mean target $1,352.80 (45 analysts) |
 
 ## 5. Institutional Investors and Ownership
 | Metric | Value |
@@ -95,7 +95,7 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 | Primecap Management Company | 18,621,420 | 1.65% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 2.46, ATR 7.2% of price, short float 2.16%. Size positions accordingly.
+- **Volatility risk:** Beta 2.46, ATR 8.1% of price, short float 2.16%. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
@@ -111,21 +111,21 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $859.81 | EV/Sales | 7.02 |
-| Market cap | $975.83B | EV/EBITDA | 8.59 |
+| Price | $802.90 | EV/Sales | 7.02 |
+| Market cap | $910.99B | EV/EBITDA | 8.59 |
 | Beta | 2.46 | Gross margin | 80.72% |
-| RSI(14) | 60.2 | Operating margin | 74.59% |
-| ATR(14) | 61.60 | Profit margin | 63.80% |
-| SMA20 dist | +21.15% | ROA | 44.56% |
-| SMA50 dist | +7.96% | ROE | 88.26% |
-| SMA200 dist | +7.45% | Revenue (ttm) | $133.19B |
+| RSI(14) | 54.4 | Operating margin | 74.59% |
+| ATR(14) | 64.90 | Profit margin | 63.80% |
+| SMA20 dist | +12.24% | ROA | 44.56% |
+| SMA50 dist | +1.41% | ROE | 88.26% |
+| SMA200 dist | +0.08% | Revenue (ttm) | $133.19B |
 | 52W high | $1,213.18 | Revenue growth y/y | 379.30% |
-| 52W low | $225.26 | Inst. ownership | 70.56% |
-| P/E (ttm) | 11.57 | Insider ownership | 0.24% |
-| Forward P/E | 4.22 | Short float | 2.16% |
-| PEG (trailing) | — | Avg volume | 32,505,339 |
-| P/S | 7.33 | Employees | 61,000 |
-| P/B | 7.03 | Analyst rec (1=buy..5=sell) | 1.4 |
+| 52W low | $248.27 | Inst. ownership | 70.56% |
+| P/E (ttm) | 7.24 | Insider ownership | 0.24% |
+| Forward P/E | 3.90 | Short float | 2.16% |
+| PEG (trailing) | — | Avg volume | 32,748,619 |
+| P/S | 6.84 | Employees | 61,000 |
+| P/B | 6.56 | Analyst rec (1=buy..5=sell) | 1.4 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

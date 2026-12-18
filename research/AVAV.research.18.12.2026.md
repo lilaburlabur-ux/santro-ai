@@ -4,8 +4,8 @@ Signed file: `AVAV.research.18.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $133.92 (2026-12-18, ~15-min delayed) |
-| Market cap | $6.81B |
+| Current price | $136.88 (2026-12-18, ~15-min delayed) |
+| Market cap | $6.96B |
 | Sector / Industry | Industrials / Aerospace & Defense |
 | Main theme | Aerospace & Defense — see catalysts below |
 | Current stance | Low technical momentum, weak fundamentals, value: fair-to-demanding, risk: high. |
@@ -15,11 +15,11 @@ Signed file: `AVAV.research.18.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-15.41%) with negative half-year (-21.04%). |
-| Fresh setup quality | Poor / broken | -65.91% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-13.31%) with negative half-year (-9.55%). |
+| Fresh setup quality | Poor / broken | -65.16% from 52w high — base needs to rebuild. |
 | Fundamental quality | Weak | Negative profit margin (-8.31%). |
-| Value attractiveness | Fair-to-demanding | Forward P/E 30.38, EV/Sales 3.43. |
-| Risk level | High | Beta 1.46, ATR 6.9% of price, short float 14.87%. |
+| Value attractiveness | Fair-to-demanding | Forward P/E 31.05, EV/Sales 3.43. |
+| Risk level | High | Beta 1.46, ATR 6.6% of price, short float 14.87%. |
 
 **Bottom line:** Low technical momentum, weak fundamentals, value: fair-to-demanding, risk: high.
 
@@ -36,30 +36,30 @@ AeroVironment, Inc., a defense technology provider, designs, develops, produces,
 
 | Headline | Source | Date |
 |---|---|---|
+| Ondas Soars 9% on $500 Million Army Counter-Drone Contract for Its DZYNE Unit | TIKR | 2026-12-18 |
+| Ondas Climbs 5% After Its DZYNE Unit Wins a $500 Million Army Counter-Drone Contract, but the Stock Is Still Down 55% in 2026 | 24/7 Wall St. | 2026-12-18 |
+| Can AVAV's P550 Drone Create New Opportunities in the Defense Market? | Zacks | 2026-12-18 |
 | Ondas Jumps 9% as Hegseth Says Pentagon Drone Buying Is “Moving in Weeks” | TIKR | 2026-12-17 |
-| ‘Now We’re Moving in Weeks,’ Says War Secretary Pete Hegseth. Ondas Just Rose 5% as the Pentagon Lines Up $12 Billion for Drones | 24/7 Wall St. | 2026-12-17 |
-| Not AeroVironment. Not Kratos. This Drone Stock Has an $835 Million Backlog and Is Down 75% From Its High. | Motley Fool | 2026-12-17 |
-| ONDS, KTOS, AVAV, UMAC, RCAT Stocks Rise Overnight: Pete Hegseth Says Pentagon Wants To Move From ‘Years’ To ‘Weeks’ In Drone Procurement | Stocktwits | 2026-12-17 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $133.92; 52w high $392.86 (-65.91%); 52w low $86.79 (+54.30%) |
-| Trend | -15.41% vs SMA200, +14.67% vs SMA50, +21.49% vs SMA20 |
-| Momentum | RSI(14) 60.5 (neutral) |
-| Volatility | ATR(14) 9.20 (~6.9% of price); beta 1.46 |
-| Setup perspective | -65.91% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $136.88; 52w high $392.86 (-65.16%); 52w low $86.79 (+57.71%) |
+| Trend | -13.31% vs SMA200, +17.21% vs SMA50, +21.91% vs SMA20 |
+| Momentum | RSI(14) 62.0 (neutral) |
+| Volatility | ATR(14) 9.00 (~6.6% of price); beta 1.46 |
+| Setup perspective | -65.16% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | -4.2% |
-| Month | +28.3% |
-| Quarter | -16.3% |
-| Half Y | -21.0% |
-| 1Y | -42.9% |
-| YTD | -47.7% |
+| Week | +0.8% |
+| Month | +35.4% |
+| Quarter | -14.9% |
+| Half Y | -9.6% |
+| 1Y | -40.3% |
+| YTD | -46.6% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,8 +68,8 @@ AeroVironment, Inc., a defense technology provider, designs, develops, produces,
 | Revenue (ttm) | $2.08B | Revenue growth 16.30% y/y |
 | Profitability | Gross 27.71%, operating 0.12%, net -8.31% | ROA 0.03%, ROE -3.91% |
 | Balance sheet | Cash $499.40M, debt $854.25M | Current ratio 3.94, debt/equity 19.33 |
-| Valuation | P/E —, forward P/E 30.38, P/S 3.27, P/B 1.54 | EV/Sales 3.43, EV/EBITDA 31.04 |
-| Growth expectations | Earnings growth —, EPS q/q — | Analyst mean target $202.36 (24 analysts) |
+| Valuation | P/E —, forward P/E 31.05, P/S 3.34, P/B 1.58 | EV/Sales 3.43, EV/EBITDA 31.04 |
+| Growth expectations | Earnings growth —, EPS q/q — | Analyst mean target $201.32 (24 analysts) |
 
 ## 5. Institutional Investors and Ownership
 | Metric | Value |
@@ -95,8 +95,8 @@ AeroVironment, Inc., a defense technology provider, designs, develops, produces,
 | Alyeska Investment Group, L.p. | 639,382 | 1.26% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Valuation risk:** Forward P/E 30.38, EV/Sales 3.43. Multiple compression is the main downside if growth disappoints.
-- **Volatility risk:** Beta 1.46, ATR 6.9% of price, short float 14.87%. Size positions accordingly.
+- **Valuation risk:** Forward P/E 31.05, EV/Sales 3.43. Multiple compression is the main downside if growth disappoints.
+- **Volatility risk:** Beta 1.46, ATR 6.6% of price, short float 14.87%. Size positions accordingly.
 - **Short interest risk:** short float 14.87% can fuel squeezes both ways around news.
 - **Profitability risk:** trailing margins are negative; not yet a proven compounding earnings story.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
@@ -114,21 +114,21 @@ AeroVironment, Inc., a defense technology provider, designs, develops, produces,
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $133.92 | EV/Sales | 3.43 |
-| Market cap | $6.81B | EV/EBITDA | 31.04 |
+| Price | $136.88 | EV/Sales | 3.43 |
+| Market cap | $6.96B | EV/EBITDA | 31.04 |
 | Beta | 1.46 | Gross margin | 27.71% |
-| RSI(14) | 60.5 | Operating margin | 0.12% |
-| ATR(14) | 9.20 | Profit margin | -8.31% |
-| SMA20 dist | +21.49% | ROA | 0.03% |
-| SMA50 dist | +14.67% | ROE | -3.91% |
-| SMA200 dist | -15.41% | Revenue (ttm) | $2.08B |
+| RSI(14) | 62.0 | Operating margin | 0.12% |
+| ATR(14) | 9.00 | Profit margin | -8.31% |
+| SMA20 dist | +21.91% | ROA | 0.03% |
+| SMA50 dist | +17.21% | ROE | -3.91% |
+| SMA200 dist | -13.31% | Revenue (ttm) | $2.08B |
 | 52W high | $392.86 | Revenue growth y/y | 16.30% |
 | 52W low | $86.79 | Inst. ownership | 91.46% |
 | P/E (ttm) | — | Insider ownership | 0.90% |
-| Forward P/E | 30.38 | Short float | 14.87% |
-| PEG (trailing) | — | Avg volume | 1,528,703 |
-| P/S | 3.27 | Employees | 3,991 |
-| P/B | 1.54 | Analyst rec (1=buy..5=sell) | 1.6 |
+| Forward P/E | 31.05 | Short float | 14.87% |
+| PEG (trailing) | — | Avg volume | 1,519,363 |
+| P/S | 3.34 | Employees | 3,991 |
+| P/B | 1.58 | Analyst rec (1=buy..5=sell) | 1.6 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

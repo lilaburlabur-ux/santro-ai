@@ -4,24 +4,24 @@ Signed file: `INTC.research.18.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $58.59 (2026-12-18, ~15-min delayed) |
-| Market cap | $311.41B |
+| Current price | $58.28 (2026-12-18, ~15-min delayed) |
+| Market cap | $309.80B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
-| Current stance | Low technical momentum, weak fundamentals, value: fair-to-demanding, risk: high. |
+| Current stance | High technical momentum, weak fundamentals, value: fair-to-demanding, risk: high. |
 
 > Research journal, not financial advice. For education and decision journaling only — not a recommendation to buy, hold, or sell. Public Yahoo Finance data retrieved 2026-12-18.
 
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-33.80%) with negative half-year (-56.27%). |
-| Fresh setup quality | Poor / broken | -58.43% from 52w high — base needs to rebuild. |
+| Technical momentum | High | 1Y +61.68%; price -34.19% vs SMA200. |
+| Fresh setup quality | Poor / broken | -58.65% from 52w high — base needs to rebuild. |
 | Fundamental quality | Weak | Negative profit margin (-20.09%). |
-| Value attractiveness | Fair-to-demanding | Forward P/E 32.71, EV/Sales 5.41. |
-| Risk level | High | Beta 2.44, ATR 7.1% of price, short float 3.37%. |
+| Value attractiveness | Fair-to-demanding | Forward P/E 32.54, EV/Sales 5.41. |
+| Risk level | High | Beta 2.44, ATR 7.0% of price, short float 3.37%. |
 
-**Bottom line:** Low technical momentum, weak fundamentals, value: fair-to-demanding, risk: high.
+**Bottom line:** High technical momentum, weak fundamentals, value: fair-to-demanding, risk: high.
 
 **Key questions before any trade (standard):**
 - Is the stock forming a new tight base, or is it simply extended after news-driven gaps?
@@ -36,30 +36,30 @@ Intel Corporation designs, develops, manufactures, markets, sells, and services 
 
 | Headline | Source | Date |
 |---|---|---|
-| Why Wall Street can't fund AI's $1.8 trillion bill: Apollo's Reed Rayman | Yahoo Finance Video | 2026-12-17 |
-| Apollo's $44B SpaceX deal and the 'anti-AI trade': Reed Rayman | Yahoo Finance Video | 2026-12-17 |
-| Nvidia Sold $6.5 Billion of Intel Stock and Bought More SpaceX Stock. Here’s Which One I’d Buy. | Motley Fool | 2026-12-18 |
-| Stocks to Watch Recap: Moderna, Nvidia, Micron | The Wall Street Journal | 2026-12-17 |
+| Cathie Wood’s ARK Trimmed Its Joby Stake in the Third Quarter. Now the Stock Is Rising 7% Alongside Archer, Though It’s Still Down 73% in 2026 | 24/7 Wall St. | 2026-12-18 |
+| America Is “On Track to Manufacture 40-50%” of Its Advanced Chips, Says Trump’s Commerce Chief. TSMC Is Footing $288 Billion | TIKR | 2026-12-18 |
+| Intel Stocks Fall 4.31% as GF Securities Cuts Target on PC Weakness | GuruFocus.com | 2026-12-18 |
+| Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market | Barrons.com | 2026-12-18 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $58.59; 52w high $140.94 (-58.43%); 52w low $36.05 (+62.52%) |
-| Trend | -33.80% vs SMA200, -15.54% vs SMA50, +3.79% vs SMA20 |
-| Momentum | RSI(14) 48.4 (neutral) |
-| Volatility | ATR(14) 4.18 (~7.1% of price); beta 2.44 |
-| Setup perspective | -58.43% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $58.28; 52w high $140.94 (-58.65%); 52w low $36.16 (+61.19%) |
+| Trend | -34.19% vs SMA200, -14.78% vs SMA50, +3.01% vs SMA20 |
+| Momentum | RSI(14) 48.0 (neutral) |
+| Volatility | ATR(14) 4.08 (~7.0% of price); beta 2.44 |
+| Setup perspective | -58.65% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +10.0% |
-| Month | +6.2% |
-| Quarter | -46.0% |
-| Half Y | -56.3% |
-| 1Y | +57.0% |
-| YTD | +48.8% |
+| Week | +6.7% |
+| Month | +6.6% |
+| Quarter | -52.1% |
+| Half Y | -58.6% |
+| 1Y | +61.7% |
+| YTD | +48.0% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Intel Corporation designs, develops, manufactures, markets, sells, and services 
 | Revenue (ttm) | $59.89B | Revenue growth 20.90% y/y |
 | Profitability | Gross 40.15%, operating 10.32%, net -20.09% | ROA 1.78%, ROE -9.62% |
 | Balance sheet | Cash $54.00B, debt $50.13B | Current ratio 2.21, debt/equity 38.11 |
-| Valuation | P/E —, forward P/E 32.71, P/S 5.20, P/B 2.71 | EV/Sales 5.41, EV/EBITDA 16.94 |
+| Valuation | P/E —, forward P/E 32.54, P/S 5.17, P/B 2.69 | EV/Sales 5.41, EV/EBITDA 16.94 |
 | Growth expectations | Earnings growth -32.70%, EPS q/q -18.30% | Analyst mean target $87.52 (42 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,8 +95,8 @@ Intel Corporation designs, develops, manufactures, markets, sells, and services 
 | Softbank Group Corporation | 86,956,522 | 1.64% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Valuation risk:** Forward P/E 32.71, EV/Sales 5.41. Multiple compression is the main downside if growth disappoints.
-- **Volatility risk:** Beta 2.44, ATR 7.1% of price, short float 3.37%. Size positions accordingly.
+- **Valuation risk:** Forward P/E 32.54, EV/Sales 5.41. Multiple compression is the main downside if growth disappoints.
+- **Volatility risk:** Beta 2.44, ATR 7.0% of price, short float 3.37%. Size positions accordingly.
 - **Profitability risk:** trailing margins are negative; not yet a proven compounding earnings story.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
@@ -113,21 +113,21 @@ Intel Corporation designs, develops, manufactures, markets, sells, and services 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $58.59 | EV/Sales | 5.41 |
-| Market cap | $311.41B | EV/EBITDA | 16.94 |
+| Price | $58.28 | EV/Sales | 5.41 |
+| Market cap | $309.80B | EV/EBITDA | 16.94 |
 | Beta | 2.44 | Gross margin | 40.15% |
-| RSI(14) | 48.4 | Operating margin | 10.32% |
-| ATR(14) | 4.18 | Profit margin | -20.09% |
-| SMA20 dist | +3.79% | ROA | 1.78% |
-| SMA50 dist | -15.54% | ROE | -9.62% |
-| SMA200 dist | -33.80% | Revenue (ttm) | $59.89B |
+| RSI(14) | 48.0 | Operating margin | 10.32% |
+| ATR(14) | 4.08 | Profit margin | -20.09% |
+| SMA20 dist | +3.01% | ROA | 1.78% |
+| SMA50 dist | -14.78% | ROE | -9.62% |
+| SMA200 dist | -34.19% | Revenue (ttm) | $59.89B |
 | 52W high | $140.94 | Revenue growth y/y | 20.90% |
-| 52W low | $36.05 | Inst. ownership | 69.10% |
+| 52W low | $36.16 | Inst. ownership | 69.10% |
 | P/E (ttm) | — | Insider ownership | 12.91% |
-| Forward P/E | 32.71 | Short float | 3.37% |
-| PEG (trailing) | — | Avg volume | 119,757,960 |
-| P/S | 5.20 | Employees | 81,100 |
-| P/B | 2.71 | Analyst rec (1=buy..5=sell) | 2.5 |
+| Forward P/E | 32.54 | Short float | 3.37% |
+| PEG (trailing) | — | Avg volume | 118,864,168 |
+| P/S | 5.17 | Employees | 81,100 |
+| P/B | 2.69 | Analyst rec (1=buy..5=sell) | 2.5 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
@@ -142,7 +142,7 @@ Intel Corporation designs, develops, manufactures, markets, sells, and services 
 | 2026-10-30 | main | Rosenblatt | Sell → Sell |
 
 ## 9. Conclusion
-INTC: Low momentum / weak fundamentals / fair-to-demanding value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
+INTC: High momentum / weak fundamentals / fair-to-demanding value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
 
 ## Sources
 | Source | URL | Used for |

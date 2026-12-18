@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-18T13:33:27+00:00",
-  "as_of_local": "2026-12-18 13:33:27 UTC",
+  "as_of_utc": "2026-12-18T13:38:23+00:00",
+  "as_of_local": "2026-12-18 13:38:23 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "MRVL"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -97,6 +99,12 @@
       "market_cap": 975827868889.6943,
       "headlines": [
         {
+          "title": "Micron's monster quarter came with a nasty surprise for AI investors",
+          "url": "https://finance.yahoo.com/markets/stocks/article/microns-monster-quarter-came-with-a-nasty-surprise-for-ai-investors-133516135.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-18T13:35:16Z"
+        },
+        {
           "title": "Stock market today: Dow, S&P 500, Nasdaq futures mixed after Micron earnings",
           "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html",
           "publisher": "Yahoo Finance",
@@ -107,12 +115,6 @@
           "url": "https://finance.yahoo.com/technology/article/chip-stocks-blistering-16-trillion-rally-has-a-dot-com-echo--heres-what-history-says-comes-next-chart-of-the-day-110000159.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-18T11:00:00Z"
-        },
-        {
-          "title": "Micron stock falls despite handily topping estimates amid high expectations",
-          "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-falls-despite-handily-topping-estimates-amid-high-expectations-212103405.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-17T21:21:03Z"
         }
       ]
     },
@@ -225,34 +227,6 @@
           "url": "https://finance.yahoo.com/technology/articles/qualcomm-cut-5-alphawave-staff-122716197.html",
           "publisher": "Investing.com",
           "published": "2026-12-18T12:27:16Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MRVL",
-      "name": "Marvell Technology",
-      "price": 176.69,
-      "previous_close": 159.15,
-      "change_pct": 11.02,
-      "market_cap": 159017115017.2119,
-      "headlines": [
-        {
-          "title": "US Semiconductor Shares Decline as Micron Revenue Outlook Overshadows First-Quarter Earnings Beat",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/us-semiconductor-shares-decline-micron-125523054.html",
-          "publisher": "InvestorsHub",
-          "published": "2026-12-18T12:55:23Z"
-        },
-        {
-          "title": "Amazon's STMicro Deal: 11 Of 19 Past Suppliers Fell",
-          "url": "https://finance.yahoo.com/technology/ai/articles/amazons-stmicro-deal-11-19-123017455.html",
-          "publisher": "Trefis",
-          "published": "2026-12-18T12:30:17Z"
-        },
-        {
-          "title": "Micron, Nike, Sandisk and More Stocks That Explain Today\u2019s Markets",
-          "url": "https://www.barrons.com/articles/stock-movers-3e361d68?siteid=yhoof2&yptr=yahoo",
-          "publisher": "Barrons.com",
-          "published": "2026-12-18T12:18:00Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 43946.81,
-      "change_pct": -1.84
+      "price": 43888.15,
+      "change_pct": -1.98
     },
     {
       "label": "Gold",
-      "price": 3670.5,
-      "change_pct": -1.72
+      "price": 3669.3,
+      "change_pct": -1.75
     },
     {
       "label": "Nasdaq100",

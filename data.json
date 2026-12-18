@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-18T21:52:20+00:00",
-  "as_of_local": "2026-12-18 21:52:20 UTC",
+  "as_of_utc": "2026-12-18T21:57:36+00:00",
+  "as_of_local": "2026-12-18 21:57:36 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "SYNA"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -14,6 +12,12 @@
       "change_pct": 2.5,
       "market_cap": 3389280029296.875,
       "headlines": [
+        {
+          "title": "Letter raises questions about when Nvidia board decided to bring back Jensen Huang as CEO",
+          "url": "https://finance.yahoo.com/technology/article/letter-raises-questions-about-when-nvidia-board-decided-to-bring-back-jensen-huang-as-ceo-215251935.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-18T18:13:07Z"
+        },
         {
           "title": "Nvidia board talked to administration on Huang return day after removal: NYT",
           "url": "https://finance.yahoo.com/video/nvidia-board-talked-to-administration-on-huang-return-day-after-removal-nyt-213710445.html",
@@ -25,12 +29,6 @@
           "url": "https://finance.yahoo.com/video/wall-street-isnt-buying-microns-earnings-anthropic-setting-pace-for-ai-model-revenues-183832070.html",
           "publisher": "Yahoo Finance Video",
           "published": "2026-12-18T18:38:32Z"
-        },
-        {
-          "title": "Letter raises questions about when Nvidia board decided to bring back Jensen Huang as CEO: Report",
-          "url": "https://finance.yahoo.com/technology/article/letter-raises-questions-about-when-nvidia-board-decided-to-bring-back-jensen-huang-as-ceo-report-181307711.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-18T18:13:07Z"
         }
       ]
     },
@@ -343,6 +341,34 @@
       ]
     },
     {
+      "symbol": "SYNA",
+      "name": "Synaptics",
+      "price": 117.8,
+      "previous_close": 117.92,
+      "change_pct": -0.1,
+      "market_cap": 4680019306.041809,
+      "headlines": [
+        {
+          "title": "onsemi Sees AI Data Center Revenue Doubling in 2027 as Industrial Demand Improves",
+          "url": "https://finance.yahoo.com/technology/ai/articles/onsemi-sees-ai-data-center-131314669.html",
+          "publisher": "MarketBeat",
+          "published": "2026-12-09T13:13:14Z"
+        },
+        {
+          "title": "This Overlooked Technology Stock Could Deliver Surprising Growth Through 2030",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/overlooked-technology-stock-could-deliver-180313265.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-03T18:03:13Z"
+        },
+        {
+          "title": "Oil And Natural Gas (NSEI:ONGC) Stock Fair Value Edges Lower On Mixed Analyst Views",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/oil-natural-gas-nsei-ongc-232246901.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-02T23:22:46Z"
+        }
+      ]
+    },
+    {
       "symbol": "CEVA",
       "name": "CEVA",
       "price": 27.55,
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 45689.23,
-      "change_pct": 2.05
+      "price": 46007.45,
+      "change_pct": 2.76
     },
     {
       "label": "Gold",
-      "price": 3673.0,
-      "change_pct": -1.65
+      "price": 3674.5,
+      "change_pct": -1.61
     },
     {
       "label": "Nasdaq100",

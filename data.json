@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-18T14:09:20+00:00",
-  "as_of_local": "2026-12-18 14:09:20 UTC",
+  "as_of_utc": "2026-12-18T14:14:24+00:00",
+  "as_of_local": "2026-12-18 14:14:24 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "NXPI"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -14,6 +12,12 @@
       "change_pct": 11.75,
       "market_cap": 3306480102539.0625,
       "headlines": [
+        {
+          "title": "Wall Street's Tech rebound faces a reality check",
+          "url": "https://finance.yahoo.com/video/wall-streets-tech-rebound-faces-a-reality-check-140615501.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-18T14:06:15Z"
+        },
         {
           "title": "Micron's disappointing guidance drags down Nvidia, Sandisk, and other chip stocks",
           "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-as-micron-guidance-dissapoints-135518820.html",
@@ -25,12 +29,6 @@
           "url": "https://finance.yahoo.com/markets/article/the-stock-market-just-staged-a-monster-rally-dont-believe-the-hype-104926888.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-18T10:49:26Z"
-        },
-        {
-          "title": "Cisco's Jeetu Patel explains Nvidia's plan to rent chips abroad",
-          "url": "https://finance.yahoo.com/video/ciscos-jeetu-patel-explains-nvidias-plan-to-rent-chips-abroad-221008350.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-17T22:10:08Z"
         }
       ]
     },
@@ -99,6 +97,12 @@
       "market_cap": 975827868889.6943,
       "headlines": [
         {
+          "title": "Stock market today: Dow, S&P 500, Nasdaq futures mixed after Micron earnings",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-18T09:15:24Z"
+        },
+        {
           "title": "Are memory price agreements weighing down Micron in the long run?",
           "url": "https://finance.yahoo.com/video/are-memory-price-agreements-weighing-down-micron-in-the-long-run-135930946.html",
           "publisher": "Yahoo Finance Video",
@@ -109,12 +113,6 @@
           "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-as-micron-guidance-dissapoints-135518820.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-18T13:55:18Z"
-        },
-        {
-          "title": "Stock market today: Dow, S&P 500, Nasdaq futures mixed after Micron earnings",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-18T09:15:24Z"
         }
       ]
     },
@@ -239,6 +237,12 @@
       "market_cap": 159017115017.2119,
       "headlines": [
         {
+          "title": "Why Is Marvell Technology Stock Falling Today?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-marvell-technology-stock-falling-133639502.html",
+          "publisher": "InvestorsHub",
+          "published": "2026-12-18T13:36:39Z"
+        },
+        {
           "title": "US Semiconductor Shares Decline as Micron Revenue Outlook Overshadows First-Quarter Earnings Beat",
           "url": "https://finance.yahoo.com/markets/stocks/articles/us-semiconductor-shares-decline-micron-125523054.html",
           "publisher": "InvestorsHub",
@@ -249,12 +253,34 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/amazons-stmicro-deal-11-19-123017455.html",
           "publisher": "Trefis",
           "published": "2026-12-18T12:30:17Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NXPI",
+      "name": "NXP Semiconductors",
+      "price": 272.76,
+      "previous_close": 252.66,
+      "change_pct": 7.96,
+      "market_cap": 68749975468.33496,
+      "headlines": [
+        {
+          "title": "Arm Holdings (ARM) Backs Open Source AI Hardware Standard For Robotics",
+          "url": "https://finance.yahoo.com/technology/ai/articles/arm-holdings-arm-backs-open-231629441.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-17T23:16:29Z"
         },
         {
-          "title": "Micron, Nike, Sandisk and More Stocks That Explain Today\u2019s Markets",
-          "url": "https://www.barrons.com/articles/stock-movers-3e361d68?siteid=yhoof2&yptr=yahoo",
-          "publisher": "Barrons.com",
-          "published": "2026-12-18T12:18:00Z"
+          "title": "Can TXN's Robotics & Energy Exposure Fuel Industrial Revenue Growth?",
+          "url": "https://finance.yahoo.com/technology/articles/txns-robotics-energy-exposure-fuel-154800416.html",
+          "publisher": "Zacks",
+          "published": "2026-12-17T15:48:00Z"
+        },
+        {
+          "title": "Roth bullish on NXP Semiconductors, sees 20% annual EPS growth to 2028",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/roth-bullish-nxp-semiconductors-sees-151310394.html",
+          "publisher": "Investing.com",
+          "published": "2026-12-17T15:13:10Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 43973.45,
-      "change_pct": -1.78
+      "price": 44003.43,
+      "change_pct": -1.72
     },
     {
       "label": "Gold",
-      "price": 3657.5,
-      "change_pct": -2.06
+      "price": 3655.0,
+      "change_pct": -2.13
     },
     {
       "label": "Nasdaq100",

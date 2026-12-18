@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-18T12:06:55+00:00",
-  "as_of_local": "2026-12-18 12:06:55 UTC",
+  "as_of_utc": "2026-12-18T12:11:58+00:00",
+  "as_of_local": "2026-12-18 12:11:58 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "INTC"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -49,10 +47,10 @@
           "published": "2026-12-17T13:36:46Z"
         },
         {
-          "title": "Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia Leads Nasdaq Surge",
+          "title": "Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia Leads Rally, Palantir Breaks Out",
           "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-nvidia-palantir-micron-earnings/?src=A00220&yptr=yahoo",
           "publisher": "Investor's Business Daily",
-          "published": "2026-12-18T11:56:45Z"
+          "published": "2026-12-18T12:02:39Z"
         },
         {
           "title": "Nvidia shares jump nearly 12% as Lutnick says CEO Jensen Huang should not face charges",
@@ -143,6 +141,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/not-know-trump-commerce-chief-110435559.html",
           "publisher": "TIKR",
           "published": "2026-12-18T11:04:35Z"
+        }
+      ]
+    },
+    {
+      "symbol": "INTC",
+      "name": "Intel",
+      "price": 58.59,
+      "previous_close": 53.65,
+      "change_pct": 9.21,
+      "market_cap": 311405850811.00464,
+      "headlines": [
+        {
+          "title": "ASML Holding vs. Dell Technologies: Which AI-Driven Company Is Seeing Stronger Revenue Trends?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/asml-holding-vs-dell-technologies-115001523.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-18T11:50:01Z"
+        },
+        {
+          "title": "Nvidia vs. Broadcom vs. Micron: Which Is the Best Chip Stock to Buy for 2027?",
+          "url": "https://finance.yahoo.com/technology/articles/nvidia-vs-broadcom-vs-micron-114002617.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-18T11:40:02Z"
+        },
+        {
+          "title": "US stock futures dip as chip rally pauses; Micron, Nike slide after results",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-chip-105339330.html",
+          "publisher": "Reuters",
+          "published": "2026-12-18T10:53:39Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 44463.85,
-      "change_pct": -0.69
+      "price": 44484.52,
+      "change_pct": -0.64
     },
     {
       "label": "Gold",
-      "price": 3669.0,
-      "change_pct": -1.76
+      "price": 3669.6,
+      "change_pct": -1.74
     },
     {
       "label": "Nasdaq100",

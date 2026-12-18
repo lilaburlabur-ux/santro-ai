@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-18T11:27:00+00:00",
+  "as_of": "2026-12-18T11:41:59+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -12,15 +12,15 @@
    "ticker": "MU",
    "company": "Micron Technology Inc",
    "move_pct": -5.73,
-   "price": 810.53,
+   "price": 810.5,
    "volume": 50559100,
    "volume_vs_avg": "~1.3x",
    "heat_score": 42,
    "direction": "down",
-   "why": "Stock market today: Dow, S&P 500, Nasdaq futures fall after Micron earnings",
+   "why": "Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia Leads Nasdaq Surge",
    "catalyst_type": "earnings",
-   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html",
-   "published": "2026-12-18T11:00:54+00:00",
+   "source_url": "https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures%3A-techs-fall.html",
+   "published": "2026-12-18T11:17:22+00:00",
    "sector": "AI Chips & Compute"
   }
  ]

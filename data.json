@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-18T04:51:47+00:00",
-  "as_of_local": "2026-12-18 04:51:47 UTC",
+  "as_of_utc": "2026-12-18T05:06:58+00:00",
+  "as_of_local": "2026-12-18 05:06:58 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "QCOM"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -199,6 +197,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-jump-semiconductor-221258722.html",
           "publisher": "MT Newswires",
           "published": "2026-12-17T22:12:58Z"
+        }
+      ]
+    },
+    {
+      "symbol": "QCOM",
+      "name": "Qualcomm",
+      "price": 168.01,
+      "previous_close": 157.21,
+      "change_pct": 6.87,
+      "market_cap": 179770694122.31445,
+      "headlines": [
+        {
+          "title": "BlackBerry Sees New Growth Beyond Cars \u2013 CEO Says \u2018Stay Tuned\u2019 On Nvidia, Qualcomm-Led Opportunities",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/blackberry-sees-growth-beyond-cars-031140447.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-18T03:11:40Z"
+        },
+        {
+          "title": "Better Dividend Stock for Retirees: Qualcomm vs. Cummins",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/better-dividend-stock-retirees-qualcomm-215021524.html",
+          "publisher": "TIKR",
+          "published": "2026-12-17T21:50:21Z"
+        },
+        {
+          "title": "Qualcomm Climbs 6% as Chip Rally Extends on Trump\u2019s Reported Offer to Export More Chips to China",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-climbs-6-chip-rally-174436666.html",
+          "publisher": "TIKR",
+          "published": "2026-12-17T17:44:36Z"
         }
       ]
     },
@@ -401,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": -0.73,
-          "price": 177700.0,
+          "change_pct": -0.78,
+          "price": 177600.0,
           "currency": "KRW"
         },
         {
@@ -410,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -2.22,
-          "price": 9475.0,
+          "change_pct": -2.34,
+          "price": 9463.0,
           "currency": "JPY"
         },
         {
@@ -446,8 +472,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": -7.56,
-          "price": 293.5,
+          "change_pct": -7.72,
+          "price": 293.0,
           "currency": "TWD"
         },
         {
@@ -455,8 +481,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": -7.56,
-          "price": 104.0,
+          "change_pct": -8.0,
+          "price": 103.5,
           "currency": "TWD"
         }
       ]
@@ -491,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": -0.73,
-        "price": 177700.0,
+        "change_pct": -0.78,
+        "price": 177600.0,
         "currency": "KRW"
       },
       {
@@ -500,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -2.22,
-        "price": 9475.0,
+        "change_pct": -2.34,
+        "price": 9463.0,
         "currency": "JPY"
       },
       {
@@ -536,8 +562,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": -7.56,
-        "price": 293.5,
+        "change_pct": -7.72,
+        "price": 293.0,
         "currency": "TWD"
       },
       {
@@ -545,8 +571,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": -7.56,
-        "price": 104.0,
+        "change_pct": -8.0,
+        "price": 103.5,
         "currency": "TWD"
       }
     ]
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 44470.32,
-      "change_pct": 1.1
+      "price": 44531.46,
+      "change_pct": 1.23
     },
     {
       "label": "Gold",
-      "price": 3692.0,
-      "change_pct": 1.46
+      "price": 3734.6,
+      "change_pct": 2.63
     },
     {
       "label": "Nasdaq100",

@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-18T09:09:19+00:00",
+  "as_of": "2026-12-18T09:24:32+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -11,16 +11,16 @@
    "rank": 1,
    "ticker": "MU",
    "company": "Micron Technology Inc",
-   "move_pct": -6.08,
-   "price": 807.5,
+   "move_pct": -5.42,
+   "price": 813.24,
    "volume": 50559100,
    "volume_vs_avg": "~1.3x",
-   "heat_score": 43,
+   "heat_score": 40,
    "direction": "down",
-   "why": "German semiconductor stocks fall after Micron\u2019s post-earnings slump",
-   "catalyst_type": "earnings",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/german-semiconductor-stocks-fall-micron-081355704.html",
-   "published": "2026-12-18T08:13:55+00:00",
+   "why": "Micron stock falls despite handily topping estimates amid high expectations",
+   "catalyst_type": "momentum_narrative",
+   "source_url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-falls-despite-handily-topping-estimates-amid-high-expectations-212103405.html",
+   "published": "2026-12-18T09:09:27+00:00",
    "sector": "AI Chips & Compute"
   }
  ]

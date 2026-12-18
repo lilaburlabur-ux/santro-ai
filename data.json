@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-18T11:10:50+00:00",
-  "as_of_local": "2026-12-18 11:10:50 UTC",
+  "as_of_utc": "2026-12-18T11:15:49+00:00",
+  "as_of_local": "2026-12-18 11:15:49 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "QCOM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -125,6 +127,12 @@
       "market_cap": 839416145192.0776,
       "headlines": [
         {
+          "title": "\u201cNot That I Know Of\u201d: Trump\u2019s Commerce Chief Clears Jensen Huang, and Nvidia Adds $300 Billion. Is Washington\u2019s Discount Gone?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/not-know-trump-commerce-chief-110435559.html",
+          "publisher": "TIKR",
+          "published": "2026-12-18T11:04:35Z"
+        },
+        {
           "title": "US stock futures dip as chip rally pauses; Micron, Nike slide after results",
           "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-chip-105339330.html",
           "publisher": "Reuters",
@@ -135,12 +143,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-just-cut-intel-094058211.html",
           "publisher": "TIKR",
           "published": "2026-12-18T09:40:58Z"
-        },
-        {
-          "title": "U.S. chip stocks fall after Micron\u2019s post-earnings slump",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/german-semiconductor-stocks-fall-micron-081355704.html",
-          "publisher": "Investing.com",
-          "published": "2026-12-18T08:13:55Z"
         }
       ]
     },
@@ -197,34 +199,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-jump-semiconductor-221258722.html",
           "publisher": "MT Newswires",
           "published": "2026-12-17T22:12:58Z"
-        }
-      ]
-    },
-    {
-      "symbol": "QCOM",
-      "name": "Qualcomm",
-      "price": 168.01,
-      "previous_close": 157.21,
-      "change_pct": 6.87,
-      "market_cap": 179770694122.31445,
-      "headlines": [
-        {
-          "title": "Chip Stocks Enter Bull Market \u2013 CRDO, LSCC, COHR, MRVL Lead Year-End Rebound",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/chip-stocks-enter-bull-market-055450731.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-18T05:54:50Z"
-        },
-        {
-          "title": "BlackBerry Sees New Growth Beyond Cars \u2013 CEO Says \u2018Stay Tuned\u2019 On Nvidia, Qualcomm-Led Opportunities",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/blackberry-sees-growth-beyond-cars-031140447.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-18T03:11:40Z"
-        },
-        {
-          "title": "Better Dividend Stock for Retirees: Qualcomm vs. Cummins",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/better-dividend-stock-retirees-qualcomm-215021524.html",
-          "publisher": "TIKR",
-          "published": "2026-12-17T21:50:21Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 44556.59,
-      "change_pct": -0.48
+      "price": 44543.73,
+      "change_pct": -0.51
     },
     {
       "label": "Gold",
-      "price": 3671.4,
-      "change_pct": -1.69
+      "price": 3670.9,
+      "change_pct": -1.71
     },
     {
       "label": "Nasdaq100",

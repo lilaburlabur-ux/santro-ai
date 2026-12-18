@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-18T03:46:11+00:00",
-  "as_of_local": "2026-12-18 03:46:11 UTC",
+  "as_of_utc": "2026-12-18T04:01:18+00:00",
+  "as_of_local": "2026-12-18 04:01:18 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -153,12 +153,6 @@
       "market_cap": 311405850811.00464,
       "headlines": [
         {
-          "title": "Why Wall Street can't fund AI's $1.8 trillion bill: Apollo's Reed Rayman",
-          "url": "https://finance.yahoo.com/video/why-wall-street-cant-fund-ais-18-trillion-bill-apollos-reed-rayman-142323712.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-17T12:00:00Z"
-        },
-        {
           "title": "Micron \u2018Needed A Much Bigger Number, Buyback\u2019, Jim Cramer Says As MU Stock Slides After Q1 Report And Drags NVDA, SNDK, DELL",
           "url": "https://finance.yahoo.com/markets/stocks/articles/micron-needed-much-bigger-number-024404811.html",
           "publisher": "Stocktwits",
@@ -169,6 +163,12 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/top-5-debt-free-stocks-013508325.html",
           "publisher": "Insider Monkey",
           "published": "2026-12-18T01:35:08Z"
+        },
+        {
+          "title": "Nvidia Sold $6.5 Billion of Intel Stock and Bought More SpaceX Stock. Here\u2019s Which One I\u2019d Buy.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-sold-6-5-billion-002601128.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-18T00:26:01Z"
         }
       ]
     },
@@ -427,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": -0.11,
-          "price": 178800.0,
+          "change_pct": -0.17,
+          "price": 178700.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -2.13,
-          "price": 9484.0,
+          "change_pct": -1.23,
+          "price": 9571.0,
           "currency": "JPY"
         },
         {
@@ -472,8 +472,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": -5.35,
-          "price": 300.5,
+          "change_pct": -6.61,
+          "price": 296.5,
           "currency": "TWD"
         },
         {
@@ -481,8 +481,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": -6.22,
-          "price": 105.5,
+          "change_pct": -7.11,
+          "price": 104.5,
           "currency": "TWD"
         }
       ]
@@ -517,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": -0.11,
-        "price": 178800.0,
+        "change_pct": -0.17,
+        "price": 178700.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -2.13,
-        "price": 9484.0,
+        "change_pct": -1.23,
+        "price": 9571.0,
         "currency": "JPY"
       },
       {
@@ -562,8 +562,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": -5.35,
-        "price": 300.5,
+        "change_pct": -6.61,
+        "price": 296.5,
         "currency": "TWD"
       },
       {
@@ -571,8 +571,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": -6.22,
-        "price": 105.5,
+        "change_pct": -7.11,
+        "price": 104.5,
         "currency": "TWD"
       }
     ]
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 44623.29,
-      "change_pct": 1.44
+      "price": 44684.12,
+      "change_pct": 1.58
     },
     {
       "label": "Gold",
-      "price": 3696.3,
-      "change_pct": 1.58
+      "price": 3696.7,
+      "change_pct": 1.59
     },
     {
       "label": "Nasdaq100",

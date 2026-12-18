@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-18T10:50:54+00:00",
-  "as_of_local": "2026-12-18 10:50:54 UTC",
+  "as_of_utc": "2026-12-18T10:55:50+00:00",
+  "as_of_local": "2026-12-18 10:55:50 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "ARM"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -171,6 +169,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/chip-stocks-enter-bull-market-055450731.html",
           "publisher": "Stocktwits",
           "published": "2026-12-18T05:54:50Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ARM",
+      "name": "Arm Holdings",
+      "price": 192.6,
+      "previous_close": 170.79,
+      "change_pct": 12.77,
+      "market_cap": 206082006530.76172,
+      "headlines": [
+        {
+          "title": "Arm Holdings (ARM) Backs Open Source AI Hardware Standard For Robotics",
+          "url": "https://finance.yahoo.com/technology/ai/articles/arm-holdings-arm-backs-open-231629441.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-17T23:16:29Z"
+        },
+        {
+          "title": "Stock Market Today, Dec. 17: Stocks Surge as Nvidia Jumps Nearly 12%. Is Wall Street's AI Sell-Off Over?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-17-225415656.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-17T22:54:15Z"
+        },
+        {
+          "title": "Update: US Equity Indexes Jump as Semiconductor Mega-Caps Rally Amid Gains in Treasury Yields, Crude Oil",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-jump-semiconductor-221258722.html",
+          "publisher": "MT Newswires",
+          "published": "2026-12-17T22:12:58Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 44565.46,
-      "change_pct": -0.46
+      "price": 44558.41,
+      "change_pct": -0.48
     },
     {
       "label": "Gold",
-      "price": 3665.1,
-      "change_pct": -1.86
+      "price": 3665.7,
+      "change_pct": -1.84
     },
     {
       "label": "Nasdaq100",

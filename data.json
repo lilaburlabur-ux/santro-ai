@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-19T20:04:58+00:00",
-  "as_of_local": "2026-12-19 20:04:58 UTC",
+  "as_of_utc": "2026-12-19T20:20:05+00:00",
+  "as_of_local": "2026-12-19 20:20:05 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -13,6 +13,12 @@
       "market_cap": 3389280029296.875,
       "headlines": [
         {
+          "title": "CoreWeave Soars 36% in a Week as AI Funding Fears Ease. Take Profits, or Buy More?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-soars-36-week-ai-193644597.html",
+          "publisher": "TIKR",
+          "published": "2026-12-19T19:36:44Z"
+        },
+        {
           "title": "BlackRock (BLK) Has A New AI Lending Risk Investors May Not Ignore",
           "url": "https://finance.yahoo.com/technology/ai/articles/blackrock-blk-ai-lending-risk-190636445.html",
           "publisher": "Simply Wall St.",
@@ -23,12 +29,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-keeps-selling-nvidia-190007139.html",
           "publisher": "Benzinga",
           "published": "2026-12-19T19:00:07Z"
-        },
-        {
-          "title": "The S&P 500 and Dow Just Had a Surprise Holiday Correction. Here Are 3 Blue Chip Stocks Built for Times Like These.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-dow-just-had-184001831.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-19T18:40:01Z"
         }
       ]
     },
@@ -585,13 +585,18 @@
     },
     {
       "label": "BTC",
-      "price": 46874.85,
-      "change_pct": 2.56
+      "price": 46879.22,
+      "change_pct": 2.57
     },
     {
       "label": "Gold",
       "price": 3677.9,
       "change_pct": -1.52
+    },
+    {
+      "label": "Nasdaq100",
+      "price": 27826.76,
+      "change_pct": 1.53
     }
   ]
 }

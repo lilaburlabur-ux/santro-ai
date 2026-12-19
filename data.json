@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-19T14:22:21+00:00",
-  "as_of_local": "2026-12-19 14:22:21 UTC",
+  "as_of_utc": "2026-12-19T14:32:54+00:00",
+  "as_of_local": "2026-12-19 14:32:54 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AVAV"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -43,6 +41,12 @@
       "market_cap": 1870773874890.0017,
       "headlines": [
         {
+          "title": "A $2.8 Billion Fund Bought These 3 Stocks Last Quarter",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/2-8-billion-fund-bought-132246868.html",
+          "publisher": "TIKR",
+          "published": "2026-12-19T13:22:46Z"
+        },
+        {
           "title": "MarketBeat Week In Review - 12/14 - 12/18",
           "url": "https://finance.yahoo.com/markets/stocks/articles/marketbeat-week-review-12-14-120000017.html",
           "publisher": "MarketBeat",
@@ -53,12 +57,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-down-28-high-buy-113502106.html",
           "publisher": "Motley Fool",
           "published": "2026-12-19T11:35:02Z"
-        },
-        {
-          "title": "3 AI Infrastructure Stocks Investors Are Watching After Nvidia Stock Fell 40%",
-          "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-investors-111107077.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-19T11:11:07Z"
         }
       ]
     },
@@ -315,6 +313,34 @@
       ]
     },
     {
+      "symbol": "AVAV",
+      "name": "AeroVironment",
+      "price": 137.33,
+      "previous_close": 133.92,
+      "change_pct": 2.55,
+      "market_cap": 6978793323.419968,
+      "headlines": [
+        {
+          "title": "How P550 Open Architecture Verification At AeroVironment (AVAV) Has Changed Its Investment Story",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/p550-open-architecture-verification-aerovironment-140900748.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-19T14:09:00Z"
+        },
+        {
+          "title": "AeroVironment (AVAV) Stock Looks Reasonably Priced On Future Cash Flow",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/aerovironment-avav-stock-looks-reasonably-130534902.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-19T13:05:34Z"
+        },
+        {
+          "title": "Is AeroVironment (AVAV) Expensive On Drone Contract Momentum?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/aerovironment-avav-expensive-drone-contract-110913788.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-19T11:09:13Z"
+        }
+      ]
+    },
+    {
       "symbol": "SYNA",
       "name": "Synaptics",
       "price": 117.8,
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 47264.55,
-      "change_pct": 3.42
+      "price": 47202.84,
+      "change_pct": 3.28
     },
     {
       "label": "Gold",

@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-19T12:05:39+00:00",
-  "as_of_local": "2026-12-19 12:05:39 UTC",
+  "as_of_utc": "2026-12-19T12:20:50+00:00",
+  "as_of_local": "2026-12-19 12:20:50 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -41,6 +41,12 @@
       "market_cap": 1870773874890.0017,
       "headlines": [
         {
+          "title": "MarketBeat Week In Review - 12/14 - 12/18",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/marketbeat-week-review-12-14-120000017.html",
+          "publisher": "MarketBeat",
+          "published": "2026-12-19T12:00:00Z"
+        },
+        {
           "title": "Broadcom Is Down 28% From Its High. Is It a Buy for 2027?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-down-28-high-buy-113502106.html",
           "publisher": "Motley Fool",
@@ -51,12 +57,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-investors-111107077.html",
           "publisher": "Simply Wall St.",
           "published": "2026-12-19T11:11:07Z"
-        },
-        {
-          "title": "Nvidia Could Cover Up to 25% of Losses on Anthropic\u2019s $17 Billion Chip Loan. Its Financing Role Isn\u2019t Over",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-could-cover-25-losses-105046098.html",
-          "publisher": "TIKR",
-          "published": "2026-12-19T10:50:46Z"
         }
       ]
     },
@@ -103,16 +103,16 @@
           "published": "2026-12-18T21:30:31Z"
         },
         {
+          "title": "If Micron\u2019s Margin Is \u201cNot Going to Decline Below 70 Percent,\u201d One Analyst\u2019s Target Holds. Can Micron Prove It?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-margin-not-going-decline-120419126.html",
+          "publisher": "TIKR",
+          "published": "2026-12-19T12:04:19Z"
+        },
+        {
           "title": "The Magnificent 7 Are Set to Trail the Other 493 Stocks for the First Time Since 2022",
           "url": "https://finance.yahoo.com/markets/stocks/articles/magnificent-7-set-trail-other-120127188.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-19T12:01:27Z"
-        },
-        {
-          "title": "Wolfspeed (WOLF) After Micron Deal Looks Full Valued or Still Misunderstood",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/wolfspeed-wolf-micron-deal-looks-111031600.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-19T11:10:31Z"
         }
       ]
     },
@@ -159,16 +159,16 @@
           "published": "2026-12-19T11:11:07Z"
         },
         {
+          "title": "A $1.2 Billion Fund Bought These 3 Stocks Last Quarter",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/1-2-billion-fund-bought-110824231.html",
+          "publisher": "TIKR",
+          "published": "2026-12-19T11:08:24Z"
+        },
+        {
           "title": "Charlie Munger Said \u2018The Mungers Are Different\u2019 When Warren Buffett Chose an Index Fund for His Wife. Here\u2019s Which Rule Fits a 71-Year-Old Husband With $600,000 in One Stock",
           "url": "https://finance.yahoo.com/markets/stocks/articles/charlie-munger-said-mungers-different-101200967.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-19T10:12:00Z"
-        },
-        {
-          "title": "What Intel (INTC) Told UBS About Server Chip Demand",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-told-ubs-server-223734376.html",
-          "publisher": "Insider Monkey",
-          "published": "2026-12-18T22:37:34Z"
         }
       ]
     },
@@ -181,6 +181,12 @@
       "market_cap": 208917500000.0,
       "headlines": [
         {
+          "title": "People Are \u201ca Little Sleeping\u201d on Amazon\u2019s Chips, per Jeff Bezos. Jim Cramer Says Amazon Is Due for a Breakout",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/people-little-sleeping-amazon-chips-081437146.html",
+          "publisher": "TIKR",
+          "published": "2026-12-19T08:14:37Z"
+        },
+        {
           "title": "Arm Holdings Stocks Slip 2.29% as the AI Chip Rally Cools",
           "url": "https://finance.yahoo.com/technology/ai/articles/arm-holdings-stocks-slip-2-181149596.html",
           "publisher": "GuruFocus.com",
@@ -191,12 +197,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/arms-expanding-ai-opportunity-stock-162700764.html",
           "publisher": "Zacks",
           "published": "2026-12-18T16:27:00Z"
-        },
-        {
-          "title": "3 AI Infrastructure Stocks Retail Investors Are Watching After Anthropic\u2019s IPO",
-          "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-retail-140818202.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-18T14:08:18Z"
         }
       ]
     },
@@ -582,11 +582,6 @@
       "label": "SPX",
       "price": 7301.33,
       "change_pct": 1.46
-    },
-    {
-      "label": "BTC",
-      "price": 47095.1,
-      "change_pct": 3.05
     },
     {
       "label": "Gold",

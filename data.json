@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-19T21:15:27+00:00",
-  "as_of_local": "2026-12-19 21:15:27 UTC",
+  "as_of_utc": "2026-12-19T21:30:35+00:00",
+  "as_of_local": "2026-12-19 21:30:35 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -13,22 +13,22 @@
       "market_cap": 3389280029296.875,
       "headlines": [
         {
+          "title": "Here's What Nvidia's Stock Price Could Be by the End of 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/heres-nvidias-stock-price-could-211201903.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-19T21:12:01Z"
+        },
+        {
+          "title": "Qualcomm Stock Leads The Search For US Chip Winners In AI Infrastructure",
+          "url": "https://finance.yahoo.com/technology/ai/articles/qualcomm-stock-leads-search-us-210812004.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-19T21:08:12Z"
+        },
+        {
           "title": "Cathie Wood\u2019s Ark Invest Predicts Tesla Stock Will Soar 1,031% by 2031. Time to Buy?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-invest-predicts-205002433.html",
           "publisher": "Motley Fool",
           "published": "2026-12-19T20:50:02Z"
-        },
-        {
-          "title": "Is Taiwan Semiconductor Stock a Buy After It Picked Texas for a New Chip Plant?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-stock-buy-picked-203302038.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-19T20:33:02Z"
-        },
-        {
-          "title": "CoreWeave Soars 36% in a Week as AI Funding Fears Ease. Take Profits, or Buy More?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-soars-36-week-ai-193644597.html",
-          "publisher": "TIKR",
-          "published": "2026-12-19T19:36:44Z"
         }
       ]
     },
@@ -209,6 +209,12 @@
       "market_cap": 180669506530.76172,
       "headlines": [
         {
+          "title": "Qualcomm Stock Leads The Search For US Chip Winners In AI Infrastructure",
+          "url": "https://finance.yahoo.com/technology/ai/articles/qualcomm-stock-leads-search-us-210812004.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-19T21:08:12Z"
+        },
+        {
           "title": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today\u2019s Market",
           "url": "https://www.barrons.com/articles/stock-movers-3e361d68?siteid=yhoof2&yptr=yahoo",
           "publisher": "Barrons.com",
@@ -219,12 +225,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/qcom-stock-alert-play-shares-193120179.html",
           "publisher": "Barchart",
           "published": "2026-12-18T19:31:20Z"
-        },
-        {
-          "title": "Qualcomm Layoffs Are the Least of the Stock\u2019s Worries",
-          "url": "https://www.barrons.com/articles/qualcomm-stock-layoffs-ai-chips-14847169?siteid=yhoof2&yptr=yahoo",
-          "publisher": "Barrons.com",
-          "published": "2026-12-18T18:08:00Z"
         }
       ]
     },
@@ -579,9 +579,14 @@
   },
   "tape": [
     {
+      "label": "SPX",
+      "price": 7301.33,
+      "change_pct": 1.46
+    },
+    {
       "label": "BTC",
-      "price": 47187.87,
-      "change_pct": 3.25
+      "price": 47178.78,
+      "change_pct": 3.23
     },
     {
       "label": "Gold",

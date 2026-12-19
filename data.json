@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-19T09:49:17+00:00",
-  "as_of_local": "2026-12-19 09:49:17 UTC",
+  "as_of_utc": "2026-12-19T10:04:37+00:00",
+  "as_of_local": "2026-12-19 10:04:37 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -401,8 +401,8 @@
     {
       "symbol": "DRAM",
       "name": "Roundhill Memory ETF",
-      "price": 41.96,
-      "change_pct": -5.5,
+      "price": null,
+      "change_pct": 0.0,
       "holdings": [
         {
           "symbol": "MU",
@@ -491,8 +491,8 @@
   "etf": {
     "symbol": "DRAM",
     "name": "Roundhill Memory ETF",
-    "price": 41.96,
-    "change_pct": -5.5,
+    "price": null,
+    "change_pct": 0.0,
     "holdings": [
       {
         "symbol": "MU",
@@ -585,13 +585,18 @@
     },
     {
       "label": "BTC",
-      "price": 46942.14,
-      "change_pct": 2.71
+      "price": 46985.39,
+      "change_pct": 2.81
     },
     {
       "label": "Gold",
       "price": 3677.9,
       "change_pct": -1.52
+    },
+    {
+      "label": "Nasdaq100",
+      "price": 27826.76,
+      "change_pct": 1.53
     }
   ]
 }

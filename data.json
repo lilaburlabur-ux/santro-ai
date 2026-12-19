@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-19T21:59:44+00:00",
-  "as_of_local": "2026-12-19 21:59:44 UTC",
+  "as_of_utc": "2026-12-19T22:14:52+00:00",
+  "as_of_local": "2026-12-19 22:14:52 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "MRVL"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -14,6 +12,12 @@
       "change_pct": 2.5,
       "market_cap": 3389280029296.875,
       "headlines": [
+        {
+          "title": "Warren Buffett Said in 1999 That the Stock Market Was Unlikely to Repeat Its Previous 17 Years. History Says He Was Right.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-said-1999-stock-215801548.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-19T21:58:01Z"
+        },
         {
           "title": "Elon Musk Predicts SpaceX Could Have up to $1 Trillion in Annual Recurring Revenue in 2027. Here\u2019s What That Would Mean for Investors.",
           "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-predicts-spacex-could-213502452.html",
@@ -25,12 +29,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/big-drawdown-coming-gareth-soloway-213321549.html",
           "publisher": "TheStreet",
           "published": "2026-12-19T21:33:21Z"
-        },
-        {
-          "title": "Here's What Nvidia's Stock Price Could Be by the End of 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/heres-nvidias-stock-price-could-211201903.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-19T21:12:01Z"
         }
       ]
     },
@@ -227,6 +225,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/qcom-stock-alert-play-shares-193120179.html",
           "publisher": "Barchart",
           "published": "2026-12-18T19:31:20Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MRVL",
+      "name": "Marvell Technology",
+      "price": 175.2,
+      "previous_close": 176.69,
+      "change_pct": -0.84,
+      "market_cap": 157555391511.58844,
+      "headlines": [
+        {
+          "title": "Lumentum Soars 20% in a Week, Marvell Up 18%, as China Says Trump Is \u201cWilling to Export More Chips\u201d",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-soars-20-week-marvell-085746067.html",
+          "publisher": "TIKR",
+          "published": "2026-12-19T08:57:46Z"
+        },
+        {
+          "title": "Micron vs. Marvell: One AI Stock Is for Buying the Dip, One Is for Holding Fire, Says Top Analyst",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-vs-marvell-one-ai-232408760.html",
+          "publisher": "TipRanks",
+          "published": "2026-12-18T23:24:08Z"
+        },
+        {
+          "title": "Lumentum Holdings (LITE) Draws Legal Investigations Over Fairness Of Proposed Merger",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-holdings-lite-draws-legal-231456828.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-18T23:14:56Z"
         }
       ]
     },
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 47174.6,
-      "change_pct": 3.22
+      "price": 47042.95,
+      "change_pct": 2.93
     },
     {
       "label": "Gold",

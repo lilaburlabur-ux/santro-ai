@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-19T08:21:43+00:00",
-  "as_of_local": "2026-12-19 08:21:43 UTC",
+  "as_of_utc": "2026-12-19T08:27:04+00:00",
+  "as_of_local": "2026-12-19 08:27:04 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "INTC"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -141,34 +143,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-names-8-semiconductor-211525851.html",
           "publisher": "TipRanks",
           "published": "2026-12-18T21:15:25Z"
-        }
-      ]
-    },
-    {
-      "symbol": "INTC",
-      "name": "Intel",
-      "price": 58.8,
-      "previous_close": 58.59,
-      "change_pct": 0.36,
-      "market_cap": 312521995944.9768,
-      "headlines": [
-        {
-          "title": "What Intel (INTC) Told UBS About Server Chip Demand",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-told-ubs-server-223734376.html",
-          "publisher": "Insider Monkey",
-          "published": "2026-12-18T22:37:34Z"
-        },
-        {
-          "title": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today\u2019s Market",
-          "url": "https://www.barrons.com/articles/stock-movers-3e361d68?siteid=yhoof2&yptr=yahoo",
-          "publisher": "Barrons.com",
-          "published": "2026-12-18T22:14:00Z"
-        },
-        {
-          "title": "Cathie Wood\u2019s ARK Trimmed Its Joby Stake in the Third Quarter. Now the Stock Is Rising 7% Alongside Archer, Though It\u2019s Still Down 73% in 2026",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-trimmed-joby-195414373.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-18T19:54:14Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 47244.96,
-      "change_pct": 3.37
+      "price": 47262.68,
+      "change_pct": 3.41
     },
     {
       "label": "Gold",

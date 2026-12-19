@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-19T12:20:50+00:00",
-  "as_of_local": "2026-12-19 12:20:50 UTC",
+  "as_of_utc": "2026-12-19T12:35:46+00:00",
+  "as_of_local": "2026-12-19 12:35:46 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "MU"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -85,34 +87,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/not-true-elon-musk-shuts-043004049.html",
           "publisher": "Benzinga",
           "published": "2026-12-19T04:30:04Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "price": 806.37,
-      "previous_close": 859.81,
-      "change_pct": -6.22,
-      "market_cap": 911726328113.3433,
-      "headlines": [
-        {
-          "title": "Markets close out a roller-coaster week as chip stocks rebound",
-          "url": "https://finance.yahoo.com/video/markets-close-out-a-roller-coaster-week-as-chip-stocks-rebound-213031565.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-18T21:30:31Z"
-        },
-        {
-          "title": "If Micron\u2019s Margin Is \u201cNot Going to Decline Below 70 Percent,\u201d One Analyst\u2019s Target Holds. Can Micron Prove It?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-margin-not-going-decline-120419126.html",
-          "publisher": "TIKR",
-          "published": "2026-12-19T12:04:19Z"
-        },
-        {
-          "title": "The Magnificent 7 Are Set to Trail the Other 493 Stocks for the First Time Since 2022",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/magnificent-7-set-trail-other-120127188.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-19T12:01:27Z"
         }
       ]
     },
@@ -409,8 +383,8 @@
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": -6.22,
-          "price": 806.37,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -499,8 +473,8 @@
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": -6.22,
-        "price": 806.37,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -582,6 +556,11 @@
       "label": "SPX",
       "price": 7301.33,
       "change_pct": 1.46
+    },
+    {
+      "label": "BTC",
+      "price": 47126.46,
+      "change_pct": 3.11
     },
     {
       "label": "Gold",

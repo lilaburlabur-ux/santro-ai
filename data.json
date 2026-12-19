@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-19T03:39:04+00:00",
-  "as_of_local": "2026-12-19 03:39:04 UTC",
+  "as_of_utc": "2026-12-19T03:54:08+00:00",
+  "as_of_local": "2026-12-19 03:54:08 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AVAV"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -315,6 +313,34 @@
       ]
     },
     {
+      "symbol": "AVAV",
+      "name": "AeroVironment",
+      "price": 137.33,
+      "previous_close": 133.92,
+      "change_pct": 2.55,
+      "market_cap": 6978793323.419968,
+      "headlines": [
+        {
+          "title": "Ondas Soars 9% on $500 Million Army Counter-Drone Contract for Its DZYNE Unit",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ondas-soars-9-500-million-193859992.html",
+          "publisher": "TIKR",
+          "published": "2026-12-18T19:38:59Z"
+        },
+        {
+          "title": "Ondas Climbs 5% After Its DZYNE Unit Wins a $500 Million Army Counter-Drone Contract, but the Stock Is Still Down 55% in 2026",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ondas-climbs-5-dzyne-unit-154710608.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-18T15:47:10Z"
+        },
+        {
+          "title": "Can AVAV's P550 Drone Create New Opportunities in the Defense Market?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/avavs-p550-drone-create-opportunities-115800505.html",
+          "publisher": "Zacks",
+          "published": "2026-12-18T11:58:00Z"
+        }
+      ]
+    },
+    {
       "symbol": "SYNA",
       "name": "Synaptics",
       "price": 117.8,
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 46809.05,
-      "change_pct": 4.55
+      "price": 46864.86,
+      "change_pct": 4.67
     },
     {
       "label": "Gold",

@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-19T05:35:05+00:00",
-  "as_of_local": "2026-12-19 05:35:05 UTC",
+  "as_of_utc": "2026-12-19T05:50:18+00:00",
+  "as_of_local": "2026-12-19 05:50:18 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -41,6 +41,12 @@
       "market_cap": 1870773874890.0017,
       "headlines": [
         {
+          "title": "\u2018Not True\u2019: Elon Musk Shuts Down Report of SpaceX-Broadcom AI Chip Deal",
+          "url": "https://finance.yahoo.com/technology/ai/articles/not-true-elon-musk-shuts-043004049.html",
+          "publisher": "Benzinga",
+          "published": "2026-12-19T04:30:04Z"
+        },
+        {
           "title": "Should You Sell Broadcom Stock After a 20% Rally Since Its Earnings Report?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/sell-broadcom-stock-20-rally-233702784.html",
           "publisher": "Motley Fool",
@@ -51,12 +57,6 @@
           "url": "https://finance.yahoo.com/news/tsx-stock-may-75-upside-223706140.html",
           "publisher": "Financial Post",
           "published": "2026-12-18T22:37:06Z"
-        },
-        {
-          "title": "Stock Market Today, Dec. 18: Broadcom Stock Shrugs Off Elon Musk's SpaceX Denial and Micron's Earnings Sell-Off",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-18-222329808.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-18T22:23:29Z"
         }
       ]
     },
@@ -75,16 +75,16 @@
           "published": "2026-12-18T22:10:09Z"
         },
         {
+          "title": "\u2018Not True\u2019: Elon Musk Shuts Down Report of SpaceX-Broadcom AI Chip Deal",
+          "url": "https://finance.yahoo.com/technology/ai/articles/not-true-elon-musk-shuts-043004049.html",
+          "publisher": "Benzinga",
+          "published": "2026-12-19T04:30:04Z"
+        },
+        {
           "title": "What Stands Out in TSMC\u2019s (TSM) 63.5% Sales Jump",
           "url": "https://finance.yahoo.com/markets/stocks/articles/stands-tsmc-tsm-63-5-223736319.html",
           "publisher": "Insider Monkey",
           "published": "2026-12-18T22:37:36Z"
-        },
-        {
-          "title": "Nvidia\u2019s Pricing Power Is \u201cShrinking Before Our Eyes,\u201d Investors Expect. AMD and Broadcom Get the Opening",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-pricing-power-shrinking-eyes-215022457.html",
-          "publisher": "TIKR",
-          "published": "2026-12-18T21:50:22Z"
         }
       ]
     },
@@ -427,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": -0.5,
+          "price": 178100.0,
           "currency": "KRW"
         },
         {
@@ -517,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": -0.5,
+        "price": 178100.0,
         "currency": "KRW"
       },
       {
@@ -585,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 46983.36,
-      "change_pct": 4.94
+      "price": 47058.33,
+      "change_pct": 5.11
     },
     {
       "label": "Gold",

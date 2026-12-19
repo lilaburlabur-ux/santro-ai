@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-19T14:48:01+00:00",
-  "as_of_local": "2026-12-19 14:48:01 UTC",
+  "as_of_utc": "2026-12-19T15:03:11+00:00",
+  "as_of_local": "2026-12-19 15:03:11 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "ARM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -13,22 +15,22 @@
       "market_cap": 3389280029296.875,
       "headlines": [
         {
+          "title": "Nvidia Is Having Its Worst Year Since 2022. History Says This Is What Happens Next.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-having-worst-since-2022-145002894.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-19T14:50:02Z"
+        },
+        {
+          "title": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ai-breather-bust-4-5-140000221.html",
+          "publisher": "Bloomberg",
+          "published": "2026-12-19T14:00:00Z"
+        },
+        {
           "title": "Here's What a $6,500 Investment in Anthropic Stock Could Be Worth Over the Next 18 Months, According to Wall Street",
           "url": "https://finance.yahoo.com/markets/stocks/articles/heres-6-500-investment-anthropic-135001717.html",
           "publisher": "Motley Fool",
           "published": "2026-12-19T13:50:01Z"
-        },
-        {
-          "title": "Rivian Is Catching Up to Tesla Faster Than You Might Think",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/rivian-catching-tesla-faster-might-135001159.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-19T13:50:01Z"
-        },
-        {
-          "title": "Nvidia Reportedly Wants the First $5 an Hour From Cloud Partners\u2019 GPUs. That\u2019s a Squeeze on CoreWeave and Nebius",
-          "url": "https://finance.yahoo.com/technology/articles/nvidia-reportedly-wants-first-5-133625484.html",
-          "publisher": "TIKR",
-          "published": "2026-12-19T13:36:25Z"
         }
       ]
     },
@@ -169,34 +171,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/charlie-munger-said-mungers-different-101200967.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-19T10:12:00Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ARM",
-      "name": "Arm Holdings",
-      "price": 195.25,
-      "previous_close": 192.6,
-      "change_pct": 1.38,
-      "market_cap": 208917500000.0,
-      "headlines": [
-        {
-          "title": "People Are \u201ca Little Sleeping\u201d on Amazon\u2019s Chips, per Jeff Bezos. Jim Cramer Says Amazon Is Due for a Breakout",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/people-little-sleeping-amazon-chips-081437146.html",
-          "publisher": "TIKR",
-          "published": "2026-12-19T08:14:37Z"
-        },
-        {
-          "title": "Arm Holdings Stocks Slip 2.29% as the AI Chip Rally Cools",
-          "url": "https://finance.yahoo.com/technology/ai/articles/arm-holdings-stocks-slip-2-181149596.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-18T18:11:49Z"
-        },
-        {
-          "title": "ARM's Expanding AI Opportunity: Is the Stock Still a Hold?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/arms-expanding-ai-opportunity-stock-162700764.html",
-          "publisher": "Zacks",
-          "published": "2026-12-18T16:27:00Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 47341.28,
-      "change_pct": 3.59
+      "price": 47269.29,
+      "change_pct": 3.43
     },
     {
       "label": "Gold",

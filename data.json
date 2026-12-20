@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-20T20:41:48+00:00",
-  "as_of_local": "2026-12-20 20:41:48 UTC",
+  "as_of_utc": "2026-12-20T20:56:55+00:00",
+  "as_of_local": "2026-12-20 20:56:55 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "MU"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -87,6 +85,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/trump-calls-tsmc-taiwan-chips-143705823.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-20T14:37:05Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "price": 806.37,
+      "previous_close": 859.81,
+      "change_pct": -6.22,
+      "market_cap": 911726328113.3433,
+      "headlines": [
+        {
+          "title": "Export controls are the new hottest issue in AI: What to watch this week",
+          "url": "https://finance.yahoo.com/markets/article/export-controls-are-the-new-hottest-issue-in-ai-what-to-watch-this-week-110000347.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-20T11:00:00Z"
+        },
+        {
+          "title": "Investors need to stop chasing the next hot stock in 2027",
+          "url": "https://finance.yahoo.com/markets/article/investors-need-to-stop-chasing-the-next-hot-stock-in-2027-103000242.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-20T10:30:00Z"
+        },
+        {
+          "title": "AI Has \u201cJust Elongated the Cycle\u201d for Memory, per Bloomberg Intelligence. Micron Hasn\u2019t Escaped the Boom and Bust",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ai-just-elongated-cycle-memory-192141022.html",
+          "publisher": "TIKR",
+          "published": "2026-12-20T19:21:41Z"
         }
       ]
     },
@@ -383,8 +409,8 @@
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": -6.22,
+          "price": 806.37,
           "currency": "USD"
         },
         {
@@ -473,8 +499,8 @@
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": -6.22,
+        "price": 806.37,
         "currency": "USD"
       },
       {
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 46745.34,
-      "change_pct": -0.64
+      "price": 46596.22,
+      "change_pct": -0.96
     },
     {
       "label": "Gold",

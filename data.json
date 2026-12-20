@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-20T19:22:56+00:00",
-  "as_of_local": "2026-12-20 19:22:56 UTC",
+  "as_of_utc": "2026-12-20T19:32:21+00:00",
+  "as_of_local": "2026-12-20 19:32:21 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "ARM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -169,34 +171,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/intel-stock-rallied-15-3-000101460.html",
           "publisher": "Motley Fool",
           "published": "2026-12-20T00:01:01Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ARM",
-      "name": "Arm Holdings",
-      "price": 195.25,
-      "previous_close": 192.6,
-      "change_pct": 1.38,
-      "market_cap": 208917500000.0,
-      "headlines": [
-        {
-          "title": "Arm Holdings\u2019 Data Center Royalties Doubled After Jim Cramer\u2019s Trust Exited",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-data-center-royalties-164509001.html",
-          "publisher": "Insider Monkey",
-          "published": "2026-12-20T16:45:09Z"
-        },
-        {
-          "title": "1 Reason to Buy Arm Holdings Stock in December",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/1-reason-buy-arm-holdings-102002008.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-20T10:20:02Z"
-        },
-        {
-          "title": "Nvidia, AMD, Arm Are Betting Big On This $200 Billion AI Chip Opportunity, Says Beth Kindig: \u2018Wall Street Is Panicking\u2019",
-          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-amd-arm-betting-big-081603999.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-20T08:16:03Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 46833.23,
-      "change_pct": -0.45
+      "price": 46812.98,
+      "change_pct": -0.5
     },
     {
       "label": "Gold",

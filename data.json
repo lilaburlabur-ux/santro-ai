@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-20T02:41:04+00:00",
-  "as_of_local": "2026-12-20 02:41:04 UTC",
+  "as_of_utc": "2026-12-20T02:56:16+00:00",
+  "as_of_local": "2026-12-20 02:56:16 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "QCOM"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -15,22 +13,22 @@
       "market_cap": 3389280029296.875,
       "headlines": [
         {
+          "title": "Nvidia Stock Is at $141. Can It Get Back to $240 in 2027?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-141-back-240-025001601.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-20T02:50:01Z"
+        },
+        {
+          "title": "Wells Fargo resets Nvidia stock price target",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-resets-nvidia-stock-024700368.html",
+          "publisher": "TheStreet",
+          "published": "2026-12-20T02:47:00Z"
+        },
+        {
           "title": "My Top 5 ETFs for 2027, Ranked. This Year's Biggest Winner Comes in Last.",
           "url": "https://finance.yahoo.com/markets/stocks/articles/top-5-etfs-2027-ranked-020302827.html",
           "publisher": "Motley Fool",
           "published": "2026-12-20T02:03:02Z"
-        },
-        {
-          "title": "Broadcom CEO sends a strong warning to Nvidia investors",
-          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-ceo-sends-strong-warning-020300728.html",
-          "publisher": "TheStreet",
-          "published": "2026-12-20T02:03:00Z"
-        },
-        {
-          "title": "Trump admin\u2019s clumsy Nvidia moves are more crony than capitalism \u2014 and have crippled its stock price",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/trump-admin-clumsy-nvidia-moves-013917704.html",
-          "publisher": "NY Post",
-          "published": "2026-12-20T01:39:17Z"
         }
       ]
     },
@@ -199,6 +197,34 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/arm-holdings-stocks-slip-2-181149596.html",
           "publisher": "GuruFocus.com",
           "published": "2026-12-18T18:11:49Z"
+        }
+      ]
+    },
+    {
+      "symbol": "QCOM",
+      "name": "Qualcomm",
+      "price": 168.85,
+      "previous_close": 168.01,
+      "change_pct": 0.5,
+      "market_cap": 180669506530.76172,
+      "headlines": [
+        {
+          "title": "Qualcomm Stock Leads The Search For US Chip Winners In AI Infrastructure",
+          "url": "https://finance.yahoo.com/technology/ai/articles/qualcomm-stock-leads-search-us-210812004.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-19T21:08:12Z"
+        },
+        {
+          "title": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today\u2019s Market",
+          "url": "https://www.barrons.com/articles/stock-movers-3e361d68?siteid=yhoof2&yptr=yahoo",
+          "publisher": "Barrons.com",
+          "published": "2026-12-18T22:14:00Z"
+        },
+        {
+          "title": "QCOM Stock Alert: How to Play Shares as Qualcomm Slashes 5% of Alphawave Jobs",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/qcom-stock-alert-play-shares-193120179.html",
+          "publisher": "Barchart",
+          "published": "2026-12-18T19:31:20Z"
         }
       ]
     },
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 46699.33,
-      "change_pct": 2.18
+      "price": 46587.56,
+      "change_pct": 1.94
     },
     {
       "label": "Gold",

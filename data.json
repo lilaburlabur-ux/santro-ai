@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-20T01:28:01+00:00",
-  "as_of_local": "2026-12-20 01:28:01 UTC",
+  "as_of_utc": "2026-12-20T01:30:31+00:00",
+  "as_of_local": "2026-12-20 01:30:31 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AMD"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -113,34 +115,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/tech-perfect-storm-isn-t-002500736.html",
           "publisher": "Investing.com",
           "published": "2026-12-20T00:25:00Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AMD",
-      "name": "AMD",
-      "price": 512.84,
-      "previous_close": 507.18,
-      "change_pct": 1.12,
-      "market_cap": 848783872904.8818,
-      "headlines": [
-        {
-          "title": "The Top Stocks to Double Up on for 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/top-stocks-double-2027-161001648.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-19T16:10:01Z"
-        },
-        {
-          "title": "Breakfast News: Two Fools Duel Over AMD",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/breakfast-news-two-fools-duel-125002547.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-19T12:50:02Z"
-        },
-        {
-          "title": "Taiwan to investigate U.S.-blacklisted firms over alleged AI chip smuggling",
-          "url": "https://finance.yahoo.com/technology/ai/articles/taiwan-investigate-u-blacklisted-firms-112933298.html",
-          "publisher": "Investing.com",
-          "published": "2026-12-19T11:29:33Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 46918.56,
-      "change_pct": 2.66
+      "price": 46914.69,
+      "change_pct": 2.65
     },
     {
       "label": "Gold",

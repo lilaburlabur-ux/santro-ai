@@ -1,37 +1,11 @@
 {
-  "as_of_utc": "2026-12-20T20:56:55+00:00",
-  "as_of_local": "2026-12-20 20:56:55 UTC",
+  "as_of_utc": "2026-12-20T21:11:53+00:00",
+  "as_of_local": "2026-12-20 21:11:53 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "NVDA"
+  ],
   "stocks": [
-    {
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "price": 141.22,
-      "previous_close": 137.77,
-      "change_pct": 2.5,
-      "market_cap": 3389280029296.875,
-      "headlines": [
-        {
-          "title": "Senate passes chip export control legislation, sends package to House",
-          "url": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-20T16:22:20Z"
-        },
-        {
-          "title": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
-          "url": "https://finance.yahoo.com/markets/article/holiday-lights-after-all-wall-street-eyes-odds-of-santa-claus-rally-amid-recent-ai-trade-shakiness-182942624.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-20T18:29:42Z"
-        },
-        {
-          "title": "Export controls are the new hottest issue in AI: What to watch this week",
-          "url": "https://finance.yahoo.com/markets/article/export-controls-are-the-new-hottest-issue-in-ai-what-to-watch-this-week-110000347.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-20T11:00:00Z"
-        }
-      ]
-    },
     {
       "symbol": "AVGO",
       "name": "Broadcom",
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 46596.22,
-      "change_pct": -0.96
+      "price": 46643.88,
+      "change_pct": -0.86
     },
     {
       "label": "Gold",

@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-20T13:55:03+00:00",
-  "as_of_local": "2026-12-20 13:55:03 UTC",
+  "as_of_utc": "2026-12-20T14:10:10+00:00",
+  "as_of_local": "2026-12-20 14:10:10 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "LSCC"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -19,16 +21,16 @@
           "published": "2026-12-20T11:00:00Z"
         },
         {
-          "title": "Prediction: Nike Will Get Removed From the Dow in 2027. Here Are 3 Stocks That Could Replace It.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-nike-removed-dow-2027-133501688.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-20T13:35:01Z"
+          "title": "A 160-year-old paradox behind the AI boom may be breaking: Chart of the Day",
+          "url": "https://finance.yahoo.com/markets/article/a-160-year-old-paradox-behind-the-ai-boom-may-be-breaking-chart-of-the-day-140000184.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-20T14:00:00Z"
         },
         {
-          "title": "Should China Chip Sales Optimism Require Action From Ultra Clean Holdings Stock Investors?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/china-chip-sales-optimism-require-130717189.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-20T13:07:17Z"
+          "title": "Alphabet Stock Is Lagging, But Its AI Machine May Be Built to Win",
+          "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-stock-lagging-ai-machine-135000900.html",
+          "publisher": "MarketBeat",
+          "published": "2026-12-20T13:50:00Z"
         }
       ]
     },
@@ -281,34 +283,6 @@
           "url": "https://finance.yahoo.com/technology/articles/txns-robotics-energy-exposure-fuel-154800416.html",
           "publisher": "Zacks",
           "published": "2026-12-17T15:48:00Z"
-        }
-      ]
-    },
-    {
-      "symbol": "LSCC",
-      "name": "Lattice Semiconductor",
-      "price": 185.09,
-      "previous_close": 181.36,
-      "change_pct": 2.06,
-      "market_cap": 26324552626.343964,
-      "headlines": [
-        {
-          "title": "Does Recovering Demand Change The Bull Case For Lattice Semiconductor Stock?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/does-recovering-demand-change-bull-051250216.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-19T05:12:50Z"
-        },
-        {
-          "title": "Lattice Semiconductor Is Up 68% in a Month. Is the Post-Quantum Encryption Push Really That Good?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-68-month-post-151026985.html",
-          "publisher": "TIKR",
-          "published": "2026-12-18T15:10:26Z"
-        },
-        {
-          "title": "Chip Stocks Enter Bull Market \u2013 CRDO, LSCC, COHR, MRVL Lead Year-End Rebound",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/chip-stocks-enter-bull-market-055450731.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-18T05:54:50Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 47168.96,
-      "change_pct": 0.26
+      "price": 46473.03,
+      "change_pct": -1.22
     },
     {
       "label": "Gold",

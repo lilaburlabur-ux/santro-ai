@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-20T18:06:27+00:00",
-  "as_of_local": "2026-12-20 18:06:27 UTC",
+  "as_of_utc": "2026-12-20T18:11:45+00:00",
+  "as_of_local": "2026-12-20 18:11:45 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "INTC"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -141,34 +143,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-10-000-investment-amd-114101497.html",
           "publisher": "Motley Fool",
           "published": "2026-12-20T11:41:01Z"
-        }
-      ]
-    },
-    {
-      "symbol": "INTC",
-      "name": "Intel",
-      "price": 58.8,
-      "previous_close": 58.59,
-      "change_pct": 0.36,
-      "market_cap": 312521995944.9768,
-      "headlines": [
-        {
-          "title": "5 Stocks Jim Cramer Changed His Mind About in 2026",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-jim-cramer-changed-164353832.html",
-          "publisher": "Insider Monkey",
-          "published": "2026-12-20T16:43:53Z"
-        },
-        {
-          "title": "TSMC's $22.6 Billion Texas Bet Could Reshape America's Chipmaking Landscape",
-          "url": "https://finance.yahoo.com/technology/articles/tsmcs-22-6-billion-texas-153000978.html",
-          "publisher": "MarketBeat",
-          "published": "2026-12-20T15:30:00Z"
-        },
-        {
-          "title": "Intel Stock Has Rallied About 15% in 3 Days. Here's Where I Stand on It Now.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/intel-stock-rallied-15-3-000101460.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-20T00:01:01Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 46652.53,
-      "change_pct": -0.84
+      "price": 46731.71,
+      "change_pct": -0.67
     },
     {
       "label": "Gold",

@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-20T05:47:56+00:00",
-  "as_of_local": "2026-12-20 05:47:56 UTC",
+  "as_of_utc": "2026-12-20T06:02:59+00:00",
+  "as_of_local": "2026-12-20 06:02:59 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "SYNA"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -13,10 +15,10 @@
       "market_cap": 3389280029296.875,
       "headlines": [
         {
-          "title": "The 5 Biggest Risks Nvidia Faces Over the Next 5 Years",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/5-biggest-risks-nvidia-faces-052002233.html",
+          "title": "Prediction: Where SpaceX Stock Goes After the Tesla Merger Decision",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-where-spacex-stock-goes-055002016.html",
           "publisher": "Motley Fool",
-          "published": "2026-12-20T05:20:02Z"
+          "published": "2026-12-20T05:50:02Z"
         },
         {
           "title": "Should You Buy Nvidia Stock Before Jensen Huang's Next Keynote? Here's the Price Where I'd Load Up.",
@@ -25,10 +27,10 @@
           "published": "2026-12-20T05:20:02Z"
         },
         {
-          "title": "Nvidia Stock Is at $141. Can It Get Back to $240 in 2027?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-141-back-240-025001601.html",
+          "title": "The 5 Biggest Risks Nvidia Faces Over the Next 5 Years",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/5-biggest-risks-nvidia-faces-052002233.html",
           "publisher": "Motley Fool",
-          "published": "2026-12-20T02:50:01Z"
+          "published": "2026-12-20T05:20:02Z"
         }
       ]
     },
@@ -97,12 +99,6 @@
       "market_cap": 911726328113.3433,
       "headlines": [
         {
-          "title": "Micron's blowout earnings show why memory prices hold the key to its crashing stock: Chart of the Day",
-          "url": "https://finance.yahoo.com/markets/article/microns-blowout-earnings-show-why-memory-prices-hold-the-key-to-its-crashing-stock-chart-of-the-day-140000095.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-19T14:00:00Z"
-        },
-        {
           "title": "Micron Stock Slides Nearly 7% Overnight: Sanjay Mehrotra Calls Memory Market \u2018Totally Undersupplied\u2019 Through 2028",
           "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-slides-nearly-7-023004891.html",
           "publisher": "Benzinga",
@@ -113,6 +109,12 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/micron-trimmed-first-half-capex-005019537.html",
           "publisher": "TIKR",
           "published": "2026-12-20T00:50:19Z"
+        },
+        {
+          "title": "Tech\u2019s perfect storm isn\u2019t over: Why Yorkville is still betting on AI",
+          "url": "https://finance.yahoo.com/technology/ai/articles/tech-perfect-storm-isn-t-002500736.html",
+          "publisher": "Investing.com",
+          "published": "2026-12-20T00:25:00Z"
         }
       ]
     },
@@ -341,34 +343,6 @@
       ]
     },
     {
-      "symbol": "SYNA",
-      "name": "Synaptics",
-      "price": 117.8,
-      "previous_close": 117.92,
-      "change_pct": -0.1,
-      "market_cap": 4680019306.041809,
-      "headlines": [
-        {
-          "title": "onsemi Sees AI Data Center Revenue Doubling in 2027 as Industrial Demand Improves",
-          "url": "https://finance.yahoo.com/technology/ai/articles/onsemi-sees-ai-data-center-131314669.html",
-          "publisher": "MarketBeat",
-          "published": "2026-12-09T13:13:14Z"
-        },
-        {
-          "title": "This Overlooked Technology Stock Could Deliver Surprising Growth Through 2030",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/overlooked-technology-stock-could-deliver-180313265.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-03T18:03:13Z"
-        },
-        {
-          "title": "Oil And Natural Gas (NSEI:ONGC) Stock Fair Value Edges Lower On Mixed Analyst Views",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/oil-natural-gas-nsei-ongc-232246901.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-02T23:22:46Z"
-        }
-      ]
-    },
-    {
       "symbol": "CEVA",
       "name": "CEVA",
       "price": 27.55,
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 46384.33,
-      "change_pct": 1.49
+      "price": 46460.97,
+      "change_pct": 1.66
     },
     {
       "label": "Gold",

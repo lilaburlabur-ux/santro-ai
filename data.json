@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-20T02:20:44+00:00",
-  "as_of_local": "2026-12-20 02:20:44 UTC",
+  "as_of_utc": "2026-12-20T02:26:07+00:00",
+  "as_of_local": "2026-12-20 02:26:07 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "TSM"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -59,6 +57,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/marketbeat-week-review-12-14-120000017.html",
           "publisher": "MarketBeat",
           "published": "2026-12-19T12:00:00Z"
+        }
+      ]
+    },
+    {
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor (TSMC)",
+      "price": 355.06,
+      "previous_close": 357.07,
+      "change_pct": -0.56,
+      "market_cap": 1841509088587.3525,
+      "headlines": [
+        {
+          "title": "Is Taiwan Semiconductor Stock a Buy After It Picked Texas for a New Chip Plant?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-stock-buy-picked-203302038.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-19T20:33:02Z"
+        },
+        {
+          "title": "TSMC makes another massive US investment with $22.6 billion move",
+          "url": "https://finance.yahoo.com/technology/articles/tsmc-makes-another-massive-us-194700631.html",
+          "publisher": "TheStreet",
+          "published": "2026-12-19T19:47:00Z"
+        },
+        {
+          "title": "How TSMC is turning Phoenix into nation's microchip capital",
+          "url": "https://finance.yahoo.com/technology/articles/tsmc-turning-phoenix-nations-microchip-191507369.html",
+          "publisher": "Axios",
+          "published": "2026-12-19T19:15:07Z"
         }
       ]
     },
@@ -559,13 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 46669.12,
-      "change_pct": 2.11
-    },
-    {
-      "label": "Gold",
-      "price": 3677.9,
-      "change_pct": -1.52
+      "price": 46707.66,
+      "change_pct": 2.2
     },
     {
       "label": "Nasdaq100",

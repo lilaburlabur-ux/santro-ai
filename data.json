@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-20T08:36:23+00:00",
-  "as_of_local": "2026-12-20 08:36:23 UTC",
+  "as_of_utc": "2026-12-20T08:51:31+00:00",
+  "as_of_local": "2026-12-20 08:51:31 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "ARM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -12,6 +14,12 @@
       "change_pct": 2.5,
       "market_cap": 3389280029296.875,
       "headlines": [
+        {
+          "title": "Democrats Take Control of Congress on Jan. 3. History Says Stocks Have Done This After Every Midterm Since 1950 \u2014 With 1 Catch.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/democrats-control-congress-jan-3-083801031.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-20T08:38:01Z"
+        },
         {
           "title": "Nvidia, AMD, Arm Are Betting Big On This $200 Billion AI Chip Opportunity, Says Beth Kindig: \u2018Wall Street Is Panicking\u2019",
           "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-amd-arm-betting-big-081603999.html",
@@ -23,12 +31,6 @@
           "url": "https://finance.yahoo.com/economy/policy/articles/ai-boom-faces-threats-apollo-070326907.html",
           "publisher": "Stocktwits",
           "published": "2026-12-20T07:03:26Z"
-        },
-        {
-          "title": "Nvidia's Jensen Huang Is '90%' Safe As CEO After Congressional Testimony, Says Dan Ives, But Warns 'Knives Will Be Sharper'",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidias-jensen-huang-90-safe-060548618.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-20T06:05:48Z"
         }
       ]
     },
@@ -169,34 +171,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-investors-111107077.html",
           "publisher": "Simply Wall St.",
           "published": "2026-12-19T11:11:07Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ARM",
-      "name": "Arm Holdings",
-      "price": 195.25,
-      "previous_close": 192.6,
-      "change_pct": 1.38,
-      "market_cap": 208917500000.0,
-      "headlines": [
-        {
-          "title": "Nvidia, AMD, Arm Are Betting Big On This $200 Billion AI Chip Opportunity, Says Beth Kindig: \u2018Wall Street Is Panicking\u2019",
-          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-amd-arm-betting-big-081603999.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-20T08:16:03Z"
-        },
-        {
-          "title": "Arm Soars 24% in a Week on Anthropic\u2019s Robotics Tie-Up and a Chip Rebound. Time to Buy?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/arm-soars-24-week-anthropic-160809753.html",
-          "publisher": "TIKR",
-          "published": "2026-12-19T16:08:09Z"
-        },
-        {
-          "title": "People Are \u201ca Little Sleeping\u201d on Amazon\u2019s Chips, per Jeff Bezos. Jim Cramer Says Amazon Is Due for a Breakout",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/people-little-sleeping-amazon-chips-081437146.html",
-          "publisher": "TIKR",
-          "published": "2026-12-19T08:14:37Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 46587.42,
-      "change_pct": -0.98
+      "price": 46527.74,
+      "change_pct": -1.1
     },
     {
       "label": "Gold",

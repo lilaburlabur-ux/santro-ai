@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-20T02:05:55+00:00",
-  "as_of_local": "2026-12-20 02:05:55 UTC",
+  "as_of_utc": "2026-12-20T02:20:44+00:00",
+  "as_of_local": "2026-12-20 02:20:44 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "TSM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -13,22 +15,22 @@
       "market_cap": 3389280029296.875,
       "headlines": [
         {
+          "title": "My Top 5 ETFs for 2027, Ranked. This Year's Biggest Winner Comes in Last.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/top-5-etfs-2027-ranked-020302827.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-20T02:03:02Z"
+        },
+        {
+          "title": "Broadcom CEO sends a strong warning to Nvidia investors",
+          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-ceo-sends-strong-warning-020300728.html",
+          "publisher": "TheStreet",
+          "published": "2026-12-20T02:03:00Z"
+        },
+        {
           "title": "Trump admin\u2019s clumsy Nvidia moves are more crony than capitalism \u2014 and have crippled its stock price",
           "url": "https://finance.yahoo.com/markets/stocks/articles/trump-admin-clumsy-nvidia-moves-013917704.html",
           "publisher": "NY Post",
           "published": "2026-12-20T01:39:17Z"
-        },
-        {
-          "title": "QQQ Is the Growth Fund Everyone Knows. Fidelity\u2019s Blue Chip Growth ETF Has Averaged About 17.4% a Year Since 2020",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/qqq-growth-fund-everyone-knows-003349615.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-20T00:33:49Z"
-        },
-        {
-          "title": "Tech\u2019s perfect storm isn\u2019t over: Why Yorkville is still betting on AI",
-          "url": "https://finance.yahoo.com/technology/ai/articles/tech-perfect-storm-isn-t-002500736.html",
-          "publisher": "Investing.com",
-          "published": "2026-12-20T00:25:00Z"
         }
       ]
     },
@@ -41,6 +43,12 @@
       "market_cap": 1870773874890.0017,
       "headlines": [
         {
+          "title": "Broadcom CEO sends a strong warning to Nvidia investors",
+          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-ceo-sends-strong-warning-020300728.html",
+          "publisher": "TheStreet",
+          "published": "2026-12-20T02:03:00Z"
+        },
+        {
           "title": "A $2.8 Billion Fund Bought These 3 Stocks Last Quarter",
           "url": "https://finance.yahoo.com/markets/stocks/articles/2-8-billion-fund-bought-132246868.html",
           "publisher": "TIKR",
@@ -51,40 +59,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/marketbeat-week-review-12-14-120000017.html",
           "publisher": "MarketBeat",
           "published": "2026-12-19T12:00:00Z"
-        },
-        {
-          "title": "Broadcom Is Down 28% From Its High. Is It a Buy for 2027?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-down-28-high-buy-113502106.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-19T11:35:02Z"
-        }
-      ]
-    },
-    {
-      "symbol": "TSM",
-      "name": "Taiwan Semiconductor (TSMC)",
-      "price": 355.06,
-      "previous_close": 357.07,
-      "change_pct": -0.56,
-      "market_cap": 1841509088587.3525,
-      "headlines": [
-        {
-          "title": "Is Taiwan Semiconductor Stock a Buy After It Picked Texas for a New Chip Plant?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-stock-buy-picked-203302038.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-19T20:33:02Z"
-        },
-        {
-          "title": "TSMC makes another massive US investment with $22.6 billion move",
-          "url": "https://finance.yahoo.com/technology/articles/tsmc-makes-another-massive-us-194700631.html",
-          "publisher": "TheStreet",
-          "published": "2026-12-19T19:47:00Z"
-        },
-        {
-          "title": "How TSMC is turning Phoenix into nation's microchip capital",
-          "url": "https://finance.yahoo.com/technology/articles/tsmc-turning-phoenix-nations-microchip-191507369.html",
-          "publisher": "Axios",
-          "published": "2026-12-19T19:15:07Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 46798.98,
-      "change_pct": 2.4
+      "price": 46669.12,
+      "change_pct": 2.11
     },
     {
       "label": "Gold",

@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-20T04:06:51+00:00",
-  "as_of_local": "2026-12-20 04:06:51 UTC",
+  "as_of_utc": "2026-12-20T04:21:58+00:00",
+  "as_of_local": "2026-12-20 04:21:58 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "QCOM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -197,34 +199,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/arm-holdings-stocks-slip-2-181149596.html",
           "publisher": "GuruFocus.com",
           "published": "2026-12-18T18:11:49Z"
-        }
-      ]
-    },
-    {
-      "symbol": "QCOM",
-      "name": "Qualcomm",
-      "price": 168.85,
-      "previous_close": 168.01,
-      "change_pct": 0.5,
-      "market_cap": 180669506530.76172,
-      "headlines": [
-        {
-          "title": "Qualcomm Stock Leads The Search For US Chip Winners In AI Infrastructure",
-          "url": "https://finance.yahoo.com/technology/ai/articles/qualcomm-stock-leads-search-us-210812004.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-19T21:08:12Z"
-        },
-        {
-          "title": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today\u2019s Market",
-          "url": "https://www.barrons.com/articles/stock-movers-3e361d68?siteid=yhoof2&yptr=yahoo",
-          "publisher": "Barrons.com",
-          "published": "2026-12-18T22:14:00Z"
-        },
-        {
-          "title": "QCOM Stock Alert: How to Play Shares as Qualcomm Slashes 5% of Alphawave Jobs",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/qcom-stock-alert-play-shares-193120179.html",
-          "publisher": "Barchart",
-          "published": "2026-12-18T19:31:20Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 46392.4,
-      "change_pct": 1.51
+      "price": 46397.9,
+      "change_pct": 1.52
     },
     {
       "label": "Gold",

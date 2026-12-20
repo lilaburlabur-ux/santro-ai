@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-20T01:50:38+00:00",
-  "as_of_local": "2026-12-20 01:50:38 UTC",
+  "as_of_utc": "2026-12-20T02:05:55+00:00",
+  "as_of_local": "2026-12-20 02:05:55 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "MRVL"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -227,6 +225,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/qcom-stock-alert-play-shares-193120179.html",
           "publisher": "Barchart",
           "published": "2026-12-18T19:31:20Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MRVL",
+      "name": "Marvell Technology",
+      "price": 175.2,
+      "previous_close": 176.69,
+      "change_pct": -0.84,
+      "market_cap": 157555391511.58844,
+      "headlines": [
+        {
+          "title": "Lumentum Soars 20% in a Week, Marvell Up 18%, as China Says Trump Is \u201cWilling to Export More Chips\u201d",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-soars-20-week-marvell-085746067.html",
+          "publisher": "TIKR",
+          "published": "2026-12-19T08:57:46Z"
+        },
+        {
+          "title": "Micron vs. Marvell: One AI Stock Is for Buying the Dip, One Is for Holding Fire, Says Top Analyst",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-vs-marvell-one-ai-232408760.html",
+          "publisher": "TipRanks",
+          "published": "2026-12-18T23:24:08Z"
+        },
+        {
+          "title": "Lumentum Holdings (LITE) Draws Legal Investigations Over Fairness Of Proposed Merger",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-holdings-lite-draws-legal-231456828.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-18T23:14:56Z"
         }
       ]
     },
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 46919.7,
-      "change_pct": 2.66
+      "price": 46798.98,
+      "change_pct": 2.4
     },
     {
       "label": "Gold",

@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-21T00:20:53+00:00",
+  "as_of": "2026-12-21T00:35:52+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -41,6 +41,38 @@
   },
   {
    "rank": 3,
+   "ticker": "MU",
+   "company": "Micron Technology Inc",
+   "move_pct": -6.22,
+   "price": 806.37,
+   "volume": 69951600,
+   "volume_vs_avg": "~2x",
+   "heat_score": 46,
+   "direction": "down",
+   "why": "Micron CEO drops a bombshell after Micron\u2019s huge earnings beat",
+   "catalyst_type": "earnings",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/micron-ceo-drops-bombshell-micron-214056078.html",
+   "published": "2026-12-20T21:40:56+00:00",
+   "sector": "AI Chips & Compute"
+  },
+  {
+   "rank": 4,
+   "ticker": "S",
+   "company": "SentinelOne Inc",
+   "move_pct": 6.08,
+   "price": 34.01,
+   "volume": 19931600,
+   "volume_vs_avg": "~2x",
+   "heat_score": 44,
+   "direction": "up",
+   "why": "SentinelOne Stock Has The Bull Case Changed After Cybersecurity Takeover Talk",
+   "catalyst_type": "mna",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/sentinelone-stock-bull-case-changed-220555983.html",
+   "published": "2026-12-20T22:05:55+00:00",
+   "sector": "Cybersecurity"
+  },
+  {
+   "rank": 5,
    "ticker": "SPCX",
    "company": "SpaceX",
    "move_pct": 1.04,
@@ -49,14 +81,14 @@
    "volume_vs_avg": "~4x",
    "heat_score": 37,
    "direction": "up",
-   "why": "Musk\u2019s SpaceX Share Gift to Kids Looks Like \u201cAbout a $20 Billion Philanthropic Gift.\u201d SpaceX Holders Cover Part of It",
+   "why": "Musk says SpaceX's Starship flight delay is 'prudent,' eyes Monday attempt",
    "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/musk-spacex-share-gift-kids-210416345.html",
-   "published": "2026-12-20T21:04:16+00:00",
+   "source_url": "https://finance.yahoo.com/markets/article/musk-says-spacexs-starship-flight-delay-is-prudent-eyes-monday-attempt-234412426.html",
+   "published": "2026-12-20T23:44:12+00:00",
    "sector": "Applied AI: Industrial, Defense & Vertical"
   },
   {
-   "rank": 4,
+   "rank": 6,
    "ticker": "FTNT",
    "company": "Fortinet Inc",
    "move_pct": 5.76,

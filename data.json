@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-21T10:48:50+00:00",
-  "as_of_local": "2026-12-21 10:48:50 UTC",
+  "as_of_utc": "2026-12-21T10:53:45+00:00",
+  "as_of_local": "2026-12-21 10:53:45 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -97,6 +97,12 @@
       "market_cap": 911726328113.3433,
       "headlines": [
         {
+          "title": "Micron Can \u201cHold Everybody Else Up\u201d for Years, per Andrew Ross Sorkin. His Gouging Complaint Is Also a Bull Case",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-hold-everybody-else-years-101018971.html",
+          "publisher": "TIKR",
+          "published": "2026-12-21T10:10:18Z"
+        },
+        {
           "title": "After Micron's Latest Earnings, Here's My Prediction for the Stock Price by the End of 2027",
           "url": "https://finance.yahoo.com/markets/stocks/articles/microns-latest-earnings-heres-prediction-092601844.html",
           "publisher": "Motley Fool",
@@ -107,12 +113,6 @@
           "url": "https://finance.yahoo.com/markets/article/holiday-lights-after-all-wall-street-eyes-odds-of-santa-claus-rally-amid-recent-ai-trade-shakiness-182942624.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-20T18:29:42Z"
-        },
-        {
-          "title": "The Zacks Analyst Blog Highlights NVIDIA and Micron Technology",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-nvidia-091200478.html",
-          "publisher": "Zacks",
-          "published": "2026-12-21T09:12:00Z"
         }
       ]
     },
@@ -436,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": -3.4,
+          "price": 9296.0,
           "currency": "JPY"
         },
         {
@@ -526,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": -3.4,
+        "price": 9296.0,
         "currency": "JPY"
       },
       {
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 45179.55,
-      "change_pct": -2.64
+      "price": 45145.79,
+      "change_pct": -2.72
     },
     {
       "label": "Gold",
-      "price": 3661.2,
-      "change_pct": -0.45
+      "price": 3661.8,
+      "change_pct": -0.44
     },
     {
       "label": "Nasdaq100",

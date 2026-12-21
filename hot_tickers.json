@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-21T09:12:38+00:00",
+  "as_of": "2026-12-21T09:27:52+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -11,17 +11,33 @@
    "rank": 1,
    "ticker": "SPCX",
    "company": "SpaceX",
-   "move_pct": 1.45,
-   "price": 156.24,
+   "move_pct": 1.42,
+   "price": 156.18,
    "volume": 383562500,
    "volume_vs_avg": "~4x",
-   "heat_score": 39,
+   "heat_score": 38,
    "direction": "up",
-   "why": "What Does SpaceX (SPCX) Risk With $44 Billion In AI Chip Debt?",
+   "why": "Musk says SpaceX's Starship flight delay is 'prudent,' eyes Monday attempt",
    "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/technology/ai/articles/does-spacex-spcx-risk-44-070732732.html",
-   "published": "2026-12-21T07:07:32+00:00",
+   "source_url": "https://finance.yahoo.com/markets/article/musk-says-spacexs-starship-flight-delay-is-prudent-eyes-monday-attempt-234412426.html",
+   "published": "2026-12-21T09:19:01+00:00",
    "sector": "Applied AI: Industrial, Defense & Vertical"
+  },
+  {
+   "rank": 2,
+   "ticker": "AAPL",
+   "company": "Apple Inc",
+   "move_pct": -0.4,
+   "price": 336.42,
+   "volume": 146100300,
+   "volume_vs_avg": "~3x",
+   "heat_score": 33,
+   "direction": "down",
+   "why": "Apple Stock in 10 Years: Here's the Price I Think It Reaches",
+   "catalyst_type": "momentum_narrative",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-10-years-heres-090101138.html",
+   "published": "2026-12-21T09:01:01+00:00",
+   "sector": "AI Platforms, Internet & AdTech"
   }
  ]
 }

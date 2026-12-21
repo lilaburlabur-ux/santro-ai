@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-21T11:24:20+00:00",
-  "as_of_local": "2026-12-21 11:24:20 UTC",
+  "as_of_utc": "2026-12-21T11:29:43+00:00",
+  "as_of_local": "2026-12-21 11:29:43 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "LSCC"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -97,6 +99,12 @@
       "market_cap": 911726328113.3433,
       "headlines": [
         {
+          "title": "Hyperscaler CapEx Growth Could Slow More Than Consensus Expects, Says Saxo \u2014 Flags Deteriorating Free Cash Flow",
+          "url": "https://finance.yahoo.com/technology/articles/hyperscaler-capex-growth-could-slow-111409086.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-21T11:14:09Z"
+        },
+        {
           "title": "Cantor Fitzgerald\u2019s Top 3 Chip Stocks for 2027 -- and the 1 Stock on the List I\u2019d Dump",
           "url": "https://finance.yahoo.com/technology/articles/cantor-fitzgerald-top-3-chip-110102811.html",
           "publisher": "Motley Fool",
@@ -107,12 +115,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/global-chip-stocks-climb-asian-105806785.html",
           "publisher": "Investing.com",
           "published": "2026-12-21T10:58:06Z"
-        },
-        {
-          "title": "Micron Is \u201cTwo and a Half Full Percentage Points\u201d of S&P Earnings Growth, Talkington Says. Index Funds Ride Memory Prices",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-two-half-full-percentage-104229055.html",
-          "publisher": "TIKR",
-          "published": "2026-12-21T10:42:29Z"
         }
       ]
     },
@@ -281,34 +283,6 @@
           "url": "https://finance.yahoo.com/technology/articles/txns-robotics-energy-exposure-fuel-154800416.html",
           "publisher": "Zacks",
           "published": "2026-12-17T15:48:00Z"
-        }
-      ]
-    },
-    {
-      "symbol": "LSCC",
-      "name": "Lattice Semiconductor",
-      "price": 185.09,
-      "previous_close": 181.36,
-      "change_pct": 2.06,
-      "market_cap": 26324552626.343964,
-      "headlines": [
-        {
-          "title": "Does Recovering Demand Change The Bull Case For Lattice Semiconductor Stock?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/does-recovering-demand-change-bull-051250216.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-19T05:12:50Z"
-        },
-        {
-          "title": "Lattice Semiconductor Is Up 68% in a Month. Is the Post-Quantum Encryption Push Really That Good?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-68-month-post-151026985.html",
-          "publisher": "TIKR",
-          "published": "2026-12-18T15:10:26Z"
-        },
-        {
-          "title": "Chip Stocks Enter Bull Market \u2013 CRDO, LSCC, COHR, MRVL Lead Year-End Rebound",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/chip-stocks-enter-bull-market-055450731.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-18T05:54:50Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 45206.94,
-      "change_pct": -2.58
+      "price": 45068.37,
+      "change_pct": -2.88
     },
     {
       "label": "Gold",
-      "price": 3663.9,
-      "change_pct": -0.38
+      "price": 3662.5,
+      "change_pct": -0.42
     },
     {
       "label": "Nasdaq100",

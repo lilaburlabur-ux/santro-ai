@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-21T11:29:43+00:00",
-  "as_of_local": "2026-12-21 11:29:43 UTC",
+  "as_of_utc": "2026-12-21T11:34:36+00:00",
+  "as_of_local": "2026-12-21 11:34:36 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "LSCC"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -287,6 +285,34 @@
       ]
     },
     {
+      "symbol": "LSCC",
+      "name": "Lattice Semiconductor",
+      "price": 185.09,
+      "previous_close": 181.36,
+      "change_pct": 2.06,
+      "market_cap": 26324552626.343964,
+      "headlines": [
+        {
+          "title": "Does Recovering Demand Change The Bull Case For Lattice Semiconductor Stock?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/does-recovering-demand-change-bull-051250216.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-19T05:12:50Z"
+        },
+        {
+          "title": "Lattice Semiconductor Is Up 68% in a Month. Is the Post-Quantum Encryption Push Really That Good?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-68-month-post-151026985.html",
+          "publisher": "TIKR",
+          "published": "2026-12-18T15:10:26Z"
+        },
+        {
+          "title": "Chip Stocks Enter Bull Market \u2013 CRDO, LSCC, COHR, MRVL Lead Year-End Rebound",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/chip-stocks-enter-bull-market-055450731.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-18T05:54:50Z"
+        }
+      ]
+    },
+    {
       "symbol": "AVAV",
       "name": "AeroVironment",
       "price": 137.33,
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 45068.37,
-      "change_pct": -2.88
+      "price": 44881.88,
+      "change_pct": -3.29
     },
     {
       "label": "Gold",
-      "price": 3662.5,
-      "change_pct": -0.42
+      "price": 3662.9,
+      "change_pct": -0.41
     },
     {
       "label": "Nasdaq100",

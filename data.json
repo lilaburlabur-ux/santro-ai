@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-21T00:20:31+00:00",
-  "as_of_local": "2026-12-21 00:20:31 UTC",
+  "as_of_utc": "2026-12-21T00:25:37+00:00",
+  "as_of_local": "2026-12-21 00:25:37 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AVAV"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -313,34 +315,6 @@
       ]
     },
     {
-      "symbol": "AVAV",
-      "name": "AeroVironment",
-      "price": 137.33,
-      "previous_close": 133.92,
-      "change_pct": 2.55,
-      "market_cap": 6978793323.419968,
-      "headlines": [
-        {
-          "title": "Redwire Is Down 75% From Its May High Despite a Record $620 Million Backlog. Time to Buy?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/redwire-down-75-may-high-203636408.html",
-          "publisher": "TIKR",
-          "published": "2026-12-20T20:36:36Z"
-        },
-        {
-          "title": "Kratos Is Down 75% From Its January High. Is It Time to Sell, or Load Up?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/kratos-down-75-january-high-143943495.html",
-          "publisher": "TIKR",
-          "published": "2026-12-20T14:39:43Z"
-        },
-        {
-          "title": "3 Defense Stocks for Investors Watching US National Security Spending",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/3-defense-stocks-investors-watching-120734181.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-20T12:07:34Z"
-        }
-      ]
-    },
-    {
       "symbol": "SYNA",
       "name": "Synaptics",
       "price": 117.8,
@@ -418,8 +392,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 1.06,
-          "price": 1238000.0,
+          "change_pct": 0.24,
+          "price": 1228000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +401,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 1.57,
-          "price": 180900.0,
+          "change_pct": 0.79,
+          "price": 179500.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +410,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 1.83,
-          "price": 9799.0,
+          "change_pct": -0.39,
+          "price": 9585.0,
           "currency": "JPY"
         },
         {
@@ -508,8 +482,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 1.06,
-        "price": 1238000.0,
+        "change_pct": 0.24,
+        "price": 1228000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +491,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 1.57,
-        "price": 180900.0,
+        "change_pct": 0.79,
+        "price": 179500.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +500,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 1.83,
-        "price": 9799.0,
+        "change_pct": -0.39,
+        "price": 9585.0,
         "currency": "JPY"
       },
       {
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 46284.25,
-      "change_pct": -1.62
+      "price": 46206.3,
+      "change_pct": -1.79
     },
     {
       "label": "Gold",
-      "price": 3690.4,
-      "change_pct": 0.34
+      "price": 3691.0,
+      "change_pct": 0.36
     },
     {
       "label": "Nasdaq100",

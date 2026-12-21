@@ -1,37 +1,11 @@
 {
-  "as_of_utc": "2026-12-21T11:49:42+00:00",
-  "as_of_local": "2026-12-21 11:49:42 UTC",
+  "as_of_utc": "2026-12-21T11:54:47+00:00",
+  "as_of_local": "2026-12-21 11:54:47 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "NVDA"
+  ],
   "stocks": [
-    {
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "price": 141.22,
-      "previous_close": 137.77,
-      "change_pct": 2.5,
-      "market_cap": 3389280029296.875,
-      "headlines": [
-        {
-          "title": "Nvidia stock just added $700 billion in six days, and the bulls have a new argument",
-          "url": "https://finance.yahoo.com/markets/article/nvidia-stock-just-added-700-billion-in-six-days-and-the-bulls-have-a-new-argument-104554916.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-21T10:45:54Z"
-        },
-        {
-          "title": "Even if you've never bought AI stocks, they're probably in your portfolio",
-          "url": "https://finance.yahoo.com/markets/article/even-if-youve-never-bought-ai-stocks-theyre-probably-in-your-portfolio-100000480.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-21T10:00:00Z"
-        },
-        {
-          "title": "Senate passes chip export control legislation, sends package to House",
-          "url": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-20T16:22:20Z"
-        }
-      ]
-    },
     {
       "symbol": "AVGO",
       "name": "Broadcom",
@@ -97,6 +71,12 @@
       "market_cap": 911726328113.3433,
       "headlines": [
         {
+          "title": "Stock markets firmer on AI recovery",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-start-week-front-023847975.html",
+          "publisher": "AFP",
+          "published": "2026-12-21T11:51:24Z"
+        },
+        {
           "title": "Hyperscaler CapEx Growth Could Slow More Than Consensus Expects, Says Saxo \u2014 Flags Deteriorating Free Cash Flow",
           "url": "https://finance.yahoo.com/technology/articles/hyperscaler-capex-growth-could-slow-111409086.html",
           "publisher": "Stocktwits",
@@ -107,12 +87,6 @@
           "url": "https://finance.yahoo.com/technology/articles/cantor-fitzgerald-top-3-chip-110102811.html",
           "publisher": "Motley Fool",
           "published": "2026-12-21T11:01:02Z"
-        },
-        {
-          "title": "Global chip stocks climb as Asian gains spark hopes for AI rebound",
-          "url": "https://finance.yahoo.com/technology/ai/articles/global-chip-stocks-climb-asian-105806785.html",
-          "publisher": "Investing.com",
-          "published": "2026-12-21T10:58:06Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 45072.94,
-      "change_pct": -2.87
+      "price": 45142.76,
+      "change_pct": -2.72
     },
     {
       "label": "Gold",
-      "price": 3662.5,
-      "change_pct": -0.42
+      "price": 3659.1,
+      "change_pct": -0.51
     },
     {
       "label": "Nasdaq100",

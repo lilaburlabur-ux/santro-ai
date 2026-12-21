@@ -4,8 +4,8 @@ Signed file: `QCOM.research.21.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $163.72 (2026-12-21, ~15-min delayed) |
-| Market cap | $175.18B |
+| Current price | $163.73 (2026-12-21, ~15-min delayed) |
+| Market cap | $175.20B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, mixed fundamentals, value: reasonable, risk: high. |
@@ -15,8 +15,8 @@ Signed file: `QCOM.research.21.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-4.29%) with negative half-year (-18.91%). |
-| Fresh setup quality | Poor / broken | -33.82% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-4.29%) with negative half-year (-18.90%). |
+| Fresh setup quality | Poor / broken | -33.81% from 52w high — base needs to rebuild. |
 | Fundamental quality | Mixed | Profit margin 31.61%, revenue growth -8.40%. |
 | Value attractiveness | Reasonable | Forward P/E 13.48, EV/Sales 4.38. |
 | Risk level | High | Beta 1.73, ATR 5.1% of price, short float 3.65%. |
@@ -44,11 +44,11 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $163.72; 52w high $247.37 (-33.82%); 52w low $122.27 (+33.91%) |
-| Trend | -4.29% vs SMA200, -2.12% vs SMA50, +0.94% vs SMA20 |
+| Price vs 52-week range | Close $163.73; 52w high $247.37 (-33.81%); 52w low $122.27 (+33.92%) |
+| Trend | -4.29% vs SMA200, -2.11% vs SMA50, +0.94% vs SMA20 |
 | Momentum | RSI(14) 50.6 (neutral) |
 | Volatility | ATR(14) 8.27 (~5.1% of price); beta 1.73 |
-| Setup perspective | -33.82% from 52w high — base needs to rebuild. |
+| Setup perspective | -33.81% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
@@ -111,13 +111,13 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $163.72 | EV/Sales | 4.38 |
-| Market cap | $175.18B | EV/EBITDA | 17.80 |
+| Price | $163.73 | EV/Sales | 4.38 |
+| Market cap | $175.20B | EV/EBITDA | 17.80 |
 | Beta | 1.73 | Gross margin | 53.10% |
 | RSI(14) | 50.6 | Operating margin | 20.85% |
 | ATR(14) | 8.27 | Profit margin | 31.61% |
 | SMA20 dist | +0.94% | ROA | 10.13% |
-| SMA50 dist | -2.12% | ROE | 52.81% |
+| SMA50 dist | -2.11% | ROE | 52.81% |
 | SMA200 dist | -4.29% | Revenue (ttm) | $43.12B |
 | 52W high | $247.37 | Revenue growth y/y | -8.40% |
 | 52W low | $122.27 | Inst. ownership | 82.21% |
@@ -130,7 +130,6 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
 |---|---|---|---|
-| 2026-11-18 | main | Baird | Outperform → Outperform |
 | 2026-11-09 | down | Freedom Broker | Buy → Hold |
 | 2026-11-06 | main | UBS | Neutral → Neutral |
 | 2026-11-05 | main | JP Morgan | Neutral → Neutral |
@@ -138,6 +137,7 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 | 2026-11-05 | main | Rosenblatt | Buy → Buy |
 | 2026-11-05 | main | Barclays | Underweight → Underweight |
 | 2026-11-05 | main | Evercore ISI Group | In-Line → In-Line |
+| 2026-11-05 | main | Susquehanna | Neutral → Neutral |
 
 ## 9. Conclusion
 QCOM: Low momentum / mixed fundamentals / reasonable value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.

@@ -4,8 +4,8 @@ Signed file: `AVAV.research.21.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $143.48 (2026-12-21, ~15-min delayed) |
-| Market cap | $7.29B |
+| Current price | $143.65 (2026-12-21, ~15-min delayed) |
+| Market cap | $7.30B |
 | Sector / Industry | Industrials / Aerospace & Defense |
 | Main theme | Aerospace & Defense — see catalysts below |
 | Current stance | Low technical momentum, weak fundamentals, value: fair-to-demanding, risk: high. |
@@ -15,10 +15,10 @@ Signed file: `AVAV.research.21.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-8.88%) with negative half-year (-3.76%). |
-| Fresh setup quality | Poor / broken | -63.48% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-8.77%) with negative half-year (-3.64%). |
+| Fresh setup quality | Poor / broken | -63.43% from 52w high — base needs to rebuild. |
 | Fundamental quality | Weak | Negative profit margin (-8.31%). |
-| Value attractiveness | Fair-to-demanding | Forward P/E 31.00, EV/Sales 3.51. |
+| Value attractiveness | Fair-to-demanding | Forward P/E 31.04, EV/Sales 3.51. |
 | Risk level | High | Beta 1.46, ATR 6.2% of price, short float 14.87%. |
 
 **Bottom line:** Low technical momentum, weak fundamentals, value: fair-to-demanding, risk: high.
@@ -44,22 +44,22 @@ AeroVironment, Inc., a defense technology provider, designs, develops, produces,
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $143.48; 52w high $392.86 (-63.48%); 52w low $86.79 (+65.32%) |
-| Trend | -8.88% vs SMA200, +22.72% vs SMA50, +24.62% vs SMA20 |
+| Price vs 52-week range | Close $143.65; 52w high $392.86 (-63.43%); 52w low $86.79 (+65.51%) |
+| Trend | -8.77% vs SMA200, +22.86% vs SMA50, +24.76% vs SMA20 |
 | Momentum | RSI(14) 65.1 (neutral) |
 | Volatility | ATR(14) 8.90 (~6.2% of price); beta 1.46 |
-| Setup perspective | -63.48% from 52w high — base needs to rebuild. |
+| Setup perspective | -63.43% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +10.2% |
-| Month | +49.6% |
-| Quarter | -8.1% |
-| Half Y | -3.8% |
-| 1Y | -37.8% |
-| YTD | -44.0% |
+| Week | +10.3% |
+| Month | +49.8% |
+| Quarter | -8.0% |
+| Half Y | -3.6% |
+| 1Y | -37.7% |
+| YTD | -43.9% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ AeroVironment, Inc., a defense technology provider, designs, develops, produces,
 | Revenue (ttm) | $2.08B | Revenue growth 16.30% y/y |
 | Profitability | Gross 27.71%, operating 0.12%, net -8.31% | ROA 0.03%, ROE -3.91% |
 | Balance sheet | Cash $499.40M, debt $854.25M | Current ratio 3.94, debt/equity 19.33 |
-| Valuation | P/E —, forward P/E 31.00, P/S 3.51, P/B 1.64 | EV/Sales 3.51, EV/EBITDA 31.79 |
+| Valuation | P/E —, forward P/E 31.04, P/S 3.51, P/B 1.65 | EV/Sales 3.51, EV/EBITDA 31.79 |
 | Growth expectations | Earnings growth —, EPS q/q — | Analyst mean target $201.32 (24 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ AeroVironment, Inc., a defense technology provider, designs, develops, produces,
 | Alyeska Investment Group, L.p. | 639,382 | 1.26% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Valuation risk:** Forward P/E 31.00, EV/Sales 3.51. Multiple compression is the main downside if growth disappoints.
+- **Valuation risk:** Forward P/E 31.04, EV/Sales 3.51. Multiple compression is the main downside if growth disappoints.
 - **Volatility risk:** Beta 1.46, ATR 6.2% of price, short float 14.87%. Size positions accordingly.
 - **Short interest risk:** short float 14.87% can fuel squeezes both ways around news.
 - **Profitability risk:** trailing margins are negative; not yet a proven compounding earnings story.
@@ -114,33 +114,33 @@ AeroVironment, Inc., a defense technology provider, designs, develops, produces,
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $143.48 | EV/Sales | 3.51 |
-| Market cap | $7.29B | EV/EBITDA | 31.79 |
+| Price | $143.65 | EV/Sales | 3.51 |
+| Market cap | $7.30B | EV/EBITDA | 31.79 |
 | Beta | 1.46 | Gross margin | 27.71% |
 | RSI(14) | 65.1 | Operating margin | 0.12% |
 | ATR(14) | 8.90 | Profit margin | -8.31% |
-| SMA20 dist | +24.62% | ROA | 0.03% |
-| SMA50 dist | +22.72% | ROE | -3.91% |
-| SMA200 dist | -8.88% | Revenue (ttm) | $2.08B |
+| SMA20 dist | +24.76% | ROA | 0.03% |
+| SMA50 dist | +22.86% | ROE | -3.91% |
+| SMA200 dist | -8.77% | Revenue (ttm) | $2.08B |
 | 52W high | $392.86 | Revenue growth y/y | 16.30% |
 | 52W low | $86.79 | Inst. ownership | 91.46% |
 | P/E (ttm) | — | Insider ownership | 0.90% |
-| Forward P/E | 31.00 | Short float | 14.87% |
+| Forward P/E | 31.04 | Short float | 14.87% |
 | PEG (trailing) | — | Avg volume | 1,542,839 |
 | P/S | 3.51 | Employees | 3,991 |
-| P/B | 1.64 | Analyst rec (1=buy..5=sell) | 1.6 |
+| P/B | 1.65 | Analyst rec (1=buy..5=sell) | 1.6 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
 |---|---|---|---|
-| 2026-12-09 | reit | RBC Capital | Sector Perform → Sector Perform |
-| 2026-12-09 | reit | Piper Sandler | Overweight → Overweight |
-| 2026-12-09 | reit | Citizens | Market Outperform → Market Outperform |
-| 2026-12-09 | main | Stifel | Buy → Buy |
-| 2026-12-09 | reit | BTIG | Buy → Buy |
-| 2026-12-09 | reit | Needham | Buy → Buy |
-| 2026-12-07 | main | RBC Capital | Sector Perform → Sector Perform |
-| 2026-11-24 | init | Mizuho | — → Outperform |
+| 2026-11-02 | main | Keybanc | Overweight → Overweight |
+| 2026-10-22 | init | Oppenheimer | — → Outperform |
+| 2026-10-19 | main | Citizens | Market Outperform → Market Outperform |
+| 2026-10-16 | init | Macquarie | — → Outperform |
+| 2026-10-09 | init | Barclays | — → Equal-Weight |
+| 2026-10-06 | init | Rothschild & Co | — → Neutral |
+| 2026-09-16 | main | Jefferies | Buy → Buy |
+| 2026-09-11 | main | B of A Securities | Buy → Buy |
 
 ## 9. Conclusion
 AVAV: Low momentum / weak fundamentals / fair-to-demanding value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.

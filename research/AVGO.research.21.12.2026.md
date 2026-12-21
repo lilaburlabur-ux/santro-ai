@@ -4,7 +4,7 @@ Signed file: `AVGO.research.21.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $394.57 (2026-12-21, ~15-min delayed) |
+| Current price | $394.72 (2026-12-21, ~15-min delayed) |
 | Market cap | $1.89T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
@@ -15,8 +15,8 @@ Signed file: `AVGO.research.21.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Moderate | 1Y +20.50%; price +7.26% vs SMA200. |
-| Fresh setup quality | Moderate / wait | -17.79% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | Moderate | 1Y +20.55%; price +7.31% vs SMA200. |
+| Fresh setup quality | Moderate / wait | -17.76% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Strong | Profit margin 42.68%, revenue growth 96.70%. |
 | Value attractiveness | Reasonable | Forward P/E 12.86, EV/Sales 17.83. |
 | Risk level | Elevated | Beta 1.50, ATR 4.7% of price, short float 1.29%. |
@@ -44,22 +44,22 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $394.57; 52w high $479.94 (-17.79%); 52w low $291.53 (+35.34%) |
-| Trend | +7.26% vs SMA200, +17.63% vs SMA50, +17.06% vs SMA20 |
+| Price vs 52-week range | Close $394.72; 52w high $479.94 (-17.76%); 52w low $291.53 (+35.40%) |
+| Trend | +7.31% vs SMA200, +17.67% vs SMA50, +17.11% vs SMA20 |
 | Momentum | RSI(14) 68.3 (neutral) |
 | Volatility | ATR(14) 18.49 (~4.7% of price); beta 1.50 |
-| Setup perspective | -17.79% from 52w high; no clean fresh pivot by default. |
+| Setup perspective | -17.76% from 52w high; no clean fresh pivot by default. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +13.3% |
-| Month | +13.8% |
-| Quarter | +8.2% |
+| Week | +13.4% |
+| Month | +13.9% |
+| Quarter | +8.3% |
 | Half Y | +4.0% |
 | 1Y | +20.5% |
-| YTD | +14.1% |
+| YTD | +14.2% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Revenue (ttm) | $106.53B | Revenue growth 96.70% y/y |
 | Profitability | Gross 74.15%, operating 51.74%, net 42.68% | ROA 18.41%, ROE 46.92% |
 | Balance sheet | Cash $29.61B, debt $58.38B | Current ratio 2.94, debt/equity 51.90 |
-| Valuation | P/E 42.15, forward P/E 12.86, P/S 17.72, P/B 16.76 | EV/Sales 17.83, EV/EBITDA 29.73 |
+| Valuation | P/E 42.17, forward P/E 12.86, P/S 17.73, P/B 16.77 | EV/Sales 17.83, EV/EBITDA 29.73 |
 | Growth expectations | Earnings growth 84.50%, EPS q/q 84.50% | Analyst mean target $502.07 (47 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -110,33 +110,33 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $394.57 | EV/Sales | 17.83 |
+| Price | $394.72 | EV/Sales | 17.83 |
 | Market cap | $1.89T | EV/EBITDA | 29.73 |
 | Beta | 1.50 | Gross margin | 74.15% |
 | RSI(14) | 68.3 | Operating margin | 51.74% |
 | ATR(14) | 18.49 | Profit margin | 42.68% |
-| SMA20 dist | +17.06% | ROA | 18.41% |
-| SMA50 dist | +17.63% | ROE | 46.92% |
-| SMA200 dist | +7.26% | Revenue (ttm) | $106.53B |
+| SMA20 dist | +17.11% | ROA | 18.41% |
+| SMA50 dist | +17.67% | ROE | 46.92% |
+| SMA200 dist | +7.31% | Revenue (ttm) | $106.53B |
 | 52W high | $479.94 | Revenue growth y/y | 96.70% |
 | 52W low | $291.53 | Inst. ownership | 79.56% |
-| P/E (ttm) | 42.15 | Insider ownership | 1.96% |
+| P/E (ttm) | 42.17 | Insider ownership | 1.96% |
 | Forward P/E | 12.86 | Short float | 1.29% |
 | PEG (trailing) | — | Avg volume | 28,925,177 |
-| P/S | 17.72 | Employees | 31,000 |
-| P/B | 16.76 | Analyst rec (1=buy..5=sell) | 1.3 |
+| P/S | 17.73 | Employees | 31,000 |
+| P/B | 16.77 | Analyst rec (1=buy..5=sell) | 1.3 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
 |---|---|---|---|
-| 2026-12-02 | main | Mizuho | Outperform → Outperform |
-| 2026-11-13 | down | Rothschild & Co | Buy → Neutral |
 | 2026-10-27 | main | Rosenblatt | Buy → Buy |
 | 2026-10-27 | up | DA Davidson | Neutral → Buy |
 | 2026-10-22 | init | Tigress Financial | — → Buy |
 | 2026-09-10 | init | Piper Sandler | — → Overweight |
 | 2026-09-04 | main | Citigroup | Buy → Buy |
 | 2026-09-04 | main | DA Davidson | Neutral → Neutral |
+| 2026-09-03 | up | Macquarie | Neutral → Outperform |
+| 2026-09-03 | main | Raymond James | Outperform → Outperform |
 
 ## 9. Conclusion
 AVGO: Moderate momentum / strong fundamentals / reasonable value / elevated risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.

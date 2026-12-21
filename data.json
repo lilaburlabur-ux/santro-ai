@@ -1,9 +1,9 @@
 {
-  "as_of_utc": "2026-12-21T12:05:43+00:00",
-  "as_of_local": "2026-12-21 12:05:43 UTC",
+  "as_of_utc": "2026-12-21T12:10:32+00:00",
+  "as_of_local": "2026-12-21 12:10:32 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [
-    "ARM"
+    "SYNA"
   ],
   "stocks": [
     {
@@ -175,6 +175,34 @@
       ]
     },
     {
+      "symbol": "ARM",
+      "name": "Arm Holdings",
+      "price": 195.25,
+      "previous_close": 192.6,
+      "change_pct": 1.38,
+      "market_cap": 208917500000.0,
+      "headlines": [
+        {
+          "title": "Arm Holdings\u2019 Data Center Royalties Doubled After Jim Cramer\u2019s Trust Exited",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-data-center-royalties-164509001.html",
+          "publisher": "Insider Monkey",
+          "published": "2026-12-20T16:45:09Z"
+        },
+        {
+          "title": "1 Reason to Buy Arm Holdings Stock in December",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/1-reason-buy-arm-holdings-102002008.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-20T10:20:02Z"
+        },
+        {
+          "title": "Nvidia, AMD, Arm Are Betting Big On This $200 Billion AI Chip Opportunity, Says Beth Kindig: \u2018Wall Street Is Panicking\u2019",
+          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-amd-arm-betting-big-081603999.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-20T08:16:03Z"
+        }
+      ]
+    },
+    {
       "symbol": "QCOM",
       "name": "Qualcomm",
       "price": 168.85,
@@ -311,34 +339,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/3-defense-stocks-investors-watching-120734181.html",
           "publisher": "Simply Wall St.",
           "published": "2026-12-20T12:07:34Z"
-        }
-      ]
-    },
-    {
-      "symbol": "SYNA",
-      "name": "Synaptics",
-      "price": 117.8,
-      "previous_close": 117.92,
-      "change_pct": -0.1,
-      "market_cap": 4680019306.041809,
-      "headlines": [
-        {
-          "title": "onsemi Sees AI Data Center Revenue Doubling in 2027 as Industrial Demand Improves",
-          "url": "https://finance.yahoo.com/technology/ai/articles/onsemi-sees-ai-data-center-131314669.html",
-          "publisher": "MarketBeat",
-          "published": "2026-12-09T13:13:14Z"
-        },
-        {
-          "title": "This Overlooked Technology Stock Could Deliver Surprising Growth Through 2030",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/overlooked-technology-stock-could-deliver-180313265.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-03T18:03:13Z"
-        },
-        {
-          "title": "Oil And Natural Gas (NSEI:ONGC) Stock Fair Value Edges Lower On Mixed Analyst Views",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/oil-natural-gas-nsei-ongc-232246901.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-02T23:22:46Z"
         }
       ]
     },
@@ -559,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 45080.01,
-      "change_pct": -2.86
+      "price": 45002.86,
+      "change_pct": -3.02
     },
     {
       "label": "Gold",
-      "price": 3658.4,
-      "change_pct": -0.53
+      "price": 3659.1,
+      "change_pct": -0.51
     },
     {
       "label": "Nasdaq100",

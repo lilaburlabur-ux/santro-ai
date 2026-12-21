@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-21T21:13:43+00:00",
-  "as_of_local": "2026-12-21 21:13:43 UTC",
+  "as_of_utc": "2026-12-21T21:19:15+00:00",
+  "as_of_local": "2026-12-21 21:19:15 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -13,6 +13,12 @@
       "market_cap": 3394560058593.75,
       "headlines": [
         {
+          "title": "Stocks close higher to start the holiday week",
+          "url": "https://finance.yahoo.com/video/stocks-close-higher-to-start-the-holiday-week-210943117.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-21T21:09:43Z"
+        },
+        {
           "title": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees",
           "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-apologizes-again-says-hes-all-in-with-year-end-message-to-employees-200618536.html",
           "publisher": "Yahoo Finance",
@@ -23,12 +29,6 @@
           "url": "https://finance.yahoo.com/technology/article/nvidia-stock-faces-a-lot-of-headwinds-heading-into-2027-tech-investor-dan-niles-says-165508348.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-21T16:55:08Z"
-        },
-        {
-          "title": "Ways to survive the AI trade in 2027, catalysts to Nvidia rally",
-          "url": "https://finance.yahoo.com/video/ways-to-survive-the-ai-trade-in-2027-catalysts-to-nvidia-rally-150432878.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-21T15:04:32Z"
         }
       ]
     },
@@ -63,10 +63,10 @@
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
-      "price": 358.35,
+      "price": 358.04,
       "previous_close": 355.06,
-      "change_pct": 0.93,
-      "market_cap": 1858572629055.619,
+      "change_pct": 0.84,
+      "market_cap": 1856964835089.7666,
       "headlines": [
         {
           "title": "GlobalFoundries Is Up 13% in 2026 but Has Lost More Than Half Its Value Since May. Time to Buy?",
@@ -103,14 +103,14 @@
           "published": "2026-12-20T11:00:00Z"
         },
         {
-          "title": "Here\u2019s Why Micron's Profits Could Be Near Their Peak",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/why-microns-profits-could-near-205002244.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-21T20:50:02Z"
+          "title": "OpenAI Grew 1% in November, Bloomberg\u2019s Singh Says: \u201cPressure Even on the Frontier Labs.\u201d Micron and Nvidia Should Worry",
+          "url": "https://finance.yahoo.com/technology/ai/articles/openai-grew-1-november-bloomberg-205023901.html",
+          "publisher": "TIKR",
+          "published": "2026-12-21T20:50:23Z"
         },
         {
-          "title": "Apple CEO John Ternus Just Made an $8.5 Billion Deal With Micron. Is Apple Stock a Buy in December?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/apple-ceo-john-ternus-just-205002264.html",
+          "title": "Here\u2019s Why Micron's Profits Could Be Near Their Peak",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-microns-profits-could-near-205002244.html",
           "publisher": "Motley Fool",
           "published": "2026-12-21T20:50:02Z"
         }
@@ -401,8 +401,8 @@
     {
       "symbol": "DRAM",
       "name": "Roundhill Memory ETF",
-      "price": 42.0,
-      "change_pct": 0.1,
+      "price": 42.06,
+      "change_pct": 0.24,
       "holdings": [
         {
           "symbol": "MU",
@@ -491,8 +491,8 @@
   "etf": {
     "symbol": "DRAM",
     "name": "Roundhill Memory ETF",
-    "price": 42.0,
-    "change_pct": 0.1,
+    "price": 42.06,
+    "change_pct": 0.24,
     "holdings": [
       {
         "symbol": "MU",
@@ -585,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 44884.42,
-      "change_pct": -3.28
+      "price": 44890.1,
+      "change_pct": -3.27
     },
     {
       "label": "Gold",

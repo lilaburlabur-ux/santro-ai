@@ -1,15 +1,15 @@
 {
-  "as_of_utc": "2026-12-21T20:17:44+00:00",
-  "as_of_local": "2026-12-21 20:17:44 UTC",
+  "as_of_utc": "2026-12-21T20:17:46+00:00",
+  "as_of_local": "2026-12-21 20:17:46 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
       "name": "NVIDIA",
-      "price": 141.01,
+      "price": 141.02,
       "previous_close": 141.22,
-      "change_pct": -0.15,
+      "change_pct": -0.14,
       "market_cap": 3384239868164.0625,
       "headlines": [
         {
@@ -35,10 +35,10 @@
     {
       "symbol": "AVGO",
       "name": "Broadcom",
-      "price": 394.73,
+      "price": 394.71,
       "previous_close": 391.05,
       "change_pct": 0.94,
-      "market_cap": 1888307188919.2004,
+      "market_cap": 1888402815886.9272,
       "headlines": [
         {
           "title": "Oracle stock rises on AI trade optimism, US government data initiative",
@@ -63,10 +63,10 @@
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
-      "price": 355.36,
+      "price": 355.37,
       "previous_close": 355.06,
-      "change_pct": 0.08,
-      "market_cap": 1843064967174.1145,
+      "change_pct": 0.09,
+      "market_cap": 1842883579904.4878,
       "headlines": [
         {
           "title": "A $6.1 Billion Fund Bought These 3 Stocks Last Quarter",
@@ -91,10 +91,10 @@
     {
       "symbol": "MU",
       "name": "Micron Technology",
-      "price": 793.87,
+      "price": 793.79,
       "previous_close": 806.37,
-      "change_pct": -1.55,
-      "market_cap": 897434831390.373,
+      "change_pct": -1.56,
+      "market_cap": 897593139663.3433,
       "headlines": [
         {
           "title": "Export controls are the new hottest issue in AI: What to watch this week",
@@ -119,9 +119,9 @@
     {
       "symbol": "AMD",
       "name": "AMD",
-      "price": 500.09,
+      "price": 500.12,
       "previous_close": 512.84,
-      "change_pct": -2.49,
+      "change_pct": -2.48,
       "market_cap": 827681736340.5388,
       "headlines": [
         {
@@ -175,9 +175,9 @@
     {
       "symbol": "ARM",
       "name": "Arm Holdings",
-      "price": 194.66,
+      "price": 194.68,
       "previous_close": 195.25,
-      "change_pct": -0.3,
+      "change_pct": -0.29,
       "market_cap": 208286203918.45703,
       "headlines": [
         {
@@ -259,9 +259,9 @@
     {
       "symbol": "NXPI",
       "name": "NXP Semiconductors",
-      "price": 268.43,
+      "price": 268.4,
       "previous_close": 273.59,
-      "change_pct": -1.89,
+      "change_pct": -1.9,
       "market_cap": 67658581722.74878,
       "headlines": [
         {
@@ -409,8 +409,8 @@
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": -1.55,
-          "price": 793.87,
+          "change_pct": -1.56,
+          "price": 793.79,
           "currency": "USD"
         },
         {
@@ -445,7 +445,7 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": -1.15,
+          "change_pct": -1.14,
           "price": 91.26,
           "currency": "USD"
         },
@@ -499,8 +499,8 @@
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": -1.55,
-        "price": 793.87,
+        "change_pct": -1.56,
+        "price": 793.79,
         "currency": "USD"
       },
       {
@@ -535,7 +535,7 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": -1.15,
+        "change_pct": -1.14,
         "price": 91.26,
         "currency": "USD"
       },
@@ -580,13 +580,13 @@
   "tape": [
     {
       "label": "SPX",
-      "price": 7342.17,
+      "price": 7342.16,
       "change_pct": 0.56
     },
     {
       "label": "BTC",
-      "price": 44678.65,
-      "change_pct": -3.72
+      "price": 44674.44,
+      "change_pct": -3.73
     },
     {
       "label": "Gold",
@@ -595,7 +595,7 @@
     },
     {
       "label": "Nasdaq100",
-      "price": 27848.33,
+      "price": 27848.82,
       "change_pct": 0.08
     }
   ]

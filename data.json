@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-21T12:50:58+00:00",
-  "as_of_local": "2026-12-21 12:50:58 UTC",
+  "as_of_utc": "2026-12-21T12:56:41+00:00",
+  "as_of_local": "2026-12-21 12:56:41 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "NXPI"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -14,6 +12,12 @@
       "change_pct": 2.5,
       "market_cap": 3389280029296.875,
       "headlines": [
+        {
+          "title": "RBC warns AI infrastructure spending could be a bubble that pops in 2027",
+          "url": "https://finance.yahoo.com/markets/article/rbc-warns-ai-infrastructure-spending-could-be-a-bubble-that-pops-in-2027-125523250.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-21T12:55:23Z"
+        },
         {
           "title": "Export controls are the new hottest issue in AI: What to watch this week",
           "url": "https://finance.yahoo.com/markets/article/export-controls-are-the-new-hottest-issue-in-ai-what-to-watch-this-week-110000347.html",
@@ -25,12 +29,6 @@
           "url": "https://finance.yahoo.com/markets/article/nvidia-stock-just-added-700-billion-in-six-days-and-the-bulls-have-a-new-argument-104554916.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-21T10:45:54Z"
-        },
-        {
-          "title": "Even if you've never bought AI stocks, they're probably in your portfolio",
-          "url": "https://finance.yahoo.com/markets/article/even-if-youve-never-bought-ai-stocks-theyre-probably-in-your-portfolio-100000480.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-21T10:00:00Z"
         }
       ]
     },
@@ -127,6 +125,12 @@
       "market_cap": 848783872904.8818,
       "headlines": [
         {
+          "title": "Nasdaq 100 futures hit five-week high as megacaps fuel year-end rally hopes",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-100-futures-hit-five-125245389.html",
+          "publisher": "Reuters",
+          "published": "2026-12-21T12:52:45Z"
+        },
+        {
           "title": "Stocks post gains as investors weigh AI, inflation risks",
           "url": "https://finance.yahoo.com/markets/world-indices/articles/shares-rise-asia-inflation-nvidia-005107009.html",
           "publisher": "Reuters",
@@ -137,12 +141,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/worrying-news-nvidia-stock-investors-114717765.html",
           "publisher": "GuruFocus.com",
           "published": "2026-12-21T11:47:17Z"
-        },
-        {
-          "title": "Cantor Fitzgerald\u2019s Top 3 Chip Stocks for 2027 -- and the 1 Stock on the List I\u2019d Dump",
-          "url": "https://finance.yahoo.com/technology/articles/cantor-fitzgerald-top-3-chip-110102811.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-21T11:01:02Z"
         }
       ]
     },
@@ -255,6 +253,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/micron-vs-marvell-one-ai-232408760.html",
           "publisher": "TipRanks",
           "published": "2026-12-18T23:24:08Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NXPI",
+      "name": "NXP Semiconductors",
+      "price": 273.59,
+      "previous_close": 272.76,
+      "change_pct": 0.3,
+      "market_cap": 68959176063.87439,
+      "headlines": [
+        {
+          "title": "Can STM's New Lumiere and Almae Deal Strengthen Its Market Position?",
+          "url": "https://finance.yahoo.com/technology/articles/stms-lumiere-almae-deal-strengthen-135300455.html",
+          "publisher": "Zacks",
+          "published": "2026-12-18T13:53:00Z"
+        },
+        {
+          "title": "Arm Holdings (ARM) Backs Open Source AI Hardware Standard For Robotics",
+          "url": "https://finance.yahoo.com/technology/ai/articles/arm-holdings-arm-backs-open-231629441.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-17T23:16:29Z"
+        },
+        {
+          "title": "Can TXN's Robotics & Energy Exposure Fuel Industrial Revenue Growth?",
+          "url": "https://finance.yahoo.com/technology/articles/txns-robotics-energy-exposure-fuel-154800416.html",
+          "publisher": "Zacks",
+          "published": "2026-12-17T15:48:00Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 45062.83,
-      "change_pct": -2.9
+      "price": 45022.53,
+      "change_pct": -2.98
     },
     {
       "label": "Gold",
-      "price": 3652.7,
-      "change_pct": -0.69
+      "price": 3653.3,
+      "change_pct": -0.67
     },
     {
       "label": "Nasdaq100",

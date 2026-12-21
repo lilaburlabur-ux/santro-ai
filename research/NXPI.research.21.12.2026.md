@@ -4,7 +4,7 @@ Signed file: `NXPI.research.21.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $268.43 (2026-12-21, ~15-min delayed) |
+| Current price | $268.45 (2026-12-21, ~15-min delayed) |
 | Market cap | $67.66B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
@@ -15,8 +15,8 @@ Signed file: `NXPI.research.21.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Moderate | 1Y +22.95%; price +7.70% vs SMA200. |
-| Fresh setup quality | Moderate / wait | -18.35% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | Moderate | 1Y +22.96%; price +7.71% vs SMA200. |
+| Fresh setup quality | Moderate / wait | -18.34% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Strong | Profit margin 23.39%, revenue growth 19.30%. |
 | Value attractiveness | Reasonable | Forward P/E 14.63, EV/Sales 5.54. |
 | Risk level | Elevated | Beta 1.84, ATR 4.8% of price, short float 3.20%. |
@@ -44,21 +44,21 @@ NXP Semiconductors N.V. provides semiconductor products in the United States, Ge
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $268.43; 52w high $328.75 (-18.35%); 52w low $185.18 (+44.96%) |
-| Trend | +7.70% vs SMA200, +6.84% vs SMA50, +4.13% vs SMA20 |
+| Price vs 52-week range | Close $268.45; 52w high $328.75 (-18.34%); 52w low $185.18 (+44.97%) |
+| Trend | +7.71% vs SMA200, +6.85% vs SMA50, +4.14% vs SMA20 |
 | Momentum | RSI(14) 55.4 (neutral) |
 | Volatility | ATR(14) 12.96 (~4.8% of price); beta 1.84 |
-| Setup perspective | -18.35% from 52w high; no clean fresh pivot by default. |
+| Setup perspective | -18.34% from 52w high; no clean fresh pivot by default. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
 | Week | +11.6% |
-| Month | +7.0% |
+| Month | +7.1% |
 | Quarter | +13.4% |
 | Half Y | -9.4% |
-| 1Y | +22.9% |
+| 1Y | +23.0% |
 | YTD | +23.4% |
 
 ## 4. Fundamental Analysis
@@ -110,14 +110,14 @@ NXP Semiconductors N.V. provides semiconductor products in the United States, Ge
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $268.43 | EV/Sales | 5.54 |
+| Price | $268.45 | EV/Sales | 5.54 |
 | Market cap | $67.66B | EV/EBITDA | 14.18 |
 | Beta | 1.84 | Gross margin | 56.46% |
 | RSI(14) | 55.4 | Operating margin | 33.84% |
 | ATR(14) | 12.96 | Profit margin | 23.39% |
-| SMA20 dist | +4.13% | ROA | 10.82% |
-| SMA50 dist | +6.84% | ROE | 28.67% |
-| SMA200 dist | +7.70% | Revenue (ttm) | $13.80B |
+| SMA20 dist | +4.14% | ROA | 10.82% |
+| SMA50 dist | +6.85% | ROE | 28.67% |
+| SMA200 dist | +7.71% | Revenue (ttm) | $13.80B |
 | 52W high | $328.75 | Revenue growth y/y | 19.30% |
 | 52W low | $185.18 | Inst. ownership | 101.13% |
 | P/E (ttm) | 21.02 | Insider ownership | 0.39% |

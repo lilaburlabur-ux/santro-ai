@@ -4,8 +4,8 @@ Signed file: `MU.research.21.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $794.14 (2026-12-21, ~15-min delayed) |
-| Market cap | $897.90B |
+| Current price | $793.44 (2026-12-21, ~15-min delayed) |
+| Market cap | $897.11B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | High technical momentum, strong fundamentals, value: reasonable, risk: high. |
@@ -15,8 +15,8 @@ Signed file: `MU.research.21.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | High | 1Y +219.87%; price -1.27% vs SMA200. |
-| Fresh setup quality | Poor / broken | -34.54% from 52w high — base needs to rebuild. |
+| Technical momentum | High | 1Y +219.59%; price -1.36% vs SMA200. |
+| Fresh setup quality | Poor / broken | -34.60% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 69.31%, revenue growth 366.30%. |
 | Value attractiveness | Reasonable | Forward P/E 3.85, EV/Sales 4.59. |
 | Risk level | High | Beta 2.46, ATR 7.8% of price, short float 2.16%. |
@@ -44,22 +44,22 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $794.14; 52w high $1,213.18 (-34.54%); 52w low $265.62 (+198.98%) |
-| Trend | -1.27% vs SMA200, +0.89% vs SMA50, +9.47% vs SMA20 |
-| Momentum | RSI(14) 53.5 (neutral) |
+| Price vs 52-week range | Close $793.44; 52w high $1,213.18 (-34.60%); 52w low $265.62 (+198.71%) |
+| Trend | -1.36% vs SMA200, +0.80% vs SMA50, +9.38% vs SMA20 |
+| Momentum | RSI(14) 53.4 (neutral) |
 | Volatility | ATR(14) 62.08 (~7.8% of price); beta 2.46 |
-| Setup perspective | -34.54% from 52w high — base needs to rebuild. |
+| Setup perspective | -34.60% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +7.4% |
-| Month | +15.0% |
-| Quarter | -27.5% |
+| Week | +7.3% |
+| Month | +14.9% |
+| Quarter | -27.6% |
 | Half Y | -24.5% |
-| 1Y | +219.9% |
-| YTD | +152.0% |
+| 1Y | +219.6% |
+| YTD | +151.7% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 | Revenue (ttm) | $183.16B | Revenue growth 366.30% y/y |
 | Profitability | Gross 84.64%, operating 79.70%, net 69.31% | ROA 51.94%, ROE 104.48% |
 | Balance sheet | Cash $74.91B, debt $4.74B | Current ratio 4.11, debt/equity 2.58 |
-| Valuation | P/E 7.64, forward P/E 3.85, P/S 4.90, P/B 4.89 | EV/Sales 4.59, EV/EBITDA 5.40 |
+| Valuation | P/E 7.63, forward P/E 3.85, P/S 4.90, P/B 4.89 | EV/Sales 4.59, EV/EBITDA 5.40 |
 | Growth expectations | Earnings growth 795.40%, EPS q/q 801.00% | Analyst mean target $1,298.69 (45 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -111,17 +111,17 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $794.14 | EV/Sales | 4.59 |
-| Market cap | $897.90B | EV/EBITDA | 5.40 |
+| Price | $793.44 | EV/Sales | 4.59 |
+| Market cap | $897.11B | EV/EBITDA | 5.40 |
 | Beta | 2.46 | Gross margin | 84.64% |
-| RSI(14) | 53.5 | Operating margin | 79.70% |
+| RSI(14) | 53.4 | Operating margin | 79.70% |
 | ATR(14) | 62.08 | Profit margin | 69.31% |
-| SMA20 dist | +9.47% | ROA | 51.94% |
-| SMA50 dist | +0.89% | ROE | 104.48% |
-| SMA200 dist | -1.27% | Revenue (ttm) | $183.16B |
+| SMA20 dist | +9.38% | ROA | 51.94% |
+| SMA50 dist | +0.80% | ROE | 104.48% |
+| SMA200 dist | -1.36% | Revenue (ttm) | $183.16B |
 | 52W high | $1,213.18 | Revenue growth y/y | 366.30% |
 | 52W low | $265.62 | Inst. ownership | 79.93% |
-| P/E (ttm) | 7.64 | Insider ownership | 0.27% |
+| P/E (ttm) | 7.63 | Insider ownership | 0.27% |
 | Forward P/E | 3.85 | Short float | 2.16% |
 | PEG (trailing) | — | Avg volume | 33,441,788 |
 | P/S | 4.90 | Employees | 61,000 |

@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-21T12:10:32+00:00",
-  "as_of_local": "2026-12-21 12:10:32 UTC",
+  "as_of_utc": "2026-12-21T12:15:40+00:00",
+  "as_of_local": "2026-12-21 12:15:40 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "SYNA"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -14,6 +12,12 @@
       "change_pct": 2.5,
       "market_cap": 3389280029296.875,
       "headlines": [
+        {
+          "title": "Export controls are the new hottest issue in AI: What to watch this week",
+          "url": "https://finance.yahoo.com/markets/article/export-controls-are-the-new-hottest-issue-in-ai-what-to-watch-this-week-110000347.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-20T11:00:00Z"
+        },
         {
           "title": "Nvidia stock just added $700 billion in six days, and the bulls have a new argument",
           "url": "https://finance.yahoo.com/markets/article/nvidia-stock-just-added-700-billion-in-six-days-and-the-bulls-have-a-new-argument-104554916.html",
@@ -25,12 +29,6 @@
           "url": "https://finance.yahoo.com/markets/article/even-if-youve-never-bought-ai-stocks-theyre-probably-in-your-portfolio-100000480.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-21T10:00:00Z"
-        },
-        {
-          "title": "Senate passes chip export control legislation, sends package to House",
-          "url": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-20T16:22:20Z"
         }
       ]
     },
@@ -77,16 +75,16 @@
           "published": "2026-12-21T10:58:06Z"
         },
         {
+          "title": "Washington Tightens the Chip Rules Again. Nvidia Can Still Grow Because Demand \u201cExceeds Its Ability to Supply,\u201d per Raymond James",
+          "url": "https://finance.yahoo.com/technology/articles/washington-tightens-chip-rules-again-100042118.html",
+          "publisher": "TIKR",
+          "published": "2026-12-21T10:00:42Z"
+        },
+        {
           "title": "Prediction: This Will Be Taiwan Semiconductor's Stock Price at the End of 2027",
           "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-taiwan-semiconductors-stock-price-095301922.html",
           "publisher": "Motley Fool",
           "published": "2026-12-21T09:53:01Z"
-        },
-        {
-          "title": "The Zacks Analyst Blog Highlights Taiwan Semiconductor, Berkshire Hathaway, AstraZeneca, CSB and Vaso",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-taiwan-092000990.html",
-          "publisher": "Zacks",
-          "published": "2026-12-21T09:20:00Z"
         }
       ]
     },
@@ -99,6 +97,12 @@
       "market_cap": 911726328113.3433,
       "headlines": [
         {
+          "title": "Export controls are the new hottest issue in AI: What to watch this week",
+          "url": "https://finance.yahoo.com/markets/article/export-controls-are-the-new-hottest-issue-in-ai-what-to-watch-this-week-110000347.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-20T11:00:00Z"
+        },
+        {
           "title": "Stock markets firmer on AI recovery",
           "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-start-week-front-023847975.html",
           "publisher": "AFP",
@@ -109,12 +113,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/ai-chips-today-ai-driven-113717959.html",
           "publisher": "Simply Wall St.",
           "published": "2026-12-21T11:37:17Z"
-        },
-        {
-          "title": "Hyperscaler CapEx Growth Could Slow More Than Consensus Expects, Says Saxo \u2014 Flags Deteriorating Free Cash Flow",
-          "url": "https://finance.yahoo.com/technology/articles/hyperscaler-capex-growth-could-slow-111409086.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-21T11:14:09Z"
         }
       ]
     },
@@ -323,6 +321,12 @@
       "market_cap": 6978793323.419968,
       "headlines": [
         {
+          "title": "Ondas Is Down 52% This Year. One Analyst Says the Stock Could Quintuple",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ondas-down-52-one-analyst-120329892.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-21T12:03:29Z"
+        },
+        {
           "title": "Redwire Is Down 75% From Its May High Despite a Record $620 Million Backlog. Time to Buy?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/redwire-down-75-may-high-203636408.html",
           "publisher": "TIKR",
@@ -333,12 +337,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/kratos-down-75-january-high-143943495.html",
           "publisher": "TIKR",
           "published": "2026-12-20T14:39:43Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SYNA",
+      "name": "Synaptics",
+      "price": 117.8,
+      "previous_close": 117.92,
+      "change_pct": -0.1,
+      "market_cap": 4680019306.041809,
+      "headlines": [
+        {
+          "title": "onsemi Sees AI Data Center Revenue Doubling in 2027 as Industrial Demand Improves",
+          "url": "https://finance.yahoo.com/technology/ai/articles/onsemi-sees-ai-data-center-131314669.html",
+          "publisher": "MarketBeat",
+          "published": "2026-12-09T13:13:14Z"
         },
         {
-          "title": "3 Defense Stocks for Investors Watching US National Security Spending",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/3-defense-stocks-investors-watching-120734181.html",
+          "title": "This Overlooked Technology Stock Could Deliver Surprising Growth Through 2030",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/overlooked-technology-stock-could-deliver-180313265.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-03T18:03:13Z"
+        },
+        {
+          "title": "Oil And Natural Gas (NSEI:ONGC) Stock Fair Value Edges Lower On Mixed Analyst Views",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/oil-natural-gas-nsei-ongc-232246901.html",
           "publisher": "Simply Wall St.",
-          "published": "2026-12-20T12:07:34Z"
+          "published": "2026-12-02T23:22:46Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 45002.86,
-      "change_pct": -3.02
+      "price": 44987.66,
+      "change_pct": -3.06
     },
     {
       "label": "Gold",
-      "price": 3659.1,
-      "change_pct": -0.51
+      "price": 3656.5,
+      "change_pct": -0.58
     },
     {
       "label": "Nasdaq100",

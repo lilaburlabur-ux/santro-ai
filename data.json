@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-21T05:23:42+00:00",
-  "as_of_local": "2026-12-21 05:23:42 UTC",
+  "as_of_utc": "2026-12-21T05:38:45+00:00",
+  "as_of_local": "2026-12-21 05:38:45 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -25,10 +25,10 @@
           "published": "2026-12-20T18:29:42Z"
         },
         {
-          "title": "Shares climb in Asia, traders wary on Nvidia, inflation",
-          "url": "https://finance.yahoo.com/markets/world-indices/articles/shares-rise-asia-inflation-nvidia-005107009.html",
+          "title": "Morning Bid: Nvidia aims for sleeper hit of the holidays",
+          "url": "https://finance.yahoo.com/markets/articles/morning-bid-nvidia-aims-sleeper-053348712.html",
           "publisher": "Reuters",
-          "published": "2026-12-21T05:12:48Z"
+          "published": "2026-12-21T05:33:48Z"
         }
       ]
     },
@@ -125,6 +125,12 @@
       "market_cap": 848783872904.8818,
       "headlines": [
         {
+          "title": "Morning Bid: Nvidia aims for sleeper hit of the holidays",
+          "url": "https://finance.yahoo.com/markets/articles/morning-bid-nvidia-aims-sleeper-053348712.html",
+          "publisher": "Reuters",
+          "published": "2026-12-21T05:33:48Z"
+        },
+        {
           "title": "Advanced Micro Devices (AMD) Forms Enterprise AI And Hybrid Cloud Alliance",
           "url": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-forms-042151469.html",
           "publisher": "Simply Wall St.",
@@ -135,12 +141,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/chip-stocks-cheapest-vs-market-171313116.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-20T17:13:13Z"
-        },
-        {
-          "title": "HBM in Data Centers Is \u201cSo Constrained\u201d AI Designers Are Working Around It. Micron\u2019s Scarcity Cuts Both Ways",
-          "url": "https://finance.yahoo.com/technology/ai/articles/hbm-data-centers-constrained-ai-165104842.html",
-          "publisher": "TIKR",
-          "published": "2026-12-20T16:51:04Z"
         }
       ]
     },
@@ -418,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 2.29,
-          "price": 1253000.0,
+          "change_pct": 2.53,
+          "price": 1256000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 4.32,
-          "price": 185800.0,
+          "change_pct": 4.38,
+          "price": 185900.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -2.38,
-          "price": 9394.0,
+          "change_pct": -2.19,
+          "price": 9412.0,
           "currency": "JPY"
         },
         {
@@ -472,8 +472,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": 3.63,
-          "price": 299.5,
+          "change_pct": 4.15,
+          "price": 301.0,
           "currency": "TWD"
         },
         {
@@ -481,8 +481,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": 2.46,
-          "price": 104.0,
+          "change_pct": 2.96,
+          "price": 104.5,
           "currency": "TWD"
         }
       ]
@@ -508,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 2.29,
-        "price": 1253000.0,
+        "change_pct": 2.53,
+        "price": 1256000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 4.32,
-        "price": 185800.0,
+        "change_pct": 4.38,
+        "price": 185900.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -2.38,
-        "price": 9394.0,
+        "change_pct": -2.19,
+        "price": 9412.0,
         "currency": "JPY"
       },
       {
@@ -562,8 +562,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": 3.63,
-        "price": 299.5,
+        "change_pct": 4.15,
+        "price": 301.0,
         "currency": "TWD"
       },
       {
@@ -571,8 +571,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": 2.46,
-        "price": 104.0,
+        "change_pct": 2.96,
+        "price": 104.5,
         "currency": "TWD"
       }
     ]
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 45544.46,
-      "change_pct": -3.19
+      "price": 45541.36,
+      "change_pct": -3.2
     },
     {
       "label": "Gold",
-      "price": 3681.3,
-      "change_pct": 0.09
+      "price": 3679.6,
+      "change_pct": 0.05
     },
     {
       "label": "Nasdaq100",

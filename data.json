@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-21T10:28:37+00:00",
-  "as_of_local": "2026-12-21 10:28:37 UTC",
+  "as_of_utc": "2026-12-21T10:33:39+00:00",
+  "as_of_local": "2026-12-21 10:33:39 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "CEVA"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -77,16 +75,16 @@
           "published": "2026-12-21T09:53:01Z"
         },
         {
+          "title": "The Zacks Analyst Blog Highlights Taiwan Semiconductor, Berkshire Hathaway, AstraZeneca, CSB and Vaso",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-taiwan-092000990.html",
+          "publisher": "Zacks",
+          "published": "2026-12-21T09:20:00Z"
+        },
+        {
           "title": "What Does SpaceX (SPCX) Risk With $44 Billion In AI Chip Debt?",
           "url": "https://finance.yahoo.com/technology/ai/articles/does-spacex-spcx-risk-44-070732732.html",
           "publisher": "Simply Wall St.",
           "published": "2026-12-21T07:07:32Z"
-        },
-        {
-          "title": "Jim Cramer: Every Stock That\u2019s \u201cCut in Half Has Had Enough Punishment.\u201d Time to Buy Micron and Nvidia?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-every-stock-cut-041458581.html",
-          "publisher": "TIKR",
-          "published": "2026-12-21T04:14:58Z"
         }
       ]
     },
@@ -369,6 +367,34 @@
           "published": "2026-12-02T23:22:46Z"
         }
       ]
+    },
+    {
+      "symbol": "CEVA",
+      "name": "CEVA",
+      "price": 27.55,
+      "previous_close": 27.47,
+      "change_pct": 0.29,
+      "market_cap": 785926376.9354172,
+      "headlines": [
+        {
+          "title": "CEVA: 3 Key Takeaways for Long-Term Investors",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ceva-3-key-takeaways-long-223124392.html",
+          "publisher": "Motley Fool",
+          "published": "2026-11-29T22:31:24Z"
+        },
+        {
+          "title": "Why Is CEVA (CEVA) Stock Down Today? AI Chip Selloff Drags Shares",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-ceva-ceva-stock-down-204653822.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-11-24T20:46:53Z"
+        },
+        {
+          "title": "Nvidia News Has Investors Rethinking These U.S. AI Chip Stocks",
+          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-news-investors-rethinking-u-070751605.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-11-23T07:07:51Z"
+        }
+      ]
     }
   ],
   "etfs": [
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 45193.62,
-      "change_pct": -2.61
+      "price": 45137.8,
+      "change_pct": -2.73
     },
     {
       "label": "Gold",
-      "price": 3663.1,
-      "change_pct": -0.4
+      "price": 3662.0,
+      "change_pct": -0.43
     },
     {
       "label": "Nasdaq100",

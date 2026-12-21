@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-21T02:46:59+00:00",
-  "as_of_local": "2026-12-21 02:46:59 UTC",
+  "as_of_utc": "2026-12-21T02:52:21+00:00",
+  "as_of_local": "2026-12-21 02:52:21 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AVGO"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -31,6 +29,34 @@
           "url": "https://finance.yahoo.com/markets/article/export-controls-are-the-new-hottest-issue-in-ai-what-to-watch-this-week-110000347.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-20T11:00:00Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "price": 391.05,
+      "previous_close": 389.05,
+      "change_pct": 0.51,
+      "market_cap": 1870773874890.0017,
+      "headlines": [
+        {
+          "title": "Chip Stocks Are the Cheapest vs. the Market in 30 Years",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/chip-stocks-cheapest-vs-market-171313116.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-20T17:13:13Z"
+        },
+        {
+          "title": "63% of Businesses Expect Anthropic to Take the Biggest Share of New AI Spend. That\u2019s Great News for Amazon",
+          "url": "https://finance.yahoo.com/technology/ai/articles/63-businesses-expect-anthropic-biggest-150626970.html",
+          "publisher": "TIKR",
+          "published": "2026-12-20T15:06:26Z"
+        },
+        {
+          "title": "Bill Ackman Calls Stocks \u201cStupid Cheap\u201d Yet Passed on Nvidia. So Are Its Margins Safe?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/bill-ackman-calls-stocks-stupid-135312435.html",
+          "publisher": "TIKR",
+          "published": "2026-12-20T13:53:12Z"
         }
       ]
     },
@@ -77,16 +103,16 @@
           "published": "2026-12-20T11:00:00Z"
         },
         {
+          "title": "Asian stocks start week on front foot to extend rebound",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-start-week-front-023847975.html",
+          "publisher": "AFP",
+          "published": "2026-12-21T02:38:47Z"
+        },
+        {
           "title": "Tom Lee Calls Tesla A \u2018Granny Shot\u2019 As Musk Sees Used Model S And X Outpricing New Ones",
           "url": "https://finance.yahoo.com/markets/stocks/articles/tom-lee-calls-tesla-granny-022301848.html",
           "publisher": "Stocktwits",
           "published": "2026-12-21T02:23:01Z"
-        },
-        {
-          "title": "SPCX, NVDA, TSLA, MU, ORCL: Why Retail Traders Couldn't Take Their Eyes Off These Stocks Last Week",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/spcx-nvda-tsla-mu-orcl-022058758.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-21T02:20:58Z"
         }
       ]
     },
@@ -392,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": -0.33,
-          "price": 1221000.0,
+          "change_pct": -0.41,
+          "price": 1220000.0,
           "currency": "KRW"
         },
         {
@@ -401,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 0.79,
-          "price": 179500.0,
+          "change_pct": 0.9,
+          "price": 179700.0,
           "currency": "KRW"
         },
         {
@@ -446,8 +472,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": 4.5,
-          "price": 302.0,
+          "change_pct": 3.98,
+          "price": 300.5,
           "currency": "TWD"
         },
         {
@@ -455,8 +481,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": 3.45,
-          "price": 105.0,
+          "change_pct": 2.46,
+          "price": 104.0,
           "currency": "TWD"
         }
       ]
@@ -482,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": -0.33,
-        "price": 1221000.0,
+        "change_pct": -0.41,
+        "price": 1220000.0,
         "currency": "KRW"
       },
       {
@@ -491,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 0.79,
-        "price": 179500.0,
+        "change_pct": 0.9,
+        "price": 179700.0,
         "currency": "KRW"
       },
       {
@@ -536,8 +562,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": 4.5,
-        "price": 302.0,
+        "change_pct": 3.98,
+        "price": 300.5,
         "currency": "TWD"
       },
       {
@@ -545,8 +571,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": 3.45,
-        "price": 105.0,
+        "change_pct": 2.46,
+        "price": 104.0,
         "currency": "TWD"
       }
     ]
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 45792.23,
-      "change_pct": -2.67
+      "price": 45687.5,
+      "change_pct": -2.89
     },
     {
       "label": "Gold",
-      "price": 3668.6,
-      "change_pct": -0.25
+      "price": 3667.7,
+      "change_pct": -0.28
     },
     {
       "label": "Nasdaq100",

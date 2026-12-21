@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-21T22:10:01+00:00",
-  "as_of_local": "2026-12-21 22:10:01 UTC",
+  "as_of_utc": "2026-12-21T22:14:40+00:00",
+  "as_of_local": "2026-12-21 22:14:40 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "NXPI"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -253,34 +255,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-technology-mrvl-stock-near-140314904.html",
           "publisher": "Investing.com",
           "published": "2026-12-21T14:03:14Z"
-        }
-      ]
-    },
-    {
-      "symbol": "NXPI",
-      "name": "NXP Semiconductors",
-      "price": 272.35,
-      "previous_close": 273.59,
-      "change_pct": -0.45,
-      "market_cap": 68646632820.20935,
-      "headlines": [
-        {
-          "title": "AMD's Rising Embedded Sales: Can Strong Design Wins Fuel Growth?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/amds-rising-embedded-sales-strong-131300841.html",
-          "publisher": "Zacks",
-          "published": "2026-12-21T13:13:00Z"
-        },
-        {
-          "title": "Can STM's New Lumiere and Almae Deal Strengthen Its Market Position?",
-          "url": "https://finance.yahoo.com/technology/articles/stms-lumiere-almae-deal-strengthen-135300455.html",
-          "publisher": "Zacks",
-          "published": "2026-12-18T13:53:00Z"
-        },
-        {
-          "title": "Arm Holdings (ARM) Backs Open Source AI Hardware Standard For Robotics",
-          "url": "https://finance.yahoo.com/technology/ai/articles/arm-holdings-arm-backs-open-231629441.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-17T23:16:29Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 44976.15,
-      "change_pct": -3.08
+      "price": 44928.83,
+      "change_pct": -3.18
     },
     {
       "label": "Gold",
-      "price": 3634.8,
-      "change_pct": -1.17
+      "price": 3634.6,
+      "change_pct": -1.18
     },
     {
       "label": "Nasdaq100",

@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-21T20:17:54+00:00",
+  "as_of": "2026-12-21T20:33:17+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -11,11 +11,11 @@
    "rank": 1,
    "ticker": "VST",
    "company": "Vistra Corp",
-   "move_pct": 6.55,
-   "price": 149.01,
-   "volume": 6076902,
-   "volume_vs_avg": "~1.2x",
-   "heat_score": 44,
+   "move_pct": 6.66,
+   "price": 149.18,
+   "volume": 6277495,
+   "volume_vs_avg": "~1.3x",
+   "heat_score": 45,
    "direction": "up",
    "why": "Amazon Signs a 20-Year, 1,872 MW Nuclear Deal, Sending Vistra Stock Up 5%",
    "catalyst_type": "momentum_narrative",
@@ -27,9 +27,9 @@
    "rank": 2,
    "ticker": "RBRK",
    "company": "Rubrik, Inc.",
-   "move_pct": 6.03,
-   "price": 139.16,
-   "volume": 3983992,
+   "move_pct": 6.0,
+   "price": 139.13,
+   "volume": 4146519,
    "volume_vs_avg": "~1.0x",
    "heat_score": 41,
    "direction": "up",
@@ -38,22 +38,6 @@
    "source_url": "https://finance.yahoo.com/markets/stocks/articles/slower-growth-rubrik-stock-170005685.html",
    "published": "2026-12-21T17:00:05+00:00",
    "sector": "Cybersecurity"
-  },
-  {
-   "rank": 3,
-   "ticker": "AMAT",
-   "company": "Applied Materials Inc",
-   "move_pct": -5.02,
-   "price": 311.77,
-   "volume": 4247304,
-   "volume_vs_avg": "~0.5x",
-   "heat_score": 35,
-   "direction": "down",
-   "why": "Applied Materials Stock's $9 Billion China Risk",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-stocks-9-billion-193011241.html",
-   "published": "2026-12-21T19:30:11+00:00",
-   "sector": "Chip Equipment & AI Hardware"
   }
  ]
 }

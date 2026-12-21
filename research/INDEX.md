@@ -1,22 +1,22 @@
-# Watchlist Research Index — 19.12.2026
-> Research journal, not financial advice. For education and decision journaling only — not a recommendation to buy, hold, or sell. Public Yahoo Finance data retrieved 2026-12-19.
+# Watchlist Research Index — 21.12.2026
+> Research journal, not financial advice. For education and decision journaling only — not a recommendation to buy, hold, or sell. Public Yahoo Finance data retrieved 2026-12-21.
 
 | Ticker | Mkt cap | 1Y | Fwd P/E | Net margin | Momentum | Value | Risk |
 |---|---|---|---|---|---|---|---|
-| NVDA | $3.39T | -17% | 8.5 | 63% | Low | Reasonable | High |
-| TSM | $1.84T | +30% | 15.2 | 51% | Low | Reasonable | Elevated |
-| AVGO | $1.87T | +21% | 12.7 | 43% | Moderate | Reasonable | Elevated |
-| MU | $915.18B | +258% | 3.9 | 64% | High | Reasonable | High |
-| AMD | $848.78B | +159% | 29.1 | 17% | High | Fair-to-demanding | High |
-| INTC | $312.52B | +63% | 32.8 | -20% | High | Fair-to-demanding | High |
-| ARM | $208.92B | +70% | 63.1 | 17% | High | Low (expensive) | High |
-| MRVL | $157.68B | +115% | 20.0 | 14% | High | Fair-to-demanding | High |
-| QCOM | $180.67B | +0% | 13.9 | 32% | Low | Reasonable | Elevated |
-| NXPI | $68.96B | +25% | 14.9 | 23% | Moderate | Reasonable | Elevated |
-| LSCC | $26.32B | +158% | 42.2 | 6% | High | Low (expensive) | High |
-| SYNA | $4.68B | +60% | 18.1 | -41% | Moderate | Reasonable | High |
-| CEVA | $785.93M | +35% | 36.7 | -9% | Low | Low (expensive) | High |
-| AVAV | $6.98B | -40% | 29.7 | -8% | Low | Fair-to-demanding | High |
+| NVDA | $3.38T | -19% | 8.5 | 63% | Low | Reasonable | High |
+| TSM | $1.84T | +26% | 15.2 | 51% | Low | Reasonable | Elevated |
+| AVGO | $1.89T | +20% | 12.9 | 43% | Moderate | Reasonable | Elevated |
+| MU | $897.38B | +220% | 3.8 | 69% | High | Reasonable | High |
+| AMD | $827.45B | +149% | 28.3 | 17% | High | Fair-to-demanding | High |
+| INTC | $308.40B | +60% | 32.3 | -20% | Low | Fair-to-demanding | High |
+| ARM | $208.23B | +71% | 62.9 | 17% | High | Low (expensive) | High |
+| MRVL | $155.00B | +104% | 19.9 | 14% | High | Reasonable | High |
+| QCOM | $175.18B | -4% | 13.5 | 32% | Low | Reasonable | High |
+| NXPI | $67.65B | +23% | 14.6 | 23% | Moderate | Reasonable | Elevated |
+| LSCC | $26.63B | +156% | 42.7 | 6% | High | Low (expensive) | High |
+| SYNA | $4.67B | +59% | 18.1 | -41% | Moderate | Reasonable | High |
+| CEVA | $764.25M | +30% | 35.7 | -9% | Low | Low (expensive) | High |
+| AVAV | $7.29B | -38% | 31.0 | -8% | Low | Fair-to-demanding | High |
 
 14 reports generated; failed: none.
 

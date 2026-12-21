@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-21T11:39:38+00:00",
-  "as_of_local": "2026-12-21 11:39:38 UTC",
+  "as_of_utc": "2026-12-21T11:44:36+00:00",
+  "as_of_local": "2026-12-21 11:44:36 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "SYNA"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -153,6 +155,12 @@
       "market_cap": 312521995944.9768,
       "headlines": [
         {
+          "title": "Own An S&P 500 Fund? You Own Nvidia's Fall",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/own-p-500-fund-own-112013917.html",
+          "publisher": "Trefis",
+          "published": "2026-12-21T11:20:13Z"
+        },
+        {
           "title": "5 Stocks Jim Cramer Changed His Mind About in 2026",
           "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-jim-cramer-changed-164353832.html",
           "publisher": "Insider Monkey",
@@ -163,12 +171,6 @@
           "url": "https://finance.yahoo.com/technology/articles/tsmcs-22-6-billion-texas-153000978.html",
           "publisher": "MarketBeat",
           "published": "2026-12-20T15:30:00Z"
-        },
-        {
-          "title": "Intel Stock Has Rallied About 15% in 3 Days. Here's Where I Stand on It Now.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/intel-stock-rallied-15-3-000101460.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-20T00:01:01Z"
         }
       ]
     },
@@ -337,34 +339,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/3-defense-stocks-investors-watching-120734181.html",
           "publisher": "Simply Wall St.",
           "published": "2026-12-20T12:07:34Z"
-        }
-      ]
-    },
-    {
-      "symbol": "SYNA",
-      "name": "Synaptics",
-      "price": 117.8,
-      "previous_close": 117.92,
-      "change_pct": -0.1,
-      "market_cap": 4680019306.041809,
-      "headlines": [
-        {
-          "title": "onsemi Sees AI Data Center Revenue Doubling in 2027 as Industrial Demand Improves",
-          "url": "https://finance.yahoo.com/technology/ai/articles/onsemi-sees-ai-data-center-131314669.html",
-          "publisher": "MarketBeat",
-          "published": "2026-12-09T13:13:14Z"
-        },
-        {
-          "title": "This Overlooked Technology Stock Could Deliver Surprising Growth Through 2030",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/overlooked-technology-stock-could-deliver-180313265.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-03T18:03:13Z"
-        },
-        {
-          "title": "Oil And Natural Gas (NSEI:ONGC) Stock Fair Value Edges Lower On Mixed Analyst Views",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/oil-natural-gas-nsei-ongc-232246901.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-02T23:22:46Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 45070.41,
-      "change_pct": -2.88
+      "price": 45115.37,
+      "change_pct": -2.78
     },
     {
       "label": "Gold",
-      "price": 3662.9,
-      "change_pct": -0.41
+      "price": 3665.5,
+      "change_pct": -0.34
     },
     {
       "label": "Nasdaq100",

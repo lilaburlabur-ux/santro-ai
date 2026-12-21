@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-21T09:17:13+00:00",
-  "as_of_local": "2026-12-21 09:17:13 UTC",
+  "as_of_utc": "2026-12-21T09:22:33+00:00",
+  "as_of_local": "2026-12-21 09:22:33 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AVAV"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -313,34 +315,6 @@
       ]
     },
     {
-      "symbol": "AVAV",
-      "name": "AeroVironment",
-      "price": 137.33,
-      "previous_close": 133.92,
-      "change_pct": 2.55,
-      "market_cap": 6978793323.419968,
-      "headlines": [
-        {
-          "title": "Redwire Is Down 75% From Its May High Despite a Record $620 Million Backlog. Time to Buy?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/redwire-down-75-may-high-203636408.html",
-          "publisher": "TIKR",
-          "published": "2026-12-20T20:36:36Z"
-        },
-        {
-          "title": "Kratos Is Down 75% From Its January High. Is It Time to Sell, or Load Up?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/kratos-down-75-january-high-143943495.html",
-          "publisher": "TIKR",
-          "published": "2026-12-20T14:39:43Z"
-        },
-        {
-          "title": "3 Defense Stocks for Investors Watching US National Security Spending",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/3-defense-stocks-investors-watching-120734181.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-20T12:07:34Z"
-        }
-      ]
-    },
-    {
       "symbol": "SYNA",
       "name": "Synaptics",
       "price": 117.8,
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 45374.42,
-      "change_pct": -2.22
+      "price": 45360.32,
+      "change_pct": -2.25
     },
     {
       "label": "Gold",
-      "price": 3664.1,
-      "change_pct": -0.38
+      "price": 3662.9,
+      "change_pct": -0.41
     },
     {
       "label": "Nasdaq100",

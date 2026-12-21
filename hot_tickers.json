@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-21T13:42:29+00:00",
+  "as_of": "2026-12-21T13:47:44+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -9,13 +9,29 @@
  "hot_tickers": [
   {
    "rank": 1,
+   "ticker": "SMR",
+   "company": "NuScale Power Corp",
+   "move_pct": 5.24,
+   "price": 3.26,
+   "volume": 65293700,
+   "volume_vs_avg": "~2x",
+   "heat_score": 44,
+   "direction": "up",
+   "why": "X-energy, Amazon, Vistra Announce 1 GW Advanced SMR Project in Pennsylvania",
+   "catalyst_type": "contract_win",
+   "source_url": "https://finance.yahoo.com/energy/articles/x-energy-amazon-vistra-announce-100000362.html",
+   "published": "2026-12-21T10:00:00+00:00",
+   "sector": "Applied AI: Industrial, Defense & Vertical"
+  },
+  {
+   "rank": 2,
    "ticker": "VST",
    "company": "Vistra Corp",
-   "move_pct": 5.5,
-   "price": 147.55,
+   "move_pct": 5.66,
+   "price": 147.78,
    "volume": 7250600,
    "volume_vs_avg": "~1.4x",
-   "heat_score": 41,
+   "heat_score": 42,
    "direction": "up",
    "why": "XE Stock Rockets As X-Energy Partners With Vistra, Amazon On 960MW Nuclear Project",
    "catalyst_type": "contract_win",
@@ -24,14 +40,14 @@
    "sector": "Powering AI"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "ticker": "FTNT",
    "company": "Fortinet Inc",
-   "move_pct": 1.66,
-   "price": 192.98,
+   "move_pct": 1.94,
+   "price": 193.5,
    "volume": 19067500,
    "volume_vs_avg": "~3x",
-   "heat_score": 37,
+   "heat_score": 38,
    "direction": "up",
    "why": "TD Cowen Adjusts Price Target on Fortinet to $225 From $190",
    "catalyst_type": "analyst_action",
@@ -40,11 +56,11 @@
    "sector": "Cybersecurity"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "ticker": "SPCX",
    "company": "SpaceX",
-   "move_pct": 0.26,
-   "price": 154.4,
+   "move_pct": 0.16,
+   "price": 154.25,
    "volume": 383562500,
    "volume_vs_avg": "~4x",
    "heat_score": 34,

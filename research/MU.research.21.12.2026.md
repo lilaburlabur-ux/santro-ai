@@ -38,8 +38,8 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 |---|---|---|
 | Export controls are the new hottest issue in AI: What to watch this week | Yahoo Finance | 2026-12-20 |
 | OpenAI Grew 1% in November, Bloomberg’s Singh Says: “Pressure Even on the Frontier Labs.” Micron and Nvidia Should Worry | TIKR | 2026-12-21 |
-| Here’s Why Micron's Profits Could Be Near Their Peak | Motley Fool | 2026-12-21 |
 | Apple CEO John Ternus Just Made an $8.5 Billion Deal With Micron. Is Apple Stock a Buy in December? | Motley Fool | 2026-12-21 |
+| Here’s Why Micron's Profits Could Be Near Their Peak | Motley Fool | 2026-12-21 |
 
 ## 3. Technical Analysis
 | Technical item | Read |

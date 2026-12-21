@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-21T09:12:12+00:00",
-  "as_of_local": "2026-12-21 09:12:12 UTC",
+  "as_of_utc": "2026-12-21T09:17:13+00:00",
+  "as_of_local": "2026-12-21 09:17:13 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "MRVL"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -227,6 +225,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/qcom-stock-alert-play-shares-193120179.html",
           "publisher": "Barchart",
           "published": "2026-12-18T19:31:20Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MRVL",
+      "name": "Marvell Technology",
+      "price": 175.2,
+      "previous_close": 176.69,
+      "change_pct": -0.84,
+      "market_cap": 157555391511.58844,
+      "headlines": [
+        {
+          "title": "Street Calls of the Week",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/street-calls-week-103010212.html",
+          "publisher": "Investing.com",
+          "published": "2026-12-20T10:30:10Z"
+        },
+        {
+          "title": "Lumentum Soars 20% in a Week, Marvell Up 18%, as China Says Trump Is \u201cWilling to Export More Chips\u201d",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-soars-20-week-marvell-085746067.html",
+          "publisher": "TIKR",
+          "published": "2026-12-19T08:57:46Z"
+        },
+        {
+          "title": "Micron vs. Marvell: One AI Stock Is for Buying the Dip, One Is for Holding Fire, Says Top Analyst",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-vs-marvell-one-ai-232408760.html",
+          "publisher": "TipRanks",
+          "published": "2026-12-18T23:24:08Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 45397.98,
-      "change_pct": -2.17
+      "price": 45374.42,
+      "change_pct": -2.22
     },
     {
       "label": "Gold",
-      "price": 3664.8,
-      "change_pct": -0.36
+      "price": 3664.1,
+      "change_pct": -0.38
     },
     {
       "label": "Nasdaq100",

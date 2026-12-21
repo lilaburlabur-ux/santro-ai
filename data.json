@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-21T07:51:03+00:00",
-  "as_of_local": "2026-12-21 07:51:03 UTC",
+  "as_of_utc": "2026-12-21T08:01:07+00:00",
+  "as_of_local": "2026-12-21 08:01:07 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AVGO"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -31,6 +29,34 @@
           "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-start-week-front-023847975.html",
           "publisher": "AFP",
           "published": "2026-12-21T07:14:45Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "price": 391.05,
+      "previous_close": 389.05,
+      "change_pct": 0.51,
+      "market_cap": 1870773874890.0017,
+      "headlines": [
+        {
+          "title": "Beth Kindig Flags NVDA, AVGO In 2027 AI Race \u2014 Here\u2019s Why She Sees AI Networking As A Trickier Bet Than Memory",
+          "url": "https://finance.yahoo.com/technology/ai/articles/beth-kindig-flags-nvda-avgo-062203117.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-21T06:22:03Z"
+        },
+        {
+          "title": "Chip Stocks Are the Cheapest vs. the Market in 30 Years",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/chip-stocks-cheapest-vs-market-171313116.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-20T17:13:13Z"
+        },
+        {
+          "title": "63% of Businesses Expect Anthropic to Take the Biggest Share of New AI Spend. That\u2019s Great News for Amazon",
+          "url": "https://finance.yahoo.com/technology/ai/articles/63-businesses-expect-anthropic-biggest-150626970.html",
+          "publisher": "TIKR",
+          "published": "2026-12-20T15:06:26Z"
         }
       ]
     },
@@ -83,7 +109,7 @@
           "published": "2026-12-21T06:22:03Z"
         },
         {
-          "title": "Asian stocks rise as AI optimism offsets fresh U.S. chip-export curbs",
+          "title": "Asian stocks climb as Taiwan, South Korea lead gains; India slips",
           "url": "https://finance.yahoo.com/markets/stocks/articles/asian-stocks-rise-ai-optimism-034204998.html",
           "publisher": "Investing.com",
           "published": "2026-12-21T03:42:04Z"
@@ -559,12 +585,12 @@
     },
     {
       "label": "BTC",
-      "price": 45934.1,
-      "change_pct": -1.02
+      "price": 45877.04,
+      "change_pct": -1.14
     },
     {
       "label": "Gold",
-      "price": 3669.0,
+      "price": 3669.2,
       "change_pct": -0.24
     },
     {

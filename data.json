@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-22T07:05:45+00:00",
-  "as_of_local": "2026-12-22 07:05:45 UTC",
+  "as_of_utc": "2026-12-22T07:11:03+00:00",
+  "as_of_local": "2026-12-22 07:11:03 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "MRVL"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -227,6 +225,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/memory-prices-caused-demand-destruction-135028897.html",
           "publisher": "TIKR",
           "published": "2026-12-21T13:50:28Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MRVL",
+      "name": "Marvell Technology",
+      "price": 174.9,
+      "previous_close": 175.2,
+      "change_pct": -0.17,
+      "market_cap": 157285602133.17688,
+      "headlines": [
+        {
+          "title": "Don\u2019t Overlook Marvell Stock: Why Now Could Be an Attractive Entry Point",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/don-t-overlook-marvell-stock-202626827.html",
+          "publisher": "Barchart",
+          "published": "2026-12-21T20:26:26Z"
+        },
+        {
+          "title": "Is Marvell Stock Priced Right Against Its Chip Peers?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-stock-priced-against-chip-182620368.html",
+          "publisher": "Trefis",
+          "published": "2026-12-21T18:26:20Z"
+        },
+        {
+          "title": "5 Big Funds Bought Marvell Last Quarter. It\u2019s Down 44% Since. Time to Buy?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/5-big-funds-bought-marvell-171912583.html",
+          "publisher": "TIKR",
+          "published": "2026-12-21T17:19:12Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 44698.66,
-      "change_pct": -0.64
+      "price": 44764.68,
+      "change_pct": -0.49
     },
     {
       "label": "Gold",
-      "price": 3610.1,
-      "change_pct": -0.71
+      "price": 3607.0,
+      "change_pct": -0.79
     },
     {
       "label": "Nasdaq100",

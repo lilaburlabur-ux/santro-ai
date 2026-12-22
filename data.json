@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-22T22:01:44+00:00",
-  "as_of_local": "2026-12-22 22:01:44 UTC",
+  "as_of_utc": "2026-12-22T22:06:35+00:00",
+  "as_of_local": "2026-12-22 22:06:35 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AVAV"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -313,34 +315,6 @@
       ]
     },
     {
-      "symbol": "AVAV",
-      "name": "AeroVironment",
-      "price": 139.39,
-      "previous_close": 143.27,
-      "change_pct": -2.71,
-      "market_cap": 7083477638.693344,
-      "headlines": [
-        {
-          "title": "Bull Signal Says AeroVironment Stock Ready to Shake Bears",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/bull-signal-says-aerovironment-stock-181721509.html",
-          "publisher": "Schaeffer's Investment Research",
-          "published": "2026-12-22T18:17:21Z"
-        },
-        {
-          "title": "3 Overlooked Stocks Under $20 That Could Lead a Small-Cap Comeback in 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/3-overlooked-stocks-under-20-145500787.html",
-          "publisher": "MarketBeat",
-          "published": "2026-12-22T14:55:00Z"
-        },
-        {
-          "title": "Top Stock Picks for Week of December 21, 2026",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/top-stock-picks-week-december-221400471.html",
-          "publisher": "Zacks",
-          "published": "2026-12-21T22:14:00Z"
-        }
-      ]
-    },
-    {
       "symbol": "SYNA",
       "name": "Synaptics",
       "price": 117.6,
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 47947.41,
-      "change_pct": 6.59
+      "price": 48235.38,
+      "change_pct": 7.23
     },
     {
       "label": "Gold",

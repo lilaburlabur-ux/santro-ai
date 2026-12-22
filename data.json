@@ -1,37 +1,11 @@
 {
-  "as_of_utc": "2026-12-22T02:14:42+00:00",
-  "as_of_local": "2026-12-22 02:14:42 UTC",
+  "as_of_utc": "2026-12-22T02:19:53+00:00",
+  "as_of_local": "2026-12-22 02:19:53 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "NVDA"
+  ],
   "stocks": [
-    {
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "price": 141.22,
-      "previous_close": 137.77,
-      "change_pct": 2.5,
-      "market_cap": 3394560000000.0,
-      "headlines": [
-        {
-          "title": "Stocks close higher to start the holiday week",
-          "url": "https://finance.yahoo.com/video/stocks-close-higher-to-start-the-holiday-week-210943117.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-21T21:09:43Z"
-        },
-        {
-          "title": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees",
-          "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-apologizes-again-says-hes-all-in-with-year-end-message-to-employees-200618536.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-21T20:06:18Z"
-        },
-        {
-          "title": "Nvidia stock faces 'a lot of headwinds' heading into 2027, tech investor Dan Niles says",
-          "url": "https://finance.yahoo.com/technology/article/nvidia-stock-faces-a-lot-of-headwinds-heading-into-2027-tech-investor-dan-niles-says-165508348.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-21T16:55:08Z"
-        }
-      ]
-    },
     {
       "symbol": "AVGO",
       "name": "Broadcom",
@@ -418,8 +392,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": -3.77,
-          "price": 1200000.0,
+          "change_pct": -3.85,
+          "price": 1199000.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +410,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 1.65,
-          "price": 9449.0,
+          "change_pct": 1.84,
+          "price": 9467.0,
           "currency": "JPY"
         },
         {
@@ -472,8 +446,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": 2.17,
-          "price": 306.0,
+          "change_pct": 1.67,
+          "price": 304.5,
           "currency": "TWD"
         },
         {
@@ -481,8 +455,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": 4.83,
-          "price": 108.5,
+          "change_pct": 3.86,
+          "price": 107.5,
           "currency": "TWD"
         }
       ]
@@ -508,8 +482,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": -3.77,
-        "price": 1200000.0,
+        "change_pct": -3.85,
+        "price": 1199000.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +500,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 1.65,
-        "price": 9449.0,
+        "change_pct": 1.84,
+        "price": 9467.0,
         "currency": "JPY"
       },
       {
@@ -562,8 +536,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": 2.17,
-        "price": 306.0,
+        "change_pct": 1.67,
+        "price": 304.5,
         "currency": "TWD"
       },
       {
@@ -571,8 +545,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": 4.83,
-        "price": 108.5,
+        "change_pct": 3.86,
+        "price": 107.5,
         "currency": "TWD"
       }
     ]
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 44998.65,
-      "change_pct": -3.03
+      "price": 45078.42,
+      "change_pct": -2.86
     },
     {
       "label": "Gold",
-      "price": 3632.0,
-      "change_pct": -1.25
+      "price": 3631.2,
+      "change_pct": -1.27
     },
     {
       "label": "Nasdaq100",

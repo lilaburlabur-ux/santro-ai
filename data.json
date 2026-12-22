@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-22T10:14:28+00:00",
-  "as_of_local": "2026-12-22 10:14:28 UTC",
+  "as_of_utc": "2026-12-22T10:19:16+00:00",
+  "as_of_local": "2026-12-22 10:19:16 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -97,6 +97,12 @@
       "market_cap": 904524060800.0,
       "headlines": [
         {
+          "title": "S&P 500, Nasdaq futures slip as chip export-control bill rekindles AI jitters",
+          "url": "https://finance.yahoo.com/technology/ai/articles/p-500-nasdaq-futures-slip-101249536.html",
+          "publisher": "Reuters",
+          "published": "2026-12-22T10:12:49Z"
+        },
+        {
           "title": "Micron Just Delivered Incredible News for AMD and Intel Stock Investors for 2027",
           "url": "https://finance.yahoo.com/markets/stocks/articles/micron-just-delivered-incredible-news-092601205.html",
           "publisher": "Motley Fool",
@@ -107,12 +113,6 @@
           "url": "https://finance.yahoo.com/technology/articles/tighter-china-export-rules-impact-090953173.html",
           "publisher": "Simply Wall St.",
           "published": "2026-12-22T09:09:53Z"
-        },
-        {
-          "title": "Does Micron\u2019s Massive Share Repurchase Plan Make the Stock a Buy? Here\u2019s What Warren Buffett Might Have Said.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/does-micron-massive-share-repurchase-074101381.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-22T07:41:01Z"
         }
       ]
     },
@@ -125,6 +125,12 @@
       "market_cap": 835708814471.3074,
       "headlines": [
         {
+          "title": "S&P 500, Nasdaq futures slip as chip export-control bill rekindles AI jitters",
+          "url": "https://finance.yahoo.com/technology/ai/articles/p-500-nasdaq-futures-slip-101249536.html",
+          "publisher": "Reuters",
+          "published": "2026-12-22T10:12:49Z"
+        },
+        {
           "title": "Market Chatter: Nvidia Supplier Ibiden's AI Chip-Related Capacity Nearly Fully Booked Through 2035",
           "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-nvidia-supplier-ibiden-094302217.html",
           "publisher": "MT Newswires",
@@ -135,12 +141,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/micron-just-delivered-incredible-news-092601205.html",
           "publisher": "Motley Fool",
           "published": "2026-12-22T09:26:01Z"
-        },
-        {
-          "title": "MU, NVDA, AMD In Spotlight As Beth Kindig Warns Next-Gen AI Memory Could Worsen DRAM Shortage",
-          "url": "https://finance.yahoo.com/technology/ai/articles/mu-nvda-amd-spotlight-beth-073332612.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-22T07:33:32Z"
         }
       ]
     },
@@ -153,6 +153,12 @@
       "market_cap": 314648004055.0232,
       "headlines": [
         {
+          "title": "S&P 500, Nasdaq futures slip as chip export-control bill rekindles AI jitters",
+          "url": "https://finance.yahoo.com/technology/ai/articles/p-500-nasdaq-futures-slip-101249536.html",
+          "publisher": "Reuters",
+          "published": "2026-12-22T10:12:49Z"
+        },
+        {
           "title": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters",
           "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-intel-wins-major-china-063206159.html",
           "publisher": "Reuters",
@@ -163,12 +169,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-nvidia-supplier-ibiden-094302217.html",
           "publisher": "MT Newswires",
           "published": "2026-12-22T09:43:02Z"
-        },
-        {
-          "title": "Market Chatter: Intel Secures Major China AI Chip Commitments From Tech Giants",
-          "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-intel-secures-major-092857615.html",
-          "publisher": "MT Newswires",
-          "published": "2026-12-22T09:28:57Z"
         }
       ]
     },
@@ -427,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": -3.61,
-          "price": 178900.0,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "KRW"
         },
         {
@@ -517,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": -3.61,
-        "price": 178900.0,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "KRW"
       },
       {
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 45353.14,
-      "change_pct": 0.82
+      "price": 45285.63,
+      "change_pct": 0.67
     },
     {
       "label": "Gold",
-      "price": 3604.8,
-      "change_pct": -0.86
+      "price": 3601.6,
+      "change_pct": -0.94
     },
     {
       "label": "Nasdaq100",

@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-22T12:41:51+00:00",
-  "as_of_local": "2026-12-22 12:41:51 UTC",
+  "as_of_utc": "2026-12-22T12:46:57+00:00",
+  "as_of_local": "2026-12-22 12:46:57 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "QCOM"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -49,16 +47,16 @@
           "published": "2026-12-21T14:37:18Z"
         },
         {
+          "title": "Sundar Pichai and Mark Zuckerberg Are Spending $125 Billion. Broadcom Is Collecting a Big Share of It",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/sundar-pichai-mark-zuckerberg-spending-123908494.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-22T12:39:08Z"
+        },
+        {
           "title": "Broadcom Soars 15% in a Week as Chips Rebound. It\u2019s Levered to Anthropic, and \u201cAnthropic Eats the World,\u201d per CNBC",
           "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-soars-15-week-chips-121920057.html",
           "publisher": "TIKR",
           "published": "2026-12-22T12:19:20Z"
-        },
-        {
-          "title": "Coatue and Tiger Global Own $3 Billion of Broadcom. After a 6-Month Downturn, Baird Says 76% Returns Are Coming",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/coatue-tiger-global-own-3-121919451.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-22T12:19:19Z"
         }
       ]
     },
@@ -199,6 +197,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/openai-faces-harsher-demands-lenders-070322930.html",
           "publisher": "TIKR",
           "published": "2026-12-21T07:03:22Z"
+        }
+      ]
+    },
+    {
+      "symbol": "QCOM",
+      "name": "Qualcomm",
+      "price": 165.15,
+      "previous_close": 168.85,
+      "change_pct": -2.19,
+      "market_cap": 176710493469.23828,
+      "headlines": [
+        {
+          "title": "Qualcomm (QCOM) Is Becoming A Key AI Chip Vendor For Robotics And Autonomy",
+          "url": "https://finance.yahoo.com/technology/ai/articles/qualcomm-qcom-becoming-key-ai-121021571.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-22T12:10:21Z"
+        },
+        {
+          "title": "Semiconductor Chip Shares Slide as US House Clears AI Export Control Bill",
+          "url": "https://finance.yahoo.com/technology/articles/semiconductor-chip-shares-slide-us-105100190.html",
+          "publisher": "MT Newswires",
+          "published": "2026-12-22T10:51:00Z"
+        },
+        {
+          "title": "Trump Calls Taiwan\u2019s Chips \u201cMade in China.\u201d TSMC\u2019s $288 Billion US Build Is Its Answer",
+          "url": "https://finance.yahoo.com/technology/articles/trump-calls-taiwan-chips-made-104922856.html",
+          "publisher": "TIKR",
+          "published": "2026-12-22T10:49:22Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 45304.3,
-      "change_pct": 0.71
+      "price": 45253.65,
+      "change_pct": 0.6
     },
     {
       "label": "Gold",
-      "price": 3603.3,
-      "change_pct": -0.9
+      "price": 3600.4,
+      "change_pct": -0.98
     },
     {
       "label": "Nasdaq100",

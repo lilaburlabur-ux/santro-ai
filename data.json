@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-21T23:57:47+00:00",
-  "as_of_local": "2026-12-21 23:57:47 UTC",
+  "as_of_utc": "2026-12-22T00:02:40+00:00",
+  "as_of_local": "2026-12-22 00:02:40 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "SYNA"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -341,34 +343,6 @@
       ]
     },
     {
-      "symbol": "SYNA",
-      "name": "Synaptics",
-      "price": 117.71,
-      "previous_close": 117.8,
-      "change_pct": -0.08,
-      "market_cap": 4676443581.987457,
-      "headlines": [
-        {
-          "title": "onsemi Sees AI Data Center Revenue Doubling in 2027 as Industrial Demand Improves",
-          "url": "https://finance.yahoo.com/technology/ai/articles/onsemi-sees-ai-data-center-131314669.html",
-          "publisher": "MarketBeat",
-          "published": "2026-12-09T13:13:14Z"
-        },
-        {
-          "title": "This Overlooked Technology Stock Could Deliver Surprising Growth Through 2030",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/overlooked-technology-stock-could-deliver-180313265.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-03T18:03:13Z"
-        },
-        {
-          "title": "Oil And Natural Gas (NSEI:ONGC) Stock Fair Value Edges Lower On Mixed Analyst Views",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/oil-natural-gas-nsei-ongc-232246901.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-02T23:22:46Z"
-        }
-      ]
-    },
-    {
       "symbol": "CEVA",
       "name": "CEVA",
       "price": 27.11,
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 45004.71,
-      "change_pct": -3.02
+      "price": 44958.62,
+      "change_pct": -3.12
     },
     {
       "label": "Gold",
-      "price": 3640.8,
-      "change_pct": -1.01
+      "price": 3644.1,
+      "change_pct": -0.92
     },
     {
       "label": "Nasdaq100",

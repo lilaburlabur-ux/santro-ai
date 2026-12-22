@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-22T06:50:59+00:00",
-  "as_of_local": "2026-12-22 06:50:59 UTC",
+  "as_of_utc": "2026-12-22T07:05:45+00:00",
+  "as_of_local": "2026-12-22 07:05:45 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "MRVL"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -97,6 +99,12 @@
       "market_cap": 904524060800.0,
       "headlines": [
         {
+          "title": "NVDA, MU, SNDK, APLD Slide Overnight \u2014 China Reportedly Weighs Pushback Against US Chip Bill Targeting GPU Rentals",
+          "url": "https://finance.yahoo.com/technology/articles/nvda-mu-sndk-apld-slide-064507667.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-22T06:45:07Z"
+        },
+        {
           "title": "Michael Burry Vs. Steve Eisman \u2014 The \u2018Big Short\u2019 Investors Saw Trouble In AI Stocks But Had Very Different NVDA, MU And AAPL Bets In 2026",
           "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-vs-steve-eisman-061506937.html",
           "publisher": "Stocktwits",
@@ -107,12 +115,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/micron-phone-pc-unit-grew-005023312.html",
           "publisher": "TIKR",
           "published": "2026-12-22T00:50:23Z"
-        },
-        {
-          "title": "Opinion: Memory Stocks Are \u201cStarting to Look Interesting\u201d After Their Derating. Micron Is Where That Starts",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-memory-stocks-starting-look-003631634.html",
-          "publisher": "TIKR",
-          "published": "2026-12-22T00:36:31Z"
         }
       ]
     },
@@ -156,7 +158,7 @@
           "title": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters",
           "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-intel-wins-major-china-063206159.html",
           "publisher": "Reuters",
-          "published": "2026-12-22T06:32:51Z"
+          "published": "2026-12-22T06:45:09Z"
         },
         {
           "title": "3 Intel ETFs That Hold It Very Differently",
@@ -225,34 +227,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/memory-prices-caused-demand-destruction-135028897.html",
           "publisher": "TIKR",
           "published": "2026-12-21T13:50:28Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MRVL",
-      "name": "Marvell Technology",
-      "price": 174.9,
-      "previous_close": 175.2,
-      "change_pct": -0.17,
-      "market_cap": 157285602133.17688,
-      "headlines": [
-        {
-          "title": "Don\u2019t Overlook Marvell Stock: Why Now Could Be an Attractive Entry Point",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/don-t-overlook-marvell-stock-202626827.html",
-          "publisher": "Barchart",
-          "published": "2026-12-21T20:26:26Z"
-        },
-        {
-          "title": "Is Marvell Stock Priced Right Against Its Chip Peers?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-stock-priced-against-chip-182620368.html",
-          "publisher": "Trefis",
-          "published": "2026-12-21T18:26:20Z"
-        },
-        {
-          "title": "5 Big Funds Bought Marvell Last Quarter. It\u2019s Down 44% Since. Time to Buy?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/5-big-funds-bought-marvell-171912583.html",
-          "publisher": "TIKR",
-          "published": "2026-12-21T17:19:12Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 44697.59,
-      "change_pct": -3.68
+      "price": 44698.66,
+      "change_pct": -0.64
     },
     {
       "label": "Gold",
-      "price": 3613.0,
-      "change_pct": -0.63
+      "price": 3610.1,
+      "change_pct": -0.71
     },
     {
       "label": "Nasdaq100",

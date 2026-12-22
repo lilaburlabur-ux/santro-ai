@@ -68,7 +68,7 @@ NXP Semiconductors N.V. provides semiconductor products in the United States, Ge
 | Revenue (ttm) | $13.80B | Revenue growth 19.30% y/y |
 | Profitability | Gross 56.46%, operating 33.84%, net 23.39% | ROA 10.82%, ROE 28.67% |
 | Balance sheet | Cash $3.94B, debt $10.98B | Current ratio 2.12, debt/equity 88.07 |
-| Valuation | P/E 20.85, forward P/E 14.44, P/S 4.84, P/B 5.53 | EV/Sales 5.51, EV/EBITDA 14.12 |
+| Valuation | P/E 20.75, forward P/E 14.44, P/S 4.84, P/B 5.53 | EV/Sales 5.51, EV/EBITDA 14.12 |
 | Growth expectations | Earnings growth 40.30%, EPS q/q 40.10% | Analyst mean target $301.21 (29 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -120,7 +120,7 @@ NXP Semiconductors N.V. provides semiconductor products in the United States, Ge
 | SMA200 dist | +6.20% | Revenue (ttm) | $13.80B |
 | 52W high | $328.75 | Revenue growth y/y | 19.30% |
 | 52W low | $185.18 | Inst. ownership | 101.14% |
-| P/E (ttm) | 20.85 | Insider ownership | 0.39% |
+| P/E (ttm) | 20.75 | Insider ownership | 0.39% |
 | Forward P/E | 14.44 | Short float | 3.20% |
 | PEG (trailing) | — | Avg volume | 4,734,166 |
 | P/S | 4.84 | Employees | 32,169 |
@@ -129,14 +129,14 @@ NXP Semiconductors N.V. provides semiconductor products in the United States, Ge
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
 |---|---|---|---|
-| 2026-12-03 | down | Goldman Sachs | Buy → Neutral |
-| 2026-11-19 | init | StoneX | — → Buy |
 | 2026-10-28 | main | Jefferies | Buy → Buy |
 | 2026-10-28 | main | Citigroup | Neutral → Neutral |
 | 2026-10-28 | main | Truist Securities | Buy → Buy |
 | 2026-10-28 | main | TD Cowen | Buy → Buy |
 | 2026-10-28 | main | Stifel | Hold → Hold |
 | 2026-10-28 | main | Wells Fargo | Equal-Weight → Equal-Weight |
+| 2026-10-28 | main | Evercore ISI Group | Outperform → Outperform |
+| 2026-10-28 | main | Keybanc | Overweight → Overweight |
 
 ## 9. Conclusion
 NXPI: Moderate momentum / strong fundamentals / reasonable value / elevated risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.

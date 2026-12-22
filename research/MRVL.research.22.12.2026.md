@@ -18,7 +18,7 @@ Signed file: `MRVL.research.22.12.2026`
 | Technical momentum | High | 1Y +92.42%; price -17.62% vs SMA200. |
 | Fresh setup quality | Poor / broken | -48.93% from 52w high — base needs to rebuild. |
 | Fundamental quality | Mixed | Profit margin 13.59%, revenue growth 52.10%. |
-| Value attractiveness | Reasonable | Forward P/E 18.64, EV/Sales 14.72. |
+| Value attractiveness | Reasonable | Forward P/E 18.67, EV/Sales 14.72. |
 | Risk level | High | Beta 2.40, ATR 7.7% of price, short float 4.79%. |
 
 **Bottom line:** High technical momentum, mixed fundamentals, value: reasonable, risk: high.
@@ -36,10 +36,10 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 
 | Headline | Source | Date |
 |---|---|---|
+| Marvell (MRVL) Is Growing Fast, but Investors Still Have Concerns | TipRanks | 2026-12-22 |
 | Marvell Stock Falls 7% as China Chip Bill Overshadows Security Win | GuruFocus.com | 2026-12-22 |
 | Lumentum Holdings (LITE) After The Marvell Deal Narrative Looks Undervalued | Simply Wall St. | 2026-12-22 |
 | Your SPY Holds About $540 Per $10,000 In Nvidia | Trefis | 2026-12-22 |
-| Marvell Forecasts $3.9 Billion in Quarterly Revenue as Stock Falls 8.5% | GuruFocus.com | 2026-12-22 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
@@ -68,7 +68,7 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 | Revenue (ttm) | $10.53B | Revenue growth 52.10% y/y |
 | Profitability | Gross 52.53%, operating 18.00%, net 13.59% | ROA 4.73%, ROE 8.64% |
 | Balance sheet | Cash $3.92B, debt $5.30B | Current ratio 3.02, debt/equity 27.78 |
-| Valuation | P/E 101.59, forward P/E 18.64, P/S 13.79, P/B 7.44 | EV/Sales 14.72, EV/EBITDA 49.13 |
+| Valuation | P/E 100.96, forward P/E 18.67, P/S 13.79, P/B 7.44 | EV/Sales 14.72, EV/EBITDA 49.13 |
 | Growth expectations | Earnings growth -65.90%, EPS q/q -63.50% | Analyst mean target $254.86 (38 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -121,8 +121,8 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 | SMA200 dist | -17.62% | Revenue (ttm) | $10.53B |
 | 52W high | $316.28 | Revenue growth y/y | 52.10% |
 | 52W low | $73.66 | Inst. ownership | 80.73% |
-| P/E (ttm) | 101.59 | Insider ownership | 0.50% |
-| Forward P/E | 18.64 | Short float | 4.79% |
+| P/E (ttm) | 100.96 | Insider ownership | 0.50% |
+| Forward P/E | 18.67 | Short float | 4.79% |
 | PEG (trailing) | — | Avg volume | 26,526,249 |
 | P/S | 13.79 | Employees | 7,480 |
 | P/B | 7.44 | Analyst rec (1=buy..5=sell) | 1.4 |
@@ -130,14 +130,14 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
 |---|---|---|---|
-| 2026-12-02 | main | Jefferies | Buy → Buy |
-| 2026-12-02 | main | Raymond James | Strong Buy → Strong Buy |
-| 2026-12-02 | main | Morgan Stanley | Equal-Weight → Equal-Weight |
-| 2026-12-02 | main | Stifel | Buy → Buy |
-| 2026-12-02 | main | Piper Sandler | Overweight → Overweight |
-| 2026-12-02 | main | UBS | Buy → Buy |
-| 2026-12-02 | main | Wells Fargo | Overweight → Overweight |
-| 2026-12-02 | reit | RBC Capital | Outperform → Outperform |
+| 2026-11-09 | main | B. Riley Securities | Buy → Buy |
+| 2026-11-03 | main | B. Riley Securities | Buy → Buy |
+| 2026-11-03 | main | Wells Fargo | Overweight → Overweight |
+| 2026-11-03 | down | TD Cowen | Buy → Hold |
+| 2026-11-03 | main | RBC Capital | Outperform → Outperform |
+| 2026-11-03 | main | Susquehanna | Positive → Positive |
+| 2026-11-03 | main | Rosenblatt | Buy → Buy |
+| 2026-11-03 | main | Cantor Fitzgerald | Neutral → Neutral |
 
 ## 9. Conclusion
 MRVL: High momentum / mixed fundamentals / reasonable value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.

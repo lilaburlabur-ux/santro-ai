@@ -133,14 +133,14 @@ AeroVironment, Inc., a defense technology provider, designs, develops, produces,
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
 |---|---|---|---|
-| 2026-12-09 | reit | RBC Capital | Sector Perform → Sector Perform |
-| 2026-12-09 | reit | Piper Sandler | Overweight → Overweight |
-| 2026-12-09 | reit | Citizens | Market Outperform → Market Outperform |
-| 2026-12-09 | main | Stifel | Buy → Buy |
-| 2026-12-09 | reit | BTIG | Buy → Buy |
-| 2026-12-09 | reit | Needham | Buy → Buy |
-| 2026-12-07 | main | RBC Capital | Sector Perform → Sector Perform |
-| 2026-11-24 | init | Mizuho | — → Outperform |
+| 2026-11-02 | main | Keybanc | Overweight → Overweight |
+| 2026-10-22 | init | Oppenheimer | — → Outperform |
+| 2026-10-19 | main | Citizens | Market Outperform → Market Outperform |
+| 2026-10-16 | init | Macquarie | — → Outperform |
+| 2026-10-09 | init | Barclays | — → Equal-Weight |
+| 2026-10-06 | init | Rothschild & Co | — → Neutral |
+| 2026-09-16 | main | Jefferies | Buy → Buy |
+| 2026-09-11 | main | B of A Securities | Buy → Buy |
 
 ## 9. Conclusion
 AVAV: Low momentum / weak fundamentals / fair-to-demanding value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.

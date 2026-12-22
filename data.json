@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-22T01:29:23+00:00",
-  "as_of_local": "2026-12-22 01:29:23 UTC",
+  "as_of_utc": "2026-12-22T01:44:41+00:00",
+  "as_of_local": "2026-12-22 01:44:41 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "ARM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -169,34 +171,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-boosted-amd-175828706.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-21T17:58:28Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ARM",
-      "name": "Arm Holdings",
-      "price": 195.25,
-      "previous_close": 192.6,
-      "change_pct": 1.38,
-      "market_cap": 211004000000.0,
-      "headlines": [
-        {
-          "title": "Micron\u2019s Phone and PC Unit Grew Just 3% and Missed Estimates by 5%. Consumers Are Pushing Back on Memory Prices",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-phone-pc-unit-grew-005023312.html",
-          "publisher": "TIKR",
-          "published": "2026-12-22T00:50:23Z"
-        },
-        {
-          "title": "ARM Holdings Has More Than Halved Over Half a Year: Barclays Says 70% Returns Within Reach",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-more-halved-over-121716240.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-21T12:17:16Z"
-        },
-        {
-          "title": "OpenAI Faces \u201cHarsher Demands From Lenders.\u201d Arm Has a Big Problem: SoftBank\u2019s $25 Billion Arm-Backed Loan",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/openai-faces-harsher-demands-lenders-070322930.html",
-          "publisher": "TIKR",
-          "published": "2026-12-21T07:03:22Z"
         }
       ]
     },
@@ -418,8 +392,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": -4.25,
-          "price": 1194000.0,
+          "change_pct": -3.69,
+          "price": 1201000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +401,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": -3.34,
-          "price": 179400.0,
+          "change_pct": -2.75,
+          "price": 180500.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +410,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 0.14,
-          "price": 9309.0,
+          "change_pct": 1.04,
+          "price": 9393.0,
           "currency": "JPY"
         },
         {
@@ -472,8 +446,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": -0.5,
-          "price": 298.0,
+          "change_pct": 1.17,
+          "price": 303.0,
           "currency": "TWD"
         },
         {
@@ -481,8 +455,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": 1.93,
-          "price": 105.5,
+          "change_pct": 3.38,
+          "price": 107.0,
           "currency": "TWD"
         }
       ]
@@ -508,8 +482,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": -4.25,
-        "price": 1194000.0,
+        "change_pct": -3.69,
+        "price": 1201000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +491,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": -3.34,
-        "price": 179400.0,
+        "change_pct": -2.75,
+        "price": 180500.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +500,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 0.14,
-        "price": 9309.0,
+        "change_pct": 1.04,
+        "price": 9393.0,
         "currency": "JPY"
       },
       {
@@ -562,8 +536,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": -0.5,
-        "price": 298.0,
+        "change_pct": 1.17,
+        "price": 303.0,
         "currency": "TWD"
       },
       {
@@ -571,8 +545,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": 1.93,
-        "price": 105.5,
+        "change_pct": 3.38,
+        "price": 107.0,
         "currency": "TWD"
       }
     ]
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 44819.03,
-      "change_pct": -3.42
+      "price": 44801.58,
+      "change_pct": -3.46
     },
     {
       "label": "Gold",
-      "price": 3624.0,
-      "change_pct": -1.47
+      "price": 3627.0,
+      "change_pct": -1.38
     },
     {
       "label": "Nasdaq100",

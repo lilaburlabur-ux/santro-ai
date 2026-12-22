@@ -4,24 +4,24 @@ Signed file: `AVAV.research.22.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $nan (2026-12-22, ~15-min delayed) |
+| Current price | $143.27 (2026-12-22, ~15-min delayed) |
 | Market cap | $7.28B |
 | Sector / Industry | Industrials / Aerospace & Defense |
 | Main theme | Aerospace & Defense — see catalysts below |
-| Current stance | Moderate technical momentum, weak fundamentals, value: fair-to-demanding, risk: high. |
+| Current stance | Low technical momentum, weak fundamentals, value: fair-to-demanding, risk: high. |
 
 > Research journal, not financial advice. For education and decision journaling only — not a recommendation to buy, hold, or sell. Public Yahoo Finance data retrieved 2026-12-22.
 
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Moderate | 1Y +nan%; price +nan% vs SMA200. |
-| Fresh setup quality | Moderate / wait | +nan% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | Low | Below SMA200 (-9.01%) with negative half-year (-3.90%). |
+| Fresh setup quality | Poor / broken | -63.53% from 52w high — base needs to rebuild. |
 | Fundamental quality | Weak | Negative profit margin (-8.31%). |
 | Value attractiveness | Fair-to-demanding | Forward P/E 30.96, EV/Sales 3.66. |
-| Risk level | High | Beta 1.46, ATR nan% of price, short float 14.87%. |
+| Risk level | High | Beta 1.46, ATR 6.2% of price, short float 14.87%. |
 
-**Bottom line:** Moderate technical momentum, weak fundamentals, value: fair-to-demanding, risk: high.
+**Bottom line:** Low technical momentum, weak fundamentals, value: fair-to-demanding, risk: high.
 
 **Key questions before any trade (standard):**
 - Is the stock forming a new tight base, or is it simply extended after news-driven gaps?
@@ -44,22 +44,22 @@ AeroVironment, Inc., a defense technology provider, designs, develops, produces,
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $nan; 52w high $392.86 (+nan%); 52w low $86.79 (+nan%) |
-| Trend | +nan% vs SMA200, +nan% vs SMA50, +nan% vs SMA20 |
-| Momentum | RSI(14) 62.2 (neutral) |
-| Volatility | ATR(14) 9.04 (~nan% of price); beta 1.46 |
-| Setup perspective | +nan% from 52w high; no clean fresh pivot by default. |
+| Price vs 52-week range | Close $143.27; 52w high $392.86 (-63.53%); 52w low $86.79 (+65.08%) |
+| Trend | -9.01% vs SMA200, +22.55% vs SMA50, +24.45% vs SMA20 |
+| Momentum | RSI(14) 65.0 (neutral) |
+| Volatility | ATR(14) 8.94 (~6.2% of price); beta 1.46 |
+| Setup perspective | -63.53% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +nan% |
-| Month | +nan% |
-| Quarter | +nan% |
-| Half Y | +nan% |
-| 1Y | +nan% |
-| YTD | +nan% |
+| Week | +10.0% |
+| Month | +49.4% |
+| Quarter | -8.2% |
+| Half Y | -3.9% |
+| 1Y | -37.9% |
+| YTD | -44.1% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -96,9 +96,10 @@ AeroVironment, Inc., a defense technology provider, designs, develops, produces,
 
 ## 6. Risk Review and Setup Plan
 - **Valuation risk:** Forward P/E 30.96, EV/Sales 3.66. Multiple compression is the main downside if growth disappoints.
-- **Volatility risk:** Beta 1.46, ATR nan% of price, short float 14.87%. Size positions accordingly.
+- **Volatility risk:** Beta 1.46, ATR 6.2% of price, short float 14.87%. Size positions accordingly.
 - **Short interest risk:** short float 14.87% can fuel squeezes both ways around news.
 - **Profitability risk:** trailing margins are negative; not yet a proven compounding earnings story.
+- **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** defense/aerospace names live and die on government budgets, appropriations timing, and program/contract awards — revenue is policy-driven and lumpy.
 
 ### Setup checklist for your journal
@@ -113,14 +114,14 @@ AeroVironment, Inc., a defense technology provider, designs, develops, produces,
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $nan | EV/Sales | 3.66 |
+| Price | $143.27 | EV/Sales | 3.66 |
 | Market cap | $7.28B | EV/EBITDA | 33.09 |
 | Beta | 1.46 | Gross margin | 27.71% |
-| RSI(14) | 62.2 | Operating margin | 0.12% |
-| ATR(14) | 9.04 | Profit margin | -8.31% |
-| SMA20 dist | +nan% | ROA | 0.03% |
-| SMA50 dist | +nan% | ROE | -3.91% |
-| SMA200 dist | +nan% | Revenue (ttm) | $2.08B |
+| RSI(14) | 65.0 | Operating margin | 0.12% |
+| ATR(14) | 8.94 | Profit margin | -8.31% |
+| SMA20 dist | +24.45% | ROA | 0.03% |
+| SMA50 dist | +22.55% | ROE | -3.91% |
+| SMA200 dist | -9.01% | Revenue (ttm) | $2.08B |
 | 52W high | $392.86 | Revenue growth y/y | 16.30% |
 | 52W low | $86.79 | Inst. ownership | 91.46% |
 | P/E (ttm) | — | Insider ownership | 0.90% |
@@ -132,17 +133,17 @@ AeroVironment, Inc., a defense technology provider, designs, develops, produces,
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
 |---|---|---|---|
-| 2026-11-02 | main | Keybanc | Overweight → Overweight |
-| 2026-10-22 | init | Oppenheimer | — → Outperform |
-| 2026-10-19 | main | Citizens | Market Outperform → Market Outperform |
-| 2026-10-16 | init | Macquarie | — → Outperform |
-| 2026-10-09 | init | Barclays | — → Equal-Weight |
-| 2026-10-06 | init | Rothschild & Co | — → Neutral |
-| 2026-09-16 | main | Jefferies | Buy → Buy |
-| 2026-09-11 | main | B of A Securities | Buy → Buy |
+| 2026-12-09 | reit | RBC Capital | Sector Perform → Sector Perform |
+| 2026-12-09 | reit | Piper Sandler | Overweight → Overweight |
+| 2026-12-09 | reit | Citizens | Market Outperform → Market Outperform |
+| 2026-12-09 | main | Stifel | Buy → Buy |
+| 2026-12-09 | reit | BTIG | Buy → Buy |
+| 2026-12-09 | reit | Needham | Buy → Buy |
+| 2026-12-07 | main | RBC Capital | Sector Perform → Sector Perform |
+| 2026-11-24 | init | Mizuho | — → Outperform |
 
 ## 9. Conclusion
-AVAV: Moderate momentum / weak fundamentals / fair-to-demanding value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
+AVAV: Low momentum / weak fundamentals / fair-to-demanding value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
 
 ## Sources
 | Source | URL | Used for |

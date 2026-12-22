@@ -4,24 +4,24 @@ Signed file: `ARM.research.22.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $nan (2026-12-22, ~15-min delayed) |
+| Current price | $197.20 (2026-12-22, ~15-min delayed) |
 | Market cap | $211.00B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
-| Current stance | Moderate technical momentum, strong fundamentals, value: low (expensive), risk: high. |
+| Current stance | High technical momentum, strong fundamentals, value: low (expensive), risk: high. |
 
 > Research journal, not financial advice. For education and decision journaling only — not a recommendation to buy, hold, or sell. Public Yahoo Finance data retrieved 2026-12-22.
 
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Moderate | 1Y +nan%; price +nan% vs SMA200. |
-| Fresh setup quality | Moderate / wait | +nan% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | High | 1Y +73.73%; price -17.46% vs SMA200. |
+| Fresh setup quality | Poor / broken | -55.13% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 17.13%, revenue growth 27.10%. |
 | Value attractiveness | Low (expensive) | Forward P/E 63.73, EV/Sales 38.05. |
-| Risk level | High | Beta 3.98, ATR nan% of price, short float 13.11%. |
+| Risk level | High | Beta 3.98, ATR 6.9% of price, short float 13.11%. |
 
-**Bottom line:** Moderate technical momentum, strong fundamentals, value: low (expensive), risk: high.
+**Bottom line:** High technical momentum, strong fundamentals, value: low (expensive), risk: high.
 
 **Key questions before any trade (standard):**
 - Is the stock forming a new tight base, or is it simply extended after news-driven gaps?
@@ -44,22 +44,22 @@ Arm Holdings plc researches, develops, licenses, and markets central processing 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $nan; 52w high $439.46 (+nan%); 52w low $104.55 (+nan%) |
-| Trend | +nan% vs SMA200, +nan% vs SMA50, +nan% vs SMA20 |
-| Momentum | RSI(14) 57.8 (neutral) |
-| Volatility | ATR(14) 13.97 (~nan% of price); beta 3.98 |
-| Setup perspective | +nan% from 52w high; no clean fresh pivot by default. |
+| Price vs 52-week range | Close $197.20; 52w high $439.46 (-55.13%); 52w low $104.55 (+88.62%) |
+| Trend | -17.46% vs SMA200, +2.91% vs SMA50, +16.73% vs SMA20 |
+| Momentum | RSI(14) 58.5 (neutral) |
+| Volatility | ATR(14) 13.54 (~6.9% of price); beta 3.98 |
+| Setup perspective | -55.13% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +nan% |
-| Month | +nan% |
-| Quarter | +nan% |
-| Half Y | +nan% |
-| 1Y | +nan% |
-| YTD | +nan% |
+| Week | +29.8% |
+| Month | +11.3% |
+| Quarter | -40.8% |
+| Half Y | -46.2% |
+| 1Y | +73.7% |
+| YTD | +71.9% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -96,8 +96,9 @@ Arm Holdings plc researches, develops, licenses, and markets central processing 
 
 ## 6. Risk Review and Setup Plan
 - **Valuation risk:** Forward P/E 63.73, EV/Sales 38.05. Multiple compression is the main downside if growth disappoints.
-- **Volatility risk:** Beta 3.98, ATR nan% of price, short float 13.11%. Size positions accordingly.
+- **Volatility risk:** Beta 3.98, ATR 6.9% of price, short float 13.11%. Size positions accordingly.
 - **Short interest risk:** short float 13.11% can fuel squeezes both ways around news.
+- **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
 ### Setup checklist for your journal
@@ -112,14 +113,14 @@ Arm Holdings plc researches, develops, licenses, and markets central processing 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $nan | EV/Sales | 38.05 |
+| Price | $197.20 | EV/Sales | 38.05 |
 | Market cap | $211.00B | EV/EBITDA | 184.34 |
 | Beta | 3.98 | Gross margin | 97.44% |
-| RSI(14) | 57.8 | Operating margin | 17.02% |
-| ATR(14) | 13.97 | Profit margin | 17.13% |
-| SMA20 dist | +nan% | ROA | 5.50% |
-| SMA50 dist | +nan% | ROE | 11.35% |
-| SMA200 dist | +nan% | Revenue (ttm) | $5.46B |
+| RSI(14) | 58.5 | Operating margin | 17.02% |
+| ATR(14) | 13.54 | Profit margin | 17.13% |
+| SMA20 dist | +16.73% | ROA | 5.50% |
+| SMA50 dist | +2.91% | ROE | 11.35% |
+| SMA200 dist | -17.46% | Revenue (ttm) | $5.46B |
 | 52W high | $439.46 | Revenue growth y/y | 27.10% |
 | 52W low | $104.55 | Inst. ownership | 95.83% |
 | P/E (ttm) | 226.67 | Insider ownership | 0.08% |
@@ -141,7 +142,7 @@ Arm Holdings plc researches, develops, licenses, and markets central processing 
 | 2026-07-31 | main | Rosenblatt | Buy → Buy |
 
 ## 9. Conclusion
-ARM: Moderate momentum / strong fundamentals / low (expensive) value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
+ARM: High momentum / strong fundamentals / low (expensive) value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
 
 ## Sources
 | Source | URL | Used for |

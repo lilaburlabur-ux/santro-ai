@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-22T02:35:03+00:00",
-  "as_of_local": "2026-12-22 02:35:03 UTC",
+  "as_of_utc": "2026-12-22T02:43:54+00:00",
+  "as_of_local": "2026-12-22 02:43:54 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -138,8 +138,8 @@
         },
         {
           "title": "OpenAI Unveils GPT-Ada as AI Access Battle With Anthropic Intensifies",
-          "url": "https://finance.yahoo.com/technology/ai/articles/openai-unveils-gpt-ada-ai-193008056.html",
-          "publisher": "Benzinga Private Markets",
+          "url": "https://finance.yahoo.com/technology/ai/articles/openai-unveils-gpt-ada-ai-193008017.html",
+          "publisher": "Benzinga Prediction Markets",
           "published": "2026-12-21T19:30:08Z"
         }
       ]
@@ -237,6 +237,12 @@
       "market_cap": 157285602133.17688,
       "headlines": [
         {
+          "title": "Don\u2019t Overlook Marvell Stock: Why Now Could Be an Attractive Entry Point",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/don-t-overlook-marvell-stock-202626827.html",
+          "publisher": "Barchart",
+          "published": "2026-12-21T20:26:26Z"
+        },
+        {
           "title": "Is Marvell Stock Priced Right Against Its Chip Peers?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-stock-priced-against-chip-182620368.html",
           "publisher": "Trefis",
@@ -247,12 +253,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/5-big-funds-bought-marvell-171912583.html",
           "publisher": "TIKR",
           "published": "2026-12-21T17:19:12Z"
-        },
-        {
-          "title": "Marvell Technology: MRVL stock near and medium-term technical setup",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-technology-mrvl-stock-near-140314904.html",
-          "publisher": "Investing.com",
-          "published": "2026-12-21T14:03:14Z"
         }
       ]
     },
@@ -418,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": -4.25,
-          "price": 1194000.0,
+          "change_pct": -4.57,
+          "price": 1190000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": -2.59,
-          "price": 180800.0,
+          "change_pct": -3.02,
+          "price": 180000.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 1.4,
-          "price": 9426.0,
+          "change_pct": 1.34,
+          "price": 9421.0,
           "currency": "JPY"
         },
         {
@@ -472,8 +472,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": 1.34,
-          "price": 303.5,
+          "change_pct": 0.33,
+          "price": 300.5,
           "currency": "TWD"
         },
         {
@@ -481,8 +481,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": 4.35,
-          "price": 108.0,
+          "change_pct": 2.9,
+          "price": 106.5,
           "currency": "TWD"
         }
       ]
@@ -508,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": -4.25,
-        "price": 1194000.0,
+        "change_pct": -4.57,
+        "price": 1190000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": -2.59,
-        "price": 180800.0,
+        "change_pct": -3.02,
+        "price": 180000.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 1.4,
-        "price": 9426.0,
+        "change_pct": 1.34,
+        "price": 9421.0,
         "currency": "JPY"
       },
       {
@@ -562,8 +562,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": 1.34,
-        "price": 303.5,
+        "change_pct": 0.33,
+        "price": 300.5,
         "currency": "TWD"
       },
       {
@@ -571,22 +571,27 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": 4.35,
-        "price": 108.0,
+        "change_pct": 2.9,
+        "price": 106.5,
         "currency": "TWD"
       }
     ]
   },
   "tape": [
     {
+      "label": "SPX",
+      "price": 7349.16,
+      "change_pct": 0.66
+    },
+    {
       "label": "BTC",
-      "price": 45508.99,
+      "price": 45512.23,
       "change_pct": -1.93
     },
     {
       "label": "Gold",
-      "price": 3633.4,
-      "change_pct": -1.21
+      "price": 3634.5,
+      "change_pct": -1.18
     },
     {
       "label": "Nasdaq100",

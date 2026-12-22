@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-22T03:25:29+00:00",
-  "as_of_local": "2026-12-22 03:25:29 UTC",
+  "as_of_utc": "2026-12-22T03:40:46+00:00",
+  "as_of_local": "2026-12-22 03:40:46 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -69,6 +69,12 @@
       "market_cap": 1856964835089.7666,
       "headlines": [
         {
+          "title": "3 Unstoppable Semiconductor Stocks to Buy Hand Over Fist for 2027",
+          "url": "https://finance.yahoo.com/technology/articles/3-unstoppable-semiconductor-stocks-buy-032002539.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-22T03:20:02Z"
+        },
+        {
           "title": "Samsung and TSMC Just Shared Great News for This Top Semiconductor Stock",
           "url": "https://finance.yahoo.com/technology/articles/samsung-tsmc-just-shared-great-002002596.html",
           "publisher": "Motley Fool",
@@ -79,12 +85,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/globalfoundries-13-2026-lost-more-195103552.html",
           "publisher": "TIKR",
           "published": "2026-12-21T19:51:03Z"
-        },
-        {
-          "title": "A $6.1 Billion Fund Bought These 3 Stocks Last Quarter",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/6-1-billion-fund-bought-193625863.html",
-          "publisher": "TIKR",
-          "published": "2026-12-21T19:36:25Z"
         }
       ]
     },
@@ -418,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": -4.49,
-          "price": 1191000.0,
+          "change_pct": -4.57,
+          "price": 1190000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": -2.75,
-          "price": 180500.0,
+          "change_pct": -2.8,
+          "price": 180400.0,
           "currency": "KRW"
         },
         {
@@ -472,8 +472,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": 0.33,
-          "price": 300.5,
+          "change_pct": -0.17,
+          "price": 299.0,
           "currency": "TWD"
         },
         {
@@ -481,8 +481,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": 2.9,
-          "price": 106.5,
+          "change_pct": 2.42,
+          "price": 106.0,
           "currency": "TWD"
         }
       ]
@@ -508,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": -4.49,
-        "price": 1191000.0,
+        "change_pct": -4.57,
+        "price": 1190000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": -2.75,
-        "price": 180500.0,
+        "change_pct": -2.8,
+        "price": 180400.0,
         "currency": "KRW"
       },
       {
@@ -562,8 +562,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": 0.33,
-        "price": 300.5,
+        "change_pct": -0.17,
+        "price": 299.0,
         "currency": "TWD"
       },
       {
@@ -571,8 +571,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": 2.9,
-        "price": 106.5,
+        "change_pct": 2.42,
+        "price": 106.0,
         "currency": "TWD"
       }
     ]
@@ -585,13 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 45553.55,
-      "change_pct": -1.84
-    },
-    {
-      "label": "Gold",
-      "price": 3634.1,
-      "change_pct": -1.19
+      "price": 45683.23,
+      "change_pct": -1.56
     },
     {
       "label": "Nasdaq100",

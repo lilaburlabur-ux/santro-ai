@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-22T04:54:36+00:00",
-  "as_of_local": "2026-12-22 04:54:36 UTC",
+  "as_of_utc": "2026-12-22T05:09:54+00:00",
+  "as_of_local": "2026-12-22 05:09:54 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AVGO"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -29,34 +31,6 @@
           "url": "https://finance.yahoo.com/technology/article/nvidia-stock-faces-a-lot-of-headwinds-heading-into-2027-tech-investor-dan-niles-says-165508348.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-21T16:55:08Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AVGO",
-      "name": "Broadcom",
-      "price": 399.79,
-      "previous_close": 390.33,
-      "change_pct": 2.42,
-      "market_cap": 1912585927055.0737,
-      "headlines": [
-        {
-          "title": "Oracle stock rises on AI trade optimism, US government data initiative",
-          "url": "https://finance.yahoo.com/markets/article/oracle-stock-extends-gains-as-ai-trade-rebounds-143718155.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-21T14:37:18Z"
-        },
-        {
-          "title": "Broadcom stock wavers after report reveals deeper financial ties to OpenAI",
-          "url": "https://finance.yahoo.com/markets/stocks/article/broadcom-stock-wavers-after-report-reveals-deeper-financial-ties-to-openai-140544391.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-21T14:05:44Z"
-        },
-        {
-          "title": "Broadcom To Lead The Next Big Wave Of AI Chips After Nvidia, Says Morningstar \u2014 Here Are 4 Other Stock Picks For 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-lead-next-big-wave-021543292.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-22T02:15:43Z"
         }
       ]
     },
@@ -418,8 +392,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": -5.21,
-          "price": 1182000.0,
+          "change_pct": -5.05,
+          "price": 1184000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +401,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": -3.56,
-          "price": 179000.0,
+          "change_pct": -3.45,
+          "price": 179200.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +410,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -1.15,
-          "price": 9189.0,
+          "change_pct": -0.4,
+          "price": 9259.0,
           "currency": "JPY"
         },
         {
@@ -472,8 +446,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": -3.17,
-          "price": 290.0,
+          "change_pct": -3.01,
+          "price": 290.5,
           "currency": "TWD"
         },
         {
@@ -508,8 +482,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": -5.21,
-        "price": 1182000.0,
+        "change_pct": -5.05,
+        "price": 1184000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +491,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": -3.56,
-        "price": 179000.0,
+        "change_pct": -3.45,
+        "price": 179200.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +500,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -1.15,
-        "price": 9189.0,
+        "change_pct": -0.4,
+        "price": 9259.0,
         "currency": "JPY"
       },
       {
@@ -562,8 +536,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": -3.17,
-        "price": 290.0,
+        "change_pct": -3.01,
+        "price": 290.5,
         "currency": "TWD"
       },
       {
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 45603.45,
-      "change_pct": -1.73
+      "price": 45534.36,
+      "change_pct": -1.88
     },
     {
       "label": "Gold",
-      "price": 3615.8,
-      "change_pct": -1.69
+      "price": 3635.9,
+      "change_pct": -1.14
     },
     {
       "label": "Nasdaq100",

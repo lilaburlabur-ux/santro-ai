@@ -4,8 +4,8 @@ Signed file: `MRVL.research.22.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $159.76 (2026-12-22, ~15-min delayed) |
-| Market cap | $143.67B |
+| Current price | $161.53 (2026-12-22, ~15-min delayed) |
+| Market cap | $145.26B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | High technical momentum, mixed fundamentals, value: reasonable, risk: high. |
@@ -15,11 +15,11 @@ Signed file: `MRVL.research.22.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | High | 1Y +90.31%; price -18.51% vs SMA200. |
-| Fresh setup quality | Poor / broken | -49.49% from 52w high — base needs to rebuild. |
+| Technical momentum | High | 1Y +92.42%; price -17.62% vs SMA200. |
+| Fresh setup quality | Poor / broken | -48.93% from 52w high — base needs to rebuild. |
 | Fundamental quality | Mixed | Profit margin 13.59%, revenue growth 52.10%. |
-| Value attractiveness | Reasonable | Forward P/E 18.46, EV/Sales 14.72. |
-| Risk level | High | Beta 2.40, ATR 7.8% of price, short float 4.79%. |
+| Value attractiveness | Reasonable | Forward P/E 18.64, EV/Sales 14.72. |
+| Risk level | High | Beta 2.40, ATR 7.7% of price, short float 4.79%. |
 
 **Bottom line:** High technical momentum, mixed fundamentals, value: reasonable, risk: high.
 
@@ -36,30 +36,30 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 
 | Headline | Source | Date |
 |---|---|---|
+| Marvell Stock Falls 7% as China Chip Bill Overshadows Security Win | GuruFocus.com | 2026-12-22 |
+| Lumentum Holdings (LITE) After The Marvell Deal Narrative Looks Undervalued | Simply Wall St. | 2026-12-22 |
 | Your SPY Holds About $540 Per $10,000 In Nvidia | Trefis | 2026-12-22 |
 | Marvell Forecasts $3.9 Billion in Quarterly Revenue as Stock Falls 8.5% | GuruFocus.com | 2026-12-22 |
-| Lumentum Sinks 8% With Marvell as Congress Sends Chip Export Curbs to Trump | TIKR | 2026-12-22 |
-| Lumentum Stock Trades 13% Below What Marvell's Offer Is Worth | GuruFocus.com | 2026-12-22 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $159.76; 52w high $316.28 (-49.49%); 52w low $73.66 (+116.90%) |
-| Trend | -18.51% vs SMA200, -8.97% vs SMA50, +4.67% vs SMA20 |
-| Momentum | RSI(14) 49.3 (neutral) |
-| Volatility | ATR(14) 12.40 (~7.8% of price); beta 2.40 |
-| Setup perspective | -49.49% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $161.53; 52w high $316.28 (-48.93%); 52w low $73.66 (+119.29%) |
+| Trend | -17.62% vs SMA200, -7.99% vs SMA50, +5.77% vs SMA20 |
+| Momentum | RSI(14) 50.1 (neutral) |
+| Volatility | ATR(14) 12.40 (~7.7% of price); beta 2.40 |
+| Setup perspective | -48.93% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +7.1% |
-| Month | +30.7% |
-| Quarter | -38.8% |
-| Half Y | -42.2% |
-| 1Y | +90.3% |
-| YTD | +79.0% |
+| Week | +8.3% |
+| Month | +32.1% |
+| Quarter | -38.1% |
+| Half Y | -41.6% |
+| 1Y | +92.4% |
+| YTD | +81.0% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 | Revenue (ttm) | $10.53B | Revenue growth 52.10% y/y |
 | Profitability | Gross 52.53%, operating 18.00%, net 13.59% | ROA 4.73%, ROE 8.64% |
 | Balance sheet | Cash $3.92B, debt $5.30B | Current ratio 3.02, debt/equity 27.78 |
-| Valuation | P/E 99.85, forward P/E 18.46, P/S 13.64, P/B 7.36 | EV/Sales 14.72, EV/EBITDA 49.13 |
+| Valuation | P/E 101.59, forward P/E 18.64, P/S 13.79, P/B 7.44 | EV/Sales 14.72, EV/EBITDA 49.13 |
 | Growth expectations | Earnings growth -65.90%, EPS q/q -63.50% | Analyst mean target $254.86 (38 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 | Van Eck Associates Corporation | 13,574,478 | 1.55% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 2.40, ATR 7.8% of price, short float 4.79%. Size positions accordingly.
+- **Volatility risk:** Beta 2.40, ATR 7.7% of price, short float 4.79%. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
@@ -111,33 +111,33 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $159.76 | EV/Sales | 14.72 |
-| Market cap | $143.67B | EV/EBITDA | 49.13 |
+| Price | $161.53 | EV/Sales | 14.72 |
+| Market cap | $145.26B | EV/EBITDA | 49.13 |
 | Beta | 2.40 | Gross margin | 52.53% |
-| RSI(14) | 49.3 | Operating margin | 18.00% |
+| RSI(14) | 50.1 | Operating margin | 18.00% |
 | ATR(14) | 12.40 | Profit margin | 13.59% |
-| SMA20 dist | +4.67% | ROA | 4.73% |
-| SMA50 dist | -8.97% | ROE | 8.64% |
-| SMA200 dist | -18.51% | Revenue (ttm) | $10.53B |
+| SMA20 dist | +5.77% | ROA | 4.73% |
+| SMA50 dist | -7.99% | ROE | 8.64% |
+| SMA200 dist | -17.62% | Revenue (ttm) | $10.53B |
 | 52W high | $316.28 | Revenue growth y/y | 52.10% |
 | 52W low | $73.66 | Inst. ownership | 80.73% |
-| P/E (ttm) | 99.85 | Insider ownership | 0.50% |
-| Forward P/E | 18.46 | Short float | 4.79% |
+| P/E (ttm) | 101.59 | Insider ownership | 0.50% |
+| Forward P/E | 18.64 | Short float | 4.79% |
 | PEG (trailing) | — | Avg volume | 26,526,249 |
-| P/S | 13.64 | Employees | 7,480 |
-| P/B | 7.36 | Analyst rec (1=buy..5=sell) | 1.4 |
+| P/S | 13.79 | Employees | 7,480 |
+| P/B | 7.44 | Analyst rec (1=buy..5=sell) | 1.4 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
 |---|---|---|---|
-| 2026-11-09 | main | B. Riley Securities | Buy → Buy |
-| 2026-11-03 | main | B. Riley Securities | Buy → Buy |
-| 2026-11-03 | main | Wells Fargo | Overweight → Overweight |
-| 2026-11-03 | down | TD Cowen | Buy → Hold |
-| 2026-11-03 | main | RBC Capital | Outperform → Outperform |
-| 2026-11-03 | main | Susquehanna | Positive → Positive |
-| 2026-11-03 | main | Rosenblatt | Buy → Buy |
-| 2026-11-03 | main | Cantor Fitzgerald | Neutral → Neutral |
+| 2026-12-02 | main | Jefferies | Buy → Buy |
+| 2026-12-02 | main | Raymond James | Strong Buy → Strong Buy |
+| 2026-12-02 | main | Morgan Stanley | Equal-Weight → Equal-Weight |
+| 2026-12-02 | main | Stifel | Buy → Buy |
+| 2026-12-02 | main | Piper Sandler | Overweight → Overweight |
+| 2026-12-02 | main | UBS | Buy → Buy |
+| 2026-12-02 | main | Wells Fargo | Overweight → Overweight |
+| 2026-12-02 | reit | RBC Capital | Outperform → Outperform |
 
 ## 9. Conclusion
 MRVL: High momentum / mixed fundamentals / reasonable value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.

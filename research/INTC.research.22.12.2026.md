@@ -4,8 +4,8 @@ Signed file: `INTC.research.22.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $56.35 (2026-12-22, ~15-min delayed) |
-| Market cap | $299.53B |
+| Current price | $56.87 (2026-12-22, ~15-min delayed) |
+| Market cap | $302.26B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, weak fundamentals, value: fair-to-demanding, risk: high. |
@@ -15,11 +15,11 @@ Signed file: `INTC.research.22.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-36.47%) with negative half-year (-57.19%). |
-| Fresh setup quality | Poor / broken | -60.01% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-35.89%) with negative half-year (-56.80%). |
+| Fresh setup quality | Poor / broken | -59.65% from 52w high — base needs to rebuild. |
 | Fundamental quality | Weak | Negative profit margin (-20.09%). |
-| Value attractiveness | Fair-to-demanding | Forward P/E 31.41, EV/Sales 5.47. |
-| Risk level | High | Beta 2.44, ATR 7.1% of price, short float 3.37%. |
+| Value attractiveness | Fair-to-demanding | Forward P/E 31.70, EV/Sales 5.47. |
+| Risk level | High | Beta 2.44, ATR 7.0% of price, short float 3.37%. |
 
 **Bottom line:** Low technical momentum, weak fundamentals, value: fair-to-demanding, risk: high.
 
@@ -36,30 +36,30 @@ Intel Corporation designs, develops, manufactures, markets, sells, and services 
 
 | Headline | Source | Date |
 |---|---|---|
-| Intel Falls 4% Despite China AI Chip Pledges as House Passes “Most Comprehensive Package of Export Controls” | TIKR | 2026-12-22 |
-| Intel's $20 Billion in China AI Chip Commitments Could Take Years to Deliver | GuruFocus.com | 2026-12-22 |
-| What’s in the chip export bill, who stands to lose and will Trump sign it? | Investing.com | 2026-12-22 |
-| A $93 Billion Hedge Fund Bought These 3 Stocks Last Quarter | TIKR | 2026-12-22 |
+| Nvidia stock sinks 4% as S&P cuts chip giant's credit rating | Yahoo Finance | 2026-12-22 |
+| If You Put $5,000 Into Intel Stock Today, Here's What It Could Be Worth in 3 Years | Motley Fool | 2026-12-22 |
+| Intel Eyes $22 Billion AI Chip Opportunity as Nvidia Stumbles | GuruFocus.com | 2026-12-22 |
+| Intel Wins Up to $22 Billion in China AI Chip Pledges as Nvidia Pauses | GuruFocus.com | 2026-12-22 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $56.35; 52w high $140.94 (-60.01%); 52w low $36.16 (+55.85%) |
-| Trend | -36.47% vs SMA200, -15.38% vs SMA50, -0.85% vs SMA20 |
-| Momentum | RSI(14) 45.3 (neutral) |
-| Volatility | ATR(14) 4.00 (~7.1% of price); beta 2.44 |
-| Setup perspective | -60.01% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $56.87; 52w high $140.94 (-59.65%); 52w low $36.16 (+57.27%) |
+| Trend | -35.89% vs SMA200, -14.62% vs SMA50, +0.01% vs SMA20 |
+| Momentum | RSI(14) 46.0 (neutral) |
+| Volatility | ATR(14) 4.00 (~7.0% of price); beta 2.44 |
+| Setup perspective | -59.65% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +9.8% |
-| Month | +9.9% |
-| Quarter | -54.0% |
-| Half Y | -57.2% |
-| 1Y | +53.1% |
-| YTD | +43.1% |
+| Week | +10.8% |
+| Month | +10.9% |
+| Quarter | -53.6% |
+| Half Y | -56.8% |
+| 1Y | +54.5% |
+| YTD | +44.4% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Intel Corporation designs, develops, manufactures, markets, sells, and services 
 | Revenue (ttm) | $59.89B | Revenue growth 20.90% y/y |
 | Profitability | Gross 40.15%, operating 10.32%, net -20.09% | ROA 1.78%, ROE -9.62% |
 | Balance sheet | Cash $54.00B, debt $50.13B | Current ratio 2.21, debt/equity 38.11 |
-| Valuation | P/E —, forward P/E 31.41, P/S 5.00, P/B 2.60 | EV/Sales 5.47, EV/EBITDA 17.11 |
+| Valuation | P/E —, forward P/E 31.70, P/S 5.05, P/B 2.63 | EV/Sales 5.47, EV/EBITDA 17.11 |
 | Growth expectations | Earnings growth -32.70%, EPS q/q -18.30% | Analyst mean target $86.81 (42 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,8 +95,8 @@ Intel Corporation designs, develops, manufactures, markets, sells, and services 
 | Softbank Group Corporation | 86,956,522 | 1.64% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Valuation risk:** Forward P/E 31.41, EV/Sales 5.47. Multiple compression is the main downside if growth disappoints.
-- **Volatility risk:** Beta 2.44, ATR 7.1% of price, short float 3.37%. Size positions accordingly.
+- **Valuation risk:** Forward P/E 31.70, EV/Sales 5.47. Multiple compression is the main downside if growth disappoints.
+- **Volatility risk:** Beta 2.44, ATR 7.0% of price, short float 3.37%. Size positions accordingly.
 - **Profitability risk:** trailing margins are negative; not yet a proven compounding earnings story.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
@@ -113,21 +113,21 @@ Intel Corporation designs, develops, manufactures, markets, sells, and services 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $56.35 | EV/Sales | 5.47 |
-| Market cap | $299.53B | EV/EBITDA | 17.11 |
+| Price | $56.87 | EV/Sales | 5.47 |
+| Market cap | $302.26B | EV/EBITDA | 17.11 |
 | Beta | 2.44 | Gross margin | 40.15% |
-| RSI(14) | 45.3 | Operating margin | 10.32% |
+| RSI(14) | 46.0 | Operating margin | 10.32% |
 | ATR(14) | 4.00 | Profit margin | -20.09% |
-| SMA20 dist | -0.85% | ROA | 1.78% |
-| SMA50 dist | -15.38% | ROE | -9.62% |
-| SMA200 dist | -36.47% | Revenue (ttm) | $59.89B |
+| SMA20 dist | +0.01% | ROA | 1.78% |
+| SMA50 dist | -14.62% | ROE | -9.62% |
+| SMA200 dist | -35.89% | Revenue (ttm) | $59.89B |
 | 52W high | $140.94 | Revenue growth y/y | 20.90% |
 | 52W low | $36.16 | Inst. ownership | 69.10% |
 | P/E (ttm) | — | Insider ownership | 12.91% |
-| Forward P/E | 31.41 | Short float | 3.37% |
+| Forward P/E | 31.70 | Short float | 3.37% |
 | PEG (trailing) | — | Avg volume | 117,759,569 |
-| P/S | 5.00 | Employees | 81,100 |
-| P/B | 2.60 | Analyst rec (1=buy..5=sell) | 2.5 |
+| P/S | 5.05 | Employees | 81,100 |
+| P/B | 2.63 | Analyst rec (1=buy..5=sell) | 2.5 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

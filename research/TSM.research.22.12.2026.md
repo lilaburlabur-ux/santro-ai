@@ -4,8 +4,8 @@ Signed file: `TSM.research.22.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $345.08 (2026-12-22, ~15-min delayed) |
-| Market cap | $1.79T |
+| Current price | $347.09 (2026-12-22, ~15-min delayed) |
+| Market cap | $1.80T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, strong fundamentals, value: reasonable, risk: elevated. |
@@ -15,11 +15,11 @@ Signed file: `TSM.research.22.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-13.67%) with negative half-year (-21.27%). |
-| Fresh setup quality | Poor / broken | -28.75% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-13.17%) with negative half-year (-20.81%). |
+| Fresh setup quality | Poor / broken | -28.33% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 51.12%, revenue growth 50.90%. |
-| Value attractiveness | Reasonable | Forward P/E 14.73, EV/Sales 2.42. |
-| Risk level | Elevated | Beta 1.24, ATR 4.8% of price, short float 0.67%. |
+| Value attractiveness | Reasonable | Forward P/E 14.82, EV/Sales 2.42. |
+| Risk level | Elevated | Beta 1.24, ATR 4.7% of price, short float 0.67%. |
 
 **Bottom line:** Low technical momentum, strong fundamentals, value: reasonable, risk: elevated.
 
@@ -36,30 +36,30 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 
 | Headline | Source | Date |
 |---|---|---|
+| China Is 9% of TSMC's Sales. Its Forecast Is the Bigger Test | GuruFocus.com | 2026-12-22 |
 | Michael Burry Ditched His NVIDIA Calls in Less Than a Week. Today It’s Sliding 4% as Congress Sends China Chip Curbs to Trump | 24/7 Wall St. | 2026-12-22 |
 | Tech Earnings Are “Projected to Be Up About 58%,” Versus 34% for the S&P 500. Nvidia Has to Carry It | TIKR | 2026-12-22 |
 | ‘The Next Big Wave of AI Chips,’ Says Morningstar’s Dave Sekera About Broadcom. The Stock Just Fell 4% as China Chip Curbs Hit Semiconductors | 24/7 Wall St. | 2026-12-22 |
-| TSMC vs. Broadcom stock setup analysis heading into 2027 | Investing.com | 2026-12-22 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $345.08; 52w high $484.29 (-28.75%); 52w low $290.09 (+18.96%) |
-| Trend | -13.67% vs SMA200, -8.83% vs SMA50, -0.64% vs SMA20 |
-| Momentum | RSI(14) 46.4 (neutral) |
-| Volatility | ATR(14) 16.42 (~4.8% of price); beta 1.24 |
-| Setup perspective | -28.75% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $347.09; 52w high $484.29 (-28.33%); 52w low $290.09 (+19.65%) |
+| Trend | -13.17% vs SMA200, -8.31% vs SMA50, -0.09% vs SMA20 |
+| Momentum | RSI(14) 47.0 (neutral) |
+| Volatility | ATR(14) 16.42 (~4.7% of price); beta 1.24 |
+| Setup perspective | -28.33% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +8.7% |
-| Month | +8.6% |
-| Quarter | -22.5% |
-| Half Y | -21.3% |
-| 1Y | +20.7% |
-| YTD | +9.2% |
+| Week | +9.4% |
+| Month | +9.2% |
+| Quarter | -22.0% |
+| Half Y | -20.8% |
+| 1Y | +21.4% |
+| YTD | +9.8% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 | Revenue (ttm) | $4.94T | Revenue growth 50.90% y/y |
 | Profitability | Gross 65.85%, operating 57.96%, net 51.12% | ROA 20.58%, ROE 41.86% |
 | Balance sheet | Cash $4.02T, debt $1.07T | Current ratio 2.58, debt/equity 15.19 |
-| Valuation | P/E 22.36, forward P/E 14.73, P/S 0.36, P/B 66.27 | EV/Sales 2.42, EV/EBITDA 3.32 |
+| Valuation | P/E 22.49, forward P/E 14.82, P/S 0.36, P/B 66.67 | EV/Sales 2.42, EV/EBITDA 3.32 |
 | Growth expectations | Earnings growth 68.70%, EPS q/q 68.70% | Analyst mean target $592.09 (20 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 | Price (T.Rowe) Associates Inc | 12,370,378 | 0.24% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 1.24, ATR 4.8% of price, short float 0.67%. Size positions accordingly.
+- **Volatility risk:** Beta 1.24, ATR 4.7% of price, short float 0.67%. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
@@ -111,21 +111,21 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $345.08 | EV/Sales | 2.42 |
-| Market cap | $1.79T | EV/EBITDA | 3.32 |
+| Price | $347.09 | EV/Sales | 2.42 |
+| Market cap | $1.80T | EV/EBITDA | 3.32 |
 | Beta | 1.24 | Gross margin | 65.85% |
-| RSI(14) | 46.4 | Operating margin | 57.96% |
+| RSI(14) | 47.0 | Operating margin | 57.96% |
 | ATR(14) | 16.42 | Profit margin | 51.12% |
-| SMA20 dist | -0.64% | ROA | 20.58% |
-| SMA50 dist | -8.83% | ROE | 41.86% |
-| SMA200 dist | -13.67% | Revenue (ttm) | $4.94T |
+| SMA20 dist | -0.09% | ROA | 20.58% |
+| SMA50 dist | -8.31% | ROE | 41.86% |
+| SMA200 dist | -13.17% | Revenue (ttm) | $4.94T |
 | 52W high | $484.29 | Revenue growth y/y | 50.90% |
 | 52W low | $290.09 | Inst. ownership | 15.43% |
-| P/E (ttm) | 22.36 | Insider ownership | 0.02% |
-| Forward P/E | 14.73 | Short float | 0.67% |
+| P/E (ttm) | 22.49 | Insider ownership | 0.02% |
+| Forward P/E | 14.82 | Short float | 0.67% |
 | PEG (trailing) | — | Avg volume | 14,261,849 |
 | P/S | 0.36 | Employees | 76,907 |
-| P/B | 66.27 | Analyst rec (1=buy..5=sell) | 1.4 |
+| P/B | 66.67 | Analyst rec (1=buy..5=sell) | 1.4 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

@@ -4,7 +4,7 @@ Signed file: `NVDA.research.22.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $134.97 (2026-12-22, ~15-min delayed) |
+| Current price | $134.93 (2026-12-22, ~15-min delayed) |
 | Market cap | $3.24T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
@@ -15,8 +15,8 @@ Signed file: `NVDA.research.22.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-31.83%) with negative half-year (-31.99%). |
-| Fresh setup quality | Poor / broken | -43.49% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-31.85%) with negative half-year (-32.01%). |
+| Fresh setup quality | Poor / broken | -43.51% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 62.53%, revenue growth 103.20%. |
 | Value attractiveness | Reasonable | Forward P/E 8.12, EV/Sales 9.28. |
 | Risk level | High | Beta 2.32, ATR 6.7% of price, short float 1.44%. |
@@ -36,19 +36,19 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 
 | Headline | Source | Date |
 |---|---|---|
+| Nvidia stock sinks 4% as S&P cuts chip giant's credit rating | Yahoo Finance | 2026-12-22 |
 | 2026 laid bare the race between the US and China for AI dominance | Yahoo Finance | 2026-12-22 |
 | Market sell-off, US Chip export controls spark backlash, AI build-out peaks and valleys | Yahoo Finance Video | 2026-12-22 |
 | Mohamed El-Erian has a warning for Jensen Huang as the Nvidia CEO returns to the spotlight | Yahoo Finance | 2026-12-22 |
-| Nvidia CEO Jensen Huang: 'We're going to build one of the largest recurring revenue businesses in the world' | Yahoo Finance | 2026-12-22 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $134.97; 52w high $238.86 (-43.49%); 52w low $119.22 (+13.21%) |
-| Trend | -31.83% vs SMA200, -20.77% vs SMA50, -2.63% vs SMA20 |
+| Price vs 52-week range | Close $134.93; 52w high $238.86 (-43.51%); 52w low $119.22 (+13.18%) |
+| Trend | -31.85% vs SMA200, -20.79% vs SMA50, -2.66% vs SMA20 |
 | Momentum | RSI(14) 42.6 (neutral) |
 | Volatility | ATR(14) 9.06 (~6.7% of price); beta 2.32 |
-| Setup perspective | -43.49% from 52w high — base needs to rebuild. |
+| Setup perspective | -43.51% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
@@ -58,8 +58,8 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 | Month | +7.7% |
 | Quarter | -40.1% |
 | Half Y | -32.0% |
-| 1Y | -25.1% |
-| YTD | -28.2% |
+| 1Y | -25.2% |
+| YTD | -28.3% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 | Revenue (ttm) | $361.81B | Revenue growth 103.20% y/y |
 | Profitability | Gross 74.92%, operating 66.08%, net 62.53% | ROA 56.04%, ROE 117.36% |
 | Balance sheet | Cash $76.73B, debt $38.71B | Current ratio 4.08, debt/equity 14.52 |
-| Valuation | P/E 14.50, forward P/E 8.12, P/S 8.95, P/B 12.18 | EV/Sales 9.28, EV/EBITDA 13.80 |
+| Valuation | P/E 14.49, forward P/E 8.12, P/S 8.95, P/B 12.18 | EV/Sales 9.28, EV/EBITDA 13.80 |
 | Growth expectations | Earnings growth 107.70%, EPS q/q 104.60% | Analyst mean target $231.21 (58 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -111,17 +111,17 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $134.97 | EV/Sales | 9.28 |
+| Price | $134.93 | EV/Sales | 9.28 |
 | Market cap | $3.24T | EV/EBITDA | 13.80 |
 | Beta | 2.32 | Gross margin | 74.92% |
 | RSI(14) | 42.6 | Operating margin | 66.08% |
 | ATR(14) | 9.06 | Profit margin | 62.53% |
-| SMA20 dist | -2.63% | ROA | 56.04% |
-| SMA50 dist | -20.77% | ROE | 117.36% |
-| SMA200 dist | -31.83% | Revenue (ttm) | $361.81B |
+| SMA20 dist | -2.66% | ROA | 56.04% |
+| SMA50 dist | -20.79% | ROE | 117.36% |
+| SMA200 dist | -31.85% | Revenue (ttm) | $361.81B |
 | 52W high | $238.86 | Revenue growth y/y | 103.20% |
 | 52W low | $119.22 | Inst. ownership | 71.95% |
-| P/E (ttm) | 14.50 | Insider ownership | 4.05% |
+| P/E (ttm) | 14.49 | Insider ownership | 4.05% |
 | Forward P/E | 8.12 | Short float | 1.44% |
 | PEG (trailing) | — | Avg volume | 228,369,676 |
 | P/S | 8.95 | Employees | 42,000 |
@@ -130,14 +130,14 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
 |---|---|---|---|
-| 2026-11-12 | down | Melius Research | Buy → Hold |
-| 2026-11-12 | main | DA Davidson | Buy → Buy |
-| 2026-11-12 | down | Craig-Hallum | Buy → Hold |
-| 2026-11-12 | main | B of A Securities | Buy → Buy |
-| 2026-11-12 | main | BMO Capital | Outperform → Outperform |
-| 2026-11-12 | reit | Baird | Neutral → Neutral |
-| 2026-11-12 | main | Goldman Sachs | Buy → Buy |
-| 2026-11-12 | main | Citigroup | Buy → Buy |
+| 2026-12-09 | init | Canaccord Genuity | — → Buy |
+| 2026-12-08 | main | Argus Research | Buy → Buy |
+| 2026-12-07 | main | UBS | Buy → Buy |
+| 2026-12-07 | main | Citigroup | Buy → Buy |
+| 2026-12-07 | main | Baird | Neutral → Neutral |
+| 2026-11-24 | up | StoneX | Hold → Buy |
+| 2026-11-24 | main | Rosenblatt | Buy → Buy |
+| 2026-11-23 | reit | Needham | Buy → Buy |
 
 ## 9. Conclusion
 NVDA: Low momentum / strong fundamentals / reasonable value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.

@@ -4,8 +4,8 @@ Signed file: `MU.research.22.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $766.93 (2026-12-22, ~15-min delayed) |
-| Market cap | $867.14B |
+| Current price | $773.91 (2026-12-22, ~15-min delayed) |
+| Market cap | $875.03B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | High technical momentum, strong fundamentals, value: reasonable, risk: high. |
@@ -15,11 +15,11 @@ Signed file: `MU.research.22.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | High | 1Y +188.74%; price -4.88% vs SMA200. |
-| Fresh setup quality | Poor / broken | -36.78% from 52w high — base needs to rebuild. |
+| Technical momentum | High | 1Y +191.36%; price -4.02% vs SMA200. |
+| Fresh setup quality | Poor / broken | -36.21% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 69.31%, revenue growth 366.30%. |
-| Value attractiveness | Reasonable | Forward P/E 3.72, EV/Sales 4.55. |
-| Risk level | High | Beta 2.46, ATR 8.0% of price, short float 2.16%. |
+| Value attractiveness | Reasonable | Forward P/E 3.75, EV/Sales 4.55. |
+| Risk level | High | Beta 2.46, ATR 7.9% of price, short float 2.16%. |
 
 **Bottom line:** High technical momentum, strong fundamentals, value: reasonable, risk: high.
 
@@ -36,30 +36,30 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 
 | Headline | Source | Date |
 |---|---|---|
-| A $19 Billion Fund Bought These 3 Stocks Last Quarter | TIKR | 2026-12-22 |
-| Micron Just Delivered Another Record Quarter. But Wall Street Is Looking Beyond the Numbers. | Motley Fool | 2026-12-22 |
-| Micron Falls 3% as Congress Sends Trump the “Strongest Package of Export Controls of All Time” | TIKR | 2026-12-22 |
-| 2 AI Stocks That Crushed the Mag 7 in 2026 - More Upside Ahead | Zacks | 2026-12-22 |
+| Nvidia stock sinks 4% as S&P cuts chip giant's credit rating | Yahoo Finance | 2026-12-22 |
+| SanDisk Stock (SNDK) Looks Too Cheap Despite NAND Fears | TipRanks | 2026-12-22 |
+| Three 401(k) Rollover Choices That Are Hard To Undo | Trefis | 2026-12-22 |
+| Argus Cuts Micron Stock Target by $300 and Still Says Buy | GuruFocus.com | 2026-12-22 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $766.93; 52w high $1,213.18 (-36.78%); 52w low $275.96 (+177.92%) |
-| Trend | -4.88% vs SMA200, -2.03% vs SMA50, +5.24% vs SMA20 |
-| Momentum | RSI(14) 50.7 (neutral) |
-| Volatility | ATR(14) 61.42 (~8.0% of price); beta 2.46 |
-| Setup perspective | -36.78% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $773.91; 52w high $1,213.18 (-36.21%); 52w low $275.96 (+180.45%) |
+| Trend | -4.02% vs SMA200, -1.16% vs SMA50, +6.15% vs SMA20 |
+| Momentum | RSI(14) 51.4 (neutral) |
+| Volatility | ATR(14) 61.42 (~7.9% of price); beta 2.46 |
+| Setup perspective | -36.21% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +3.2% |
-| Month | +29.0% |
-| Quarter | -28.4% |
-| Half Y | -26.8% |
-| 1Y | +188.7% |
-| YTD | +143.3% |
+| Week | +4.1% |
+| Month | +30.2% |
+| Quarter | -27.8% |
+| Half Y | -26.2% |
+| 1Y | +191.4% |
+| YTD | +145.5% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 | Revenue (ttm) | $183.16B | Revenue growth 366.30% y/y |
 | Profitability | Gross 84.64%, operating 79.70%, net 69.31% | ROA 51.94%, ROE 104.48% |
 | Balance sheet | Cash $74.91B, debt $4.74B | Current ratio 4.11, debt/equity 2.58 |
-| Valuation | P/E 6.92, forward P/E 3.72, P/S 4.73, P/B 4.73 | EV/Sales 4.55, EV/EBITDA 5.35 |
+| Valuation | P/E 6.98, forward P/E 3.75, P/S 4.78, P/B 4.77 | EV/Sales 4.55, EV/EBITDA 5.35 |
 | Growth expectations | Earnings growth 795.40%, EPS q/q 801.00% | Analyst mean target $1,298.69 (45 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 | Primecap Management Company | 18,621,420 | 1.65% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 2.46, ATR 8.0% of price, short float 2.16%. Size positions accordingly.
+- **Volatility risk:** Beta 2.46, ATR 7.9% of price, short float 2.16%. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
@@ -111,33 +111,33 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $766.93 | EV/Sales | 4.55 |
-| Market cap | $867.14B | EV/EBITDA | 5.35 |
+| Price | $773.91 | EV/Sales | 4.55 |
+| Market cap | $875.03B | EV/EBITDA | 5.35 |
 | Beta | 2.46 | Gross margin | 84.64% |
-| RSI(14) | 50.7 | Operating margin | 79.70% |
+| RSI(14) | 51.4 | Operating margin | 79.70% |
 | ATR(14) | 61.42 | Profit margin | 69.31% |
-| SMA20 dist | +5.24% | ROA | 51.94% |
-| SMA50 dist | -2.03% | ROE | 104.48% |
-| SMA200 dist | -4.88% | Revenue (ttm) | $183.16B |
+| SMA20 dist | +6.15% | ROA | 51.94% |
+| SMA50 dist | -1.16% | ROE | 104.48% |
+| SMA200 dist | -4.02% | Revenue (ttm) | $183.16B |
 | 52W high | $1,213.18 | Revenue growth y/y | 366.30% |
 | 52W low | $275.96 | Inst. ownership | 79.93% |
-| P/E (ttm) | 6.92 | Insider ownership | 0.27% |
-| Forward P/E | 3.72 | Short float | 2.16% |
+| P/E (ttm) | 6.98 | Insider ownership | 0.27% |
+| Forward P/E | 3.75 | Short float | 2.16% |
 | PEG (trailing) | — | Avg volume | 33,434,742 |
-| P/S | 4.73 | Employees | 61,000 |
-| P/B | 4.73 | Analyst rec (1=buy..5=sell) | 1.5 |
+| P/S | 4.78 | Employees | 61,000 |
+| P/B | 4.77 | Analyst rec (1=buy..5=sell) | 1.5 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
 |---|---|---|---|
+| 2026-12-09 | main | RBC Capital | Outperform → Outperform |
+| 2026-12-08 | main | Stifel | Buy → Buy |
+| 2026-12-07 | main | Mizuho | Outperform → Outperform |
+| 2026-12-07 | down | Bernstein | Outperform → Market Perform |
+| 2026-12-03 | up | Goldman Sachs | Neutral → Buy |
+| 2026-11-18 | reit | RBC Capital | Outperform → Outperform |
 | 2026-10-22 | main | Rosenblatt | Buy → Buy |
 | 2026-10-22 | reit | Needham | Buy → Buy |
-| 2026-10-13 | main | Rosenblatt | Buy → Buy |
-| 2026-10-07 | main | DA Davidson | Buy → Buy |
-| 2026-10-01 | main | Mizuho | Outperform → Outperform |
-| 2026-10-01 | reit | Morgan Stanley | Overweight → Overweight |
-| 2026-10-01 | reit | TD Cowen | Buy → Buy |
-| 2026-10-01 | reit | RBC Capital | Outperform → Outperform |
 
 ## 9. Conclusion
 MU: High momentum / strong fundamentals / reasonable value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.

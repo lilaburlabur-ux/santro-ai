@@ -4,7 +4,7 @@ Signed file: `AVGO.research.22.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $387.88 (2026-12-22, ~15-min delayed) |
+| Current price | $388.94 (2026-12-22, ~15-min delayed) |
 | Market cap | $1.86T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
@@ -15,10 +15,10 @@ Signed file: `AVGO.research.22.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Moderate | 1Y +15.02%; price +5.57% vs SMA200. |
-| Fresh setup quality | Moderate / wait | -19.03% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | Moderate | 1Y +15.34%; price +5.86% vs SMA200. |
+| Fresh setup quality | Moderate / wait | -18.81% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Strong | Profit margin 42.68%, revenue growth 96.70%. |
-| Value attractiveness | Reasonable | Forward P/E 12.59, EV/Sales 18.22. |
+| Value attractiveness | Reasonable | Forward P/E 12.62, EV/Sales 18.22. |
 | Risk level | Elevated | Beta 1.50, ATR 4.8% of price, short float 1.29%. |
 
 **Bottom line:** Moderate technical momentum, strong fundamentals, value: reasonable, risk: elevated.
@@ -36,30 +36,30 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 
 | Headline | Source | Date |
 |---|---|---|
-| Nvidia stock sinks as S&P cuts chip giant's credit rating | Yahoo Finance | 2026-12-22 |
-| Credo Stock's 70% Slide Masks a Bigger AI Story | GuruFocus.com | 2026-12-22 |
-| Why AMD’s Cash Flow Dropped While Sales Surged | Trefis | 2026-12-22 |
-| Wall St retreats on chip-export curbs, Nvidia extends losses on S&P move | Reuters | 2026-12-22 |
+| Nvidia stock sinks 4% as S&P cuts chip giant's credit rating | Yahoo Finance | 2026-12-22 |
+| Is $2 Million Enough To Retire At 65? | Trefis | 2026-12-22 |
+| Nvidia vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy Into 2027? | Motley Fool | 2026-12-22 |
+| Has iShares DYNF Earned Its Higher Fee? | Trefis | 2026-12-22 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $387.88; 52w high $479.05 (-19.03%); 52w low $290.99 (+33.30%) |
-| Trend | +5.57% vs SMA200, +15.57% vs SMA50, +13.92% vs SMA20 |
-| Momentum | RSI(14) 64.1 (neutral) |
+| Price vs 52-week range | Close $388.94; 52w high $479.05 (-18.81%); 52w low $290.99 (+33.66%) |
+| Trend | +5.86% vs SMA200, +15.88% vs SMA50, +14.22% vs SMA20 |
+| Momentum | RSI(14) 64.5 (neutral) |
 | Volatility | ATR(14) 18.65 (~4.8% of price); beta 1.50 |
-| Setup perspective | -19.03% from 52w high; no clean fresh pivot by default. |
+| Setup perspective | -18.81% from 52w high; no clean fresh pivot by default. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +11.0% |
-| Month | +27.7% |
-| Quarter | +9.5% |
-| Half Y | +1.9% |
-| 1Y | +15.0% |
-| YTD | +12.4% |
+| Week | +11.3% |
+| Month | +28.0% |
+| Quarter | +9.8% |
+| Half Y | +2.2% |
+| 1Y | +15.3% |
+| YTD | +12.7% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Revenue (ttm) | $106.53B | Revenue growth 96.70% y/y |
 | Profitability | Gross 74.15%, operating 51.74%, net 42.68% | ROA 18.41%, ROE 46.92% |
 | Balance sheet | Cash $29.61B, debt $58.38B | Current ratio 2.94, debt/equity 51.90 |
-| Valuation | P/E 41.66, forward P/E 12.59, P/S 17.42, P/B 16.50 | EV/Sales 18.22, EV/EBITDA 30.39 |
+| Valuation | P/E 41.78, forward P/E 12.62, P/S 17.47, P/B 16.54 | EV/Sales 18.22, EV/EBITDA 30.39 |
 | Growth expectations | Earnings growth 84.50%, EPS q/q 84.50% | Analyst mean target $502.07 (47 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -110,33 +110,33 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $387.88 | EV/Sales | 18.22 |
+| Price | $388.94 | EV/Sales | 18.22 |
 | Market cap | $1.86T | EV/EBITDA | 30.39 |
 | Beta | 1.50 | Gross margin | 74.15% |
-| RSI(14) | 64.1 | Operating margin | 51.74% |
+| RSI(14) | 64.5 | Operating margin | 51.74% |
 | ATR(14) | 18.65 | Profit margin | 42.68% |
-| SMA20 dist | +13.92% | ROA | 18.41% |
-| SMA50 dist | +15.57% | ROE | 46.92% |
-| SMA200 dist | +5.57% | Revenue (ttm) | $106.53B |
+| SMA20 dist | +14.22% | ROA | 18.41% |
+| SMA50 dist | +15.88% | ROE | 46.92% |
+| SMA200 dist | +5.86% | Revenue (ttm) | $106.53B |
 | 52W high | $479.05 | Revenue growth y/y | 96.70% |
 | 52W low | $290.99 | Inst. ownership | 79.56% |
-| P/E (ttm) | 41.66 | Insider ownership | 1.96% |
-| Forward P/E | 12.59 | Short float | 1.29% |
+| P/E (ttm) | 41.78 | Insider ownership | 1.96% |
+| Forward P/E | 12.62 | Short float | 1.29% |
 | PEG (trailing) | — | Avg volume | 29,059,117 |
-| P/S | 17.42 | Employees | 31,000 |
-| P/B | 16.50 | Analyst rec (1=buy..5=sell) | 1.3 |
+| P/S | 17.47 | Employees | 31,000 |
+| P/B | 16.54 | Analyst rec (1=buy..5=sell) | 1.3 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
 |---|---|---|---|
+| 2026-12-02 | main | Mizuho | Outperform → Outperform |
+| 2026-11-13 | down | Rothschild & Co | Buy → Neutral |
 | 2026-10-27 | main | Rosenblatt | Buy → Buy |
 | 2026-10-27 | up | DA Davidson | Neutral → Buy |
 | 2026-10-22 | init | Tigress Financial | — → Buy |
 | 2026-09-10 | init | Piper Sandler | — → Overweight |
 | 2026-09-04 | main | Citigroup | Buy → Buy |
 | 2026-09-04 | main | DA Davidson | Neutral → Neutral |
-| 2026-09-03 | up | Macquarie | Neutral → Outperform |
-| 2026-09-03 | main | Raymond James | Outperform → Outperform |
 
 ## 9. Conclusion
 AVGO: Moderate momentum / strong fundamentals / reasonable value / elevated risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.

@@ -4,8 +4,8 @@ Signed file: `AMD.research.22.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $469.39 (2026-12-22, ~15-min delayed) |
-| Market cap | $776.86B |
+| Current price | $475.64 (2026-12-22, ~15-min delayed) |
+| Market cap | $787.22B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | High technical momentum, strong fundamentals, value: fair-to-demanding, risk: high. |
@@ -15,11 +15,11 @@ Signed file: `AMD.research.22.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | High | 1Y +119.92%; price +3.11% vs SMA200. |
-| Fresh setup quality | Poor / broken | -27.72% from 52w high — base needs to rebuild. |
+| Technical momentum | High | 1Y +122.86%; price +4.47% vs SMA200. |
+| Fresh setup quality | Poor / broken | -26.76% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 16.77%, revenue growth 44.70%. |
-| Value attractiveness | Fair-to-demanding | Forward P/E 26.66, EV/Sales 18.08. |
-| Risk level | High | Beta 2.57, ATR 7.7% of price, short float 2.73%. |
+| Value attractiveness | Fair-to-demanding | Forward P/E 26.96, EV/Sales 18.08. |
+| Risk level | High | Beta 2.57, ATR 7.6% of price, short float 2.73%. |
 
 **Bottom line:** High technical momentum, strong fundamentals, value: fair-to-demanding, risk: high.
 
@@ -36,30 +36,30 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 
 | Headline | Source | Date |
 |---|---|---|
-| Nvidia stock sinks as S&P cuts chip giant's credit rating | Yahoo Finance | 2026-12-22 |
+| Nvidia stock sinks 4% as S&P cuts chip giant's credit rating | Yahoo Finance | 2026-12-22 |
+| Mizuho Lifts AMD Stock Target to $620 as Congress Votes on Chip Exports | GuruFocus.com | 2026-12-22 |
 | 2026 laid bare the race between the US and China for AI dominance | Yahoo Finance | 2026-12-22 |
 | Is Nvidia Stock A Buy Right Now? | Trefis | 2026-12-22 |
-| 2 AI Stocks That Crushed the Mag 7 in 2026 - More Upside Ahead | Zacks | 2026-12-22 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $469.39; 52w high $649.42 (-27.72%); 52w low $190.95 (+145.82%) |
-| Trend | +3.11% vs SMA200, -4.10% vs SMA50, +5.23% vs SMA20 |
-| Momentum | RSI(14) 50.3 (neutral) |
-| Volatility | ATR(14) 35.93 (~7.7% of price); beta 2.57 |
-| Setup perspective | -27.72% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $475.64; 52w high $649.42 (-26.76%); 52w low $190.95 (+149.09%) |
+| Trend | +4.47% vs SMA200, -2.85% vs SMA50, +6.56% vs SMA20 |
+| Momentum | RSI(14) 51.3 (neutral) |
+| Volatility | ATR(14) 35.93 (~7.6% of price); beta 2.57 |
+| Setup perspective | -26.76% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +12.9% |
-| Month | +10.6% |
-| Quarter | -23.6% |
-| Half Y | -9.7% |
-| 1Y | +119.9% |
-| YTD | +110.0% |
+| Week | +14.4% |
+| Month | +12.1% |
+| Quarter | -22.6% |
+| Half Y | -8.5% |
+| 1Y | +122.9% |
+| YTD | +112.8% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 | Revenue (ttm) | $45.44B | Revenue growth 44.70% y/y |
 | Profitability | Gross 56.00%, operating 17.82%, net 16.77% | ROA 5.90%, ROE 11.96% |
 | Balance sheet | Cash $15.78B, debt $9.21B | Current ratio 2.73, debt/equity 13.47 |
-| Valuation | P/E 100.30, forward P/E 26.66, P/S 17.10, P/B 11.26 | EV/Sales 18.08, EV/EBITDA 73.73 |
+| Valuation | P/E 101.63, forward P/E 26.96, P/S 17.33, P/B 11.41 | EV/Sales 18.08, EV/EBITDA 73.73 |
 | Growth expectations | Earnings growth 93.80%, EPS q/q 95.30% | Analyst mean target $643.33 (49 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,8 +95,8 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 | Morgan Stanley | 24,001,499 | 1.45% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Valuation risk:** Forward P/E 26.66, EV/Sales 18.08. Multiple compression is the main downside if growth disappoints.
-- **Volatility risk:** Beta 2.57, ATR 7.7% of price, short float 2.73%. Size positions accordingly.
+- **Valuation risk:** Forward P/E 26.96, EV/Sales 18.08. Multiple compression is the main downside if growth disappoints.
+- **Volatility risk:** Beta 2.57, ATR 7.6% of price, short float 2.73%. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
@@ -112,21 +112,21 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $469.39 | EV/Sales | 18.08 |
-| Market cap | $776.86B | EV/EBITDA | 73.73 |
+| Price | $475.64 | EV/Sales | 18.08 |
+| Market cap | $787.22B | EV/EBITDA | 73.73 |
 | Beta | 2.57 | Gross margin | 56.00% |
-| RSI(14) | 50.3 | Operating margin | 17.82% |
+| RSI(14) | 51.3 | Operating margin | 17.82% |
 | ATR(14) | 35.93 | Profit margin | 16.77% |
-| SMA20 dist | +5.23% | ROA | 5.90% |
-| SMA50 dist | -4.10% | ROE | 11.96% |
-| SMA200 dist | +3.11% | Revenue (ttm) | $45.44B |
+| SMA20 dist | +6.56% | ROA | 5.90% |
+| SMA50 dist | -2.85% | ROE | 11.96% |
+| SMA200 dist | +4.47% | Revenue (ttm) | $45.44B |
 | 52W high | $649.42 | Revenue growth y/y | 44.70% |
 | 52W low | $190.95 | Inst. ownership | 75.32% |
-| P/E (ttm) | 100.30 | Insider ownership | 0.44% |
-| Forward P/E | 26.66 | Short float | 2.73% |
+| P/E (ttm) | 101.63 | Insider ownership | 0.44% |
+| Forward P/E | 26.96 | Short float | 2.73% |
 | PEG (trailing) | — | Avg volume | 30,074,073 |
-| P/S | 17.10 | Employees | 31,000 |
-| P/B | 11.26 | Analyst rec (1=buy..5=sell) | 1.4 |
+| P/S | 17.33 | Employees | 31,000 |
+| P/B | 11.41 | Analyst rec (1=buy..5=sell) | 1.4 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

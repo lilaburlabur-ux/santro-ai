@@ -1,27 +1,27 @@
 # MRVL Research Report
-**Marvell Technology, Inc.** — Technical + Fundamental Analysis, Data Snapshot, Institutional Investors
+**Marvell Technology** — Technical + Fundamental Analysis, Data Snapshot, Institutional Investors
 Signed file: `MRVL.research.22.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $174.90 (2026-12-22, ~15-min delayed) |
-| Market cap | $157.29B |
-| Sector / Industry | Technology / Semiconductors |
+| Current price | $159.70 (2026-12-22, ~15-min delayed) |
+| Market cap | — |
+| Sector / Industry | — / — |
 | Main theme | Semiconductors — see catalysts below |
-| Current stance | High technical momentum, mixed fundamentals, value: fair-to-demanding, risk: high. |
+| Current stance | High technical momentum, mixed fundamentals, value: low (expensive), risk: high. |
 
 > Research journal, not financial advice. For education and decision journaling only — not a recommendation to buy, hold, or sell. Public Yahoo Finance data retrieved 2026-12-22.
 
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | High | 1Y +107.40%; price -10.64% vs SMA200. |
-| Fresh setup quality | Poor / broken | -44.70% from 52w high — base needs to rebuild. |
-| Fundamental quality | Mixed | Profit margin 13.59%, revenue growth 52.10%. |
-| Value attractiveness | Fair-to-demanding | Forward P/E 20.18, EV/Sales 14.72. |
-| Risk level | High | Beta 2.40, ATR 6.9% of price, short float 4.79%. |
+| Technical momentum | High | 1Y +90.24%; price -18.55% vs SMA200. |
+| Fresh setup quality | Poor / broken | -49.51% from 52w high — base needs to rebuild. |
+| Fundamental quality | Mixed | Profit margin —, revenue growth —. |
+| Value attractiveness | Low (expensive) | Forward P/E —, EV/Sales —. |
+| Risk level | High | Beta —, ATR 7.8% of price, short float —. |
 
-**Bottom line:** High technical momentum, mixed fundamentals, value: fair-to-demanding, risk: high.
+**Bottom line:** High technical momentum, mixed fundamentals, value: low (expensive), risk: high.
 
 **Key questions before any trade (standard):**
 - Is the stock forming a new tight base, or is it simply extended after news-driven gaps?
@@ -30,75 +30,60 @@ Signed file: `MRVL.research.22.12.2026`
 - Can earnings convert fast enough to justify the valuation?
 
 ## 2. Company Overview and Recent Catalysts
-Marvell Technology, Inc., together with its subsidiaries, provides data infrastructure semiconductor solutions and spanning the data center core to network edge in the United States, Argentina, China, India, Israel, Japan, Singapore, South Korea, Taiwan, Vietnam, and internationally. The company develops and scales system-on-a-chip architectures, integrating analog, mixed-signal, and digital signal processing functionality.
+—
 
 **Recent headlines (potential catalysts):**
 
 | Headline | Source | Date |
 |---|---|---|
-| Don’t Overlook Marvell Stock: Why Now Could Be an Attractive Entry Point | Barchart | 2026-12-21 |
-| Is Marvell Stock Priced Right Against Its Chip Peers? | Trefis | 2026-12-21 |
-| 5 Big Funds Bought Marvell Last Quarter. It’s Down 44% Since. Time to Buy? | TIKR | 2026-12-21 |
-| Marvell Technology: MRVL stock near and medium-term technical setup | Investing.com | 2026-12-21 |
+| Your SPY Holds About $540 Per $10,000 In Nvidia | Trefis | 2026-12-22 |
+| Marvell Forecasts $3.9 Billion in Quarterly Revenue as Stock Falls 8.5% | GuruFocus.com | 2026-12-22 |
+| Lumentum Sinks 8% With Marvell as Congress Sends Chip Export Curbs to Trump | TIKR | 2026-12-22 |
+| Lumentum Stock Trades 13% Below What Marvell's Offer Is Worth | GuruFocus.com | 2026-12-22 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $174.90; 52w high $316.28 (-44.70%); 52w low $73.66 (+137.45%) |
-| Trend | -10.64% vs SMA200, -1.54% vs SMA50, +15.15% vs SMA20 |
-| Momentum | RSI(14) 57.6 (neutral) |
-| Volatility | ATR(14) 12.01 (~6.9% of price); beta 2.40 |
-| Setup perspective | -44.70% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $159.70; 52w high $316.28 (-49.51%); 52w low $73.66 (+116.81%) |
+| Trend | -18.55% vs SMA200, -9.01% vs SMA50, +4.63% vs SMA20 |
+| Momentum | RSI(14) 49.3 (neutral) |
+| Volatility | ATR(14) 12.40 (~7.8% of price); beta — |
+| Setup perspective | -49.51% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +18.6% |
-| Month | +26.3% |
-| Quarter | -33.3% |
-| Half Y | -37.3% |
-| 1Y | +107.4% |
-| YTD | +96.0% |
+| Week | +7.1% |
+| Month | +30.6% |
+| Quarter | -38.8% |
+| Half Y | -42.3% |
+| 1Y | +90.2% |
+| YTD | +79.0% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
 |---|---|---|
-| Next earnings | 2027-03-04 | Next scheduled report (Yahoo estimate) |
-| Revenue (ttm) | $10.53B | Revenue growth 52.10% y/y |
-| Profitability | Gross 52.53%, operating 18.00%, net 13.59% | ROA 4.73%, ROE 8.64% |
-| Balance sheet | Cash $3.92B, debt $5.30B | Current ratio 3.02, debt/equity 27.78 |
-| Valuation | P/E 110.00, forward P/E 20.18, P/S 14.94, P/B 8.05 | EV/Sales 14.72, EV/EBITDA 49.13 |
-| Growth expectations | Earnings growth -65.90%, EPS q/q -63.50% | Analyst mean target $254.86 (38 analysts) |
+| Next earnings | — | Next scheduled report (Yahoo estimate) |
+| Revenue (ttm) | — | Revenue growth — y/y |
+| Profitability | Gross —, operating —, net — | ROA —, ROE — |
+| Balance sheet | Cash —, debt — | Current ratio —, debt/equity — |
+| Valuation | P/E —, forward P/E —, P/S —, P/B — | EV/Sales —, EV/EBITDA — |
+| Growth expectations | Earnings growth —, EPS q/q — | Analyst mean target $— (— analysts) |
 
 ## 5. Institutional Investors and Ownership
 | Metric | Value |
 |---|---|
-| Institutional ownership | 80.72% |
-| Insider ownership | 0.50% |
-| Short float | 4.79% |
-| Short ratio (days to cover) | 1.1 |
-
-**Top institutional holders:**
-
-| Holder | Shares | % Out | Reported |
-|---|---|---|---|
-| Blackrock Inc. | 87,377,201 | 9.96% | 2026-09-30 |
-| Vanguard Capital Management LLC | 57,293,176 | 6.53% | 2026-09-30 |
-| State Street Corporation | 41,640,535 | 4.75% | 2026-09-30 |
-| FMR, LLC | 39,420,753 | 4.49% | 2026-09-30 |
-| Invesco Ltd. | 33,677,224 | 3.84% | 2026-09-30 |
-| Geode Capital Management, LLC | 21,684,849 | 2.47% | 2026-09-30 |
-| Vanguard Portfolio Management LLC | 21,017,814 | 2.40% | 2026-09-30 |
-| NORGES BANK | 14,201,483 | 1.62% | 2026-06-30 |
-| Goldman Sachs Group Inc | 13,597,258 | 1.55% | 2026-09-30 |
-| Van Eck Associates Corporation | 13,574,478 | 1.55% | 2026-09-30 |
+| Institutional ownership | — |
+| Insider ownership | — |
+| Short float | — |
+| Short ratio (days to cover) | — |
 
 ## 6. Risk Review and Setup Plan
-- **Valuation risk:** Forward P/E 20.18, EV/Sales 14.72. Multiple compression is the main downside if growth disappoints.
-- **Volatility risk:** Beta 2.40, ATR 6.9% of price, short float 4.79%. Size positions accordingly.
+- **Valuation risk:** Forward P/E —, EV/Sales —. Multiple compression is the main downside if growth disappoints.
+- **Volatility risk:** Beta —, ATR 7.8% of price, short float —. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
-- **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
+- **Macro/sector risk:** broad sector sentiment, interest rates, and policy headlines can move the whole group regardless of company-specific execution.
 
 ### Setup checklist for your journal
 | Question | Pass condition |
@@ -112,36 +97,27 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $174.90 | EV/Sales | 14.72 |
-| Market cap | $157.29B | EV/EBITDA | 49.13 |
-| Beta | 2.40 | Gross margin | 52.53% |
-| RSI(14) | 57.6 | Operating margin | 18.00% |
-| ATR(14) | 12.01 | Profit margin | 13.59% |
-| SMA20 dist | +15.15% | ROA | 4.73% |
-| SMA50 dist | -1.54% | ROE | 8.64% |
-| SMA200 dist | -10.64% | Revenue (ttm) | $10.53B |
-| 52W high | $316.28 | Revenue growth y/y | 52.10% |
-| 52W low | $73.66 | Inst. ownership | 80.72% |
-| P/E (ttm) | 110.00 | Insider ownership | 0.50% |
-| Forward P/E | 20.18 | Short float | 4.79% |
-| PEG (trailing) | — | Avg volume | 26,584,734 |
-| P/S | 14.94 | Employees | 7,480 |
-| P/B | 8.05 | Analyst rec (1=buy..5=sell) | 1.4 |
+| Price | $159.70 | EV/Sales | — |
+| Market cap | — | EV/EBITDA | — |
+| Beta | — | Gross margin | — |
+| RSI(14) | 49.3 | Operating margin | — |
+| ATR(14) | 12.40 | Profit margin | — |
+| SMA20 dist | +4.63% | ROA | — |
+| SMA50 dist | -9.01% | ROE | — |
+| SMA200 dist | -18.55% | Revenue (ttm) | — |
+| 52W high | $316.28 | Revenue growth y/y | — |
+| 52W low | $73.66 | Inst. ownership | — |
+| P/E (ttm) | — | Insider ownership | — |
+| Forward P/E | — | Short float | — |
+| PEG (trailing) | — | Avg volume | 0 |
+| P/S | — | Employees | 0 |
+| P/B | — | Analyst rec (1=buy..5=sell) | — |
 
 ## 8. Analyst Actions
-| Date | Action | Firm | Rating change |
-|---|---|---|---|
-| 2026-12-02 | main | Jefferies | Buy → Buy |
-| 2026-12-02 | main | Raymond James | Strong Buy → Strong Buy |
-| 2026-12-02 | main | Morgan Stanley | Equal-Weight → Equal-Weight |
-| 2026-12-02 | main | Stifel | Buy → Buy |
-| 2026-12-02 | main | Piper Sandler | Overweight → Overweight |
-| 2026-12-02 | main | UBS | Buy → Buy |
-| 2026-12-02 | main | Wells Fargo | Overweight → Overweight |
-| 2026-12-02 | reit | RBC Capital | Outperform → Outperform |
+_No recent analyst actions available from Yahoo._
 
 ## 9. Conclusion
-MRVL: High momentum / mixed fundamentals / fair-to-demanding value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
+MRVL: High momentum / mixed fundamentals / low (expensive) value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
 
 ## Sources
 | Source | URL | Used for |

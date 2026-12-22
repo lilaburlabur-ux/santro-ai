@@ -1,27 +1,27 @@
 # TSM Research Report
-**Taiwan Semiconductor Manufacturing Company Limited** — Technical + Fundamental Analysis, Data Snapshot, Institutional Investors
+**Taiwan Semiconductor (TSMC)** — Technical + Fundamental Analysis, Data Snapshot, Institutional Investors
 Signed file: `TSM.research.22.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $358.04 (2026-12-22, ~15-min delayed) |
-| Market cap | $1.86T |
-| Sector / Industry | Technology / Semiconductors |
+| Current price | $345.09 (2026-12-22, ~15-min delayed) |
+| Market cap | — |
+| Sector / Industry | — / — |
 | Main theme | Semiconductors — see catalysts below |
-| Current stance | Low technical momentum, strong fundamentals, value: reasonable, risk: elevated. |
+| Current stance | Low technical momentum, mixed fundamentals, value: low (expensive), risk: elevated. |
 
 > Research journal, not financial advice. For education and decision journaling only — not a recommendation to buy, hold, or sell. Public Yahoo Finance data retrieved 2026-12-22.
 
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-10.43%) with negative half-year (-17.48%). |
-| Fresh setup quality | Poor / broken | -26.07% from 52w high — base needs to rebuild. |
-| Fundamental quality | Strong | Profit margin 51.12%, revenue growth 50.90%. |
-| Value attractiveness | Reasonable | Forward P/E 15.28, EV/Sales 2.42. |
-| Risk level | Elevated | Beta 1.24, ATR 4.6% of price, short float 0.67%. |
+| Technical momentum | Low | Below SMA200 (-13.67%) with negative half-year (-21.26%). |
+| Fresh setup quality | Poor / broken | -28.74% from 52w high — base needs to rebuild. |
+| Fundamental quality | Mixed | Profit margin —, revenue growth —. |
+| Value attractiveness | Low (expensive) | Forward P/E —, EV/Sales —. |
+| Risk level | Elevated | Beta —, ATR 4.8% of price, short float —. |
 
-**Bottom line:** Low technical momentum, strong fundamentals, value: reasonable, risk: elevated.
+**Bottom line:** Low technical momentum, mixed fundamentals, value: low (expensive), risk: elevated.
 
 **Key questions before any trade (standard):**
 - Is the stock forming a new tight base, or is it simply extended after news-driven gaps?
@@ -30,74 +30,60 @@ Signed file: `TSM.research.22.12.2026`
 - Can earnings convert fast enough to justify the valuation?
 
 ## 2. Company Overview and Recent Catalysts
-Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiaries, manufactures, packages, tests, and sells integrated circuits and other semiconductor devices in Taiwan, China, Europe, the Middle East, Africa, Japan, the United States, and internationally. It provides various wafer fabrication processes, such as processes to manufacture complementary metal- oxide-semiconductor (CMOS) logic, mixed-signal, radio frequency, embedded memory, bipolar CMOS mixed-signal, and others.
+—
 
 **Recent headlines (potential catalysts):**
 
 | Headline | Source | Date |
 |---|---|---|
-| Samsung and TSMC Just Shared Great News for This Top Semiconductor Stock | Motley Fool | 2026-12-22 |
-| GlobalFoundries Is Up 13% in 2026 but Has Lost More Than Half Its Value Since May. Time to Buy? | TIKR | 2026-12-21 |
-| A $6.1 Billion Fund Bought These 3 Stocks Last Quarter | TIKR | 2026-12-21 |
-| Applied Materials Stock's $9 Billion China Risk | Trefis | 2026-12-21 |
+| Michael Burry Ditched His NVIDIA Calls in Less Than a Week. Today It’s Sliding 4% as Congress Sends China Chip Curbs to Trump | 24/7 Wall St. | 2026-12-22 |
+| Tech Earnings Are “Projected to Be Up About 58%,” Versus 34% for the S&P 500. Nvidia Has to Carry It | TIKR | 2026-12-22 |
+| ‘The Next Big Wave of AI Chips,’ Says Morningstar’s Dave Sekera About Broadcom. The Stock Just Fell 4% as China Chip Curbs Hit Semiconductors | 24/7 Wall St. | 2026-12-22 |
+| TSMC vs. Broadcom stock setup analysis heading into 2027 | Investing.com | 2026-12-22 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $358.04; 52w high $484.29 (-26.07%); 52w low $285.81 (+25.27%) |
-| Trend | -10.43% vs SMA200, -5.90% vs SMA50, +2.84% vs SMA20 |
-| Momentum | RSI(14) 50.6 (neutral) |
-| Volatility | ATR(14) 16.40 (~4.6% of price); beta 1.24 |
-| Setup perspective | -26.07% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $345.09; 52w high $484.29 (-28.74%); 52w low $290.09 (+18.96%) |
+| Trend | -13.67% vs SMA200, -8.83% vs SMA50, -0.63% vs SMA20 |
+| Momentum | RSI(14) 46.4 (neutral) |
+| Volatility | ATR(14) 16.42 (~4.8% of price); beta — |
+| Setup perspective | -28.74% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +10.8% |
-| Month | +2.0% |
-| Quarter | -20.5% |
-| Half Y | -17.5% |
-| 1Y | +27.2% |
-| YTD | +13.3% |
+| Week | +8.7% |
+| Month | +8.6% |
+| Quarter | -22.5% |
+| Half Y | -21.3% |
+| 1Y | +20.7% |
+| YTD | +9.2% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
 |---|---|---|
-| Next earnings | 2027-01-14 | Next scheduled report (Yahoo estimate) |
-| Revenue (ttm) | $4.94T | Revenue growth 50.90% y/y |
-| Profitability | Gross 65.85%, operating 57.96%, net 51.12% | ROA 20.58%, ROE 41.86% |
-| Balance sheet | Cash $4.02T, debt $1.07T | Current ratio 2.58, debt/equity 15.19 |
-| Valuation | P/E 23.34, forward P/E 15.28, P/S 0.38, P/B 68.77 | EV/Sales 2.42, EV/EBITDA 3.32 |
-| Growth expectations | Earnings growth 68.70%, EPS q/q 68.70% | Analyst mean target $592.09 (20 analysts) |
+| Next earnings | — | Next scheduled report (Yahoo estimate) |
+| Revenue (ttm) | — | Revenue growth — y/y |
+| Profitability | Gross —, operating —, net — | ROA —, ROE — |
+| Balance sheet | Cash —, debt — | Current ratio —, debt/equity — |
+| Valuation | P/E —, forward P/E —, P/S —, P/B — | EV/Sales —, EV/EBITDA — |
+| Growth expectations | Earnings growth —, EPS q/q — | Analyst mean target $— (— analysts) |
 
 ## 5. Institutional Investors and Ownership
 | Metric | Value |
 |---|---|
-| Institutional ownership | 15.43% |
-| Insider ownership | 0.02% |
-| Short float | 0.67% |
-| Short ratio (days to cover) | 1.7 |
-
-**Top institutional holders:**
-
-| Holder | Shares | % Out | Reported |
-|---|---|---|---|
-| FMR, LLC | 65,370,233 | 1.26% | 2026-09-30 |
-| Capital World Investors | 33,796,063 | 0.65% | 2026-09-30 |
-| Sanders Capital, LLC | 24,455,974 | 0.47% | 2026-09-30 |
-| Blackrock Inc. | 19,522,629 | 0.38% | 2026-09-30 |
-| Fisher Asset Management, LLC | 18,932,587 | 0.37% | 2026-09-30 |
-| JPMORGAN CHASE & CO | 17,728,466 | 0.34% | 2026-09-30 |
-| Van Eck Associates Corporation | 17,214,174 | 0.33% | 2026-09-30 |
-| Bank of America Corporation | 16,736,278 | 0.32% | 2026-09-30 |
-| Morgan Stanley | 16,194,256 | 0.31% | 2026-09-30 |
-| Price (T.Rowe) Associates Inc | 12,370,378 | 0.24% | 2026-09-30 |
+| Institutional ownership | — |
+| Insider ownership | — |
+| Short float | — |
+| Short ratio (days to cover) | — |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 1.24, ATR 4.6% of price, short float 0.67%. Size positions accordingly.
+- **Valuation risk:** Forward P/E —, EV/Sales —. Multiple compression is the main downside if growth disappoints.
+- **Volatility risk:** Beta —, ATR 4.8% of price, short float —. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
-- **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
+- **Macro/sector risk:** broad sector sentiment, interest rates, and policy headlines can move the whole group regardless of company-specific execution.
 
 ### Setup checklist for your journal
 | Question | Pass condition |
@@ -111,36 +97,27 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $358.04 | EV/Sales | 2.42 |
-| Market cap | $1.86T | EV/EBITDA | 3.32 |
-| Beta | 1.24 | Gross margin | 65.85% |
-| RSI(14) | 50.6 | Operating margin | 57.96% |
-| ATR(14) | 16.40 | Profit margin | 51.12% |
-| SMA20 dist | +2.84% | ROA | 20.58% |
-| SMA50 dist | -5.90% | ROE | 41.86% |
-| SMA200 dist | -10.43% | Revenue (ttm) | $4.94T |
-| 52W high | $484.29 | Revenue growth y/y | 50.90% |
-| 52W low | $285.81 | Inst. ownership | 15.43% |
-| P/E (ttm) | 23.34 | Insider ownership | 0.02% |
-| Forward P/E | 15.28 | Short float | 0.67% |
-| PEG (trailing) | — | Avg volume | 14,273,879 |
-| P/S | 0.38 | Employees | 76,907 |
-| P/B | 68.77 | Analyst rec (1=buy..5=sell) | 1.4 |
+| Price | $345.09 | EV/Sales | — |
+| Market cap | — | EV/EBITDA | — |
+| Beta | — | Gross margin | — |
+| RSI(14) | 46.4 | Operating margin | — |
+| ATR(14) | 16.42 | Profit margin | — |
+| SMA20 dist | -0.63% | ROA | — |
+| SMA50 dist | -8.83% | ROE | — |
+| SMA200 dist | -13.67% | Revenue (ttm) | — |
+| 52W high | $484.29 | Revenue growth y/y | — |
+| 52W low | $290.09 | Inst. ownership | — |
+| P/E (ttm) | — | Insider ownership | — |
+| Forward P/E | — | Short float | — |
+| PEG (trailing) | — | Avg volume | 0 |
+| P/S | — | Employees | 0 |
+| P/B | — | Analyst rec (1=buy..5=sell) | — |
 
 ## 8. Analyst Actions
-| Date | Action | Firm | Rating change |
-|---|---|---|---|
-| 2026-11-04 | main | Bernstein | Outperform → Outperform |
-| 2026-10-16 | main | Barclays | Overweight → Overweight |
-| 2026-10-16 | main | DA Davidson | Buy → Buy |
-| 2026-10-15 | main | Needham | Buy → Buy |
-| 2026-10-06 | main | Barclays | Overweight → Overweight |
-| 2026-09-02 | init | Stifel | — → Buy |
-| 2026-08-11 | main | Bernstein | Outperform → Outperform |
-| 2026-07-27 | main | Needham | Buy → Buy |
+_No recent analyst actions available from Yahoo._
 
 ## 9. Conclusion
-TSM: Low momentum / strong fundamentals / reasonable value / elevated risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
+TSM: Low momentum / mixed fundamentals / low (expensive) value / elevated risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
 
 ## Sources
 | Source | URL | Used for |

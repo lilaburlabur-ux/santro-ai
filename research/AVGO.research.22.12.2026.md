@@ -1,27 +1,27 @@
 # AVGO Research Report
-**Broadcom Inc.** — Technical + Fundamental Analysis, Data Snapshot, Institutional Investors
+**Broadcom** — Technical + Fundamental Analysis, Data Snapshot, Institutional Investors
 Signed file: `AVGO.research.22.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $399.79 (2026-12-22, ~15-min delayed) |
-| Market cap | $1.91T |
-| Sector / Industry | Technology / Semiconductors |
+| Current price | $387.53 (2026-12-22, ~15-min delayed) |
+| Market cap | — |
+| Sector / Industry | — / — |
 | Main theme | Semiconductors — see catalysts below |
-| Current stance | Moderate technical momentum, strong fundamentals, value: reasonable, risk: elevated. |
+| Current stance | Moderate technical momentum, mixed fundamentals, value: low (expensive), risk: elevated. |
 
 > Research journal, not financial advice. For education and decision journaling only — not a recommendation to buy, hold, or sell. Public Yahoo Finance data retrieved 2026-12-22.
 
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Moderate | 1Y +22.32%; price +8.88% vs SMA200. |
-| Fresh setup quality | Moderate / wait | -16.55% from 52w high; no clean fresh pivot by default. |
-| Fundamental quality | Strong | Profit margin 42.68%, revenue growth 96.70%. |
-| Value attractiveness | Reasonable | Forward P/E 13.03, EV/Sales 18.22. |
-| Risk level | Elevated | Beta 1.50, ATR 4.6% of price, short float 1.29%. |
+| Technical momentum | Moderate | 1Y +14.92%; price +5.47% vs SMA200. |
+| Fresh setup quality | Moderate / wait | -19.10% from 52w high; no clean fresh pivot by default. |
+| Fundamental quality | Mixed | Profit margin —, revenue growth —. |
+| Value attractiveness | Low (expensive) | Forward P/E —, EV/Sales —. |
+| Risk level | Elevated | Beta —, ATR 4.8% of price, short float —. |
 
-**Bottom line:** Moderate technical momentum, strong fundamentals, value: reasonable, risk: elevated.
+**Bottom line:** Moderate technical momentum, mixed fundamentals, value: low (expensive), risk: elevated.
 
 **Key questions before any trade (standard):**
 - Is the stock forming a new tight base, or is it simply extended after news-driven gaps?
@@ -30,73 +30,59 @@ Signed file: `AVGO.research.22.12.2026`
 - Can earnings convert fast enough to justify the valuation?
 
 ## 2. Company Overview and Recent Catalysts
-Broadcom Inc. designs, develops, and supplies various semiconductor devices and infrastructure software solutions internationally. It operates through Semiconductor Solutions and Infrastructure Software segments.
+—
 
 **Recent headlines (potential catalysts):**
 
 | Headline | Source | Date |
 |---|---|---|
-| Oracle stock rises on AI trade optimism, US government data initiative | Yahoo Finance | 2026-12-21 |
-| Broadcom stock wavers after report reveals deeper financial ties to OpenAI | Yahoo Finance | 2026-12-21 |
-| Broadcom To Lead The Next Big Wave Of AI Chips After Nvidia, Says Morningstar — Here Are 4 Other Stock Picks For 2027 | Stocktwits | 2026-12-22 |
-| Is KLA (KLAC) Still Undervalued On Its New Board Appointment? | Simply Wall St. | 2026-12-21 |
+| Nvidia stock sinks as S&P cuts chip giant's credit rating | Yahoo Finance | 2026-12-22 |
+| Credo Stock's 70% Slide Masks a Bigger AI Story | GuruFocus.com | 2026-12-22 |
+| Why AMD’s Cash Flow Dropped While Sales Surged | Trefis | 2026-12-22 |
+| Wall St retreats on chip-export curbs, Nvidia extends losses on S&P move | Reuters | 2026-12-22 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $399.79; 52w high $479.05 (-16.55%); 52w low $290.99 (+37.39%) |
-| Trend | +8.88% vs SMA200, +19.36% vs SMA50, +18.73% vs SMA20 |
-| Momentum | RSI(14) 69.5 (neutral) |
-| Volatility | ATR(14) 18.46 (~4.6% of price); beta 1.50 |
-| Setup perspective | -16.55% from 52w high; no clean fresh pivot by default. |
+| Price vs 52-week range | Close $387.53; 52w high $479.05 (-19.10%); 52w low $290.99 (+33.17%) |
+| Trend | +5.47% vs SMA200, +15.47% vs SMA50, +13.83% vs SMA20 |
+| Momentum | RSI(14) 63.9 (neutral) |
+| Volatility | ATR(14) 18.65 (~4.8% of price); beta — |
+| Setup perspective | -19.10% from 52w high; no clean fresh pivot by default. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +15.1% |
-| Month | +15.5% |
-| Quarter | +9.9% |
-| Half Y | +5.6% |
-| 1Y | +22.3% |
-| YTD | +15.9% |
+| Week | +10.9% |
+| Month | +27.5% |
+| Quarter | +9.4% |
+| Half Y | +1.8% |
+| 1Y | +14.9% |
+| YTD | +12.3% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
 |---|---|---|
-| Next earnings | 2027-03-03 | Next scheduled report (Yahoo estimate) |
-| Revenue (ttm) | $106.53B | Revenue growth 96.70% y/y |
-| Profitability | Gross 74.15%, operating 51.74%, net 42.68% | ROA 18.41%, ROE 46.92% |
-| Balance sheet | Cash $29.61B, debt $58.38B | Current ratio 2.94, debt/equity 51.90 |
-| Valuation | P/E 42.71, forward P/E 13.03, P/S 17.95, P/B 16.98 | EV/Sales 18.22, EV/EBITDA 30.39 |
-| Growth expectations | Earnings growth 84.50%, EPS q/q 84.50% | Analyst mean target $502.07 (47 analysts) |
+| Next earnings | — | Next scheduled report (Yahoo estimate) |
+| Revenue (ttm) | — | Revenue growth — y/y |
+| Profitability | Gross —, operating —, net — | ROA —, ROE — |
+| Balance sheet | Cash —, debt — | Current ratio —, debt/equity — |
+| Valuation | P/E —, forward P/E —, P/S —, P/B — | EV/Sales —, EV/EBITDA — |
+| Growth expectations | Earnings growth —, EPS q/q — | Analyst mean target $— (— analysts) |
 
 ## 5. Institutional Investors and Ownership
 | Metric | Value |
 |---|---|
-| Institutional ownership | 79.56% |
-| Insider ownership | 1.96% |
-| Short float | 1.29% |
-| Short ratio (days to cover) | 1.9 |
-
-**Top institutional holders:**
-
-| Holder | Shares | % Out | Reported |
-|---|---|---|---|
-| Blackrock Inc. | 395,562,035 | 8.27% | 2026-09-30 |
-| Vanguard Capital Management LLC | 311,341,423 | 6.51% | 2026-09-30 |
-| State Street Corporation | 201,032,203 | 4.20% | 2026-09-30 |
-| Vanguard Portfolio Management LLC | 137,710,758 | 2.88% | 2026-09-30 |
-| FMR, LLC | 127,431,404 | 2.66% | 2026-09-30 |
-| Capital World Investors | 123,450,454 | 2.58% | 2026-09-30 |
-| Geode Capital Management, LLC | 117,945,558 | 2.47% | 2026-09-30 |
-| Capital Research Global Investors | 108,706,484 | 2.27% | 2026-09-30 |
-| JPMORGAN CHASE & CO | 95,098,627 | 1.99% | 2026-09-30 |
-| Capital International Investors | 82,221,573 | 1.72% | 2026-09-30 |
+| Institutional ownership | — |
+| Insider ownership | — |
+| Short float | — |
+| Short ratio (days to cover) | — |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 1.50, ATR 4.6% of price, short float 1.29%. Size positions accordingly.
-- **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
+- **Valuation risk:** Forward P/E —, EV/Sales —. Multiple compression is the main downside if growth disappoints.
+- **Volatility risk:** Beta —, ATR 4.8% of price, short float —. Size positions accordingly.
+- **Macro/sector risk:** broad sector sentiment, interest rates, and policy headlines can move the whole group regardless of company-specific execution.
 
 ### Setup checklist for your journal
 | Question | Pass condition |
@@ -110,36 +96,27 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $399.79 | EV/Sales | 18.22 |
-| Market cap | $1.91T | EV/EBITDA | 30.39 |
-| Beta | 1.50 | Gross margin | 74.15% |
-| RSI(14) | 69.5 | Operating margin | 51.74% |
-| ATR(14) | 18.46 | Profit margin | 42.68% |
-| SMA20 dist | +18.73% | ROA | 18.41% |
-| SMA50 dist | +19.36% | ROE | 46.92% |
-| SMA200 dist | +8.88% | Revenue (ttm) | $106.53B |
-| 52W high | $479.05 | Revenue growth y/y | 96.70% |
-| 52W low | $290.99 | Inst. ownership | 79.56% |
-| P/E (ttm) | 42.71 | Insider ownership | 1.96% |
-| Forward P/E | 13.03 | Short float | 1.29% |
-| PEG (trailing) | — | Avg volume | 28,925,177 |
-| P/S | 17.95 | Employees | 31,000 |
-| P/B | 16.98 | Analyst rec (1=buy..5=sell) | 1.3 |
+| Price | $387.53 | EV/Sales | — |
+| Market cap | — | EV/EBITDA | — |
+| Beta | — | Gross margin | — |
+| RSI(14) | 63.9 | Operating margin | — |
+| ATR(14) | 18.65 | Profit margin | — |
+| SMA20 dist | +13.83% | ROA | — |
+| SMA50 dist | +15.47% | ROE | — |
+| SMA200 dist | +5.47% | Revenue (ttm) | — |
+| 52W high | $479.05 | Revenue growth y/y | — |
+| 52W low | $290.99 | Inst. ownership | — |
+| P/E (ttm) | — | Insider ownership | — |
+| Forward P/E | — | Short float | — |
+| PEG (trailing) | — | Avg volume | 0 |
+| P/S | — | Employees | 0 |
+| P/B | — | Analyst rec (1=buy..5=sell) | — |
 
 ## 8. Analyst Actions
-| Date | Action | Firm | Rating change |
-|---|---|---|---|
-| 2026-12-02 | main | Mizuho | Outperform → Outperform |
-| 2026-11-13 | down | Rothschild & Co | Buy → Neutral |
-| 2026-10-27 | main | Rosenblatt | Buy → Buy |
-| 2026-10-27 | up | DA Davidson | Neutral → Buy |
-| 2026-10-22 | init | Tigress Financial | — → Buy |
-| 2026-09-10 | init | Piper Sandler | — → Overweight |
-| 2026-09-04 | main | Citigroup | Buy → Buy |
-| 2026-09-04 | main | DA Davidson | Neutral → Neutral |
+_No recent analyst actions available from Yahoo._
 
 ## 9. Conclusion
-AVGO: Moderate momentum / strong fundamentals / reasonable value / elevated risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
+AVGO: Moderate momentum / mixed fundamentals / low (expensive) value / elevated risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
 
 ## Sources
 | Source | URL | Used for |

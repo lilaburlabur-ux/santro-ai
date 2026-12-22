@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-22T06:35:35+00:00",
-  "as_of_local": "2026-12-22 06:35:35 UTC",
+  "as_of_utc": "2026-12-22T06:50:59+00:00",
+  "as_of_local": "2026-12-22 06:50:59 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -153,6 +153,12 @@
       "market_cap": 314648004055.0232,
       "headlines": [
         {
+          "title": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters",
+          "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-intel-wins-major-china-063206159.html",
+          "publisher": "Reuters",
+          "published": "2026-12-22T06:32:51Z"
+        },
+        {
           "title": "3 Intel ETFs That Hold It Very Differently",
           "url": "https://finance.yahoo.com/markets/stocks/articles/3-intel-etfs-hold-very-211050784.html",
           "publisher": "Simply Wall St.",
@@ -163,12 +169,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/does-intel-intc-prove-lawsuit-181057419.html",
           "publisher": "Simply Wall St.",
           "published": "2026-12-21T18:10:57Z"
-        },
-        {
-          "title": "Cathie Wood\u2019s ARK Boosted Its AMD Stake by 14% in Two Weeks. The Chip Stock Just Fell 3% Today After an 18% Weekly Surge",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-boosted-amd-175828706.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-21T17:58:28Z"
         }
       ]
     },
@@ -418,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": -5.53,
-          "price": 1178000.0,
+          "change_pct": -5.21,
+          "price": 1182000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": -3.93,
-          "price": 178300.0,
+          "change_pct": -3.61,
+          "price": 178900.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -2.21,
-          "price": 9091.0,
+          "change_pct": -1.57,
+          "price": 9150.0,
           "currency": "JPY"
         },
         {
@@ -508,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": -5.53,
-        "price": 1178000.0,
+        "change_pct": -5.21,
+        "price": 1182000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": -3.93,
-        "price": 178300.0,
+        "change_pct": -3.61,
+        "price": 178900.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -2.21,
-        "price": 9091.0,
+        "change_pct": -1.57,
+        "price": 9150.0,
         "currency": "JPY"
       },
       {
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 44836.7,
-      "change_pct": -3.38
+      "price": 44697.59,
+      "change_pct": -3.68
     },
     {
       "label": "Gold",
-      "price": 3617.2,
-      "change_pct": -0.51
+      "price": 3613.0,
+      "change_pct": -0.63
     },
     {
       "label": "Nasdaq100",

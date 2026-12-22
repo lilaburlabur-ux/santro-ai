@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-22T04:04:11+00:00",
-  "as_of_local": "2026-12-22 04:04:11 UTC",
+  "as_of_utc": "2026-12-22T04:19:13+00:00",
+  "as_of_local": "2026-12-22 04:19:13 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -97,12 +97,6 @@
       "market_cap": 904524060800.0,
       "headlines": [
         {
-          "title": "Export controls are the new hottest issue in AI: What to watch this week",
-          "url": "https://finance.yahoo.com/markets/article/export-controls-are-the-new-hottest-issue-in-ai-what-to-watch-this-week-110000347.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-20T11:00:00Z"
-        },
-        {
           "title": "Micron\u2019s Phone and PC Unit Grew Just 3% and Missed Estimates by 5%. Consumers Are Pushing Back on Memory Prices",
           "url": "https://finance.yahoo.com/markets/stocks/articles/micron-phone-pc-unit-grew-005023312.html",
           "publisher": "TIKR",
@@ -113,6 +107,12 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-memory-stocks-starting-look-003631634.html",
           "publisher": "TIKR",
           "published": "2026-12-22T00:36:31Z"
+        },
+        {
+          "title": "Chips\u2019 Best Two Days Since 2002 Look Like a Dot-Com Bear Market Rally, per BTIG. Micron\u2019s Bounce May Not Hold",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/chips-best-two-days-since-003627675.html",
+          "publisher": "TIKR",
+          "published": "2026-12-22T00:36:27Z"
         }
       ]
     },
@@ -125,6 +125,12 @@
       "market_cap": 835708814471.3074,
       "headlines": [
         {
+          "title": "Explainer-How a new US bill aims to limit chip access for China's AI giants",
+          "url": "https://finance.yahoo.com/technology/ai/articles/explainer-us-bill-aims-limit-103143870.html",
+          "publisher": "Reuters",
+          "published": "2026-12-22T04:12:11Z"
+        },
+        {
           "title": "Wall Street and oil gain as investors eye AI, inflation risks",
           "url": "https://finance.yahoo.com/markets/world-indices/articles/shares-rise-asia-inflation-nvidia-005107009.html",
           "publisher": "Reuters",
@@ -135,12 +141,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/28-30-chip-stocks-now-193201581.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-21T19:32:01Z"
-        },
-        {
-          "title": "OpenAI Unveils GPT-Ada as AI Access Battle With Anthropic Intensifies",
-          "url": "https://finance.yahoo.com/technology/ai/articles/openai-unveils-gpt-ada-ai-193008056.html",
-          "publisher": "Benzinga Private Markets",
-          "published": "2026-12-21T19:30:08Z"
         }
       ]
     },
@@ -418,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": -4.73,
-          "price": 1188000.0,
+          "change_pct": -4.89,
+          "price": 1186000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": -2.96,
-          "price": 180100.0,
+          "change_pct": -3.02,
+          "price": 180000.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 0.76,
-          "price": 9367.0,
+          "change_pct": -0.05,
+          "price": 9291.0,
           "currency": "JPY"
         },
         {
@@ -472,8 +472,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": -1.17,
-          "price": 296.0,
+          "change_pct": -1.5,
+          "price": 295.0,
           "currency": "TWD"
         },
         {
@@ -481,8 +481,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": 1.93,
-          "price": 105.5,
+          "change_pct": 1.45,
+          "price": 105.0,
           "currency": "TWD"
         }
       ]
@@ -508,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": -4.73,
-        "price": 1188000.0,
+        "change_pct": -4.89,
+        "price": 1186000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": -2.96,
-        "price": 180100.0,
+        "change_pct": -3.02,
+        "price": 180000.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 0.76,
-        "price": 9367.0,
+        "change_pct": -0.05,
+        "price": 9291.0,
         "currency": "JPY"
       },
       {
@@ -562,8 +562,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": -1.17,
-        "price": 296.0,
+        "change_pct": -1.5,
+        "price": 295.0,
         "currency": "TWD"
       },
       {
@@ -571,8 +571,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": 1.93,
-        "price": 105.5,
+        "change_pct": 1.45,
+        "price": 105.0,
         "currency": "TWD"
       }
     ]
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 45730.24,
-      "change_pct": -1.46
+      "price": 45759.25,
+      "change_pct": -1.39
     },
     {
       "label": "Gold",
-      "price": 3628.7,
-      "change_pct": -1.34
+      "price": 3624.5,
+      "change_pct": -1.45
     },
     {
       "label": "Nasdaq100",

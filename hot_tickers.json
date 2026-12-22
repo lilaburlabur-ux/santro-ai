@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-22T00:18:14+00:00",
+  "as_of": "2026-12-22T00:33:45+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -11,8 +11,8 @@
    "rank": 1,
    "ticker": "VST",
    "company": "Vistra Corp",
-   "move_pct": 6.33,
-   "price": 148.71,
+   "move_pct": 6.32,
+   "price": 148.7,
    "volume": 8872846,
    "volume_vs_avg": "~2x",
    "heat_score": 46,
@@ -27,8 +27,8 @@
    "rank": 2,
    "ticker": "NET",
    "company": "Cloudflare Inc",
-   "move_pct": 6.07,
-   "price": 397.56,
+   "move_pct": 6.08,
+   "price": 397.63,
    "volume": 4446810,
    "volume_vs_avg": "~0.8x",
    "heat_score": 40,

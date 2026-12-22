@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-22T04:39:31+00:00",
-  "as_of_local": "2026-12-22 04:39:31 UTC",
+  "as_of_utc": "2026-12-22T04:54:36+00:00",
+  "as_of_local": "2026-12-22 04:54:36 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AVAV"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -71,6 +69,12 @@
       "market_cap": 1856964835089.7666,
       "headlines": [
         {
+          "title": "Asian stocks fall as chipmakers retreat after U.S. export-control vote",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-fall-chipmakers-retreat-044221495.html",
+          "publisher": "Investing.com",
+          "published": "2026-12-22T04:42:21Z"
+        },
+        {
           "title": "3 Unstoppable Semiconductor Stocks to Buy Hand Over Fist for 2027",
           "url": "https://finance.yahoo.com/technology/articles/3-unstoppable-semiconductor-stocks-buy-032002539.html",
           "publisher": "Motley Fool",
@@ -81,12 +85,6 @@
           "url": "https://finance.yahoo.com/technology/articles/samsung-tsmc-just-shared-great-002002596.html",
           "publisher": "Motley Fool",
           "published": "2026-12-22T00:20:02Z"
-        },
-        {
-          "title": "GlobalFoundries Is Up 13% in 2026 but Has Lost More Than Half Its Value Since May. Time to Buy?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/globalfoundries-13-2026-lost-more-195103552.html",
-          "publisher": "TIKR",
-          "published": "2026-12-21T19:51:03Z"
         }
       ]
     },
@@ -315,6 +313,34 @@
       ]
     },
     {
+      "symbol": "AVAV",
+      "name": "AeroVironment",
+      "price": 143.27,
+      "previous_close": 137.33,
+      "change_pct": 4.33,
+      "market_cap": 7280650520.146591,
+      "headlines": [
+        {
+          "title": "Top Stock Picks for Week of December 21, 2026",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/top-stock-picks-week-december-221400471.html",
+          "publisher": "Zacks",
+          "published": "2026-12-21T22:14:00Z"
+        },
+        {
+          "title": "Ondas Jumps 11% as Oppenheimer Calls the Army\u2019s DZYNE Counter-Drone Pick a \u2018Massive Win,\u2019 Putting It on Track to Snap a Three-Month Losing Streak",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ondas-jumps-11-oppenheimer-calls-190250602.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-21T19:02:50Z"
+        },
+        {
+          "title": "Ondas Soars 11% as Oppenheimer Calls $500 Million Army Counter-Drone Deal a \u201cMassive Win\u201d",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ondas-soars-11-oppenheimer-calls-175932729.html",
+          "publisher": "TIKR",
+          "published": "2026-12-21T17:59:32Z"
+        }
+      ]
+    },
+    {
       "symbol": "SYNA",
       "name": "Synaptics",
       "price": 117.71,
@@ -392,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": -5.37,
-          "price": 1180000.0,
+          "change_pct": -5.21,
+          "price": 1182000.0,
           "currency": "KRW"
         },
         {
@@ -401,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": -3.61,
-          "price": 178900.0,
+          "change_pct": -3.56,
+          "price": 179000.0,
           "currency": "KRW"
         },
         {
@@ -410,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -1.16,
-          "price": 9188.0,
+          "change_pct": -1.15,
+          "price": 9189.0,
           "currency": "JPY"
         },
         {
@@ -446,8 +472,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": -3.51,
-          "price": 289.0,
+          "change_pct": -3.17,
+          "price": 290.0,
           "currency": "TWD"
         },
         {
@@ -455,8 +481,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": 0.0,
-          "price": 103.5,
+          "change_pct": 0.48,
+          "price": 104.0,
           "currency": "TWD"
         }
       ]
@@ -482,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": -5.37,
-        "price": 1180000.0,
+        "change_pct": -5.21,
+        "price": 1182000.0,
         "currency": "KRW"
       },
       {
@@ -491,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": -3.61,
-        "price": 178900.0,
+        "change_pct": -3.56,
+        "price": 179000.0,
         "currency": "KRW"
       },
       {
@@ -500,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -1.16,
-        "price": 9188.0,
+        "change_pct": -1.15,
+        "price": 9189.0,
         "currency": "JPY"
       },
       {
@@ -536,8 +562,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": -3.51,
-        "price": 289.0,
+        "change_pct": -3.17,
+        "price": 290.0,
         "currency": "TWD"
       },
       {
@@ -545,8 +571,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": 0.0,
-        "price": 103.5,
+        "change_pct": 0.48,
+        "price": 104.0,
         "currency": "TWD"
       }
     ]
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 45580.65,
-      "change_pct": -1.78
+      "price": 45603.45,
+      "change_pct": -1.73
     },
     {
       "label": "Gold",
-      "price": 3616.7,
-      "change_pct": -1.66
+      "price": 3615.8,
+      "change_pct": -1.69
     },
     {
       "label": "Nasdaq100",

@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-22T06:00:10+00:00",
-  "as_of_local": "2026-12-22 06:00:10 UTC",
+  "as_of_utc": "2026-12-22T06:15:14+00:00",
+  "as_of_local": "2026-12-22 06:15:14 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "QCOM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -47,16 +49,16 @@
           "published": "2026-12-21T14:37:18Z"
         },
         {
-          "title": "Broadcom stock wavers after report reveals deeper financial ties to OpenAI",
-          "url": "https://finance.yahoo.com/markets/stocks/article/broadcom-stock-wavers-after-report-reveals-deeper-financial-ties-to-openai-140544391.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-21T14:05:44Z"
-        },
-        {
           "title": "Broadcom To Lead The Next Big Wave Of AI Chips After Nvidia, Says Morningstar \u2014 Here Are 4 Other Stock Picks For 2027",
           "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-lead-next-big-wave-021543292.html",
           "publisher": "Stocktwits",
           "published": "2026-12-22T02:15:43Z"
+        },
+        {
+          "title": "Is KLA (KLAC) Still Undervalued On Its New Board Appointment?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/kla-klac-still-undervalued-board-220627776.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-21T22:06:27Z"
         }
       ]
     },
@@ -197,34 +199,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/openai-faces-harsher-demands-lenders-070322930.html",
           "publisher": "TIKR",
           "published": "2026-12-21T07:03:22Z"
-        }
-      ]
-    },
-    {
-      "symbol": "QCOM",
-      "name": "Qualcomm",
-      "price": 165.15,
-      "previous_close": 168.85,
-      "change_pct": -2.19,
-      "market_cap": 176710493469.23828,
-      "headlines": [
-        {
-          "title": "2 Tech Stocks to Buy in December and Hold for 10 Years",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/2-tech-stocks-buy-december-204718817.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-21T20:47:18Z"
-        },
-        {
-          "title": "28 of 30 Chip Stocks Are Now Beating Nvidia",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/28-30-chip-stocks-now-193201581.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-21T19:32:01Z"
-        },
-        {
-          "title": "Memory Prices Caused \u201cDemand Destruction on the Consumer Side.\u201d Micron\u2019s Pricing Power Just Hit Its First Wall",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/memory-prices-caused-demand-destruction-135028897.html",
-          "publisher": "TIKR",
-          "published": "2026-12-21T13:50:28Z"
         }
       ]
     },
@@ -418,8 +392,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": -5.77,
-          "price": 1175000.0,
+          "change_pct": -5.69,
+          "price": 1176000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +401,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": -3.93,
-          "price": 178300.0,
+          "change_pct": -3.77,
+          "price": 178600.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +410,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -1.13,
-          "price": 9191.0,
+          "change_pct": -1.09,
+          "price": 9195.0,
           "currency": "JPY"
         },
         {
@@ -508,8 +482,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": -5.77,
-        "price": 1175000.0,
+        "change_pct": -5.69,
+        "price": 1176000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +491,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": -3.93,
-        "price": 178300.0,
+        "change_pct": -3.77,
+        "price": 178600.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +500,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -1.13,
-        "price": 9191.0,
+        "change_pct": -1.09,
+        "price": 9195.0,
         "currency": "JPY"
       },
       {
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 44752.76,
-      "change_pct": -3.56
+      "price": 44817.93,
+      "change_pct": -3.42
     },
     {
       "label": "Gold",
-      "price": 3620.6,
-      "change_pct": -0.42
+      "price": 3624.2,
+      "change_pct": -0.32
     },
     {
       "label": "Nasdaq100",

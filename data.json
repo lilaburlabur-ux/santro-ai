@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-22T22:57:24+00:00",
-  "as_of_local": "2026-12-22 22:57:24 UTC",
+  "as_of_utc": "2026-12-22T23:02:30+00:00",
+  "as_of_local": "2026-12-22 23:02:30 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -69,6 +69,12 @@
       "market_cap": 1800172892494.0286,
       "headlines": [
         {
+          "title": "TSMC (TSM) Suffers a Larger Drop Than the General Market: Key Insights",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-tsm-suffers-larger-drop-214505461.html",
+          "publisher": "Zacks",
+          "published": "2026-12-22T21:45:05Z"
+        },
+        {
           "title": "China Is 9% of TSMC's Sales. Its Forecast Is the Bigger Test",
           "url": "https://finance.yahoo.com/markets/stocks/articles/china-9-tsmcs-sales-forecast-201235106.html",
           "publisher": "GuruFocus.com",
@@ -79,12 +85,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-ditched-nvidia-calls-165445461.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-22T16:54:45Z"
-        },
-        {
-          "title": "Tech Earnings Are \u201cProjected to Be Up About 58%,\u201d Versus 34% for the S&P 500. Nvidia Has to Carry It",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/tech-earnings-projected-58-versus-163732248.html",
-          "publisher": "TIKR",
-          "published": "2026-12-22T16:37:32Z"
         }
       ]
     },
@@ -137,10 +137,10 @@
           "published": "2026-12-22T22:40:02Z"
         },
         {
-          "title": "Wall Street weighs the fallout from new AI chip restrictions",
-          "url": "https://finance.yahoo.com/video/wall-street-weighs-the-fallout-from-new-ai-chip-restrictions-211934313.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-22T21:19:34Z"
+          "title": "Advanced Micro Devices (AMD) Suffers a Larger Drop Than the General Market: Key Insights",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-suffers-214502324.html",
+          "publisher": "Zacks",
+          "published": "2026-12-22T21:45:02Z"
         }
       ]
     },
@@ -153,6 +153,12 @@
       "market_cap": 302264044322.9675,
       "headlines": [
         {
+          "title": "Intel (INTC) Declines More Than Market: Some Information for Investors",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-declines-more-market-214504194.html",
+          "publisher": "Zacks",
+          "published": "2026-12-22T21:45:04Z"
+        },
+        {
           "title": "Nvidia stock sinks 4% as S&P cuts chip giant's credit rating",
           "url": "https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html",
           "publisher": "Yahoo Finance",
@@ -163,12 +169,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/put-5-000-intel-stock-204402542.html",
           "publisher": "Motley Fool",
           "published": "2026-12-22T20:44:02Z"
-        },
-        {
-          "title": "Intel Eyes $22 Billion AI Chip Opportunity as Nvidia Stumbles",
-          "url": "https://finance.yahoo.com/technology/ai/articles/intel-eyes-22-billion-ai-201912629.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-22T20:19:12Z"
         }
       ]
     },
@@ -209,6 +209,12 @@
       "market_cap": 173115292816.1621,
       "headlines": [
         {
+          "title": "Qualcomm (QCOM) Suffers a Larger Drop Than the General Market: Key Insights",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-qcom-suffers-larger-drop-214505489.html",
+          "publisher": "Zacks",
+          "published": "2026-12-22T21:45:05Z"
+        },
+        {
           "title": "QUALCOMM (QCOM) Shares Dropped, So What Is Driving Attention Now?",
           "url": "https://finance.yahoo.com/technology/ai/articles/qualcomm-qcom-shares-dropped-driving-211113038.html",
           "publisher": "Simply Wall St.",
@@ -219,12 +225,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/why-amd-cash-flow-dropped-185427491.html",
           "publisher": "Trefis",
           "published": "2026-12-22T18:54:27Z"
-        },
-        {
-          "title": "Marvell Slides More Than 9% After Congress Passes Chip Export-Control Bill. FTXL Had 3.6% in the Stock",
-          "url": "https://finance.yahoo.com/technology/ai/articles/marvell-slides-more-9-congress-180330830.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-22T18:03:30Z"
         }
       ]
     },
@@ -481,8 +481,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": 0.48,
-          "price": 104.0,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "TWD"
         }
       ]
@@ -571,8 +571,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": 0.48,
-        "price": 104.0,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "TWD"
       }
     ]
@@ -585,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 48777.28,
-      "change_pct": 8.43
+      "price": 48532.69,
+      "change_pct": 7.89
     },
     {
       "label": "Gold",

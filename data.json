@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-22T00:28:17+00:00",
-  "as_of_local": "2026-12-22 00:28:17 UTC",
+  "as_of_utc": "2026-12-22T00:33:06+00:00",
+  "as_of_local": "2026-12-22 00:33:06 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -69,6 +69,12 @@
       "market_cap": 1856964835089.7666,
       "headlines": [
         {
+          "title": "Samsung and TSMC Just Shared Great News for This Top Semiconductor Stock",
+          "url": "https://finance.yahoo.com/technology/articles/samsung-tsmc-just-shared-great-002002596.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-22T00:20:02Z"
+        },
+        {
           "title": "GlobalFoundries Is Up 13% in 2026 but Has Lost More Than Half Its Value Since May. Time to Buy?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/globalfoundries-13-2026-lost-more-195103552.html",
           "publisher": "TIKR",
@@ -79,12 +85,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/6-1-billion-fund-bought-193625863.html",
           "publisher": "TIKR",
           "published": "2026-12-21T19:36:25Z"
-        },
-        {
-          "title": "Applied Materials Stock's $9 Billion China Risk",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-stocks-9-billion-193011241.html",
-          "publisher": "Trefis",
-          "published": "2026-12-21T19:30:11Z"
         }
       ]
     },
@@ -418,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": -1.52,
-          "price": 1228000.0,
+          "change_pct": -1.92,
+          "price": 1223000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": -0.97,
-          "price": 183800.0,
+          "change_pct": -1.56,
+          "price": 182700.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -0.86,
-          "price": 9216.0,
+          "change_pct": -0.59,
+          "price": 9241.0,
           "currency": "JPY"
         },
         {
@@ -508,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": -1.52,
-        "price": 1228000.0,
+        "change_pct": -1.92,
+        "price": 1223000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": -0.97,
-        "price": 183800.0,
+        "change_pct": -1.56,
+        "price": 182700.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -0.86,
-        "price": 9216.0,
+        "change_pct": -0.59,
+        "price": 9241.0,
         "currency": "JPY"
       },
       {
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 45003.92,
-      "change_pct": -3.02
+      "price": 45114.04,
+      "change_pct": -2.78
     },
     {
       "label": "Gold",
-      "price": 3639.5,
-      "change_pct": -1.04
+      "price": 3639.3,
+      "change_pct": -1.05
     },
     {
       "label": "Nasdaq100",

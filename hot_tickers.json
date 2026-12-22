@@ -1,43 +1,10 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-22T00:54:01+00:00",
+  "as_of": "2026-12-22T04:19:19+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
  },
- "hot_tickers": [
-  {
-   "rank": 1,
-   "ticker": "VST",
-   "company": "Vistra Corp",
-   "move_pct": 6.43,
-   "price": 148.86,
-   "volume": 8872846,
-   "volume_vs_avg": "~2x",
-   "heat_score": 46,
-   "direction": "up",
-   "why": "Amazon's nuclear deal lights up Vistra and X-Energy stocks",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/markets/stocks/article/amazons-nuclear-deal-lights-up-vistra-and-x-energy-stocks-211624283.html",
-   "published": "2026-12-21T21:16:24+00:00",
-   "sector": "Powering AI"
-  },
-  {
-   "rank": 2,
-   "ticker": "NET",
-   "company": "Cloudflare Inc",
-   "move_pct": 5.91,
-   "price": 397.0,
-   "volume": 4446810,
-   "volume_vs_avg": "~0.8x",
-   "heat_score": 40,
-   "direction": "up",
-   "why": "Cloudflare Soars 6% as Microsoft CEO Warns AI Cyber Costs Could Be a \u201cPermanent Tax\u201d",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/technology/ai/articles/cloudflare-soars-6-microsoft-ceo-215035945.html",
-   "published": "2026-12-21T21:50:35+00:00",
-   "sector": "Cybersecurity"
-  }
- ]
+ "hot_tickers": []
 }

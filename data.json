@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-22T00:17:58+00:00",
-  "as_of_local": "2026-12-22 00:17:58 UTC",
+  "as_of_utc": "2026-12-22T00:23:02+00:00",
+  "as_of_local": "2026-12-22 00:23:02 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "MU"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -85,34 +87,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-stocks-9-billion-193011241.html",
           "publisher": "Trefis",
           "published": "2026-12-21T19:30:11Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "price": 800.0,
-      "previous_close": 806.37,
-      "change_pct": -0.79,
-      "market_cap": 904524060800.0,
-      "headlines": [
-        {
-          "title": "Export controls are the new hottest issue in AI: What to watch this week",
-          "url": "https://finance.yahoo.com/markets/article/export-controls-are-the-new-hottest-issue-in-ai-what-to-watch-this-week-110000347.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-20T11:00:00Z"
-        },
-        {
-          "title": "Opinion: Devices \u201cAre Going to Need More Memory,\u201d per Melius\u2019s Ben Reitzes. Micron\u2019s Consumer Slump Looks Temporary",
-          "url": "https://finance.yahoo.com/technology/articles/opinion-devices-going-more-memory-223617081.html",
-          "publisher": "TIKR",
-          "published": "2026-12-21T22:36:17Z"
-        },
-        {
-          "title": "Micron Is Moving Beyond Memory Chips Into Custom HBM. Here's Why It Matters.",
-          "url": "https://finance.yahoo.com/technology/ai/articles/micron-moving-beyond-memory-chips-220902399.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-21T22:09:02Z"
         }
       ]
     },
@@ -409,8 +383,8 @@
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": -0.79,
-          "price": 800.0,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -418,8 +392,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 1.8,
-          "price": 1247000.0,
+          "change_pct": -0.8,
+          "price": 1237000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +401,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 4.21,
-          "price": 185600.0,
+          "change_pct": -0.27,
+          "price": 185100.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +410,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 0.0,
-          "price": 9296.0,
+          "change_pct": -0.55,
+          "price": 9245.0,
           "currency": "JPY"
         },
         {
@@ -499,8 +473,8 @@
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": -0.79,
-        "price": 800.0,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -508,8 +482,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 1.8,
-        "price": 1247000.0,
+        "change_pct": -0.8,
+        "price": 1237000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +491,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 4.21,
-        "price": 185600.0,
+        "change_pct": -0.27,
+        "price": 185100.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +500,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 0.0,
-        "price": 9296.0,
+        "change_pct": -0.55,
+        "price": 9245.0,
         "currency": "JPY"
       },
       {
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 44937.07,
-      "change_pct": -3.17
+      "price": 44939.66,
+      "change_pct": -3.16
     },
     {
       "label": "Gold",
-      "price": 3642.6,
-      "change_pct": -0.96
+      "price": 3642.2,
+      "change_pct": -0.97
     },
     {
       "label": "Nasdaq100",

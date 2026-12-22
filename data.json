@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-22T23:34:45+00:00",
-  "as_of_local": "2026-12-22 23:34:45 UTC",
+  "as_of_utc": "2026-12-22T23:39:51+00:00",
+  "as_of_local": "2026-12-22 23:39:51 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "NXPI"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -71,6 +69,12 @@
       "market_cap": 1800172892494.0286,
       "headlines": [
         {
+          "title": "Trump signals skepticism on chip export bill in WSJ interview",
+          "url": "https://finance.yahoo.com/technology/ai/articles/trump-signals-skepticism-chip-export-233142309.html",
+          "publisher": "Investing.com",
+          "published": "2026-12-22T23:31:42Z"
+        },
+        {
           "title": "TSMC (TSM) Suffers a Larger Drop Than the General Market: Key Insights",
           "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-tsm-suffers-larger-drop-214505461.html",
           "publisher": "Zacks",
@@ -81,12 +85,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/china-9-tsmcs-sales-forecast-201235106.html",
           "publisher": "GuruFocus.com",
           "published": "2026-12-22T20:12:35Z"
-        },
-        {
-          "title": "Michael Burry Ditched His NVIDIA Calls in Less Than a Week. Today It\u2019s Sliding 4% as Congress Sends China Chip Curbs to Trump",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-ditched-nvidia-calls-165445461.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-22T16:54:45Z"
         }
       ]
     },
@@ -133,16 +131,16 @@
           "published": "2026-12-22T13:55:00Z"
         },
         {
+          "title": "Trump signals skepticism on chip export bill in WSJ interview",
+          "url": "https://finance.yahoo.com/technology/ai/articles/trump-signals-skepticism-chip-export-233142309.html",
+          "publisher": "Investing.com",
+          "published": "2026-12-22T23:31:42Z"
+        },
+        {
           "title": "Analysis-New US chip bill threatens to widen tech war pain to suppliers, allies",
           "url": "https://finance.yahoo.com/news/analysis-us-chip-bill-threatens-230400247.html",
           "publisher": "Reuters",
           "published": "2026-12-22T23:04:00Z"
-        },
-        {
-          "title": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-22-224002891.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-22T22:40:02Z"
         }
       ]
     },
@@ -255,6 +253,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-stock-falls-7-china-201902182.html",
           "publisher": "GuruFocus.com",
           "published": "2026-12-22T20:19:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NXPI",
+      "name": "NXP Semiconductors",
+      "price": 265.04,
+      "previous_close": 272.35,
+      "change_pct": -2.68,
+      "market_cap": 66804126093.29309,
+      "headlines": [
+        {
+          "title": "Intel Or NVIDIA For The AI Build-Out?",
+          "url": "https://finance.yahoo.com/technology/ai/articles/intel-nvidia-ai-build-171005787.html",
+          "publisher": "Trefis",
+          "published": "2026-12-22T17:10:05Z"
+        },
+        {
+          "title": "AMD's Rising Embedded Sales: Can Strong Design Wins Fuel Growth?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/amds-rising-embedded-sales-strong-131300841.html",
+          "publisher": "Zacks",
+          "published": "2026-12-21T13:13:00Z"
+        },
+        {
+          "title": "Can STM's New Lumiere and Almae Deal Strengthen Its Market Position?",
+          "url": "https://finance.yahoo.com/technology/articles/stms-lumiere-almae-deal-strengthen-135300455.html",
+          "publisher": "Zacks",
+          "published": "2026-12-18T13:53:00Z"
         }
       ]
     },
@@ -558,14 +584,9 @@
       "change_pct": -0.42
     },
     {
-      "label": "BTC",
-      "price": 48144.88,
-      "change_pct": 7.03
-    },
-    {
       "label": "Gold",
-      "price": 3620.2,
-      "change_pct": -0.43
+      "price": 3621.7,
+      "change_pct": -0.39
     },
     {
       "label": "Nasdaq100",

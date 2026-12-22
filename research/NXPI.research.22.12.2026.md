@@ -1,27 +1,27 @@
 # NXPI Research Report
-**NXP Semiconductors** — Technical + Fundamental Analysis, Data Snapshot, Institutional Investors
+**NXP Semiconductors N.V.** — Technical + Fundamental Analysis, Data Snapshot, Institutional Investors
 Signed file: `NXPI.research.22.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $262.63 (2026-12-22, ~15-min delayed) |
-| Market cap | — |
-| Sector / Industry | — / — |
+| Current price | $262.87 (2026-12-22, ~15-min delayed) |
+| Market cap | $66.26B |
+| Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
-| Current stance | Moderate technical momentum, mixed fundamentals, value: low (expensive), risk: elevated. |
+| Current stance | Moderate technical momentum, strong fundamentals, value: reasonable, risk: elevated. |
 
 > Research journal, not financial advice. For education and decision journaling only — not a recommendation to buy, hold, or sell. Public Yahoo Finance data retrieved 2026-12-22.
 
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Moderate | 1Y +18.06%; price +5.24% vs SMA200. |
-| Fresh setup quality | Moderate / wait | -20.11% from 52w high; no clean fresh pivot by default. |
-| Fundamental quality | Mixed | Profit margin —, revenue growth —. |
-| Value attractiveness | Low (expensive) | Forward P/E —, EV/Sales —. |
-| Risk level | Elevated | Beta —, ATR 5.0% of price, short float —. |
+| Technical momentum | Moderate | 1Y +18.17%; price +5.33% vs SMA200. |
+| Fresh setup quality | Moderate / wait | -20.04% from 52w high; no clean fresh pivot by default. |
+| Fundamental quality | Strong | Profit margin 23.39%, revenue growth 19.30%. |
+| Value attractiveness | Reasonable | Forward P/E 14.33, EV/Sales 5.51. |
+| Risk level | Elevated | Beta 1.84, ATR 5.0% of price, short float 3.20%. |
 
-**Bottom line:** Moderate technical momentum, mixed fundamentals, value: low (expensive), risk: elevated.
+**Bottom line:** Moderate technical momentum, strong fundamentals, value: reasonable, risk: elevated.
 
 **Key questions before any trade (standard):**
 - Is the stock forming a new tight base, or is it simply extended after news-driven gaps?
@@ -30,7 +30,7 @@ Signed file: `NXPI.research.22.12.2026`
 - Can earnings convert fast enough to justify the valuation?
 
 ## 2. Company Overview and Recent Catalysts
-—
+NXP Semiconductors N.V. provides semiconductor products in the United States, Germany, Japan, South Korea, Taiwan, Singapore, the Netherlands, Mainland China, Hong Kong, and internationally.
 
 **Recent headlines (potential catalysts):**
 
@@ -44,45 +44,59 @@ Signed file: `NXPI.research.22.12.2026`
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $262.63; 52w high $328.75 (-20.11%); 52w low $185.18 (+41.82%) |
-| Trend | +5.24% vs SMA200, +4.18% vs SMA50, +1.66% vs SMA20 |
-| Momentum | RSI(14) 52.5 (neutral) |
-| Volatility | ATR(14) 13.08 (~5.0% of price); beta — |
-| Setup perspective | -20.11% from 52w high; no clean fresh pivot by default. |
+| Price vs 52-week range | Close $262.87; 52w high $328.75 (-20.04%); 52w low $185.18 (+41.95%) |
+| Trend | +5.33% vs SMA200, +4.28% vs SMA50, +1.74% vs SMA20 |
+| Momentum | RSI(14) 52.6 (neutral) |
+| Volatility | ATR(14) 13.08 (~5.0% of price); beta 1.84 |
+| Setup perspective | -20.04% from 52w high; no clean fresh pivot by default. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +8.7% |
-| Month | +12.1% |
-| Quarter | +12.0% |
-| Half Y | -9.9% |
-| 1Y | +18.1% |
-| YTD | +20.7% |
+| Week | +8.8% |
+| Month | +12.2% |
+| Quarter | +12.1% |
+| Half Y | -9.8% |
+| 1Y | +18.2% |
+| YTD | +20.8% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
 |---|---|---|
-| Next earnings | — | Next scheduled report (Yahoo estimate) |
-| Revenue (ttm) | — | Revenue growth — y/y |
-| Profitability | Gross —, operating —, net — | ROA —, ROE — |
-| Balance sheet | Cash —, debt — | Current ratio —, debt/equity — |
-| Valuation | P/E —, forward P/E —, P/S —, P/B — | EV/Sales —, EV/EBITDA — |
-| Growth expectations | Earnings growth —, EPS q/q — | Analyst mean target $— (— analysts) |
+| Next earnings | 2027-02-01 | Next scheduled report (Yahoo estimate) |
+| Revenue (ttm) | $13.80B | Revenue growth 19.30% y/y |
+| Profitability | Gross 56.46%, operating 33.84%, net 23.39% | ROA 10.82%, ROE 28.67% |
+| Balance sheet | Cash $3.94B, debt $10.98B | Current ratio 2.12, debt/equity 88.07 |
+| Valuation | P/E 20.58, forward P/E 14.33, P/S 4.80, P/B 5.48 | EV/Sales 5.51, EV/EBITDA 14.12 |
+| Growth expectations | Earnings growth 40.30%, EPS q/q 40.10% | Analyst mean target $301.21 (29 analysts) |
 
 ## 5. Institutional Investors and Ownership
 | Metric | Value |
 |---|---|
-| Institutional ownership | — |
-| Insider ownership | — |
-| Short float | — |
-| Short ratio (days to cover) | — |
+| Institutional ownership | 101.14% |
+| Insider ownership | 0.39% |
+| Short float | 3.20% |
+| Short ratio (days to cover) | 1.3 |
+
+**Top institutional holders:**
+
+| Holder | Shares | % Out | Reported |
+|---|---|---|---|
+| Blackrock Inc. | 24,425,833 | 9.69% | 2026-09-30 |
+| JPMORGAN CHASE & CO | 18,018,932 | 7.15% | 2026-09-30 |
+| State Street Corporation | 11,863,820 | 4.71% | 2026-09-30 |
+| Invesco Ltd. | 10,839,007 | 4.30% | 2026-09-30 |
+| FMR, LLC | 9,303,305 | 3.69% | 2026-09-30 |
+| Wellington Management Group, LLP | 8,508,260 | 3.38% | 2026-09-30 |
+| Vanguard Capital Management LLC | 8,232,990 | 3.27% | 2026-09-30 |
+| Massachusetts Financial Services Co. | 5,858,252 | 2.32% | 2026-09-30 |
+| Geode Capital Management, LLC | 5,761,974 | 2.29% | 2026-09-30 |
+| Boston Partners | 5,095,582 | 2.02% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Valuation risk:** Forward P/E —, EV/Sales —. Multiple compression is the main downside if growth disappoints.
-- **Volatility risk:** Beta —, ATR 5.0% of price, short float —. Size positions accordingly.
-- **Macro/sector risk:** broad sector sentiment, interest rates, and policy headlines can move the whole group regardless of company-specific execution.
+- **Volatility risk:** Beta 1.84, ATR 5.0% of price, short float 3.20%. Size positions accordingly.
+- **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
 ### Setup checklist for your journal
 | Question | Pass condition |
@@ -96,27 +110,36 @@ Signed file: `NXPI.research.22.12.2026`
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $262.63 | EV/Sales | — |
-| Market cap | — | EV/EBITDA | — |
-| Beta | — | Gross margin | — |
-| RSI(14) | 52.5 | Operating margin | — |
-| ATR(14) | 13.08 | Profit margin | — |
-| SMA20 dist | +1.66% | ROA | — |
-| SMA50 dist | +4.18% | ROE | — |
-| SMA200 dist | +5.24% | Revenue (ttm) | — |
-| 52W high | $328.75 | Revenue growth y/y | — |
-| 52W low | $185.18 | Inst. ownership | — |
-| P/E (ttm) | — | Insider ownership | — |
-| Forward P/E | — | Short float | — |
-| PEG (trailing) | — | Avg volume | 0 |
-| P/S | — | Employees | 0 |
-| P/B | — | Analyst rec (1=buy..5=sell) | — |
+| Price | $262.87 | EV/Sales | 5.51 |
+| Market cap | $66.26B | EV/EBITDA | 14.12 |
+| Beta | 1.84 | Gross margin | 56.46% |
+| RSI(14) | 52.6 | Operating margin | 33.84% |
+| ATR(14) | 13.08 | Profit margin | 23.39% |
+| SMA20 dist | +1.74% | ROA | 10.82% |
+| SMA50 dist | +4.28% | ROE | 28.67% |
+| SMA200 dist | +5.33% | Revenue (ttm) | $13.80B |
+| 52W high | $328.75 | Revenue growth y/y | 19.30% |
+| 52W low | $185.18 | Inst. ownership | 101.14% |
+| P/E (ttm) | 20.58 | Insider ownership | 0.39% |
+| Forward P/E | 14.33 | Short float | 3.20% |
+| PEG (trailing) | — | Avg volume | 4,734,166 |
+| P/S | 4.80 | Employees | 32,169 |
+| P/B | 5.48 | Analyst rec (1=buy..5=sell) | 1.9 |
 
 ## 8. Analyst Actions
-_No recent analyst actions available from Yahoo._
+| Date | Action | Firm | Rating change |
+|---|---|---|---|
+| 2026-10-28 | main | Jefferies | Buy → Buy |
+| 2026-10-28 | main | Citigroup | Neutral → Neutral |
+| 2026-10-28 | main | Truist Securities | Buy → Buy |
+| 2026-10-28 | main | TD Cowen | Buy → Buy |
+| 2026-10-28 | main | Stifel | Hold → Hold |
+| 2026-10-28 | main | Wells Fargo | Equal-Weight → Equal-Weight |
+| 2026-10-28 | main | Evercore ISI Group | Outperform → Outperform |
+| 2026-10-28 | main | Keybanc | Overweight → Overweight |
 
 ## 9. Conclusion
-NXPI: Moderate momentum / mixed fundamentals / low (expensive) value / elevated risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
+NXPI: Moderate momentum / strong fundamentals / reasonable value / elevated risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
 
 ## Sources
 | Source | URL | Used for |

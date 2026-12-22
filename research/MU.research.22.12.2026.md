@@ -1,27 +1,27 @@
 # MU Research Report
-**Micron Technology** — Technical + Fundamental Analysis, Data Snapshot, Institutional Investors
+**Micron Technology, Inc.** — Technical + Fundamental Analysis, Data Snapshot, Institutional Investors
 Signed file: `MU.research.22.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $765.22 (2026-12-22, ~15-min delayed) |
-| Market cap | — |
-| Sector / Industry | — / — |
+| Current price | $766.93 (2026-12-22, ~15-min delayed) |
+| Market cap | $867.14B |
+| Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
-| Current stance | High technical momentum, mixed fundamentals, value: low (expensive), risk: high. |
+| Current stance | High technical momentum, strong fundamentals, value: reasonable, risk: high. |
 
 > Research journal, not financial advice. For education and decision journaling only — not a recommendation to buy, hold, or sell. Public Yahoo Finance data retrieved 2026-12-22.
 
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | High | 1Y +188.09%; price -5.09% vs SMA200. |
-| Fresh setup quality | Poor / broken | -36.92% from 52w high — base needs to rebuild. |
-| Fundamental quality | Mixed | Profit margin —, revenue growth —. |
-| Value attractiveness | Low (expensive) | Forward P/E —, EV/Sales —. |
-| Risk level | High | Beta —, ATR 8.0% of price, short float —. |
+| Technical momentum | High | 1Y +188.74%; price -4.88% vs SMA200. |
+| Fresh setup quality | Poor / broken | -36.78% from 52w high — base needs to rebuild. |
+| Fundamental quality | Strong | Profit margin 69.31%, revenue growth 366.30%. |
+| Value attractiveness | Reasonable | Forward P/E 3.72, EV/Sales 4.55. |
+| Risk level | High | Beta 2.46, ATR 8.0% of price, short float 2.16%. |
 
-**Bottom line:** High technical momentum, mixed fundamentals, value: low (expensive), risk: high.
+**Bottom line:** High technical momentum, strong fundamentals, value: reasonable, risk: high.
 
 **Key questions before any trade (standard):**
 - Is the stock forming a new tight base, or is it simply extended after news-driven gaps?
@@ -30,7 +30,7 @@ Signed file: `MU.research.22.12.2026`
 - Can earnings convert fast enough to justify the valuation?
 
 ## 2. Company Overview and Recent Catalysts
-—
+Micron Technology, Inc. engages in the provision of semiconductor memory and storage products in the United States, Taiwan, Mainland China, other Asia Pacific countries, Japan, Europe, and internationally. It operates through Cloud Memory Business Unit, Core Data Center Business Unit, Mobile and Client Business Unit, and Automotive and Embedded Business Unit segments.
 
 **Recent headlines (potential catalysts):**
 
@@ -44,46 +44,60 @@ Signed file: `MU.research.22.12.2026`
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $765.22; 52w high $1,213.18 (-36.92%); 52w low $275.96 (+177.30%) |
-| Trend | -5.09% vs SMA200, -2.24% vs SMA50, +5.02% vs SMA20 |
-| Momentum | RSI(14) 50.6 (neutral) |
-| Volatility | ATR(14) 61.42 (~8.0% of price); beta — |
-| Setup perspective | -36.92% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $766.93; 52w high $1,213.18 (-36.78%); 52w low $275.96 (+177.92%) |
+| Trend | -4.88% vs SMA200, -2.03% vs SMA50, +5.24% vs SMA20 |
+| Momentum | RSI(14) 50.7 (neutral) |
+| Volatility | ATR(14) 61.42 (~8.0% of price); beta 2.46 |
+| Setup perspective | -36.78% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +3.0% |
-| Month | +28.7% |
-| Quarter | -28.6% |
-| Half Y | -27.0% |
-| 1Y | +188.1% |
-| YTD | +142.8% |
+| Week | +3.2% |
+| Month | +29.0% |
+| Quarter | -28.4% |
+| Half Y | -26.8% |
+| 1Y | +188.7% |
+| YTD | +143.3% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
 |---|---|---|
-| Next earnings | — | Next scheduled report (Yahoo estimate) |
-| Revenue (ttm) | — | Revenue growth — y/y |
-| Profitability | Gross —, operating —, net — | ROA —, ROE — |
-| Balance sheet | Cash —, debt — | Current ratio —, debt/equity — |
-| Valuation | P/E —, forward P/E —, P/S —, P/B — | EV/Sales —, EV/EBITDA — |
-| Growth expectations | Earnings growth —, EPS q/q — | Analyst mean target $— (— analysts) |
+| Next earnings | 2027-03-24 | Next scheduled report (Yahoo estimate) |
+| Revenue (ttm) | $183.16B | Revenue growth 366.30% y/y |
+| Profitability | Gross 84.64%, operating 79.70%, net 69.31% | ROA 51.94%, ROE 104.48% |
+| Balance sheet | Cash $74.91B, debt $4.74B | Current ratio 4.11, debt/equity 2.58 |
+| Valuation | P/E 6.92, forward P/E 3.72, P/S 4.73, P/B 4.73 | EV/Sales 4.55, EV/EBITDA 5.35 |
+| Growth expectations | Earnings growth 795.40%, EPS q/q 801.00% | Analyst mean target $1,298.69 (45 analysts) |
 
 ## 5. Institutional Investors and Ownership
 | Metric | Value |
 |---|---|
-| Institutional ownership | — |
-| Insider ownership | — |
-| Short float | — |
-| Short ratio (days to cover) | — |
+| Institutional ownership | 79.93% |
+| Insider ownership | 0.27% |
+| Short float | 2.16% |
+| Short ratio (days to cover) | 0.7 |
+
+**Top institutional holders:**
+
+| Holder | Shares | % Out | Reported |
+|---|---|---|---|
+| Blackrock Inc. | 104,845,553 | 9.27% | 2026-09-30 |
+| Vanguard Capital Management LLC | 73,927,987 | 6.53% | 2026-09-30 |
+| State Street Corporation | 51,123,227 | 4.52% | 2026-09-30 |
+| Invesco Ltd. | 36,390,906 | 3.22% | 2026-09-30 |
+| FMR, LLC | 35,494,113 | 3.14% | 2026-09-30 |
+| Geode Capital Management, LLC | 28,246,108 | 2.50% | 2026-09-30 |
+| Vanguard Portfolio Management LLC | 24,903,419 | 2.20% | 2026-09-30 |
+| JPMORGAN CHASE & CO | 22,433,202 | 1.98% | 2026-09-30 |
+| Morgan Stanley | 19,947,495 | 1.76% | 2026-09-30 |
+| Primecap Management Company | 18,621,420 | 1.65% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Valuation risk:** Forward P/E —, EV/Sales —. Multiple compression is the main downside if growth disappoints.
-- **Volatility risk:** Beta —, ATR 8.0% of price, short float —. Size positions accordingly.
+- **Volatility risk:** Beta 2.46, ATR 8.0% of price, short float 2.16%. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
-- **Macro/sector risk:** broad sector sentiment, interest rates, and policy headlines can move the whole group regardless of company-specific execution.
+- **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
 ### Setup checklist for your journal
 | Question | Pass condition |
@@ -97,27 +111,36 @@ Signed file: `MU.research.22.12.2026`
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $765.22 | EV/Sales | — |
-| Market cap | — | EV/EBITDA | — |
-| Beta | — | Gross margin | — |
-| RSI(14) | 50.6 | Operating margin | — |
-| ATR(14) | 61.42 | Profit margin | — |
-| SMA20 dist | +5.02% | ROA | — |
-| SMA50 dist | -2.24% | ROE | — |
-| SMA200 dist | -5.09% | Revenue (ttm) | — |
-| 52W high | $1,213.18 | Revenue growth y/y | — |
-| 52W low | $275.96 | Inst. ownership | — |
-| P/E (ttm) | — | Insider ownership | — |
-| Forward P/E | — | Short float | — |
-| PEG (trailing) | — | Avg volume | 0 |
-| P/S | — | Employees | 0 |
-| P/B | — | Analyst rec (1=buy..5=sell) | — |
+| Price | $766.93 | EV/Sales | 4.55 |
+| Market cap | $867.14B | EV/EBITDA | 5.35 |
+| Beta | 2.46 | Gross margin | 84.64% |
+| RSI(14) | 50.7 | Operating margin | 79.70% |
+| ATR(14) | 61.42 | Profit margin | 69.31% |
+| SMA20 dist | +5.24% | ROA | 51.94% |
+| SMA50 dist | -2.03% | ROE | 104.48% |
+| SMA200 dist | -4.88% | Revenue (ttm) | $183.16B |
+| 52W high | $1,213.18 | Revenue growth y/y | 366.30% |
+| 52W low | $275.96 | Inst. ownership | 79.93% |
+| P/E (ttm) | 6.92 | Insider ownership | 0.27% |
+| Forward P/E | 3.72 | Short float | 2.16% |
+| PEG (trailing) | — | Avg volume | 33,434,742 |
+| P/S | 4.73 | Employees | 61,000 |
+| P/B | 4.73 | Analyst rec (1=buy..5=sell) | 1.5 |
 
 ## 8. Analyst Actions
-_No recent analyst actions available from Yahoo._
+| Date | Action | Firm | Rating change |
+|---|---|---|---|
+| 2026-10-22 | main | Rosenblatt | Buy → Buy |
+| 2026-10-22 | reit | Needham | Buy → Buy |
+| 2026-10-13 | main | Rosenblatt | Buy → Buy |
+| 2026-10-07 | main | DA Davidson | Buy → Buy |
+| 2026-10-01 | main | Mizuho | Outperform → Outperform |
+| 2026-10-01 | reit | Morgan Stanley | Overweight → Overweight |
+| 2026-10-01 | reit | TD Cowen | Buy → Buy |
+| 2026-10-01 | reit | RBC Capital | Outperform → Outperform |
 
 ## 9. Conclusion
-MU: High momentum / mixed fundamentals / low (expensive) value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
+MU: High momentum / strong fundamentals / reasonable value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
 
 ## Sources
 | Source | URL | Used for |

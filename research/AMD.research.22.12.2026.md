@@ -1,27 +1,27 @@
 # AMD Research Report
-**AMD** — Technical + Fundamental Analysis, Data Snapshot, Institutional Investors
+**Advanced Micro Devices, Inc.** — Technical + Fundamental Analysis, Data Snapshot, Institutional Investors
 Signed file: `AMD.research.22.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $468.81 (2026-12-22, ~15-min delayed) |
-| Market cap | — |
-| Sector / Industry | — / — |
+| Current price | $469.39 (2026-12-22, ~15-min delayed) |
+| Market cap | $776.86B |
+| Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
-| Current stance | High technical momentum, mixed fundamentals, value: low (expensive), risk: high. |
+| Current stance | High technical momentum, strong fundamentals, value: fair-to-demanding, risk: high. |
 
 > Research journal, not financial advice. For education and decision journaling only — not a recommendation to buy, hold, or sell. Public Yahoo Finance data retrieved 2026-12-22.
 
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | High | 1Y +119.66%; price +2.98% vs SMA200. |
-| Fresh setup quality | Poor / broken | -27.81% from 52w high — base needs to rebuild. |
-| Fundamental quality | Mixed | Profit margin —, revenue growth —. |
-| Value attractiveness | Low (expensive) | Forward P/E —, EV/Sales —. |
-| Risk level | High | Beta —, ATR 7.7% of price, short float —. |
+| Technical momentum | High | 1Y +119.92%; price +3.11% vs SMA200. |
+| Fresh setup quality | Poor / broken | -27.72% from 52w high — base needs to rebuild. |
+| Fundamental quality | Strong | Profit margin 16.77%, revenue growth 44.70%. |
+| Value attractiveness | Fair-to-demanding | Forward P/E 26.66, EV/Sales 18.08. |
+| Risk level | High | Beta 2.57, ATR 7.7% of price, short float 2.73%. |
 
-**Bottom line:** High technical momentum, mixed fundamentals, value: low (expensive), risk: high.
+**Bottom line:** High technical momentum, strong fundamentals, value: fair-to-demanding, risk: high.
 
 **Key questions before any trade (standard):**
 - Is the stock forming a new tight base, or is it simply extended after news-driven gaps?
@@ -30,7 +30,7 @@ Signed file: `AMD.research.22.12.2026`
 - Can earnings convert fast enough to justify the valuation?
 
 ## 2. Company Overview and Recent Catalysts
-—
+Advanced Micro Devices, Inc. operates as a semiconductor company internationally. It operates in three segments: Data Center, Client and Gaming, and Embedded.
 
 **Recent headlines (potential catalysts):**
 
@@ -44,46 +44,61 @@ Signed file: `AMD.research.22.12.2026`
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $468.81; 52w high $649.42 (-27.81%); 52w low $190.95 (+145.51%) |
-| Trend | +2.98% vs SMA200, -4.22% vs SMA50, +5.11% vs SMA20 |
+| Price vs 52-week range | Close $469.39; 52w high $649.42 (-27.72%); 52w low $190.95 (+145.82%) |
+| Trend | +3.11% vs SMA200, -4.10% vs SMA50, +5.23% vs SMA20 |
 | Momentum | RSI(14) 50.3 (neutral) |
-| Volatility | ATR(14) 35.93 (~7.7% of price); beta — |
-| Setup perspective | -27.81% from 52w high — base needs to rebuild. |
+| Volatility | ATR(14) 35.93 (~7.7% of price); beta 2.57 |
+| Setup perspective | -27.72% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +12.8% |
-| Month | +10.5% |
-| Quarter | -23.7% |
-| Half Y | -9.8% |
-| 1Y | +119.7% |
-| YTD | +109.8% |
+| Week | +12.9% |
+| Month | +10.6% |
+| Quarter | -23.6% |
+| Half Y | -9.7% |
+| 1Y | +119.9% |
+| YTD | +110.0% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
 |---|---|---|
-| Next earnings | — | Next scheduled report (Yahoo estimate) |
-| Revenue (ttm) | — | Revenue growth — y/y |
-| Profitability | Gross —, operating —, net — | ROA —, ROE — |
-| Balance sheet | Cash —, debt — | Current ratio —, debt/equity — |
-| Valuation | P/E —, forward P/E —, P/S —, P/B — | EV/Sales —, EV/EBITDA — |
-| Growth expectations | Earnings growth —, EPS q/q — | Analyst mean target $— (— analysts) |
+| Next earnings | 2027-02-02 | Next scheduled report (Yahoo estimate) |
+| Revenue (ttm) | $45.44B | Revenue growth 44.70% y/y |
+| Profitability | Gross 56.00%, operating 17.82%, net 16.77% | ROA 5.90%, ROE 11.96% |
+| Balance sheet | Cash $15.78B, debt $9.21B | Current ratio 2.73, debt/equity 13.47 |
+| Valuation | P/E 100.30, forward P/E 26.66, P/S 17.10, P/B 11.26 | EV/Sales 18.08, EV/EBITDA 73.73 |
+| Growth expectations | Earnings growth 93.80%, EPS q/q 95.30% | Analyst mean target $643.33 (49 analysts) |
 
 ## 5. Institutional Investors and Ownership
 | Metric | Value |
 |---|---|
-| Institutional ownership | — |
-| Insider ownership | — |
-| Short float | — |
-| Short ratio (days to cover) | — |
+| Institutional ownership | 75.32% |
+| Insider ownership | 0.44% |
+| Short float | 2.73% |
+| Short ratio (days to cover) | 1.0 |
+
+**Top institutional holders:**
+
+| Holder | Shares | % Out | Reported |
+|---|---|---|---|
+| Blackrock Inc. | 152,491,791 | 9.21% | 2026-09-30 |
+| Vanguard Capital Management LLC | 106,857,517 | 6.45% | 2026-09-30 |
+| State Street Corporation | 75,437,436 | 4.55% | 2026-09-30 |
+| Invesco Ltd. | 54,011,763 | 3.26% | 2026-09-30 |
+| FMR, LLC | 53,290,183 | 3.22% | 2026-09-30 |
+| Geode Capital Management, LLC | 40,409,652 | 2.44% | 2026-09-30 |
+| JPMORGAN CHASE & CO | 38,033,565 | 2.30% | 2026-09-30 |
+| Vanguard Portfolio Management LLC | 38,154,563 | 2.30% | 2026-09-30 |
+| Price (T.Rowe) Associates Inc | 36,659,447 | 2.21% | 2026-09-30 |
+| Morgan Stanley | 24,001,499 | 1.45% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Valuation risk:** Forward P/E —, EV/Sales —. Multiple compression is the main downside if growth disappoints.
-- **Volatility risk:** Beta —, ATR 7.7% of price, short float —. Size positions accordingly.
+- **Valuation risk:** Forward P/E 26.66, EV/Sales 18.08. Multiple compression is the main downside if growth disappoints.
+- **Volatility risk:** Beta 2.57, ATR 7.7% of price, short float 2.73%. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
-- **Macro/sector risk:** broad sector sentiment, interest rates, and policy headlines can move the whole group regardless of company-specific execution.
+- **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
 ### Setup checklist for your journal
 | Question | Pass condition |
@@ -97,27 +112,36 @@ Signed file: `AMD.research.22.12.2026`
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $468.81 | EV/Sales | — |
-| Market cap | — | EV/EBITDA | — |
-| Beta | — | Gross margin | — |
-| RSI(14) | 50.3 | Operating margin | — |
-| ATR(14) | 35.93 | Profit margin | — |
-| SMA20 dist | +5.11% | ROA | — |
-| SMA50 dist | -4.22% | ROE | — |
-| SMA200 dist | +2.98% | Revenue (ttm) | — |
-| 52W high | $649.42 | Revenue growth y/y | — |
-| 52W low | $190.95 | Inst. ownership | — |
-| P/E (ttm) | — | Insider ownership | — |
-| Forward P/E | — | Short float | — |
-| PEG (trailing) | — | Avg volume | 0 |
-| P/S | — | Employees | 0 |
-| P/B | — | Analyst rec (1=buy..5=sell) | — |
+| Price | $469.39 | EV/Sales | 18.08 |
+| Market cap | $776.86B | EV/EBITDA | 73.73 |
+| Beta | 2.57 | Gross margin | 56.00% |
+| RSI(14) | 50.3 | Operating margin | 17.82% |
+| ATR(14) | 35.93 | Profit margin | 16.77% |
+| SMA20 dist | +5.23% | ROA | 5.90% |
+| SMA50 dist | -4.10% | ROE | 11.96% |
+| SMA200 dist | +3.11% | Revenue (ttm) | $45.44B |
+| 52W high | $649.42 | Revenue growth y/y | 44.70% |
+| 52W low | $190.95 | Inst. ownership | 75.32% |
+| P/E (ttm) | 100.30 | Insider ownership | 0.44% |
+| Forward P/E | 26.66 | Short float | 2.73% |
+| PEG (trailing) | — | Avg volume | 30,074,073 |
+| P/S | 17.10 | Employees | 31,000 |
+| P/B | 11.26 | Analyst rec (1=buy..5=sell) | 1.4 |
 
 ## 8. Analyst Actions
-_No recent analyst actions available from Yahoo._
+| Date | Action | Firm | Rating change |
+|---|---|---|---|
+| 2026-11-12 | main | B of A Securities | Buy → Buy |
+| 2026-11-12 | reit | RBC Capital | Sector Perform → Sector Perform |
+| 2026-11-12 | up | William Blair | Market Perform → Outperform |
+| 2026-11-09 | up | Oppenheimer | Perform → Outperform |
+| 2026-11-04 | main | UBS | Buy → Buy |
+| 2026-11-04 | main | JP Morgan | Neutral → Neutral |
+| 2026-11-04 | main | Morgan Stanley | Equal-Weight → Equal-Weight |
+| 2026-11-04 | main | Piper Sandler | Overweight → Overweight |
 
 ## 9. Conclusion
-AMD: High momentum / mixed fundamentals / low (expensive) value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
+AMD: High momentum / strong fundamentals / fair-to-demanding value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
 
 ## Sources
 | Source | URL | Used for |

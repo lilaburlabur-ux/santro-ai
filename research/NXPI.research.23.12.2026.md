@@ -4,7 +4,7 @@ Signed file: `NXPI.research.23.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $265.04 (2026-12-23, ~15-min delayed) |
+| Current price | $nan (2026-12-23, ~15-min delayed) |
 | Market cap | $66.80B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
@@ -15,11 +15,11 @@ Signed file: `NXPI.research.23.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Moderate | 1Y +19.15%; price +6.20% vs SMA200. |
-| Fresh setup quality | Moderate / wait | -19.38% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | Moderate | 1Y +nan%; price +nan% vs SMA200. |
+| Fresh setup quality | Moderate / wait | +nan% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Strong | Profit margin 23.39%, revenue growth 19.30%. |
 | Value attractiveness | Reasonable | Forward P/E 14.44, EV/Sales 5.38. |
-| Risk level | Elevated | Beta 1.84, ATR 4.9% of price, short float 3.20%. |
+| Risk level | Elevated | Beta 1.84, ATR nan% of price, short float 3.20%. |
 
 **Bottom line:** Moderate technical momentum, strong fundamentals, value: reasonable, risk: elevated.
 
@@ -44,22 +44,22 @@ NXP Semiconductors N.V. provides semiconductor products in the United States, Ge
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $265.04; 52w high $328.75 (-19.38%); 52w low $185.18 (+43.12%) |
-| Trend | +6.20% vs SMA200, +5.12% vs SMA50, +2.54% vs SMA20 |
-| Momentum | RSI(14) 53.6 (neutral) |
-| Volatility | ATR(14) 13.08 (~4.9% of price); beta 1.84 |
-| Setup perspective | -19.38% from 52w high; no clean fresh pivot by default. |
+| Price vs 52-week range | Close $nan; 52w high $328.75 (+nan%); 52w low $185.18 (+nan%) |
+| Trend | +nan% vs SMA200, +nan% vs SMA50, +nan% vs SMA20 |
+| Momentum | RSI(14) 57.3 (neutral) |
+| Volatility | ATR(14) 12.96 (~nan% of price); beta 1.84 |
+| Setup perspective | +nan% from 52w high; no clean fresh pivot by default. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +9.7% |
-| Month | +13.2% |
-| Quarter | +13.0% |
-| Half Y | -9.1% |
-| 1Y | +19.1% |
-| YTD | +21.8% |
+| Week | +nan% |
+| Month | +nan% |
+| Quarter | +nan% |
+| Half Y | +nan% |
+| 1Y | +nan% |
+| YTD | +nan% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -95,7 +95,7 @@ NXP Semiconductors N.V. provides semiconductor products in the United States, Ge
 | Boston Partners | 5,095,582 | 2.02% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 1.84, ATR 4.9% of price, short float 3.20%. Size positions accordingly.
+- **Volatility risk:** Beta 1.84, ATR nan% of price, short float 3.20%. Size positions accordingly.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
 ### Setup checklist for your journal
@@ -110,14 +110,14 @@ NXP Semiconductors N.V. provides semiconductor products in the United States, Ge
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $265.04 | EV/Sales | 5.38 |
+| Price | $nan | EV/Sales | 5.38 |
 | Market cap | $66.80B | EV/EBITDA | 13.78 |
 | Beta | 1.84 | Gross margin | 56.46% |
-| RSI(14) | 53.6 | Operating margin | 33.84% |
-| ATR(14) | 13.08 | Profit margin | 23.39% |
-| SMA20 dist | +2.54% | ROA | 10.82% |
-| SMA50 dist | +5.12% | ROE | 28.67% |
-| SMA200 dist | +6.20% | Revenue (ttm) | $13.80B |
+| RSI(14) | 57.3 | Operating margin | 33.84% |
+| ATR(14) | 12.96 | Profit margin | 23.39% |
+| SMA20 dist | +nan% | ROA | 10.82% |
+| SMA50 dist | +nan% | ROE | 28.67% |
+| SMA200 dist | +nan% | Revenue (ttm) | $13.80B |
 | 52W high | $328.75 | Revenue growth y/y | 19.30% |
 | 52W low | $185.18 | Inst. ownership | 101.14% |
 | P/E (ttm) | 20.75 | Insider ownership | 0.39% |

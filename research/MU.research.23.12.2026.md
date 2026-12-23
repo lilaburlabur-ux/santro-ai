@@ -4,24 +4,24 @@ Signed file: `MU.research.23.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $773.91 (2026-12-23, ~15-min delayed) |
+| Current price | $nan (2026-12-23, ~15-min delayed) |
 | Market cap | $875.03B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
-| Current stance | High technical momentum, strong fundamentals, value: reasonable, risk: high. |
+| Current stance | Moderate technical momentum, strong fundamentals, value: reasonable, risk: high. |
 
 > Research journal, not financial advice. For education and decision journaling only — not a recommendation to buy, hold, or sell. Public Yahoo Finance data retrieved 2026-12-23.
 
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | High | 1Y +191.36%; price -4.02% vs SMA200. |
-| Fresh setup quality | Poor / broken | -36.21% from 52w high — base needs to rebuild. |
+| Technical momentum | Moderate | 1Y +nan%; price +nan% vs SMA200. |
+| Fresh setup quality | Moderate / wait | +nan% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Strong | Profit margin 69.31%, revenue growth 366.30%. |
 | Value attractiveness | Reasonable | Forward P/E 3.75, EV/Sales 4.39. |
-| Risk level | High | Beta 2.46, ATR 7.9% of price, short float 2.16%. |
+| Risk level | High | Beta 2.46, ATR nan% of price, short float 2.16%. |
 
-**Bottom line:** High technical momentum, strong fundamentals, value: reasonable, risk: high.
+**Bottom line:** Moderate technical momentum, strong fundamentals, value: reasonable, risk: high.
 
 **Key questions before any trade (standard):**
 - Is the stock forming a new tight base, or is it simply extended after news-driven gaps?
@@ -36,30 +36,30 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 
 | Headline | Source | Date |
 |---|---|---|
+| Prediction: Sandisk Stock Will Skyrocket in 2027 After This Incredible News From Micron Technology | Motley Fool | 2026-12-23 |
+| 5 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound | Insider Monkey | 2026-12-23 |
+| “How Is That Sustainable?” Kelly Evans Asks of Micron’s $19 Billion, Seven-Day Buyback. Its Remaining $52 Billion Says It Isn’t | TIKR | 2026-12-23 |
 | 5 Stocks That Turned $100 a Month Into Over $30,000 in 5 Years | Insider Monkey | 2026-12-23 |
-| Analysis-New US chip bill threatens to widen tech war pain to suppliers, allies | Reuters | 2026-12-22 |
-| Why Apple Remains Matt Maley’s Favorite Big Tech Stock |  TheStreet | 2026-12-22 |
-| Wall Street weighs the fallout from new AI chip restrictions | Yahoo Finance Video | 2026-12-22 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $773.91; 52w high $1,213.18 (-36.21%); 52w low $275.96 (+180.45%) |
-| Trend | -4.02% vs SMA200, -1.16% vs SMA50, +6.15% vs SMA20 |
-| Momentum | RSI(14) 51.4 (neutral) |
-| Volatility | ATR(14) 61.42 (~7.9% of price); beta 2.46 |
-| Setup perspective | -36.21% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $nan; 52w high $1,213.18 (+nan%); 52w low $275.96 (+nan%) |
+| Trend | +nan% vs SMA200, +nan% vs SMA50, +nan% vs SMA20 |
+| Momentum | RSI(14) 54.1 (neutral) |
+| Volatility | ATR(14) 62.13 (~nan% of price); beta 2.46 |
+| Setup perspective | +nan% from 52w high; no clean fresh pivot by default. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +4.1% |
-| Month | +30.2% |
-| Quarter | -27.8% |
-| Half Y | -26.2% |
-| 1Y | +191.4% |
-| YTD | +145.5% |
+| Week | +nan% |
+| Month | +nan% |
+| Quarter | +nan% |
+| Half Y | +nan% |
+| 1Y | +nan% |
+| YTD | +nan% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -95,8 +95,7 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 | Primecap Management Company | 18,621,420 | 1.65% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 2.46, ATR 7.9% of price, short float 2.16%. Size positions accordingly.
-- **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
+- **Volatility risk:** Beta 2.46, ATR nan% of price, short float 2.16%. Size positions accordingly.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
 ### Setup checklist for your journal
@@ -111,14 +110,14 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $773.91 | EV/Sales | 4.39 |
+| Price | $nan | EV/Sales | 4.39 |
 | Market cap | $875.03B | EV/EBITDA | 5.16 |
 | Beta | 2.46 | Gross margin | 84.64% |
-| RSI(14) | 51.4 | Operating margin | 79.70% |
-| ATR(14) | 61.42 | Profit margin | 69.31% |
-| SMA20 dist | +6.15% | ROA | 51.94% |
-| SMA50 dist | -1.16% | ROE | 104.48% |
-| SMA200 dist | -4.02% | Revenue (ttm) | $183.16B |
+| RSI(14) | 54.1 | Operating margin | 79.70% |
+| ATR(14) | 62.13 | Profit margin | 69.31% |
+| SMA20 dist | +nan% | ROA | 51.94% |
+| SMA50 dist | +nan% | ROE | 104.48% |
+| SMA200 dist | +nan% | Revenue (ttm) | $183.16B |
 | 52W high | $1,213.18 | Revenue growth y/y | 366.30% |
 | 52W low | $275.96 | Inst. ownership | 79.93% |
 | P/E (ttm) | 6.98 | Insider ownership | 0.27% |
@@ -140,7 +139,7 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 | 2026-10-01 | reit | RBC Capital | Outperform → Outperform |
 
 ## 9. Conclusion
-MU: High momentum / strong fundamentals / reasonable value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
+MU: Moderate momentum / strong fundamentals / reasonable value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
 
 ## Sources
 | Source | URL | Used for |

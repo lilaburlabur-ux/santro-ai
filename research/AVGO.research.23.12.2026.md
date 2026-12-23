@@ -4,7 +4,7 @@ Signed file: `AVGO.research.23.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $388.94 (2026-12-23, ~15-min delayed) |
+| Current price | $nan (2026-12-23, ~15-min delayed) |
 | Market cap | $1.86T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
@@ -15,11 +15,11 @@ Signed file: `AVGO.research.23.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Moderate | 1Y +15.34%; price +5.86% vs SMA200. |
-| Fresh setup quality | Moderate / wait | -18.81% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | Moderate | 1Y +nan%; price +nan% vs SMA200. |
+| Fresh setup quality | Moderate / wait | +nan% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Strong | Profit margin 42.68%, revenue growth 96.70%. |
 | Value attractiveness | Reasonable | Forward P/E 12.62, EV/Sales 17.74. |
-| Risk level | Elevated | Beta 1.50, ATR 4.8% of price, short float 1.29%. |
+| Risk level | Elevated | Beta 1.50, ATR nan% of price, short float 1.29%. |
 
 **Bottom line:** Moderate technical momentum, strong fundamentals, value: reasonable, risk: elevated.
 
@@ -37,29 +37,29 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Headline | Source | Date |
 |---|---|---|
 | Nvidia stock sinks 4% as S&P cuts chip giant's credit rating | Yahoo Finance | 2026-12-22 |
-| Why does Broadcom (AVGO) Rank Among the Top 10 Most Valuable Companies in the World? | Insider Monkey | 2026-12-22 |
-| Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules | Motley Fool | 2026-12-22 |
-| The Firm Behind American Funds Runs a $38 Billion Dividend ETF. It Has Beaten the S&P 500 Since Its 2022 Launch. | 24/7 Wall St. | 2026-12-22 |
+| 5 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound | Insider Monkey | 2026-12-23 |
+| Apple vs. Broadcom: Which Stock Is a Better Buy for 2027? | Motley Fool | 2026-12-23 |
+| AOR ETF: Smaller Falls, but What Did It Cost? | Trefis | 2026-12-23 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $388.94; 52w high $479.05 (-18.81%); 52w low $290.99 (+33.66%) |
-| Trend | +5.86% vs SMA200, +15.88% vs SMA50, +14.22% vs SMA20 |
-| Momentum | RSI(14) 64.5 (neutral) |
-| Volatility | ATR(14) 18.65 (~4.8% of price); beta 1.50 |
-| Setup perspective | -18.81% from 52w high; no clean fresh pivot by default. |
+| Price vs 52-week range | Close $nan; 52w high $479.05 (+nan%); 52w low $290.99 (+nan%) |
+| Trend | +nan% vs SMA200, +nan% vs SMA50, +nan% vs SMA20 |
+| Momentum | RSI(14) 69.5 (neutral) |
+| Volatility | ATR(14) 18.46 (~nan% of price); beta 1.50 |
+| Setup perspective | +nan% from 52w high; no clean fresh pivot by default. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +11.3% |
-| Month | +28.0% |
-| Quarter | +9.8% |
-| Half Y | +2.2% |
-| 1Y | +15.3% |
-| YTD | +12.7% |
+| Week | +nan% |
+| Month | +nan% |
+| Quarter | +nan% |
+| Half Y | +nan% |
+| 1Y | +nan% |
+| YTD | +nan% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -95,7 +95,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Capital International Investors | 82,221,573 | 1.72% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 1.50, ATR 4.8% of price, short float 1.29%. Size positions accordingly.
+- **Volatility risk:** Beta 1.50, ATR nan% of price, short float 1.29%. Size positions accordingly.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
 ### Setup checklist for your journal
@@ -110,14 +110,14 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $388.94 | EV/Sales | 17.74 |
+| Price | $nan | EV/Sales | 17.74 |
 | Market cap | $1.86T | EV/EBITDA | 29.58 |
 | Beta | 1.50 | Gross margin | 74.15% |
-| RSI(14) | 64.5 | Operating margin | 51.74% |
-| ATR(14) | 18.65 | Profit margin | 42.68% |
-| SMA20 dist | +14.22% | ROA | 18.41% |
-| SMA50 dist | +15.88% | ROE | 46.92% |
-| SMA200 dist | +5.86% | Revenue (ttm) | $106.53B |
+| RSI(14) | 69.5 | Operating margin | 51.74% |
+| ATR(14) | 18.46 | Profit margin | 42.68% |
+| SMA20 dist | +nan% | ROA | 18.41% |
+| SMA50 dist | +nan% | ROE | 46.92% |
+| SMA200 dist | +nan% | Revenue (ttm) | $106.53B |
 | 52W high | $479.05 | Revenue growth y/y | 96.70% |
 | 52W low | $290.99 | Inst. ownership | 79.56% |
 | P/E (ttm) | 41.78 | Insider ownership | 1.96% |

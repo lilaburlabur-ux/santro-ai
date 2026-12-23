@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-23T00:00:05+00:00",
-  "as_of_local": "2026-12-23 00:00:05 UTC",
+  "as_of_utc": "2026-12-23T00:05:07+00:00",
+  "as_of_local": "2026-12-23 00:05:07 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "MRVL"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -229,34 +231,6 @@
       ]
     },
     {
-      "symbol": "MRVL",
-      "name": "Marvell Technology",
-      "price": 161.53,
-      "previous_close": 174.9,
-      "change_pct": -7.64,
-      "market_cap": 145262115535.63538,
-      "headlines": [
-        {
-          "title": "Marvell (MRVL) Is Growing Fast, but Investors Still Have Concerns",
-          "url": "https://finance.yahoo.com/technology/ai/articles/marvell-mrvl-growing-fast-investors-211800829.html",
-          "publisher": "TipRanks",
-          "published": "2026-12-22T21:18:00Z"
-        },
-        {
-          "title": "Nasdaq Dragged by New US Curbs on AI Chips: Stock Market Today",
-          "url": "https://finance.yahoo.com/technology/ai/articles/nasdaq-dragged-us-curbs-ai-211059216.html",
-          "publisher": "Kiplinger",
-          "published": "2026-12-22T21:10:59Z"
-        },
-        {
-          "title": "Marvell Stock Falls 7% as China Chip Bill Overshadows Security Win",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-stock-falls-7-china-201902182.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-22T20:19:02Z"
-        }
-      ]
-    },
-    {
       "symbol": "NXPI",
       "name": "NXP Semiconductors",
       "price": 265.04,
@@ -401,8 +375,8 @@
     {
       "symbol": "DRAM",
       "name": "Roundhill Memory ETF",
-      "price": null,
-      "change_pct": 0.0,
+      "price": 40.25,
+      "change_pct": -4.3,
       "holdings": [
         {
           "symbol": "MU",
@@ -491,8 +465,8 @@
   "etf": {
     "symbol": "DRAM",
     "name": "Roundhill Memory ETF",
-    "price": null,
-    "change_pct": 0.0,
+    "price": 40.25,
+    "change_pct": -4.3,
     "holdings": [
       {
         "symbol": "MU",
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 47962.39,
-      "change_pct": 6.62
+      "price": 47949.54,
+      "change_pct": 6.59
     },
     {
       "label": "Gold",
-      "price": 3617.1,
-      "change_pct": -0.52
+      "price": 3620.0,
+      "change_pct": -0.44
     },
     {
       "label": "Nasdaq100",

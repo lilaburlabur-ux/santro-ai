@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-23T08:18:14+00:00",
+  "as_of": "2026-12-23T08:33:25+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -9,22 +9,6 @@
  "hot_tickers": [
   {
    "rank": 1,
-   "ticker": "MRVL",
-   "company": "Marvell Technology Inc",
-   "move_pct": -7.64,
-   "price": 161.53,
-   "volume": 25280739,
-   "volume_vs_avg": "~0.9x",
-   "heat_score": 46,
-   "direction": "down",
-   "why": "ASML vs. Marvell Technology: Which Stock Is a Better Buy for 2027?",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/asml-vs-marvell-technology-stock-042002191.html",
-   "published": "2026-12-23T04:20:02+00:00",
-   "sector": "AI Chips & Compute"
-  },
-  {
-   "rank": 2,
    "ticker": "AMD",
    "company": "Advanced Micro Devices Inc",
    "move_pct": -5.8,

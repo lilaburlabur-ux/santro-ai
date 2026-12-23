@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-23T01:56:33+00:00",
-  "as_of_local": "2026-12-23 01:56:33 UTC",
+  "as_of_utc": "2026-12-23T02:01:46+00:00",
+  "as_of_local": "2026-12-23 02:01:46 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "ARM"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -49,16 +47,16 @@
           "published": "2026-12-22T13:55:00Z"
         },
         {
+          "title": "Should You Buy Astera Labs Stock Now Or Wait?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/buy-astera-labs-stock-now-014309693.html",
+          "publisher": "Trefis",
+          "published": "2026-12-23T01:43:09Z"
+        },
+        {
           "title": "5 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound",
           "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-ai-stocks-buy-003937841.html",
           "publisher": "Insider Monkey",
           "published": "2026-12-23T00:39:37Z"
-        },
-        {
-          "title": "Apple vs. Broadcom: Which Stock Is a Better Buy for 2027?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/apple-vs-broadcom-stock-better-003601028.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-23T00:36:01Z"
         }
       ]
     },
@@ -175,6 +173,34 @@
       ]
     },
     {
+      "symbol": "ARM",
+      "name": "Arm Holdings",
+      "price": 197.2,
+      "previous_close": 195.25,
+      "change_pct": 1.0,
+      "market_cap": 200229100000.0,
+      "headlines": [
+        {
+          "title": "Arm's China Revenue Fell 15% While Everything Else Grew 39%",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/arms-china-revenue-fell-15-201216484.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-12-22T20:12:16Z"
+        },
+        {
+          "title": "IonQ Sinks 10% as U.S. AI Chip Export Bill Drags Quantum Stocks Lower",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ionq-sinks-10-u-ai-181804726.html",
+          "publisher": "TIKR",
+          "published": "2026-12-22T18:18:04Z"
+        },
+        {
+          "title": "3 AI Chip Stocks to Buy in December and Hold for 10 Years",
+          "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-buy-180502935.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-22T18:05:02Z"
+        }
+      ]
+    },
+    {
       "symbol": "QCOM",
       "name": "Qualcomm",
       "price": 165.15,
@@ -211,6 +237,12 @@
       "market_cap": 145262116633.4,
       "headlines": [
         {
+          "title": "Should You Buy Astera Labs Stock Now Or Wait?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/buy-astera-labs-stock-now-014309693.html",
+          "publisher": "Trefis",
+          "published": "2026-12-23T01:43:09Z"
+        },
+        {
           "title": "Marvell (MRVL) Could Soar in 2027 as AI Giants Ramp Up Spending on Custom Chips",
           "url": "https://finance.yahoo.com/technology/ai/articles/marvell-mrvl-could-soar-2027-004449239.html",
           "publisher": "Insider Monkey",
@@ -221,12 +253,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/matters-now-astera-labs-stock-000103851.html",
           "publisher": "Trefis",
           "published": "2026-12-23T00:01:03Z"
-        },
-        {
-          "title": "Marvell (MRVL) Is Growing Fast, but Investors Still Have Concerns",
-          "url": "https://finance.yahoo.com/technology/ai/articles/marvell-mrvl-growing-fast-investors-211800829.html",
-          "publisher": "TipRanks",
-          "published": "2026-12-22T21:18:00Z"
         }
       ]
     },
@@ -401,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 1.62,
-          "price": 181800.0,
+          "change_pct": 1.29,
+          "price": 181200.0,
           "currency": "KRW"
         },
         {
@@ -410,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 2.22,
-          "price": 9353.0,
+          "change_pct": 2.19,
+          "price": 9350.0,
           "currency": "JPY"
         },
         {
@@ -446,8 +472,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": -1.56,
-          "price": 284.0,
+          "change_pct": -0.87,
+          "price": 286.0,
           "currency": "TWD"
         },
         {
@@ -491,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 1.62,
-        "price": 181800.0,
+        "change_pct": 1.29,
+        "price": 181200.0,
         "currency": "KRW"
       },
       {
@@ -500,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 2.22,
-        "price": 9353.0,
+        "change_pct": 2.19,
+        "price": 9350.0,
         "currency": "JPY"
       },
       {
@@ -536,8 +562,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": -1.56,
-        "price": 284.0,
+        "change_pct": -0.87,
+        "price": 286.0,
         "currency": "TWD"
       },
       {
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 47130.76,
-      "change_pct": 4.77
+      "price": 47155.83,
+      "change_pct": 4.83
     },
     {
       "label": "Gold",
-      "price": 3613.1,
-      "change_pct": -0.63
+      "price": 3614.8,
+      "change_pct": -0.58
     },
     {
       "label": "Nasdaq100",

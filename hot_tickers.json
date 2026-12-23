@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-23T01:10:00+00:00",
+  "as_of": "2026-12-23T04:23:53+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -9,19 +9,19 @@
  "hot_tickers": [
   {
    "rank": 1,
-   "ticker": "TER",
-   "company": "Teradyne Inc",
-   "move_pct": -8.35,
-   "price": 223.92,
-   "volume": 3656375,
+   "ticker": "SMR",
+   "company": "NuScale Power Corp",
+   "move_pct": -9.3,
+   "price": 2.73,
+   "volume": 31672285,
    "volume_vs_avg": "~1.0x",
-   "heat_score": 59,
+   "heat_score": 62,
    "direction": "down",
-   "why": "Teradyne (TER) Dips More Than Broader Market: What You Should Know",
+   "why": "NuScale Power (SMR) Dropped, What Is Behind The Latest Attention?",
    "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/teradyne-ter-dips-more-broader-221505143.html",
-   "published": "2026-12-22T22:15:05+00:00",
-   "sector": "Chip Equipment & AI Hardware"
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/nuscale-power-smr-dropped-behind-021012463.html",
+   "published": "2026-12-23T02:10:12+00:00",
+   "sector": "Applied AI: Industrial, Defense & Vertical"
   },
   {
    "rank": 2,
@@ -41,22 +41,6 @@
   },
   {
    "rank": 3,
-   "ticker": "VRT",
-   "company": "Vertiv Holdings Co",
-   "move_pct": -6.85,
-   "price": 181.71,
-   "volume": 5864103,
-   "volume_vs_avg": "~0.9x",
-   "heat_score": 44,
-   "direction": "down",
-   "why": "How the First 12 Monthly Purchases of Vertiv (VRT) Beat the Next 48 Combined",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/first-12-monthly-purchases-vertiv-002311088.html",
-   "published": "2026-12-23T00:23:11+00:00",
-   "sector": "Data Center, Power & Energy"
-  },
-  {
-   "rank": 4,
    "ticker": "LRCX",
    "company": "Lam Research Corp",
    "move_pct": -5.78,
@@ -72,7 +56,7 @@
    "sector": "Chip Equipment & AI Hardware"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "ticker": "KLAC",
    "company": "KLA Corp",
    "move_pct": -5.88,
@@ -88,23 +72,7 @@
    "sector": "Chip Equipment & AI Hardware"
   },
   {
-   "rank": 6,
-   "ticker": "AMD",
-   "company": "Advanced Micro Devices Inc",
-   "move_pct": -5.8,
-   "price": 475.64,
-   "volume": 24680402,
-   "volume_vs_avg": "~0.7x",
-   "heat_score": 39,
-   "direction": "down",
-   "why": "Advanced Micro Devices (AMD) Suffers a Larger Drop Than the General Market: Key Insights",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-suffers-214502324.html",
-   "published": "2026-12-22T21:45:02+00:00",
-   "sector": "AI Chips & Compute"
-  },
-  {
-   "rank": 7,
+   "rank": 5,
    "ticker": "AMAT",
    "company": "Applied Materials Inc",
    "move_pct": -5.6,
@@ -113,10 +81,10 @@
    "volume_vs_avg": "~0.8x",
    "heat_score": 39,
    "direction": "down",
-   "why": "Why Applied Materials (AMAT) Dipped More Than Broader Market Today",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/why-applied-materials-amat-dipped-214502411.html",
-   "published": "2026-12-22T21:45:02+00:00",
+   "why": "What Could New Export Rules Mean For Applied Materials (AMAT)?",
+   "catalyst_type": "regulatory",
+   "source_url": "https://finance.yahoo.com/technology/articles/could-export-rules-mean-applied-010906037.html",
+   "published": "2026-12-23T01:09:06+00:00",
    "sector": "Chip Equipment & AI Hardware"
   }
  ]

@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-23T21:04:08+00:00",
-  "as_of_local": "2026-12-23 21:04:08 UTC",
+  "as_of_utc": "2026-12-23T21:09:07+00:00",
+  "as_of_local": "2026-12-23 21:09:07 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "INTC"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -141,34 +143,6 @@
           "url": "https://finance.yahoo.com/technology/articles/oppenheimer-warns-chip-investors-overlooking-195812044.html",
           "publisher": "GuruFocus.com",
           "published": "2026-12-23T19:58:12Z"
-        }
-      ]
-    },
-    {
-      "symbol": "INTC",
-      "name": "Intel",
-      "price": 58.0,
-      "previous_close": 59.2,
-      "change_pct": -2.03,
-      "market_cap": 308270000000.0,
-      "headlines": [
-        {
-          "title": "Is Too Much Of Your Money In Intel Stock?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/too-much-money-intel-stock-200006983.html",
-          "publisher": "Trefis",
-          "published": "2026-12-23T20:00:06Z"
-        },
-        {
-          "title": "Why Did Marvell Stock Fall On Tuesday?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/why-did-marvell-stock-fall-181004762.html",
-          "publisher": "Trefis",
-          "published": "2026-12-23T18:10:04Z"
-        },
-        {
-          "title": "AMD CEO Lisa Su Sold $16 Million of Stock Last Week. Shares Have Climbed 14% in a Week and Are Up 121% This Year",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/amd-ceo-lisa-su-sold-175012806.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-23T17:50:12Z"
         }
       ]
     },
@@ -445,8 +419,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": -4.94,
+          "price": 87.32,
           "currency": "USD"
         },
         {
@@ -535,8 +509,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": -4.94,
+        "price": 87.32,
         "currency": "USD"
       },
       {
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 47088.17,
-      "change_pct": -1.87
+      "price": 46967.84,
+      "change_pct": -2.12
     },
     {
       "label": "Gold",
-      "price": 3635.3,
-      "change_pct": 0.78
+      "price": 3636.7,
+      "change_pct": 0.82
     },
     {
       "label": "Nasdaq100",

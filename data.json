@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-23T00:05:07+00:00",
-  "as_of_local": "2026-12-23 00:05:07 UTC",
+  "as_of_utc": "2026-12-23T00:10:14+00:00",
+  "as_of_local": "2026-12-23 00:10:14 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "MRVL"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -71,6 +69,12 @@
       "market_cap": 1800172892494.0286,
       "headlines": [
         {
+          "title": "TSMC\u2019s Stock Market Dominance is Getting Hard to Ignore",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stock-market-dominance-getting-000339958.html",
+          "publisher": "Insider Monkey",
+          "published": "2026-12-23T00:03:39Z"
+        },
+        {
           "title": "Trump signals skepticism on chip export bill in WSJ interview",
           "url": "https://finance.yahoo.com/technology/ai/articles/trump-signals-skepticism-chip-export-233142309.html",
           "publisher": "Investing.com",
@@ -81,12 +85,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-tsm-suffers-larger-drop-214505461.html",
           "publisher": "Zacks",
           "published": "2026-12-22T21:45:05Z"
-        },
-        {
-          "title": "China Is 9% of TSMC's Sales. Its Forecast Is the Bigger Test",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/china-9-tsmcs-sales-forecast-201235106.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-22T20:12:35Z"
         }
       ]
     },
@@ -227,6 +225,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/why-amd-cash-flow-dropped-185427491.html",
           "publisher": "Trefis",
           "published": "2026-12-22T18:54:27Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MRVL",
+      "name": "Marvell Technology",
+      "price": 161.53,
+      "previous_close": 174.9,
+      "change_pct": -7.64,
+      "market_cap": 145262115535.63538,
+      "headlines": [
+        {
+          "title": "Marvell (MRVL) Is Growing Fast, but Investors Still Have Concerns",
+          "url": "https://finance.yahoo.com/technology/ai/articles/marvell-mrvl-growing-fast-investors-211800829.html",
+          "publisher": "TipRanks",
+          "published": "2026-12-22T21:18:00Z"
+        },
+        {
+          "title": "Nasdaq Dragged by New US Curbs on AI Chips: Stock Market Today",
+          "url": "https://finance.yahoo.com/technology/ai/articles/nasdaq-dragged-us-curbs-ai-211059216.html",
+          "publisher": "Kiplinger",
+          "published": "2026-12-22T21:10:59Z"
+        },
+        {
+          "title": "Marvell Stock Falls 7% as China Chip Bill Overshadows Security Win",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-stock-falls-7-china-201902182.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-12-22T20:19:02Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 47949.54,
-      "change_pct": 6.59
+      "price": 47733.36,
+      "change_pct": 6.11
     },
     {
       "label": "Gold",
-      "price": 3620.0,
-      "change_pct": -0.44
+      "price": 3619.7,
+      "change_pct": -0.45
     },
     {
       "label": "Nasdaq100",

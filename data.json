@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-23T01:06:01+00:00",
-  "as_of_local": "2026-12-23 01:06:01 UTC",
+  "as_of_utc": "2026-12-23T01:11:17+00:00",
+  "as_of_local": "2026-12-23 01:11:17 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AMD"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -115,6 +113,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-turned-100-month-001933817.html",
           "publisher": "Insider Monkey",
           "published": "2026-12-23T00:19:33Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AMD",
+      "name": "AMD",
+      "price": 504.94,
+      "previous_close": 512.84,
+      "change_pct": -1.54,
+      "market_cap": 787215389141.72,
+      "headlines": [
+        {
+          "title": "Nvidia stock sinks 4% as S&P cuts chip giant's credit rating",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-22T13:55:00Z"
+        },
+        {
+          "title": "Trump signals skepticism on chip export bill in WSJ interview",
+          "url": "https://finance.yahoo.com/technology/ai/articles/trump-signals-skepticism-chip-export-233142309.html",
+          "publisher": "Investing.com",
+          "published": "2026-12-22T23:31:42Z"
+        },
+        {
+          "title": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-22-224002891.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-22T22:40:02Z"
         }
       ]
     },
@@ -392,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 2.28,
-          "price": 1209000.0,
+          "change_pct": 1.78,
+          "price": 1203000.0,
           "currency": "KRW"
         },
         {
@@ -401,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 3.27,
-          "price": 184750.0,
+          "change_pct": 2.96,
+          "price": 184200.0,
           "currency": "KRW"
         },
         {
@@ -410,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 2.9,
-          "price": 9415.0,
+          "change_pct": 3.52,
+          "price": 9472.0,
           "currency": "JPY"
         },
         {
@@ -482,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 2.28,
-        "price": 1209000.0,
+        "change_pct": 1.78,
+        "price": 1203000.0,
         "currency": "KRW"
       },
       {
@@ -491,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 3.27,
-        "price": 184750.0,
+        "change_pct": 2.96,
+        "price": 184200.0,
         "currency": "KRW"
       },
       {
@@ -500,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 2.9,
-        "price": 9415.0,
+        "change_pct": 3.52,
+        "price": 9472.0,
         "currency": "JPY"
       },
       {
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 47385.68,
-      "change_pct": 5.34
+      "price": 47226.97,
+      "change_pct": 4.99
     },
     {
       "label": "Gold",
-      "price": 3619.8,
-      "change_pct": -0.44
+      "price": 3619.3,
+      "change_pct": -0.46
     },
     {
       "label": "Nasdaq100",

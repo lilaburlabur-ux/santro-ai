@@ -1,16 +1,18 @@
 {
-  "as_of_utc": "2026-12-23T16:39:57+00:00",
-  "as_of_local": "2026-12-23 16:39:57 UTC",
+  "as_of_utc": "2026-12-23T16:45:19+00:00",
+  "as_of_local": "2026-12-23 16:45:19 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "NXPI"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
       "name": "NVIDIA",
-      "price": 135.91,
+      "price": 135.88,
       "previous_close": 141.44,
-      "change_pct": -3.91,
-      "market_cap": 3261840087890.625,
+      "change_pct": -3.93,
+      "market_cap": 3261120117187.5,
       "headlines": [
         {
           "title": "Markets outlook, Bitcoin security threats, S&P's credit rating cut of Nvidia",
@@ -35,10 +37,10 @@
     {
       "symbol": "AVGO",
       "name": "Broadcom",
-      "price": 394.7,
+      "price": 395.16,
       "previous_close": 399.79,
-      "change_pct": -1.27,
-      "market_cap": 1888211561951.4739,
+      "change_pct": -1.16,
+      "market_cap": 1890651290589.1519,
       "headlines": [
         {
           "title": "Cathie Wood\u2019s ARK Boosted Its Taiwan Semiconductor Stake 20% in a Week While Nearly Halving NVIDIA. TSM Has Climbed 8% Over That Stretch",
@@ -63,11 +65,17 @@
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
-      "price": 344.96,
+      "price": 344.88,
       "previous_close": 358.04,
-      "change_pct": -3.65,
-      "market_cap": 1788918334733.0618,
+      "change_pct": -3.68,
+      "market_cap": 1788710831495.2952,
       "headlines": [
+        {
+          "title": "The Best ETF for Retirees Who Own Too Much SPY: VXUS Holds 8,986 Stocks Outside the U.S. and Yields 2.77%",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/best-etf-retirees-own-too-163345072.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-23T16:33:45Z"
+        },
         {
           "title": "Cathie Wood\u2019s ARK Boosted Its Taiwan Semiconductor Stake 20% in a Week While Nearly Halving NVIDIA. TSM Has Climbed 8% Over That Stretch",
           "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-boosted-taiwan-160308704.html",
@@ -79,22 +87,16 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/opinion-ai-companies-profit-big-145550541.html",
           "publisher": "TIKR",
           "published": "2026-12-23T14:55:50Z"
-        },
-        {
-          "title": "\u2018For Our Shareholders, It\u2019s Gonna Turn Out Fantastic,\u2019 Says Jensen Huang. NVDA Has Jumped 13% in a Week but Is Still Down 27% This Year",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/shareholders-gonna-turn-fantastic-says-141759122.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-23T14:17:59Z"
         }
       ]
     },
     {
       "symbol": "MU",
       "name": "Micron Technology",
-      "price": 764.51,
+      "price": 765.13,
       "previous_close": 800.0,
-      "change_pct": -4.44,
-      "market_cap": 864611950419.1418,
+      "change_pct": -4.36,
+      "market_cap": 865135665102.477,
       "headlines": [
         {
           "title": "The Potential 2027 Market Superstar Nobody Is Talking About",
@@ -119,10 +121,10 @@
     {
       "symbol": "AMD",
       "name": "AMD",
-      "price": 475.05,
+      "price": 475.02,
       "previous_close": 504.94,
-      "change_pct": -5.92,
-      "market_cap": 786313380424.7787,
+      "change_pct": -5.93,
+      "market_cap": 786354746962.3851,
       "headlines": [
         {
           "title": "Cathie Wood\u2019s ARK Boosted Its Taiwan Semiconductor Stake 20% in a Week While Nearly Halving NVIDIA. TSM Has Climbed 8% Over That Stretch",
@@ -147,10 +149,10 @@
     {
       "symbol": "INTC",
       "name": "Intel",
-      "price": 56.52,
+      "price": 56.55,
       "previous_close": 59.2,
-      "change_pct": -4.53,
-      "market_cap": 300456943511.9629,
+      "change_pct": -4.48,
+      "market_cap": 300642967700.95825,
       "headlines": [
         {
           "title": "Why Tencent Fans Might Look At ETFs After Intel Chip News",
@@ -175,10 +177,10 @@
     {
       "symbol": "ARM",
       "name": "Arm Holdings",
-      "price": 184.37,
+      "price": 184.46,
       "previous_close": 197.2,
-      "change_pct": -6.51,
-      "market_cap": 197361496734.61914,
+      "change_pct": -6.46,
+      "market_cap": 197372207183.8379,
       "headlines": [
         {
           "title": "SoftBank CEO Masayoshi Son Sees AI Industry Growing 50-Fold By 2040, Says Arm Holdings Has \u2018Great Opportunity\u2019 In Chips",
@@ -203,10 +205,10 @@
     {
       "symbol": "QCOM",
       "name": "Qualcomm",
-      "price": 162.89,
+      "price": 162.82,
       "previous_close": 165.15,
-      "change_pct": -1.37,
-      "market_cap": 174292299346.92383,
+      "change_pct": -1.41,
+      "market_cap": 174281605224.60938,
       "headlines": [
         {
           "title": "Qualcomm Stock Faces A 2027 Test Between Cars And Phones",
@@ -231,10 +233,10 @@
     {
       "symbol": "MRVL",
       "name": "Marvell Technology",
-      "price": 160.33,
+      "price": 160.11,
       "previous_close": 174.9,
-      "change_pct": -8.33,
-      "market_cap": 144169482961.22925,
+      "change_pct": -8.46,
+      "market_cap": 144056975809.32465,
       "headlines": [
         {
           "title": "Marvell Technology (MRVL) Receives NIST Certification For Post Quantum Security",
@@ -257,40 +259,12 @@
       ]
     },
     {
-      "symbol": "NXPI",
-      "name": "NXP Semiconductors",
-      "price": 265.6,
-      "previous_close": 272.35,
-      "change_pct": -2.48,
-      "market_cap": 66960266950.33081,
-      "headlines": [
-        {
-          "title": "Intel Or NVIDIA For The AI Build-Out?",
-          "url": "https://finance.yahoo.com/technology/ai/articles/intel-nvidia-ai-build-171005787.html",
-          "publisher": "Trefis",
-          "published": "2026-12-22T17:10:05Z"
-        },
-        {
-          "title": "AMD's Rising Embedded Sales: Can Strong Design Wins Fuel Growth?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/amds-rising-embedded-sales-strong-131300841.html",
-          "publisher": "Zacks",
-          "published": "2026-12-21T13:13:00Z"
-        },
-        {
-          "title": "Can STM's New Lumiere and Almae Deal Strengthen Its Market Position?",
-          "url": "https://finance.yahoo.com/technology/articles/stms-lumiere-almae-deal-strengthen-135300455.html",
-          "publisher": "Zacks",
-          "published": "2026-12-18T13:53:00Z"
-        }
-      ]
-    },
-    {
       "symbol": "LSCC",
       "name": "Lattice Semiconductor",
-      "price": 187.56,
+      "price": 186.91,
       "previous_close": 190.08,
-      "change_pct": -1.33,
-      "market_cap": 26675850256.72931,
+      "change_pct": -1.67,
+      "market_cap": 26583404425.656036,
       "headlines": [
         {
           "title": "Has The Story Under Lattice Stock Run Out?",
@@ -315,10 +289,10 @@
     {
       "symbol": "AVAV",
       "name": "AeroVironment",
-      "price": 139.05,
+      "price": 138.82,
       "previous_close": 143.27,
-      "change_pct": -2.95,
-      "market_cap": 7066179649.706955,
+      "change_pct": -3.11,
+      "market_cap": 7067724279.169968,
       "headlines": [
         {
           "title": "Drone Stocks In 2026: How Ondas, Redwire And AeroVironment Stacked Up Against Defense",
@@ -371,10 +345,10 @@
     {
       "symbol": "CEVA",
       "name": "CEVA",
-      "price": 26.02,
+      "price": 26.06,
       "previous_close": 27.11,
-      "change_pct": -4.02,
-      "market_cap": 741994403.2693748,
+      "change_pct": -3.87,
+      "market_cap": 743420745.204792,
       "headlines": [
         {
           "title": "Cadence (CDNS) Stock Down 14%: Overreaction After Chip Bill?",
@@ -402,15 +376,15 @@
       "symbol": "DRAM",
       "name": "Roundhill Memory ETF",
       "price": 40.24,
-      "change_pct": -4.33,
+      "change_pct": -4.32,
       "holdings": [
         {
           "symbol": "MU",
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": -4.44,
-          "price": 764.51,
+          "change_pct": -4.36,
+          "price": 765.13,
           "currency": "USD"
         },
         {
@@ -454,8 +428,8 @@
           "name": "Seagate Technology Holdings",
           "short": "Seagate",
           "weight_pct": 4.09,
-          "change_pct": -2.67,
-          "price": 595.34,
+          "change_pct": -2.49,
+          "price": 596.42,
           "currency": "USD"
         },
         {
@@ -463,8 +437,8 @@
           "name": "Western Digital",
           "short": "Western",
           "weight_pct": 3.67,
-          "change_pct": -2.91,
-          "price": 355.78,
+          "change_pct": -2.87,
+          "price": 355.92,
           "currency": "USD"
         },
         {
@@ -492,15 +466,15 @@
     "symbol": "DRAM",
     "name": "Roundhill Memory ETF",
     "price": 40.24,
-    "change_pct": -4.33,
+    "change_pct": -4.32,
     "holdings": [
       {
         "symbol": "MU",
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": -4.44,
-        "price": 764.51,
+        "change_pct": -4.36,
+        "price": 765.13,
         "currency": "USD"
       },
       {
@@ -544,8 +518,8 @@
         "name": "Seagate Technology Holdings",
         "short": "Seagate",
         "weight_pct": 4.09,
-        "change_pct": -2.67,
-        "price": 595.34,
+        "change_pct": -2.49,
+        "price": 596.42,
         "currency": "USD"
       },
       {
@@ -553,8 +527,8 @@
         "name": "Western Digital",
         "short": "Western",
         "weight_pct": 3.67,
-        "change_pct": -2.91,
-        "price": 355.78,
+        "change_pct": -2.87,
+        "price": 355.92,
         "currency": "USD"
       },
       {
@@ -580,23 +554,23 @@
   "tape": [
     {
       "label": "SPX",
-      "price": 7330.62,
+      "price": 7330.78,
       "change_pct": -0.25
     },
     {
       "label": "BTC",
-      "price": 46805.12,
-      "change_pct": -2.46
+      "price": 46753.01,
+      "change_pct": -2.56
     },
     {
       "label": "Gold",
-      "price": 3601.7,
-      "change_pct": -0.16
+      "price": 3602.9,
+      "change_pct": -0.12
     },
     {
       "label": "Nasdaq100",
-      "price": 27663.0,
-      "change_pct": -0.84
+      "price": 27661.39,
+      "change_pct": -0.85
     }
   ]
 }

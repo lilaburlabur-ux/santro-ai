@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-23T08:23:01+00:00",
-  "as_of_local": "2026-12-23 08:23:01 UTC",
+  "as_of_utc": "2026-12-23T08:28:02+00:00",
+  "as_of_local": "2026-12-23 08:28:02 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "ARM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -169,34 +171,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/nearly-kicked-college-stealing-pig-012602382.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-23T01:26:02Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ARM",
-      "name": "Arm Holdings",
-      "price": 197.2,
-      "previous_close": 195.25,
-      "change_pct": 1.0,
-      "market_cap": 200229100000.0,
-      "headlines": [
-        {
-          "title": "Arm's China Revenue Fell 15% While Everything Else Grew 39%",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/arms-china-revenue-fell-15-201216484.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-22T20:12:16Z"
-        },
-        {
-          "title": "IonQ Sinks 10% as U.S. AI Chip Export Bill Drags Quantum Stocks Lower",
-          "url": "https://finance.yahoo.com/technology/ai/articles/ionq-sinks-10-u-ai-181804726.html",
-          "publisher": "TIKR",
-          "published": "2026-12-22T18:18:04Z"
-        },
-        {
-          "title": "3 AI Chip Stocks to Buy in December and Hold for 10 Years",
-          "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-buy-180502935.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-22T18:05:02Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 47187.45,
-      "change_pct": -1.66
+      "price": 47245.27,
+      "change_pct": -1.54
     },
     {
       "label": "Gold",
-      "price": 3622.1,
-      "change_pct": 0.41
+      "price": 3622.3,
+      "change_pct": 0.42
     },
     {
       "label": "Nasdaq100",

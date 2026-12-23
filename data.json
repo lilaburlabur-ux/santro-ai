@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-23T21:49:55+00:00",
-  "as_of_local": "2026-12-23 21:49:55 UTC",
+  "as_of_utc": "2026-12-23T21:55:00+00:00",
+  "as_of_local": "2026-12-23 21:55:00 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -69,12 +69,6 @@
       "market_cap": 1814487608606.619,
       "headlines": [
         {
-          "title": "Which cheap chip stocks are winning out",
-          "url": "https://finance.yahoo.com/video/which-cheap-chip-stocks-are-winning-out-181522934.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-23T18:15:22Z"
-        },
-        {
           "title": "Taiwan's TSMC to sell TWD6.9bn in green bonds",
           "url": "https://finance.yahoo.com/markets/stocks/articles/taiwans-tsmc-sell-twd6-9bn-205126980.html",
           "publisher": "IntelliNews",
@@ -85,6 +79,12 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-needs-17-billion-december-203354970.html",
           "publisher": "GuruFocus.com",
           "published": "2026-12-23T20:33:54Z"
+        },
+        {
+          "title": "Chip Stocks Have Swung 5% or More in a Day 33 Times in 2026. In 2008, It Happened 23 Times",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/chip-stocks-swung-5-more-203222612.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-23T20:32:22Z"
         }
       ]
     },
@@ -418,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": -0.42,
+          "price": 1177000.0,
           "currency": "KRW"
         },
         {
@@ -508,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": -0.42,
+        "price": 1177000.0,
         "currency": "KRW"
       },
       {
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 46876.86,
-      "change_pct": -2.31
+      "price": 46899.69,
+      "change_pct": -2.26
     },
     {
       "label": "Gold",
-      "price": 3638.1,
-      "change_pct": 0.85
+      "price": 3639.7,
+      "change_pct": 0.9
     },
     {
       "label": "Nasdaq100",

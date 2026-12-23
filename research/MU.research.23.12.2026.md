@@ -4,8 +4,8 @@ Signed file: `MU.research.23.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $770.95 (2026-12-23, ~15-min delayed) |
-| Market cap | $871.68B |
+| Current price | $770.62 (2026-12-23, ~15-min delayed) |
+| Market cap | $871.31B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | High technical momentum, strong fundamentals, value: reasonable, risk: high. |
@@ -15,8 +15,8 @@ Signed file: `MU.research.23.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | High | 1Y +190.25%; price -4.39% vs SMA200. |
-| Fresh setup quality | Poor / broken | -36.45% from 52w high — base needs to rebuild. |
+| Technical momentum | High | 1Y +190.12%; price -4.43% vs SMA200. |
+| Fresh setup quality | Poor / broken | -36.48% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 69.31%, revenue growth 366.30%. |
 | Value attractiveness | Reasonable | Forward P/E 3.75, EV/Sales 4.39. |
 | Risk level | High | Beta 2.46, ATR 7.9% of price, short float 2.16%. |
@@ -44,22 +44,22 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $770.95; 52w high $1,213.18 (-36.45%); 52w low $275.96 (+179.37%) |
-| Trend | -4.39% vs SMA200, -1.53% vs SMA50, +5.77% vs SMA20 |
+| Price vs 52-week range | Close $770.62; 52w high $1,213.18 (-36.48%); 52w low $275.96 (+179.26%) |
+| Trend | -4.43% vs SMA200, -1.57% vs SMA50, +5.72% vs SMA20 |
 | Momentum | RSI(14) 51.1 (neutral) |
 | Volatility | ATR(14) 60.87 (~7.9% of price); beta 2.46 |
-| Setup perspective | -36.45% from 52w high — base needs to rebuild. |
+| Setup perspective | -36.48% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
 | Week | +3.7% |
-| Month | +29.7% |
+| Month | +29.6% |
 | Quarter | -28.1% |
-| Half Y | -26.4% |
-| 1Y | +190.2% |
-| YTD | +144.6% |
+| Half Y | -26.5% |
+| 1Y | +190.1% |
+| YTD | +144.5% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -111,14 +111,14 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $770.95 | EV/Sales | 4.39 |
-| Market cap | $871.68B | EV/EBITDA | 5.16 |
+| Price | $770.62 | EV/Sales | 4.39 |
+| Market cap | $871.31B | EV/EBITDA | 5.16 |
 | Beta | 2.46 | Gross margin | 84.64% |
 | RSI(14) | 51.1 | Operating margin | 79.70% |
 | ATR(14) | 60.87 | Profit margin | 69.31% |
-| SMA20 dist | +5.77% | ROA | 51.94% |
-| SMA50 dist | -1.53% | ROE | 104.48% |
-| SMA200 dist | -4.39% | Revenue (ttm) | $183.16B |
+| SMA20 dist | +5.72% | ROA | 51.94% |
+| SMA50 dist | -1.57% | ROE | 104.48% |
+| SMA200 dist | -4.43% | Revenue (ttm) | $183.16B |
 | 52W high | $1,213.18 | Revenue growth y/y | 366.30% |
 | 52W low | $275.96 | Inst. ownership | 79.94% |
 | P/E (ttm) | 7.19 | Insider ownership | 0.27% |

@@ -4,7 +4,7 @@ Signed file: `AVGO.research.23.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $398.89 (2026-12-23, ~15-min delayed) |
+| Current price | $398.90 (2026-12-23, ~15-min delayed) |
 | Market cap | $1.91T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
@@ -44,7 +44,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $398.89; 52w high $479.05 (-16.73%); 52w low $290.99 (+37.08%) |
+| Price vs 52-week range | Close $398.90; 52w high $479.05 (-16.73%); 52w low $290.99 (+37.08%) |
 | Trend | +8.55% vs SMA200, +18.78% vs SMA50, +16.97% vs SMA20 |
 | Momentum | RSI(14) 69.1 (neutral) |
 | Volatility | ATR(14) 18.27 (~4.6% of price); beta 1.50 |
@@ -68,7 +68,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Revenue (ttm) | $106.53B | Revenue growth 96.70% y/y |
 | Profitability | Gross 74.15%, operating 51.74%, net 42.68% | ROA 18.41%, ROE 46.92% |
 | Balance sheet | Cash $29.61B, debt $58.38B | Current ratio 2.94, debt/equity 51.90 |
-| Valuation | P/E 42.85, forward P/E 12.95, P/S 17.91, P/B 16.96 | EV/Sales 17.74, EV/EBITDA 29.58 |
+| Valuation | P/E 42.85, forward P/E 12.95, P/S 17.91, P/B 16.97 | EV/Sales 17.74, EV/EBITDA 29.58 |
 | Growth expectations | Earnings growth 84.50%, EPS q/q 84.50% | Analyst mean target $502.07 (47 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -110,7 +110,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $398.89 | EV/Sales | 17.74 |
+| Price | $398.90 | EV/Sales | 17.74 |
 | Market cap | $1.91T | EV/EBITDA | 29.58 |
 | Beta | 1.50 | Gross margin | 74.15% |
 | RSI(14) | 69.1 | Operating margin | 51.74% |
@@ -124,7 +124,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Forward P/E | 12.95 | Short float | 1.29% |
 | PEG (trailing) | — | Avg volume | 29,151,622 |
 | P/S | 17.91 | Employees | 31,000 |
-| P/B | 16.96 | Analyst rec (1=buy..5=sell) | 1.3 |
+| P/B | 16.97 | Analyst rec (1=buy..5=sell) | 1.3 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

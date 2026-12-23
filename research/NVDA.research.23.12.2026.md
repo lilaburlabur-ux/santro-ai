@@ -4,7 +4,7 @@ Signed file: `NVDA.research.23.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $139.79 (2026-12-23, ~15-min delayed) |
+| Current price | $139.86 (2026-12-23, ~15-min delayed) |
 | Market cap | $3.36T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
@@ -15,8 +15,8 @@ Signed file: `NVDA.research.23.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-29.41%) with negative half-year (-29.56%). |
-| Fresh setup quality | Poor / broken | -41.48% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-29.37%) with negative half-year (-29.53%). |
+| Fresh setup quality | Poor / broken | -41.45% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 62.53%, revenue growth 103.20%. |
 | Value attractiveness | Reasonable | Forward P/E 8.41, EV/Sales 8.85. |
 | Risk level | High | Beta 2.32, ATR 6.5% of price, short float 1.44%. |
@@ -44,22 +44,22 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $139.79; 52w high $238.86 (-41.48%); 52w low $119.22 (+17.25%) |
-| Trend | -29.41% vs SMA200, -17.98% vs SMA50, +0.67% vs SMA20 |
+| Price vs 52-week range | Close $139.86; 52w high $238.86 (-41.45%); 52w low $119.22 (+17.31%) |
+| Trend | -29.37% vs SMA200, -17.94% vs SMA50, +0.72% vs SMA20 |
 | Momentum | RSI(14) 45.3 (neutral) |
 | Volatility | ATR(14) 9.08 (~6.5% of price); beta 2.32 |
-| Setup perspective | -41.48% from 52w high — base needs to rebuild. |
+| Setup perspective | -41.45% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
 | Week | +17.3% |
-| Month | +11.5% |
+| Month | +11.6% |
 | Quarter | -37.9% |
-| Half Y | -29.6% |
-| 1Y | -22.5% |
-| YTD | -25.7% |
+| Half Y | -29.5% |
+| 1Y | -22.4% |
+| YTD | -25.6% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 | Revenue (ttm) | $361.81B | Revenue growth 103.20% y/y |
 | Profitability | Gross 74.92%, operating 66.08%, net 62.53% | ROA 56.04%, ROE 117.36% |
 | Balance sheet | Cash $76.73B, debt $38.71B | Current ratio 4.08, debt/equity 14.52 |
-| Valuation | P/E 15.74, forward P/E 8.41, P/S 9.27, P/B 12.62 | EV/Sales 8.85, EV/EBITDA 13.15 |
+| Valuation | P/E 15.75, forward P/E 8.41, P/S 9.28, P/B 12.62 | EV/Sales 8.85, EV/EBITDA 13.15 |
 | Growth expectations | Earnings growth 107.70%, EPS q/q 104.60% | Analyst mean target $231.21 (58 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -111,20 +111,20 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $139.79 | EV/Sales | 8.85 |
+| Price | $139.86 | EV/Sales | 8.85 |
 | Market cap | $3.36T | EV/EBITDA | 13.15 |
 | Beta | 2.32 | Gross margin | 74.92% |
 | RSI(14) | 45.3 | Operating margin | 66.08% |
 | ATR(14) | 9.08 | Profit margin | 62.53% |
-| SMA20 dist | +0.67% | ROA | 56.04% |
-| SMA50 dist | -17.98% | ROE | 117.36% |
-| SMA200 dist | -29.41% | Revenue (ttm) | $361.81B |
+| SMA20 dist | +0.72% | ROA | 56.04% |
+| SMA50 dist | -17.94% | ROE | 117.36% |
+| SMA200 dist | -29.37% | Revenue (ttm) | $361.81B |
 | 52W high | $238.86 | Revenue growth y/y | 103.20% |
 | 52W low | $119.22 | Inst. ownership | 71.95% |
-| P/E (ttm) | 15.74 | Insider ownership | 4.05% |
+| P/E (ttm) | 15.75 | Insider ownership | 4.05% |
 | Forward P/E | 8.41 | Short float | 1.44% |
 | PEG (trailing) | — | Avg volume | 230,676,435 |
-| P/S | 9.27 | Employees | 42,000 |
+| P/S | 9.28 | Employees | 42,000 |
 | P/B | 12.62 | Analyst rec (1=buy..5=sell) | 1.7 |
 
 ## 8. Analyst Actions

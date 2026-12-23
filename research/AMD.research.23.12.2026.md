@@ -4,8 +4,8 @@ Signed file: `AMD.research.23.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $482.18 (2026-12-23, ~15-min delayed) |
-| Market cap | $798.04B |
+| Current price | $482.28 (2026-12-23, ~15-min delayed) |
+| Market cap | $798.20B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | High technical momentum, strong fundamentals, value: fair-to-demanding, risk: high. |
@@ -15,10 +15,10 @@ Signed file: `AMD.research.23.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | High | 1Y +125.92%; price +5.90% vs SMA200. |
-| Fresh setup quality | Poor / broken | -25.75% from 52w high — base needs to rebuild. |
+| Technical momentum | High | 1Y +125.97%; price +5.92% vs SMA200. |
+| Fresh setup quality | Poor / broken | -25.74% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 16.77%, revenue growth 44.70%. |
-| Value attractiveness | Fair-to-demanding | Forward P/E 27.39, EV/Sales 17.02. |
+| Value attractiveness | Fair-to-demanding | Forward P/E 27.34, EV/Sales 17.02. |
 | Risk level | High | Beta 2.57, ATR 7.4% of price, short float 2.73%. |
 
 **Bottom line:** High technical momentum, strong fundamentals, value: fair-to-demanding, risk: high.
@@ -44,11 +44,11 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $482.18; 52w high $649.42 (-25.75%); 52w low $190.95 (+152.52%) |
-| Trend | +5.90% vs SMA200, -1.54% vs SMA50, +7.95% vs SMA20 |
+| Price vs 52-week range | Close $482.28; 52w high $649.42 (-25.74%); 52w low $190.95 (+152.57%) |
+| Trend | +5.92% vs SMA200, -1.52% vs SMA50, +7.97% vs SMA20 |
 | Momentum | RSI(14) 52.3 (neutral) |
 | Volatility | ATR(14) 35.62 (~7.4% of price); beta 2.57 |
-| Setup perspective | -25.75% from 52w high — base needs to rebuild. |
+| Setup perspective | -25.74% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
@@ -58,7 +58,7 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 | Month | +13.6% |
 | Quarter | -21.5% |
 | Half Y | -7.2% |
-| 1Y | +125.9% |
+| 1Y | +126.0% |
 | YTD | +115.8% |
 
 ## 4. Fundamental Analysis
@@ -68,7 +68,7 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 | Revenue (ttm) | $45.44B | Revenue growth 44.70% y/y |
 | Profitability | Gross 56.00%, operating 17.82%, net 16.77% | ROA 5.90%, ROE 11.96% |
 | Balance sheet | Cash $15.78B, debt $9.21B | Current ratio 2.73, debt/equity 13.47 |
-| Valuation | P/E 103.03, forward P/E 27.39, P/S 17.56, P/B 11.56 | EV/Sales 17.02, EV/EBITDA 69.42 |
+| Valuation | P/E 103.05, forward P/E 27.34, P/S 17.57, P/B 11.57 | EV/Sales 17.02, EV/EBITDA 69.42 |
 | Growth expectations | Earnings growth 93.80%, EPS q/q 95.30% | Analyst mean target $643.33 (49 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 | Morgan Stanley | 24,001,499 | 1.45% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Valuation risk:** Forward P/E 27.39, EV/Sales 17.02. Multiple compression is the main downside if growth disappoints.
+- **Valuation risk:** Forward P/E 27.34, EV/Sales 17.02. Multiple compression is the main downside if growth disappoints.
 - **Volatility risk:** Beta 2.57, ATR 7.4% of price, short float 2.73%. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
@@ -112,21 +112,21 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $482.18 | EV/Sales | 17.02 |
-| Market cap | $798.04B | EV/EBITDA | 69.42 |
+| Price | $482.28 | EV/Sales | 17.02 |
+| Market cap | $798.20B | EV/EBITDA | 69.42 |
 | Beta | 2.57 | Gross margin | 56.00% |
 | RSI(14) | 52.3 | Operating margin | 17.82% |
 | ATR(14) | 35.62 | Profit margin | 16.77% |
-| SMA20 dist | +7.95% | ROA | 5.90% |
-| SMA50 dist | -1.54% | ROE | 11.96% |
-| SMA200 dist | +5.90% | Revenue (ttm) | $45.44B |
+| SMA20 dist | +7.97% | ROA | 5.90% |
+| SMA50 dist | -1.52% | ROE | 11.96% |
+| SMA200 dist | +5.92% | Revenue (ttm) | $45.44B |
 | 52W high | $649.42 | Revenue growth y/y | 44.70% |
 | 52W low | $190.95 | Inst. ownership | 75.33% |
-| P/E (ttm) | 103.03 | Insider ownership | 0.44% |
-| Forward P/E | 27.39 | Short float | 2.73% |
+| P/E (ttm) | 103.05 | Insider ownership | 0.44% |
+| Forward P/E | 27.34 | Short float | 2.73% |
 | PEG (trailing) | — | Avg volume | 30,296,387 |
-| P/S | 17.56 | Employees | 31,000 |
-| P/B | 11.56 | Analyst rec (1=buy..5=sell) | 1.4 |
+| P/S | 17.57 | Employees | 31,000 |
+| P/B | 11.57 | Analyst rec (1=buy..5=sell) | 1.4 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

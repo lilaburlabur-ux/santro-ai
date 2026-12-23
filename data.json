@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-23T01:28:29+00:00",
-  "as_of_local": "2026-12-23 01:28:29 UTC",
+  "as_of_utc": "2026-12-23T01:41:25+00:00",
+  "as_of_local": "2026-12-23 01:41:25 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -103,16 +103,16 @@
           "published": "2026-12-23T01:20:02Z"
         },
         {
+          "title": "Micron Technology (MU) After The House Passed New AI Chip Export Controls",
+          "url": "https://finance.yahoo.com/technology/ai/articles/micron-technology-mu-house-passed-011038255.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-23T01:10:38Z"
+        },
+        {
           "title": "5 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound",
           "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-ai-stocks-buy-003937841.html",
           "publisher": "Insider Monkey",
           "published": "2026-12-23T00:39:37Z"
-        },
-        {
-          "title": "\u201cHow Is That Sustainable?\u201d Kelly Evans Asks of Micron\u2019s $19 Billion, Seven-Day Buyback. Its Remaining $52 Billion Says It Isn\u2019t",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/sustainable-kelly-evans-asks-micron-003831001.html",
-          "publisher": "TIKR",
-          "published": "2026-12-23T00:38:31Z"
         }
       ]
     },
@@ -153,6 +153,12 @@
       "market_cap": 302264050000.0,
       "headlines": [
         {
+          "title": "He Was Nearly Kicked Out of College for Stealing a Pig, and a Professor Saved Him. In 1968 He Offered the School a Stake in His Start-Up. Today, That Start-Up Is Known as Intel",
+          "url": "https://finance.yahoo.com/technology/ai/articles/nearly-kicked-college-stealing-pig-012602382.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-23T01:26:02Z"
+        },
+        {
           "title": "Why Tencent Holdings (SEHK:700) Is Getting Fresh Attention",
           "url": "https://finance.yahoo.com/markets/stocks/articles/why-tencent-holdings-sehk-700-231443142.html",
           "publisher": "Simply Wall St.",
@@ -163,12 +169,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-declines-more-market-214504194.html",
           "publisher": "Zacks",
           "published": "2026-12-22T21:45:04Z"
-        },
-        {
-          "title": "Nasdaq Dragged by New US Curbs on AI Chips: Stock Market Today",
-          "url": "https://finance.yahoo.com/technology/ai/articles/nasdaq-dragged-us-curbs-ai-211059216.html",
-          "publisher": "Kiplinger",
-          "published": "2026-12-22T21:10:59Z"
         }
       ]
     },
@@ -418,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 1.1,
-          "price": 1195000.0,
+          "change_pct": 0.68,
+          "price": 1190000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 1.96,
-          "price": 182400.0,
+          "change_pct": 2.15,
+          "price": 182750.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 2.8,
-          "price": 9406.0,
+          "change_pct": 2.75,
+          "price": 9402.0,
           "currency": "JPY"
         },
         {
@@ -472,8 +472,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": 1.73,
-          "price": 293.5,
+          "change_pct": 1.56,
+          "price": 293.0,
           "currency": "TWD"
         },
         {
@@ -508,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 1.1,
-        "price": 1195000.0,
+        "change_pct": 0.68,
+        "price": 1190000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 1.96,
-        "price": 182400.0,
+        "change_pct": 2.15,
+        "price": 182750.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 2.8,
-        "price": 9406.0,
+        "change_pct": 2.75,
+        "price": 9402.0,
         "currency": "JPY"
       },
       {
@@ -562,8 +562,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": 1.73,
-        "price": 293.5,
+        "change_pct": 1.56,
+        "price": 293.0,
         "currency": "TWD"
       },
       {
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 47312.59,
-      "change_pct": 5.18
+      "price": 47152.4,
+      "change_pct": 4.82
     },
     {
       "label": "Gold",
-      "price": 3612.9,
-      "change_pct": -0.63
+      "price": 3612.1,
+      "change_pct": -0.65
     },
     {
       "label": "Nasdaq100",

@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-23T01:41:25+00:00",
-  "as_of_local": "2026-12-23 01:41:25 UTC",
+  "as_of_utc": "2026-12-23T01:56:33+00:00",
+  "as_of_local": "2026-12-23 01:56:33 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "ARM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -97,6 +99,12 @@
       "market_cap": 875030923142.5399,
       "headlines": [
         {
+          "title": "Talk Went From \u201cAI Infrastructure Shortages Through 2031\u201d to Falling Spot Prices, per Dan Niles. Micron\u2019s Floors Matter Now",
+          "url": "https://finance.yahoo.com/technology/ai/articles/talk-went-ai-infrastructure-shortages-013058175.html",
+          "publisher": "TIKR",
+          "published": "2026-12-23T01:30:58Z"
+        },
+        {
           "title": "Prediction: Sandisk Stock Will Skyrocket in 2027 After This Incredible News From Micron Technology",
           "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-sandisk-stock-skyrocket-2027-012002265.html",
           "publisher": "Motley Fool",
@@ -107,12 +115,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/micron-technology-mu-house-passed-011038255.html",
           "publisher": "Simply Wall St.",
           "published": "2026-12-23T01:10:38Z"
-        },
-        {
-          "title": "5 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-ai-stocks-buy-003937841.html",
-          "publisher": "Insider Monkey",
-          "published": "2026-12-23T00:39:37Z"
         }
       ]
     },
@@ -169,34 +171,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-declines-more-market-214504194.html",
           "publisher": "Zacks",
           "published": "2026-12-22T21:45:04Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ARM",
-      "name": "Arm Holdings",
-      "price": 197.2,
-      "previous_close": 195.25,
-      "change_pct": 1.0,
-      "market_cap": 200229100000.0,
-      "headlines": [
-        {
-          "title": "Arm's China Revenue Fell 15% While Everything Else Grew 39%",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/arms-china-revenue-fell-15-201216484.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-22T20:12:16Z"
-        },
-        {
-          "title": "IonQ Sinks 10% as U.S. AI Chip Export Bill Drags Quantum Stocks Lower",
-          "url": "https://finance.yahoo.com/technology/ai/articles/ionq-sinks-10-u-ai-181804726.html",
-          "publisher": "TIKR",
-          "published": "2026-12-22T18:18:04Z"
-        },
-        {
-          "title": "3 AI Chip Stocks to Buy in December and Hold for 10 Years",
-          "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-buy-180502935.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-22T18:05:02Z"
         }
       ]
     },
@@ -418,8 +392,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 0.68,
-          "price": 1190000.0,
+          "change_pct": 0.08,
+          "price": 1183000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +401,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 2.15,
-          "price": 182750.0,
+          "change_pct": 1.62,
+          "price": 181800.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +410,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 2.75,
-          "price": 9402.0,
+          "change_pct": 2.22,
+          "price": 9353.0,
           "currency": "JPY"
         },
         {
@@ -472,8 +446,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": 1.56,
-          "price": 293.0,
+          "change_pct": -1.56,
+          "price": 284.0,
           "currency": "TWD"
         },
         {
@@ -481,8 +455,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": 0.48,
-          "price": 104.5,
+          "change_pct": -1.92,
+          "price": 102.0,
           "currency": "TWD"
         }
       ]
@@ -508,8 +482,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 0.68,
-        "price": 1190000.0,
+        "change_pct": 0.08,
+        "price": 1183000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +491,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 2.15,
-        "price": 182750.0,
+        "change_pct": 1.62,
+        "price": 181800.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +500,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 2.75,
-        "price": 9402.0,
+        "change_pct": 2.22,
+        "price": 9353.0,
         "currency": "JPY"
       },
       {
@@ -562,8 +536,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": 1.56,
-        "price": 293.0,
+        "change_pct": -1.56,
+        "price": 284.0,
         "currency": "TWD"
       },
       {
@@ -571,8 +545,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": 0.48,
-        "price": 104.5,
+        "change_pct": -1.92,
+        "price": 102.0,
         "currency": "TWD"
       }
     ]
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 47152.4,
-      "change_pct": 4.82
+      "price": 47130.76,
+      "change_pct": 4.77
     },
     {
       "label": "Gold",
-      "price": 3612.1,
-      "change_pct": -0.65
+      "price": 3613.1,
+      "change_pct": -0.63
     },
     {
       "label": "Nasdaq100",

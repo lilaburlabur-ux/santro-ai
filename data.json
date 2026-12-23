@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-23T09:34:54+00:00",
-  "as_of_local": "2026-12-23 09:34:54 UTC",
+  "as_of_utc": "2026-12-23T09:40:01+00:00",
+  "as_of_local": "2026-12-23 09:40:01 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -97,6 +97,12 @@
       "market_cap": 875030923142.5399,
       "headlines": [
         {
+          "title": "Got $5,000? 1 Artificial Intelligence (AI) Memory ETF to Buy Hand Over Fist in 2027.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/got-5-000-1-artificial-092902688.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-23T09:29:02Z"
+        },
+        {
           "title": "Micron Has Said It Will \u201cDistribute 100% of Free Cash Flow,\u201d per Jim Lebenthal. So Why Call Its Buyback Opportunistic?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/micron-said-distribute-100-free-084051739.html",
           "publisher": "TIKR",
@@ -107,12 +113,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/3-numbers-microns-earnings-major-083102999.html",
           "publisher": "Motley Fool",
           "published": "2026-12-23T08:31:02Z"
-        },
-        {
-          "title": "Baird Leaves NVDA, MU Off 2027 Top Picks, Keeps GFS, STX, Says Report \u2014 Nvidia Chips In Iranian Drones Spark Debate",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/baird-leaves-nvda-mu-off-074200484.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-23T07:42:00Z"
         }
       ]
     },
@@ -401,8 +401,8 @@
     {
       "symbol": "DRAM",
       "name": "Roundhill Memory ETF",
-      "price": 42.06,
-      "change_pct": 0.24,
+      "price": null,
+      "change_pct": 0.0,
       "holdings": [
         {
           "symbol": "MU",
@@ -491,8 +491,8 @@
   "etf": {
     "symbol": "DRAM",
     "name": "Roundhill Memory ETF",
-    "price": 42.06,
-    "change_pct": 0.24,
+    "price": null,
+    "change_pct": 0.0,
     "holdings": [
       {
         "symbol": "MU",
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 47087.08,
-      "change_pct": -1.87
+      "price": 47152.13,
+      "change_pct": -1.73
     },
     {
       "label": "Gold",
-      "price": 3617.9,
-      "change_pct": 0.29
+      "price": 3618.5,
+      "change_pct": 0.31
     },
     {
       "label": "Nasdaq100",

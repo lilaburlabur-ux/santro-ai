@@ -1,11 +1,37 @@
 {
-  "as_of_utc": "2026-12-23T12:20:24+00:00",
-  "as_of_local": "2026-12-23 12:20:24 UTC",
+  "as_of_utc": "2026-12-23T12:25:22+00:00",
+  "as_of_local": "2026-12-23 12:25:22 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "NVDA"
-  ],
+  "errors": [],
   "stocks": [
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "price": 141.44,
+      "previous_close": 141.22,
+      "change_pct": 0.16,
+      "market_cap": 3238320000000.0,
+      "headlines": [
+        {
+          "title": "6 big money topics to hash over the holidays: A Yahoo Finance guide to Nvidia, markets, and more",
+          "url": "https://finance.yahoo.com/economy/article/6-big-money-topics-to-hash-over-the-holidays-a-yahoo-finance-guide-to-nvidia-markets-and-more-110000099.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-23T11:00:00Z"
+        },
+        {
+          "title": "Google, Amazon, Nvidia \u2014 the companies other companies talked about the most this year",
+          "url": "https://finance.yahoo.com/technology/article/google-amazon-nvidia--the-companies-other-companies-talked-about-the-most-this-year-110000493.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-23T11:00:00Z"
+        },
+        {
+          "title": "Wall Street weighs the fallout from new AI chip restrictions",
+          "url": "https://finance.yahoo.com/video/wall-street-weighs-the-fallout-from-new-ai-chip-restrictions-211934313.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-22T21:19:34Z"
+        }
+      ]
+    },
     {
       "symbol": "AVGO",
       "name": "Broadcom",
@@ -127,22 +153,22 @@
       "market_cap": 302264050000.0,
       "headlines": [
         {
+          "title": "Intel Is Down 22% From Highs: Why 2027 Changes the Math",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/intel-down-22-highs-why-121717897.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-23T12:17:17Z"
+        },
+        {
+          "title": "Buy Intel at $57: 3-Tranche Plan From $53 to $75 After a 60% Slide",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/buy-intel-57-3-tranche-121109152.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-23T12:11:09Z"
+        },
+        {
           "title": "Congress Passed a Bill Meant to Tighten Export Controls of Tech. Company Stocks Are Feeling It.",
           "url": "https://finance.yahoo.com/technology/ai/articles/congress-passed-bill-meant-tighten-110501795.html",
           "publisher": "International Business Times",
           "published": "2026-12-23T11:05:01Z"
-        },
-        {
-          "title": "Prosus shares rise after Tencent jumps on report of Intel AI chip commitments",
-          "url": "https://finance.yahoo.com/technology/ai/articles/prosus-shares-rise-tencent-jumps-090817123.html",
-          "publisher": "Investing.com",
-          "published": "2026-12-23T09:08:17Z"
-        },
-        {
-          "title": "Tencent, Alibaba gain on reports of potential $22 bln Intel AI chip deal",
-          "url": "https://finance.yahoo.com/technology/ai/articles/tencent-alibaba-gain-reports-potential-070222975.html",
-          "publisher": "Investing.com",
-          "published": "2026-12-23T07:02:22Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 47293.39,
-      "change_pct": -1.44
+      "price": 47320.37,
+      "change_pct": -1.38
     },
     {
       "label": "Gold",
-      "price": 3618.0,
-      "change_pct": 0.3
+      "price": 3617.0,
+      "change_pct": 0.27
     },
     {
       "label": "Nasdaq100",

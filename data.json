@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-23T06:36:49+00:00",
-  "as_of_local": "2026-12-23 06:36:49 UTC",
+  "as_of_utc": "2026-12-23T06:51:51+00:00",
+  "as_of_local": "2026-12-23 06:51:51 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "TSM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -57,34 +59,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/buy-astera-labs-stock-now-014309693.html",
           "publisher": "Trefis",
           "published": "2026-12-23T01:43:09Z"
-        }
-      ]
-    },
-    {
-      "symbol": "TSM",
-      "name": "Taiwan Semiconductor (TSMC)",
-      "price": 358.04,
-      "previous_close": 355.06,
-      "change_pct": 0.84,
-      "market_cap": 1800172911487.46,
-      "headlines": [
-        {
-          "title": "Asian shares are mixed after chip stocks sank on Wall Street",
-          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-mixed-chip-stocks-053049813.html",
-          "publisher": "Associated Press",
-          "published": "2026-12-23T05:30:49Z"
-        },
-        {
-          "title": "Taiwan Semiconductor Manufacturing (TSM) Stock Looks Fairly Valued Despite Its Texas Chip Campus",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-manufacturing-tsm-stock-001257921.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-23T00:12:57Z"
-        },
-        {
-          "title": "TSMC\u2019s Stock Market Dominance is Getting Hard to Ignore",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stock-market-dominance-getting-000339958.html",
-          "publisher": "Insider Monkey",
-          "published": "2026-12-23T00:03:39Z"
         }
       ]
     },
@@ -418,8 +392,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 0.0,
-          "price": 1182000.0,
+          "change_pct": -0.42,
+          "price": 1177000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +401,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 0.89,
-          "price": 180500.0,
+          "change_pct": 1.06,
+          "price": 180800.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +410,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 1.03,
-          "price": 9244.0,
+          "change_pct": 0.44,
+          "price": 9190.0,
           "currency": "JPY"
         },
         {
@@ -508,8 +482,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 0.0,
-        "price": 1182000.0,
+        "change_pct": -0.42,
+        "price": 1177000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +491,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 0.89,
-        "price": 180500.0,
+        "change_pct": 1.06,
+        "price": 180800.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +500,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 1.03,
-        "price": 9244.0,
+        "change_pct": 0.44,
+        "price": 9190.0,
         "currency": "JPY"
       },
       {
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 47050.33,
-      "change_pct": 4.59
+      "price": 47150.52,
+      "change_pct": 4.82
     },
     {
       "label": "Gold",
-      "price": 3605.3,
-      "change_pct": -0.06
+      "price": 3608.6,
+      "change_pct": 0.04
     },
     {
       "label": "Nasdaq100",

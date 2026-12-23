@@ -1,9 +1,9 @@
 {
-  "as_of_utc": "2026-12-23T06:51:51+00:00",
-  "as_of_local": "2026-12-23 06:51:51 UTC",
+  "as_of_utc": "2026-12-23T06:57:01+00:00",
+  "as_of_local": "2026-12-23 06:57:01 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [
-    "TSM"
+    "AVAV"
   ],
   "stocks": [
     {
@@ -59,6 +59,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/buy-astera-labs-stock-now-014309693.html",
           "publisher": "Trefis",
           "published": "2026-12-23T01:43:09Z"
+        }
+      ]
+    },
+    {
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor (TSMC)",
+      "price": 358.04,
+      "previous_close": 355.06,
+      "change_pct": 0.84,
+      "market_cap": 1800172911487.46,
+      "headlines": [
+        {
+          "title": "Asian shares are mixed after chip stocks sank on Wall Street",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-mixed-chip-stocks-053049813.html",
+          "publisher": "Associated Press",
+          "published": "2026-12-23T05:30:49Z"
+        },
+        {
+          "title": "Taiwan Semiconductor Manufacturing (TSM) Stock Looks Fairly Valued Despite Its Texas Chip Campus",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-manufacturing-tsm-stock-001257921.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-23T00:12:57Z"
+        },
+        {
+          "title": "TSMC\u2019s Stock Market Dominance is Getting Hard to Ignore",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stock-market-dominance-getting-000339958.html",
+          "publisher": "Insider Monkey",
+          "published": "2026-12-23T00:03:39Z"
         }
       ]
     },
@@ -283,34 +311,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/does-recovering-demand-change-bull-051250216.html",
           "publisher": "Simply Wall St.",
           "published": "2026-12-19T05:12:50Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AVAV",
-      "name": "AeroVironment",
-      "price": 143.27,
-      "previous_close": 137.33,
-      "change_pct": 4.33,
-      "market_cap": 7083477669.709999,
-      "headlines": [
-        {
-          "title": "Bull Signal Says AeroVironment Stock Ready to Shake Bears",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/bull-signal-says-aerovironment-stock-181721509.html",
-          "publisher": "Schaeffer's Investment Research",
-          "published": "2026-12-22T18:17:21Z"
-        },
-        {
-          "title": "3 Overlooked Stocks Under $20 That Could Lead a Small-Cap Comeback in 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/3-overlooked-stocks-under-20-145500787.html",
-          "publisher": "MarketBeat",
-          "published": "2026-12-22T14:55:00Z"
-        },
-        {
-          "title": "Top Stock Picks for Week of December 21, 2026",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/top-stock-picks-week-december-221400471.html",
-          "publisher": "Zacks",
-          "published": "2026-12-21T22:14:00Z"
         }
       ]
     },
@@ -559,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 47150.52,
-      "change_pct": 4.82
+      "price": 47179.59,
+      "change_pct": 4.88
     },
     {
       "label": "Gold",
-      "price": 3608.6,
-      "change_pct": 0.04
+      "price": 3607.8,
+      "change_pct": 0.01
     },
     {
       "label": "Nasdaq100",

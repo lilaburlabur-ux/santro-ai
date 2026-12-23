@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-23T23:03:53+00:00",
-  "as_of_local": "2026-12-23 23:03:53 UTC",
+  "as_of_utc": "2026-12-23T23:08:58+00:00",
+  "as_of_local": "2026-12-23 23:08:58 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "LSCC"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -49,16 +47,16 @@
           "published": "2026-12-23T18:15:22Z"
         },
         {
+          "title": "Sell iShares Tech ETF (IGM) 15% Below Its High?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/sell-ishares-tech-etf-igm-224500001.html",
+          "publisher": "Trefis",
+          "published": "2026-12-23T22:45:00Z"
+        },
+        {
           "title": "\u2018Big Short\u2019 Investor Michael Burry Goes Long AVGO After Quick NVDA Exit: Says Broadcom Is \u2018A Natural Winner\u2019 As Nvidia Reign Fades",
           "url": "https://finance.yahoo.com/markets/stocks/articles/big-short-investor-michael-burry-215138875.html",
           "publisher": "Stocktwits",
           "published": "2026-12-23T21:51:38Z"
-        },
-        {
-          "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-steady-inflation-105125903.html",
-          "publisher": "Reuters",
-          "published": "2026-12-23T21:30:01Z"
         }
       ]
     },
@@ -283,6 +281,34 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/intel-nvidia-ai-build-171005787.html",
           "publisher": "Trefis",
           "published": "2026-12-22T17:10:05Z"
+        }
+      ]
+    },
+    {
+      "symbol": "LSCC",
+      "name": "Lattice Semiconductor",
+      "price": 183.9,
+      "previous_close": 190.08,
+      "change_pct": -3.25,
+      "market_cap": 26155303706.823273,
+      "headlines": [
+        {
+          "title": "3 Semiconductor Stocks Retail Investors Are Watching After New China AI Chip Curbs",
+          "url": "https://finance.yahoo.com/technology/articles/3-semiconductor-stocks-retail-investors-191057940.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-23T19:10:57Z"
+        },
+        {
+          "title": "Has The Story Under Lattice Stock Run Out?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/story-under-lattice-stock-run-154003584.html",
+          "publisher": "Trefis",
+          "published": "2026-12-23T15:40:03Z"
+        },
+        {
+          "title": "The AI Chip Winner Hiding in Plain Sight Isn't AMD or NVIDIA",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ai-chip-winner-hiding-plain-135800918.html",
+          "publisher": "Zacks",
+          "published": "2026-12-23T13:58:00Z"
         }
       ]
     },
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 46889.24,
-      "change_pct": -2.28
+      "price": 46949.94,
+      "change_pct": -2.15
     },
     {
       "label": "Gold",

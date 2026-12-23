@@ -1,16 +1,16 @@
 {
-  "as_of_utc": "2026-12-23T17:25:40+00:00",
-  "as_of_local": "2026-12-23 17:25:40 UTC",
+  "as_of_utc": "2026-12-23T17:30:42+00:00",
+  "as_of_local": "2026-12-23 17:30:42 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
       "name": "NVIDIA",
-      "price": 136.35,
+      "price": 136.63,
       "previous_close": 141.44,
-      "change_pct": -3.6,
-      "market_cap": 3273120117187.5,
+      "change_pct": -3.4,
+      "market_cap": 3279000000000.0,
       "headlines": [
         {
           "title": "Markets outlook, Bitcoin security threats, S&P's credit rating cut of Nvidia",
@@ -35,11 +35,17 @@
     {
       "symbol": "AVGO",
       "name": "Broadcom",
-      "price": 395.26,
+      "price": 395.4,
       "previous_close": 399.79,
-      "change_pct": -1.13,
-      "market_cap": 1891153660659.3003,
+      "change_pct": -1.1,
+      "market_cap": 1891297174108.5754,
       "headlines": [
+        {
+          "title": "Is Broadcom Paying You Enough For The Swings?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-paying-enough-swings-171420379.html",
+          "publisher": "Trefis",
+          "published": "2026-12-23T17:14:20Z"
+        },
         {
           "title": "Cathie Wood\u2019s ARK Boosted Its Taiwan Semiconductor Stake 20% in a Week While Nearly Halving NVIDIA. TSM Has Climbed 8% Over That Stretch",
           "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-boosted-taiwan-160308704.html",
@@ -51,22 +57,16 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-soars-9-dan-ives-153909588.html",
           "publisher": "TIKR",
           "published": "2026-12-23T15:39:09Z"
-        },
-        {
-          "title": "AMD Could Win Big Even if It Never Becomes the Next Nvidia",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/amd-could-win-big-even-153300050.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-23T15:33:00Z"
         }
       ]
     },
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
-      "price": 344.54,
+      "price": 344.72,
       "previous_close": 358.04,
-      "change_pct": -3.77,
-      "market_cap": 1786947449670.7666,
+      "change_pct": -3.72,
+      "market_cap": 1787746123460.0647,
       "headlines": [
         {
           "title": "The Best ETF for Retirees Who Own Too Much SPY: VXUS Holds 8,986 Stocks Outside the U.S. and Yields 2.77%",
@@ -91,10 +91,10 @@
     {
       "symbol": "MU",
       "name": "Micron Technology",
-      "price": 764.19,
+      "price": 764.16,
       "previous_close": 800.0,
       "change_pct": -4.48,
-      "market_cap": 863910949792.7986,
+      "market_cap": 864063599269.612,
       "headlines": [
         {
           "title": "Jim Cramer: Micron\u2019s Contracts Make It \u201cLess Cyclical Than the Skeptics Think.\u201d So Why Does It Trade Like a Commodity?",
@@ -119,11 +119,17 @@
     {
       "symbol": "AMD",
       "name": "AMD",
-      "price": 473.9,
+      "price": 474.3,
       "previous_close": 504.94,
-      "change_pct": -6.15,
-      "market_cap": 784261115277.0084,
+      "change_pct": -6.07,
+      "market_cap": 785113447782.6351,
       "headlines": [
+        {
+          "title": "Is Broadcom Paying You Enough For The Swings?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-paying-enough-swings-171420379.html",
+          "publisher": "Trefis",
+          "published": "2026-12-23T17:14:20Z"
+        },
         {
           "title": "Jim Cramer: Micron\u2019s Contracts Make It \u201cLess Cyclical Than the Skeptics Think.\u201d So Why Does It Trade Like a Commodity?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-micron-contracts-less-165039048.html",
@@ -135,23 +141,23 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-boosted-taiwan-160308704.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-23T16:03:08Z"
-        },
-        {
-          "title": "AMD Could Win Big Even if It Never Becomes the Next Nvidia",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/amd-could-win-big-even-153300050.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-23T15:33:00Z"
         }
       ]
     },
     {
       "symbol": "INTC",
       "name": "Intel",
-      "price": 56.26,
+      "price": 56.31,
       "previous_close": 59.2,
-      "change_pct": -4.97,
-      "market_cap": 299048471755.98145,
+      "change_pct": -4.89,
+      "market_cap": 299287657299.04175,
       "headlines": [
+        {
+          "title": "Is Broadcom Paying You Enough For The Swings?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-paying-enough-swings-171420379.html",
+          "publisher": "Trefis",
+          "published": "2026-12-23T17:14:20Z"
+        },
         {
           "title": "Why Tencent Fans Might Look At ETFs After Intel Chip News",
           "url": "https://finance.yahoo.com/markets/stocks/articles/why-tencent-fans-might-look-160904986.html",
@@ -163,22 +169,16 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-stock-faces-2027-test-155213070.html",
           "publisher": "Trefis",
           "published": "2026-12-23T15:52:13Z"
-        },
-        {
-          "title": "\u201cI Just Cannot Supply Enough\u201d: Intel Is Up 52% in a Year. Take Profits, or Buy More?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/just-cannot-supply-enough-intel-152148338.html",
-          "publisher": "TIKR",
-          "published": "2026-12-23T15:21:48Z"
         }
       ]
     },
     {
       "symbol": "ARM",
       "name": "Arm Holdings",
-      "price": 184.51,
+      "price": 184.42,
       "previous_close": 197.2,
-      "change_pct": -6.44,
-      "market_cap": 197457792816.1621,
+      "change_pct": -6.48,
+      "market_cap": 197356157836.91406,
       "headlines": [
         {
           "title": "SoftBank CEO Masayoshi Son Sees AI Industry Growing 50-Fold By 2040, Says Arm Holdings Has \u2018Great Opportunity\u2019 In Chips",
@@ -203,10 +203,10 @@
     {
       "symbol": "QCOM",
       "name": "Qualcomm",
-      "price": 162.58,
+      "price": 162.49,
       "previous_close": 165.15,
-      "change_pct": -1.56,
-      "market_cap": 173939197387.6953,
+      "change_pct": -1.61,
+      "market_cap": 173864305877.68555,
       "headlines": [
         {
           "title": "Qualcomm Keeps Sliding: Tigress Financial Sees 76% Upside",
@@ -231,10 +231,10 @@
     {
       "symbol": "MRVL",
       "name": "Marvell Technology",
-      "price": 160.14,
+      "price": 160.35,
       "previous_close": 174.9,
-      "change_pct": -8.44,
-      "market_cap": 144012104680.3177,
+      "change_pct": -8.32,
+      "market_cap": 144200961361.82312,
       "headlines": [
         {
           "title": "Lumentum Is Up 71% This Year, but a China Review Clouds Its Pending Takeover. What Will It Take to Get LITE Stock to $700?",
@@ -262,7 +262,7 @@
       "price": 265.39,
       "previous_close": 272.35,
       "change_pct": -2.56,
-      "market_cap": 66859578058.33496,
+      "market_cap": 66892346177.50244,
       "headlines": [
         {
           "title": "Intel Or NVIDIA For The AI Build-Out?",
@@ -287,10 +287,10 @@
     {
       "symbol": "LSCC",
       "name": "Lattice Semiconductor",
-      "price": 184.13,
+      "price": 184.5,
       "previous_close": 190.08,
-      "change_pct": -3.13,
-      "market_cap": 26188726831.015945,
+      "change_pct": -2.94,
+      "market_cap": 26279041533.72371,
       "headlines": [
         {
           "title": "Has The Story Under Lattice Stock Run Out?",
@@ -315,10 +315,10 @@
     {
       "symbol": "AVAV",
       "name": "AeroVironment",
-      "price": 137.23,
+      "price": 137.16,
       "previous_close": 143.27,
-      "change_pct": -4.22,
-      "market_cap": 6973711244.353409,
+      "change_pct": -4.26,
+      "market_cap": 6970407970.501785,
       "headlines": [
         {
           "title": "\u2018Europe Continues to Represent a Major Growth Opportunity,\u2019 Says Ondas CEO Eric Brock. ONDS Just Rose 3%. Here\u2019s What It Means for a 65-Year-Old With $150,000 in ONDS",
@@ -343,10 +343,10 @@
     {
       "symbol": "SYNA",
       "name": "Synaptics",
-      "price": 117.26,
+      "price": 117.27,
       "previous_close": 117.71,
-      "change_pct": -0.38,
-      "market_cap": 4658565871.029266,
+      "change_pct": -0.37,
+      "market_cap": 4658962937.95401,
       "headlines": [
         {
           "title": "onsemi Declines 46% in 6 Months: Buy, Sell or Hold the Stock?",
@@ -371,10 +371,10 @@
     {
       "symbol": "CEVA",
       "name": "CEVA",
-      "price": 26.17,
+      "price": 26.14,
       "previous_close": 27.11,
-      "change_pct": -3.49,
-      "market_cap": 746416150.3274994,
+      "change_pct": -3.58,
+      "market_cap": 745702924.9483337,
       "headlines": [
         {
           "title": "Cadence (CDNS) Stock Down 14%: Overreaction After Chip Bill?",
@@ -410,7 +410,7 @@
           "short": "Micron",
           "weight_pct": 27.63,
           "change_pct": -4.48,
-          "price": 764.19,
+          "price": 764.16,
           "currency": "USD"
         },
         {
@@ -445,8 +445,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": -6.85,
-          "price": 85.56,
+          "change_pct": -6.87,
+          "price": 85.54,
           "currency": "USD"
         },
         {
@@ -454,8 +454,8 @@
           "name": "Seagate Technology Holdings",
           "short": "Seagate",
           "weight_pct": 4.09,
-          "change_pct": -2.75,
-          "price": 594.85,
+          "change_pct": -2.47,
+          "price": 596.58,
           "currency": "USD"
         },
         {
@@ -463,8 +463,8 @@
           "name": "Western Digital",
           "short": "Western",
           "weight_pct": 3.67,
-          "change_pct": -2.77,
-          "price": 356.29,
+          "change_pct": -2.6,
+          "price": 356.9,
           "currency": "USD"
         },
         {
@@ -500,7 +500,7 @@
         "short": "Micron",
         "weight_pct": 27.63,
         "change_pct": -4.48,
-        "price": 764.19,
+        "price": 764.16,
         "currency": "USD"
       },
       {
@@ -535,8 +535,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": -6.85,
-        "price": 85.56,
+        "change_pct": -6.87,
+        "price": 85.54,
         "currency": "USD"
       },
       {
@@ -544,8 +544,8 @@
         "name": "Seagate Technology Holdings",
         "short": "Seagate",
         "weight_pct": 4.09,
-        "change_pct": -2.75,
-        "price": 594.85,
+        "change_pct": -2.47,
+        "price": 596.58,
         "currency": "USD"
       },
       {
@@ -553,8 +553,8 @@
         "name": "Western Digital",
         "short": "Western",
         "weight_pct": 3.67,
-        "change_pct": -2.77,
-        "price": 356.29,
+        "change_pct": -2.6,
+        "price": 356.9,
         "currency": "USD"
       },
       {
@@ -580,23 +580,23 @@
   "tape": [
     {
       "label": "SPX",
-      "price": 7338.0,
-      "change_pct": -0.15
+      "price": 7337.72,
+      "change_pct": -0.16
     },
     {
       "label": "BTC",
-      "price": 46947.31,
-      "change_pct": -2.16
+      "price": 46876.76,
+      "change_pct": -2.31
     },
     {
       "label": "Gold",
-      "price": 3614.0,
-      "change_pct": 0.19
+      "price": 3615.9,
+      "change_pct": 0.24
     },
     {
       "label": "Nasdaq100",
-      "price": 27668.25,
-      "change_pct": -0.82
+      "price": 27673.15,
+      "change_pct": -0.81
     }
   ]
 }

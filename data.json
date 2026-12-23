@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-23T09:04:22+00:00",
-  "as_of_local": "2026-12-23 09:04:22 UTC",
+  "as_of_utc": "2026-12-23T09:09:28+00:00",
+  "as_of_local": "2026-12-23 09:09:28 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AVGO"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -31,6 +29,34 @@
           "url": "https://finance.yahoo.com/video/market-sell-off-us-chip-export-controls-spark-backlash-ai-build-out-peaks-and-valleys-184017539.html",
           "publisher": "Yahoo Finance Video",
           "published": "2026-12-22T18:40:17Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "price": 399.79,
+      "previous_close": 390.33,
+      "change_pct": 2.42,
+      "market_cap": 1860679743288.82,
+      "headlines": [
+        {
+          "title": "Nvidia stock sinks 4% as S&P cuts chip giant's credit rating",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-22T13:55:00Z"
+        },
+        {
+          "title": "CoreWeave Is the Real Winner of Broadcom\u2019s OpenAI Backstop, Not Oracle",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-real-winner-broadcom-openai-032520156.html",
+          "publisher": "TIKR",
+          "published": "2026-12-23T03:25:20Z"
+        },
+        {
+          "title": "Should You Buy Astera Labs Stock Now Or Wait?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/buy-astera-labs-stock-now-014309693.html",
+          "publisher": "Trefis",
+          "published": "2026-12-23T01:43:09Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 47259.85,
-      "change_pct": -1.51
+      "price": 47338.36,
+      "change_pct": -1.34
     },
     {
       "label": "Gold",
-      "price": 3620.9,
-      "change_pct": 0.38
+      "price": 3623.1,
+      "change_pct": 0.44
     },
     {
       "label": "Nasdaq100",

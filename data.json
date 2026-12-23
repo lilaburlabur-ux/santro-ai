@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-23T12:00:08+00:00",
-  "as_of_local": "2026-12-23 12:00:08 UTC",
+  "as_of_utc": "2026-12-23T12:05:12+00:00",
+  "as_of_local": "2026-12-23 12:05:12 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AVAV"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -315,6 +313,34 @@
       ]
     },
     {
+      "symbol": "AVAV",
+      "name": "AeroVironment",
+      "price": 143.27,
+      "previous_close": 137.33,
+      "change_pct": 4.33,
+      "market_cap": 7083477669.709999,
+      "headlines": [
+        {
+          "title": "Drone Stocks In 2026: How Ondas, Redwire And AeroVironment Stacked Up Against Defense",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/drone-stocks-2026-ondas-redwire-095450623.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-23T09:54:50Z"
+        },
+        {
+          "title": "Bull Signal Says AeroVironment Stock Ready to Shake Bears",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/bull-signal-says-aerovironment-stock-181721509.html",
+          "publisher": "Schaeffer's Investment Research",
+          "published": "2026-12-22T18:17:21Z"
+        },
+        {
+          "title": "3 Overlooked Stocks Under $20 That Could Lead a Small-Cap Comeback in 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/3-overlooked-stocks-under-20-145500787.html",
+          "publisher": "MarketBeat",
+          "published": "2026-12-22T14:55:00Z"
+        }
+      ]
+    },
+    {
       "symbol": "SYNA",
       "name": "Synaptics",
       "price": 117.71,
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 47177.3,
-      "change_pct": -1.68
+      "price": 47162.09,
+      "change_pct": -1.71
     },
     {
       "label": "Gold",
-      "price": 3617.6,
-      "change_pct": 0.29
+      "price": 3616.9,
+      "change_pct": 0.27
     },
     {
       "label": "Nasdaq100",

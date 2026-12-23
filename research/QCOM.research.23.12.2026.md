@@ -4,8 +4,8 @@ Signed file: `QCOM.research.23.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $162.87 (2026-12-23, ~15-min delayed) |
-| Market cap | $174.27B |
+| Current price | $162.86 (2026-12-23, ~15-min delayed) |
+| Market cap | $174.26B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, mixed fundamentals, value: reasonable, risk: elevated. |
@@ -44,7 +44,7 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $162.87; 52w high $247.37 (-34.16%); 52w low $122.27 (+33.21%) |
+| Price vs 52-week range | Close $162.86; 52w high $247.37 (-34.16%); 52w low $122.27 (+33.20%) |
 | Trend | -4.87% vs SMA200, -2.52% vs SMA50, +0.41% vs SMA20 |
 | Momentum | RSI(14) 50.0 (neutral) |
 | Volatility | ATR(14) 8.03 (~4.9% of price); beta 1.73 |
@@ -111,8 +111,8 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $162.87 | EV/Sales | 4.21 |
-| Market cap | $174.27B | EV/EBITDA | 17.08 |
+| Price | $162.86 | EV/Sales | 4.21 |
+| Market cap | $174.26B | EV/EBITDA | 17.08 |
 | Beta | 1.73 | Gross margin | 53.10% |
 | RSI(14) | 50.0 | Operating margin | 20.85% |
 | ATR(14) | 8.03 | Profit margin | 31.61% |
@@ -130,7 +130,6 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
 |---|---|---|---|
-| 2026-11-18 | main | Baird | Outperform → Outperform |
 | 2026-11-09 | down | Freedom Broker | Buy → Hold |
 | 2026-11-06 | main | UBS | Neutral → Neutral |
 | 2026-11-05 | main | JP Morgan | Neutral → Neutral |
@@ -138,6 +137,7 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 | 2026-11-05 | main | Rosenblatt | Buy → Buy |
 | 2026-11-05 | main | Barclays | Underweight → Underweight |
 | 2026-11-05 | main | Evercore ISI Group | In-Line → In-Line |
+| 2026-11-05 | main | Susquehanna | Neutral → Neutral |
 
 ## 9. Conclusion
 QCOM: Low momentum / mixed fundamentals / reasonable value / elevated risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.

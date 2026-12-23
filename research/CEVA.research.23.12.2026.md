@@ -5,7 +5,7 @@ Signed file: `CEVA.research.23.12.2026`
 | Field | Value |
 |---|---|
 | Current price | $26.44 (2026-12-23, ~15-min delayed) |
-| Market cap | $754.26M |
+| Market cap | $754.40M |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, weak fundamentals, value: low (expensive), risk: high. |
@@ -15,8 +15,8 @@ Signed file: `CEVA.research.23.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-15.59%) with negative half-year (-41.30%). |
-| Fresh setup quality | Poor / broken | -47.18% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-15.57%) with negative half-year (-41.29%). |
+| Fresh setup quality | Poor / broken | -47.17% from 52w high — base needs to rebuild. |
 | Fundamental quality | Weak | Negative profit margin (-9.25%). |
 | Value attractiveness | Low (expensive) | Forward P/E 35.19, EV/Sales 4.49. |
 | Risk level | High | Beta 2.01, ATR 6.1% of price, short float 9.03%. |
@@ -44,22 +44,22 @@ CEVA, Inc. provides silicon and software intellectual property (IP) solutions to
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $26.44; 52w high $50.06 (-47.18%); 52w low $17.21 (+53.63%) |
-| Trend | -15.59% vs SMA200, -1.11% vs SMA50, +4.20% vs SMA20 |
+| Price vs 52-week range | Close $26.44; 52w high $50.06 (-47.17%); 52w low $17.21 (+53.66%) |
+| Trend | -15.57% vs SMA200, -1.10% vs SMA50, +4.22% vs SMA20 |
 | Momentum | RSI(14) 51.5 (neutral) |
 | Volatility | ATR(14) 1.62 (~6.1% of price); beta 2.01 |
-| Setup perspective | -47.18% from 52w high — base needs to rebuild. |
+| Setup perspective | -47.17% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +7.4% |
+| Week | +7.5% |
 | Month | +18.0% |
-| Quarter | -21.4% |
+| Quarter | -21.3% |
 | Half Y | -41.3% |
-| 1Y | +24.5% |
-| YTD | +17.9% |
+| 1Y | +24.6% |
+| YTD | +18.0% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -115,13 +115,13 @@ CEVA, Inc. provides silicon and software intellectual property (IP) solutions to
 | Metric | Value | Metric | Value |
 |---|---|---|---|
 | Price | $26.44 | EV/Sales | 4.49 |
-| Market cap | $754.26M | EV/EBITDA | -70.33 |
+| Market cap | $754.40M | EV/EBITDA | -70.33 |
 | Beta | 2.01 | Gross margin | 86.81% |
 | RSI(14) | 51.5 | Operating margin | -9.51% |
 | ATR(14) | 1.62 | Profit margin | -9.25% |
-| SMA20 dist | +4.20% | ROA | -1.99% |
-| SMA50 dist | -1.11% | ROE | -3.52% |
-| SMA200 dist | -15.59% | Revenue (ttm) | $116.41M |
+| SMA20 dist | +4.22% | ROA | -1.99% |
+| SMA50 dist | -1.10% | ROE | -3.52% |
+| SMA200 dist | -15.57% | Revenue (ttm) | $116.41M |
 | 52W high | $50.06 | Revenue growth y/y | 2.40% |
 | 52W low | $17.21 | Inst. ownership | 97.02% |
 | P/E (ttm) | — | Insider ownership | 3.46% |
@@ -133,7 +133,6 @@ CEVA, Inc. provides silicon and software intellectual property (IP) solutions to
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
 |---|---|---|---|
-| 2026-11-18 | main | Rosenblatt | Buy → Buy |
 | 2026-11-10 | main | UBS | Buy → Buy |
 | 2026-11-10 | main | JP Morgan | Neutral → Neutral |
 | 2026-11-10 | reit | Oppenheimer | Outperform → Outperform |
@@ -141,6 +140,7 @@ CEVA, Inc. provides silicon and software intellectual property (IP) solutions to
 | 2026-11-09 | main | Needham | Buy → Buy |
 | 2026-11-02 | main | UBS | Buy → Buy |
 | 2026-10-19 | main | TD Cowen | Buy → Buy |
+| 2026-09-14 | up | StoneX | Hold → Buy |
 
 ## 9. Conclusion
 CEVA: Low momentum / weak fundamentals / low (expensive) value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.

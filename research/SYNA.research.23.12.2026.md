@@ -4,7 +4,7 @@ Signed file: `SYNA.research.23.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $117.27 (2026-12-23, ~15-min delayed) |
+| Current price | $117.26 (2026-12-23, ~15-min delayed) |
 | Market cap | $4.66B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
@@ -15,8 +15,8 @@ Signed file: `SYNA.research.23.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Moderate | 1Y +58.22%; price +7.92% vs SMA200. |
-| Fresh setup quality | Moderate / wait | -20.53% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | Moderate | 1Y +58.21%; price +7.91% vs SMA200. |
+| Fresh setup quality | Moderate / wait | -20.54% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Weak | Negative profit margin (-40.70%). |
 | Value attractiveness | Reasonable | Forward P/E 18.03, EV/Sales 4.32. |
 | Risk level | High | Beta 2.00, ATR 0.9% of price, short float 18.35%. |
@@ -44,11 +44,11 @@ Synaptics Incorporated develops, markets, and sells semiconductor products world
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $117.27; 52w high $147.57 (-20.53%); 52w low $65.08 (+80.19%) |
-| Trend | +7.92% vs SMA200, +0.14% vs SMA50, +0.62% vs SMA20 |
+| Price vs 52-week range | Close $117.26; 52w high $147.57 (-20.54%); 52w low $65.08 (+80.19%) |
+| Trend | +7.91% vs SMA200, +0.14% vs SMA50, +0.61% vs SMA20 |
 | Momentum | RSI(14) 54.8 (neutral) |
 | Volatility | ATR(14) 1.01 (~0.9% of price); beta 2.00 |
-| Setup perspective | -20.53% from 52w high; no clean fresh pivot by default. |
+| Setup perspective | -20.54% from 52w high; no clean fresh pivot by default. |
 
 **Performance snapshot:**
 
@@ -112,14 +112,14 @@ Synaptics Incorporated develops, markets, and sells semiconductor products world
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $117.27 | EV/Sales | 4.32 |
+| Price | $117.26 | EV/Sales | 4.32 |
 | Market cap | $4.66B | EV/EBITDA | 51.81 |
 | Beta | 2.00 | Gross margin | 45.98% |
 | RSI(14) | 54.8 | Operating margin | -2.90% |
 | ATR(14) | 1.01 | Profit margin | -40.70% |
-| SMA20 dist | +0.62% | ROA | -0.94% |
+| SMA20 dist | +0.61% | ROA | -0.94% |
 | SMA50 dist | +0.14% | ROE | -42.09% |
-| SMA200 dist | +7.92% | Revenue (ttm) | $1.20B |
+| SMA200 dist | +7.91% | Revenue (ttm) | $1.20B |
 | 52W high | $147.57 | Revenue growth y/y | 0.50% |
 | 52W low | $65.08 | Inst. ownership | 100.73% |
 | P/E (ttm) | — | Insider ownership | 1.03% |

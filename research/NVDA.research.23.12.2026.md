@@ -4,24 +4,24 @@ Signed file: `NVDA.research.23.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $nan (2026-12-23, ~15-min delayed) |
-| Market cap | $3.24T |
+| Current price | $139.77 (2026-12-23, ~15-min delayed) |
+| Market cap | $3.35T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
-| Current stance | Moderate technical momentum, strong fundamentals, value: reasonable, risk: high. |
+| Current stance | Low technical momentum, strong fundamentals, value: reasonable, risk: high. |
 
 > Research journal, not financial advice. For education and decision journaling only — not a recommendation to buy, hold, or sell. Public Yahoo Finance data retrieved 2026-12-23.
 
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Moderate | 1Y +nan%; price +nan% vs SMA200. |
-| Fresh setup quality | Moderate / wait | +nan% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | Low | Below SMA200 (-29.42%) with negative half-year (-29.57%). |
+| Fresh setup quality | Poor / broken | -41.48% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 62.53%, revenue growth 103.20%. |
-| Value attractiveness | Reasonable | Forward P/E 8.12, EV/Sales 8.85. |
-| Risk level | High | Beta 2.32, ATR nan% of price, short float 1.44%. |
+| Value attractiveness | Reasonable | Forward P/E 8.41, EV/Sales 8.85. |
+| Risk level | High | Beta 2.32, ATR 6.5% of price, short float 1.44%. |
 
-**Bottom line:** Moderate technical momentum, strong fundamentals, value: reasonable, risk: high.
+**Bottom line:** Low technical momentum, strong fundamentals, value: reasonable, risk: high.
 
 **Key questions before any trade (standard):**
 - Is the stock forming a new tight base, or is it simply extended after news-driven gaps?
@@ -36,30 +36,30 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 
 | Headline | Source | Date |
 |---|---|---|
-| Wall Street weighs the fallout from new AI chip restrictions | Yahoo Finance Video | 2026-12-22 |
-| 2026 laid bare the race between the US and China for AI dominance | Yahoo Finance | 2026-12-22 |
-| Market sell-off, US Chip export controls spark backlash, AI build-out peaks and valleys | Yahoo Finance Video | 2026-12-22 |
-| Mohamed El-Erian has a warning for Jensen Huang as the Nvidia CEO returns to the spotlight | Yahoo Finance | 2026-12-22 |
+| First quarter red flags, cheap stocks winning out, Jensen Huang apology tour | Yahoo Finance Video | 2026-12-23 |
+| Which cheap chip stocks are winning out | Yahoo Finance Video | 2026-12-23 |
+| Why Jensen Huang's apology tour doesn't matter | Yahoo Finance Video | 2026-12-23 |
+| Markets outlook, Bitcoin security threats, S&P's credit rating cut of Nvidia | Yahoo Finance Video | 2026-12-23 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $nan; 52w high $238.86 (+nan%); 52w low $119.22 (+nan%) |
-| Trend | +nan% vs SMA200, +nan% vs SMA50, +nan% vs SMA20 |
-| Momentum | RSI(14) 46.3 (neutral) |
-| Volatility | ATR(14) 9.17 (~nan% of price); beta 2.32 |
-| Setup perspective | +nan% from 52w high; no clean fresh pivot by default. |
+| Price vs 52-week range | Close $139.77; 52w high $238.86 (-41.48%); 52w low $119.22 (+17.24%) |
+| Trend | -29.42% vs SMA200, -18.00% vs SMA50, +0.65% vs SMA20 |
+| Momentum | RSI(14) 45.3 (neutral) |
+| Volatility | ATR(14) 9.08 (~6.5% of price); beta 2.32 |
+| Setup perspective | -41.48% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +nan% |
-| Month | +nan% |
-| Quarter | +nan% |
-| Half Y | +nan% |
-| 1Y | +nan% |
-| YTD | +nan% |
+| Week | +17.2% |
+| Month | +11.5% |
+| Quarter | -37.9% |
+| Half Y | -29.6% |
+| 1Y | -22.5% |
+| YTD | -25.7% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 | Revenue (ttm) | $361.81B | Revenue growth 103.20% y/y |
 | Profitability | Gross 74.92%, operating 66.08%, net 62.53% | ROA 56.04%, ROE 117.36% |
 | Balance sheet | Cash $76.73B, debt $38.71B | Current ratio 4.08, debt/equity 14.52 |
-| Valuation | P/E 14.49, forward P/E 8.12, P/S 8.95, P/B 12.18 | EV/Sales 8.85, EV/EBITDA 13.15 |
+| Valuation | P/E 15.74, forward P/E 8.41, P/S 9.27, P/B 12.61 | EV/Sales 8.85, EV/EBITDA 13.15 |
 | Growth expectations | Earnings growth 107.70%, EPS q/q 104.60% | Analyst mean target $231.21 (58 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,8 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 | NORGES BANK | 325,951,734 | 1.36% | 2026-06-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 2.32, ATR nan% of price, short float 1.44%. Size positions accordingly.
+- **Volatility risk:** Beta 2.32, ATR 6.5% of price, short float 1.44%. Size positions accordingly.
+- **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
 ### Setup checklist for your journal
@@ -110,36 +111,36 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $nan | EV/Sales | 8.85 |
-| Market cap | $3.24T | EV/EBITDA | 13.15 |
+| Price | $139.77 | EV/Sales | 8.85 |
+| Market cap | $3.35T | EV/EBITDA | 13.15 |
 | Beta | 2.32 | Gross margin | 74.92% |
-| RSI(14) | 46.3 | Operating margin | 66.08% |
-| ATR(14) | 9.17 | Profit margin | 62.53% |
-| SMA20 dist | +nan% | ROA | 56.04% |
-| SMA50 dist | +nan% | ROE | 117.36% |
-| SMA200 dist | +nan% | Revenue (ttm) | $361.81B |
+| RSI(14) | 45.3 | Operating margin | 66.08% |
+| ATR(14) | 9.08 | Profit margin | 62.53% |
+| SMA20 dist | +0.65% | ROA | 56.04% |
+| SMA50 dist | -18.00% | ROE | 117.36% |
+| SMA200 dist | -29.42% | Revenue (ttm) | $361.81B |
 | 52W high | $238.86 | Revenue growth y/y | 103.20% |
 | 52W low | $119.22 | Inst. ownership | 71.95% |
-| P/E (ttm) | 14.49 | Insider ownership | 4.05% |
-| Forward P/E | 8.12 | Short float | 1.44% |
-| PEG (trailing) | — | Avg volume | 228,369,676 |
-| P/S | 8.95 | Employees | 42,000 |
-| P/B | 12.18 | Analyst rec (1=buy..5=sell) | 1.7 |
+| P/E (ttm) | 15.74 | Insider ownership | 4.05% |
+| Forward P/E | 8.41 | Short float | 1.44% |
+| PEG (trailing) | — | Avg volume | 230,676,435 |
+| P/S | 9.27 | Employees | 42,000 |
+| P/B | 12.61 | Analyst rec (1=buy..5=sell) | 1.7 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
 |---|---|---|---|
-| 2026-11-12 | down | Melius Research | Buy → Hold |
-| 2026-11-12 | main | DA Davidson | Buy → Buy |
-| 2026-11-12 | down | Craig-Hallum | Buy → Hold |
-| 2026-11-12 | main | B of A Securities | Buy → Buy |
-| 2026-11-12 | main | BMO Capital | Outperform → Outperform |
-| 2026-11-12 | reit | Baird | Neutral → Neutral |
-| 2026-11-12 | main | Goldman Sachs | Buy → Buy |
-| 2026-11-12 | main | Citigroup | Buy → Buy |
+| 2026-12-09 | init | Canaccord Genuity | — → Buy |
+| 2026-12-08 | main | Argus Research | Buy → Buy |
+| 2026-12-07 | main | UBS | Buy → Buy |
+| 2026-12-07 | main | Citigroup | Buy → Buy |
+| 2026-12-07 | main | Baird | Neutral → Neutral |
+| 2026-11-24 | up | StoneX | Hold → Buy |
+| 2026-11-24 | main | Rosenblatt | Buy → Buy |
+| 2026-11-23 | reit | Needham | Buy → Buy |
 
 ## 9. Conclusion
-NVDA: Moderate momentum / strong fundamentals / reasonable value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
+NVDA: Low momentum / strong fundamentals / reasonable value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
 
 ## Sources
 | Source | URL | Used for |

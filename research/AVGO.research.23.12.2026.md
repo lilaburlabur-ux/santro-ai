@@ -4,8 +4,8 @@ Signed file: `AVGO.research.23.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $nan (2026-12-23, ~15-min delayed) |
-| Market cap | $1.86T |
+| Current price | $398.23 (2026-12-23, ~15-min delayed) |
+| Market cap | $1.91T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Moderate technical momentum, strong fundamentals, value: reasonable, risk: elevated. |
@@ -15,11 +15,11 @@ Signed file: `AVGO.research.23.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Moderate | 1Y +nan%; price +nan% vs SMA200. |
-| Fresh setup quality | Moderate / wait | +nan% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | Moderate | 1Y +18.09%; price +8.37% vs SMA200. |
+| Fresh setup quality | Moderate / wait | -16.87% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Strong | Profit margin 42.68%, revenue growth 96.70%. |
-| Value attractiveness | Reasonable | Forward P/E 12.62, EV/Sales 17.74. |
-| Risk level | Elevated | Beta 1.50, ATR nan% of price, short float 1.29%. |
+| Value attractiveness | Reasonable | Forward P/E 12.93, EV/Sales 17.74. |
+| Risk level | Elevated | Beta 1.50, ATR 4.6% of price, short float 1.29%. |
 
 **Bottom line:** Moderate technical momentum, strong fundamentals, value: reasonable, risk: elevated.
 
@@ -36,30 +36,30 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 
 | Headline | Source | Date |
 |---|---|---|
-| Nvidia stock sinks 4% as S&P cuts chip giant's credit rating | Yahoo Finance | 2026-12-22 |
-| 5 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound | Insider Monkey | 2026-12-23 |
-| Apple vs. Broadcom: Which Stock Is a Better Buy for 2027? | Motley Fool | 2026-12-23 |
-| AOR ETF: Smaller Falls, but What Did It Cost? | Trefis | 2026-12-23 |
+| Which cheap chip stocks are winning out | Yahoo Finance Video | 2026-12-23 |
+| Morgan Stanley sends strong signal to Broadcom stock investors | TheStreet | 2026-12-23 |
+| Wall St rises with Nvidia but trade choppy as inflation data spurs caution | Reuters | 2026-12-23 |
+| Nvidia, Broadcom, and Micron Are Each Down Big From Their Highs. Here's the One I'd Buy for 2027. | Motley Fool | 2026-12-23 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $nan; 52w high $479.05 (+nan%); 52w low $290.99 (+nan%) |
-| Trend | +nan% vs SMA200, +nan% vs SMA50, +nan% vs SMA20 |
-| Momentum | RSI(14) 69.5 (neutral) |
-| Volatility | ATR(14) 18.46 (~nan% of price); beta 1.50 |
-| Setup perspective | +nan% from 52w high; no clean fresh pivot by default. |
+| Price vs 52-week range | Close $398.23; 52w high $479.05 (-16.87%); 52w low $290.99 (+36.85%) |
+| Trend | +8.37% vs SMA200, +18.58% vs SMA50, +16.78% vs SMA20 |
+| Momentum | RSI(14) 68.7 (neutral) |
+| Volatility | ATR(14) 18.27 (~4.6% of price); beta 1.50 |
+| Setup perspective | -16.87% from 52w high; no clean fresh pivot by default. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +nan% |
-| Month | +nan% |
-| Quarter | +nan% |
-| Half Y | +nan% |
-| 1Y | +nan% |
-| YTD | +nan% |
+| Week | +14.0% |
+| Month | +31.1% |
+| Quarter | +12.4% |
+| Half Y | +4.6% |
+| 1Y | +18.1% |
+| YTD | +15.4% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Revenue (ttm) | $106.53B | Revenue growth 96.70% y/y |
 | Profitability | Gross 74.15%, operating 51.74%, net 42.68% | ROA 18.41%, ROE 46.92% |
 | Balance sheet | Cash $29.61B, debt $58.38B | Current ratio 2.94, debt/equity 51.90 |
-| Valuation | P/E 41.78, forward P/E 12.62, P/S 17.47, P/B 16.54 | EV/Sales 17.74, EV/EBITDA 29.58 |
+| Valuation | P/E 42.77, forward P/E 12.93, P/S 17.88, P/B 16.94 | EV/Sales 17.74, EV/EBITDA 29.58 |
 | Growth expectations | Earnings growth 84.50%, EPS q/q 84.50% | Analyst mean target $502.07 (47 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Capital International Investors | 82,221,573 | 1.72% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 1.50, ATR nan% of price, short float 1.29%. Size positions accordingly.
+- **Volatility risk:** Beta 1.50, ATR 4.6% of price, short float 1.29%. Size positions accordingly.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
 ### Setup checklist for your journal
@@ -110,33 +110,33 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $nan | EV/Sales | 17.74 |
-| Market cap | $1.86T | EV/EBITDA | 29.58 |
+| Price | $398.23 | EV/Sales | 17.74 |
+| Market cap | $1.91T | EV/EBITDA | 29.58 |
 | Beta | 1.50 | Gross margin | 74.15% |
-| RSI(14) | 69.5 | Operating margin | 51.74% |
-| ATR(14) | 18.46 | Profit margin | 42.68% |
-| SMA20 dist | +nan% | ROA | 18.41% |
-| SMA50 dist | +nan% | ROE | 46.92% |
-| SMA200 dist | +nan% | Revenue (ttm) | $106.53B |
+| RSI(14) | 68.7 | Operating margin | 51.74% |
+| ATR(14) | 18.27 | Profit margin | 42.68% |
+| SMA20 dist | +16.78% | ROA | 18.41% |
+| SMA50 dist | +18.58% | ROE | 46.92% |
+| SMA200 dist | +8.37% | Revenue (ttm) | $106.53B |
 | 52W high | $479.05 | Revenue growth y/y | 96.70% |
 | 52W low | $290.99 | Inst. ownership | 79.56% |
-| P/E (ttm) | 41.78 | Insider ownership | 1.96% |
-| Forward P/E | 12.62 | Short float | 1.29% |
-| PEG (trailing) | — | Avg volume | 29,059,117 |
-| P/S | 17.47 | Employees | 31,000 |
-| P/B | 16.54 | Analyst rec (1=buy..5=sell) | 1.3 |
+| P/E (ttm) | 42.77 | Insider ownership | 1.96% |
+| Forward P/E | 12.93 | Short float | 1.29% |
+| PEG (trailing) | — | Avg volume | 29,151,622 |
+| P/S | 17.88 | Employees | 31,000 |
+| P/B | 16.94 | Analyst rec (1=buy..5=sell) | 1.3 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
 |---|---|---|---|
+| 2026-12-02 | main | Mizuho | Outperform → Outperform |
+| 2026-11-13 | down | Rothschild & Co | Buy → Neutral |
 | 2026-10-27 | main | Rosenblatt | Buy → Buy |
 | 2026-10-27 | up | DA Davidson | Neutral → Buy |
 | 2026-10-22 | init | Tigress Financial | — → Buy |
 | 2026-09-10 | init | Piper Sandler | — → Overweight |
 | 2026-09-04 | main | Citigroup | Buy → Buy |
 | 2026-09-04 | main | DA Davidson | Neutral → Neutral |
-| 2026-09-03 | up | Macquarie | Neutral → Outperform |
-| 2026-09-03 | main | Raymond James | Outperform → Outperform |
 
 ## 9. Conclusion
 AVGO: Moderate momentum / strong fundamentals / reasonable value / elevated risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.

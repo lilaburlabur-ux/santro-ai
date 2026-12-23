@@ -4,24 +4,24 @@ Signed file: `MU.research.23.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $nan (2026-12-23, ~15-min delayed) |
-| Market cap | $875.03B |
+| Current price | $770.99 (2026-12-23, ~15-min delayed) |
+| Market cap | $871.72B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
-| Current stance | Moderate technical momentum, strong fundamentals, value: reasonable, risk: high. |
+| Current stance | High technical momentum, strong fundamentals, value: reasonable, risk: high. |
 
 > Research journal, not financial advice. For education and decision journaling only — not a recommendation to buy, hold, or sell. Public Yahoo Finance data retrieved 2026-12-23.
 
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Moderate | 1Y +nan%; price +nan% vs SMA200. |
-| Fresh setup quality | Moderate / wait | +nan% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | High | 1Y +190.26%; price -4.38% vs SMA200. |
+| Fresh setup quality | Poor / broken | -36.45% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 69.31%, revenue growth 366.30%. |
 | Value attractiveness | Reasonable | Forward P/E 3.75, EV/Sales 4.39. |
-| Risk level | High | Beta 2.46, ATR nan% of price, short float 2.16%. |
+| Risk level | High | Beta 2.46, ATR 7.9% of price, short float 2.16%. |
 
-**Bottom line:** Moderate technical momentum, strong fundamentals, value: reasonable, risk: high.
+**Bottom line:** High technical momentum, strong fundamentals, value: reasonable, risk: high.
 
 **Key questions before any trade (standard):**
 - Is the stock forming a new tight base, or is it simply extended after news-driven gaps?
@@ -36,30 +36,30 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 
 | Headline | Source | Date |
 |---|---|---|
-| Prediction: Sandisk Stock Will Skyrocket in 2027 After This Incredible News From Micron Technology | Motley Fool | 2026-12-23 |
-| 5 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound | Insider Monkey | 2026-12-23 |
-| “How Is That Sustainable?” Kelly Evans Asks of Micron’s $19 Billion, Seven-Day Buyback. Its Remaining $52 Billion Says It Isn’t | TIKR | 2026-12-23 |
-| 5 Stocks That Turned $100 a Month Into Over $30,000 in 5 Years | Insider Monkey | 2026-12-23 |
+| Which cheap chip stocks are winning out | Yahoo Finance Video | 2026-12-23 |
+| Is Too Much Of Your Money In Intel Stock? | Trefis | 2026-12-23 |
+| The China Chip Bill Could Make Micron a “Major Beneficiary.” Slower Chinese Fabs Weaken the Memory Bears’ Best Argument | TIKR | 2026-12-23 |
+| Micron vs. NVIDIA: Which Is the Best AI Investment for 2027? | Zacks | 2026-12-23 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $nan; 52w high $1,213.18 (+nan%); 52w low $275.96 (+nan%) |
-| Trend | +nan% vs SMA200, +nan% vs SMA50, +nan% vs SMA20 |
-| Momentum | RSI(14) 54.1 (neutral) |
-| Volatility | ATR(14) 62.13 (~nan% of price); beta 2.46 |
-| Setup perspective | +nan% from 52w high; no clean fresh pivot by default. |
+| Price vs 52-week range | Close $770.99; 52w high $1,213.18 (-36.45%); 52w low $275.96 (+179.39%) |
+| Trend | -4.38% vs SMA200, -1.52% vs SMA50, +5.77% vs SMA20 |
+| Momentum | RSI(14) 51.1 (neutral) |
+| Volatility | ATR(14) 60.87 (~7.9% of price); beta 2.46 |
+| Setup perspective | -36.45% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +nan% |
-| Month | +nan% |
-| Quarter | +nan% |
-| Half Y | +nan% |
-| 1Y | +nan% |
-| YTD | +nan% |
+| Week | +3.7% |
+| Month | +29.7% |
+| Quarter | -28.1% |
+| Half Y | -26.4% |
+| 1Y | +190.3% |
+| YTD | +144.6% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,13 +68,13 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 | Revenue (ttm) | $183.16B | Revenue growth 366.30% y/y |
 | Profitability | Gross 84.64%, operating 79.70%, net 69.31% | ROA 51.94%, ROE 104.48% |
 | Balance sheet | Cash $74.91B, debt $4.74B | Current ratio 4.11, debt/equity 2.58 |
-| Valuation | P/E 6.98, forward P/E 3.75, P/S 4.78, P/B 4.77 | EV/Sales 4.39, EV/EBITDA 5.16 |
-| Growth expectations | Earnings growth 795.40%, EPS q/q 801.00% | Analyst mean target $1,298.69 (45 analysts) |
+| Valuation | P/E 7.19, forward P/E 3.75, P/S 4.76, P/B 4.75 | EV/Sales 4.39, EV/EBITDA 5.16 |
+| Growth expectations | Earnings growth 795.40%, EPS q/q 801.00% | Analyst mean target $1,287.37 (46 analysts) |
 
 ## 5. Institutional Investors and Ownership
 | Metric | Value |
 |---|---|
-| Institutional ownership | 79.93% |
+| Institutional ownership | 79.94% |
 | Insider ownership | 0.27% |
 | Short float | 2.16% |
 | Short ratio (days to cover) | 0.7 |
@@ -84,7 +84,7 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 | Holder | Shares | % Out | Reported |
 |---|---|---|---|
 | Blackrock Inc. | 104,845,553 | 9.27% | 2026-09-30 |
-| Vanguard Capital Management LLC | 73,927,987 | 6.53% | 2026-09-30 |
+| Vanguard Capital Management LLC | 73,927,987 | 6.54% | 2026-09-30 |
 | State Street Corporation | 51,123,227 | 4.52% | 2026-09-30 |
 | Invesco Ltd. | 36,390,906 | 3.22% | 2026-09-30 |
 | FMR, LLC | 35,494,113 | 3.14% | 2026-09-30 |
@@ -95,7 +95,8 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 | Primecap Management Company | 18,621,420 | 1.65% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 2.46, ATR nan% of price, short float 2.16%. Size positions accordingly.
+- **Volatility risk:** Beta 2.46, ATR 7.9% of price, short float 2.16%. Size positions accordingly.
+- **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
 ### Setup checklist for your journal
@@ -110,36 +111,36 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $nan | EV/Sales | 4.39 |
-| Market cap | $875.03B | EV/EBITDA | 5.16 |
+| Price | $770.99 | EV/Sales | 4.39 |
+| Market cap | $871.72B | EV/EBITDA | 5.16 |
 | Beta | 2.46 | Gross margin | 84.64% |
-| RSI(14) | 54.1 | Operating margin | 79.70% |
-| ATR(14) | 62.13 | Profit margin | 69.31% |
-| SMA20 dist | +nan% | ROA | 51.94% |
-| SMA50 dist | +nan% | ROE | 104.48% |
-| SMA200 dist | +nan% | Revenue (ttm) | $183.16B |
+| RSI(14) | 51.1 | Operating margin | 79.70% |
+| ATR(14) | 60.87 | Profit margin | 69.31% |
+| SMA20 dist | +5.77% | ROA | 51.94% |
+| SMA50 dist | -1.52% | ROE | 104.48% |
+| SMA200 dist | -4.38% | Revenue (ttm) | $183.16B |
 | 52W high | $1,213.18 | Revenue growth y/y | 366.30% |
-| 52W low | $275.96 | Inst. ownership | 79.93% |
-| P/E (ttm) | 6.98 | Insider ownership | 0.27% |
+| 52W low | $275.96 | Inst. ownership | 79.94% |
+| P/E (ttm) | 7.19 | Insider ownership | 0.27% |
 | Forward P/E | 3.75 | Short float | 2.16% |
-| PEG (trailing) | — | Avg volume | 33,434,742 |
-| P/S | 4.78 | Employees | 61,000 |
-| P/B | 4.77 | Analyst rec (1=buy..5=sell) | 1.5 |
+| PEG (trailing) | — | Avg volume | 33,649,377 |
+| P/S | 4.76 | Employees | 61,000 |
+| P/B | 4.75 | Analyst rec (1=buy..5=sell) | 1.4 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
 |---|---|---|---|
+| 2026-12-09 | main | RBC Capital | Outperform → Outperform |
+| 2026-12-08 | main | Stifel | Buy → Buy |
+| 2026-12-07 | main | Mizuho | Outperform → Outperform |
+| 2026-12-07 | down | Bernstein | Outperform → Market Perform |
+| 2026-12-03 | up | Goldman Sachs | Neutral → Buy |
+| 2026-11-18 | reit | RBC Capital | Outperform → Outperform |
 | 2026-10-22 | main | Rosenblatt | Buy → Buy |
 | 2026-10-22 | reit | Needham | Buy → Buy |
-| 2026-10-13 | main | Rosenblatt | Buy → Buy |
-| 2026-10-07 | main | DA Davidson | Buy → Buy |
-| 2026-10-01 | main | Mizuho | Outperform → Outperform |
-| 2026-10-01 | reit | Morgan Stanley | Overweight → Overweight |
-| 2026-10-01 | reit | TD Cowen | Buy → Buy |
-| 2026-10-01 | reit | RBC Capital | Outperform → Outperform |
 
 ## 9. Conclusion
-MU: Moderate momentum / strong fundamentals / reasonable value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
+MU: High momentum / strong fundamentals / reasonable value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
 
 ## Sources
 | Source | URL | Used for |

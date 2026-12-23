@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-23T23:29:10+00:00",
-  "as_of_local": "2026-12-23 23:29:10 UTC",
+  "as_of_utc": "2026-12-23T23:34:17+00:00",
+  "as_of_local": "2026-12-23 23:34:17 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "LSCC"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -287,6 +285,34 @@
       ]
     },
     {
+      "symbol": "LSCC",
+      "name": "Lattice Semiconductor",
+      "price": 183.9,
+      "previous_close": 190.08,
+      "change_pct": -3.25,
+      "market_cap": 26155303706.823273,
+      "headlines": [
+        {
+          "title": "3 Semiconductor Stocks Retail Investors Are Watching After New China AI Chip Curbs",
+          "url": "https://finance.yahoo.com/technology/articles/3-semiconductor-stocks-retail-investors-191057940.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-23T19:10:57Z"
+        },
+        {
+          "title": "Has The Story Under Lattice Stock Run Out?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/story-under-lattice-stock-run-154003584.html",
+          "publisher": "Trefis",
+          "published": "2026-12-23T15:40:03Z"
+        },
+        {
+          "title": "The AI Chip Winner Hiding in Plain Sight Isn't AMD or NVIDIA",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ai-chip-winner-hiding-plain-135800918.html",
+          "publisher": "Zacks",
+          "published": "2026-12-23T13:58:00Z"
+        }
+      ]
+    },
+    {
       "symbol": "AVAV",
       "name": "AeroVironment",
       "price": 137.47,
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 47019.81,
-      "change_pct": -2.01
+      "price": 47072.83,
+      "change_pct": -1.9
     },
     {
       "label": "Gold",

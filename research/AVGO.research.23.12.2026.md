@@ -4,7 +4,7 @@ Signed file: `AVGO.research.23.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $398.90 (2026-12-23, ~15-min delayed) |
+| Current price | $399.65 (2026-12-23, ~15-min delayed) |
 | Market cap | $1.91T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
@@ -15,10 +15,10 @@ Signed file: `AVGO.research.23.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Moderate | 1Y +18.29%; price +8.55% vs SMA200. |
-| Fresh setup quality | Moderate / wait | -16.73% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | Moderate | 1Y +18.51%; price +8.76% vs SMA200. |
+| Fresh setup quality | Moderate / wait | -16.57% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Strong | Profit margin 42.68%, revenue growth 96.70%. |
-| Value attractiveness | Reasonable | Forward P/E 12.95, EV/Sales 17.74. |
+| Value attractiveness | Reasonable | Forward P/E 12.97, EV/Sales 17.74. |
 | Risk level | Elevated | Beta 1.50, ATR 4.6% of price, short float 1.29%. |
 
 **Bottom line:** Moderate technical momentum, strong fundamentals, value: reasonable, risk: elevated.
@@ -37,29 +37,29 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Headline | Source | Date |
 |---|---|---|
 | Which cheap chip stocks are winning out | Yahoo Finance Video | 2026-12-23 |
-| Morgan Stanley sends strong signal to Broadcom stock investors | TheStreet | 2026-12-23 |
-| Wall St rises with Nvidia but trade choppy as inflation data spurs caution | Reuters | 2026-12-23 |
-| Nvidia, Broadcom, and Micron Are Each Down Big From Their Highs. Here's the One I'd Buy for 2027. | Motley Fool | 2026-12-23 |
+| Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution | Reuters | 2026-12-23 |
+| Chip Stocks Have Swung 5% or More in a Day 33 Times in 2026. In 2008, It Happened 23 Times | 24/7 Wall St. | 2026-12-23 |
+| Erste Upgrades Broadcom Stock to Buy on a $26 Billion AI Chip Forecast | GuruFocus.com | 2026-12-23 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $398.90; 52w high $479.05 (-16.73%); 52w low $290.99 (+37.08%) |
-| Trend | +8.55% vs SMA200, +18.78% vs SMA50, +16.97% vs SMA20 |
-| Momentum | RSI(14) 69.1 (neutral) |
-| Volatility | ATR(14) 18.27 (~4.6% of price); beta 1.50 |
-| Setup perspective | -16.73% from 52w high; no clean fresh pivot by default. |
+| Price vs 52-week range | Close $399.65; 52w high $479.05 (-16.57%); 52w low $290.99 (+37.34%) |
+| Trend | +8.76% vs SMA200, +19.00% vs SMA50, +17.18% vs SMA20 |
+| Momentum | RSI(14) 69.4 (neutral) |
+| Volatility | ATR(14) 18.34 (~4.6% of price); beta 1.50 |
+| Setup perspective | -16.57% from 52w high; no clean fresh pivot by default. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +14.2% |
-| Month | +31.3% |
-| Quarter | +12.6% |
-| Half Y | +4.8% |
-| 1Y | +18.3% |
-| YTD | +15.6% |
+| Week | +14.4% |
+| Month | +31.5% |
+| Quarter | +12.8% |
+| Half Y | +5.0% |
+| 1Y | +18.5% |
+| YTD | +15.8% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Revenue (ttm) | $106.53B | Revenue growth 96.70% y/y |
 | Profitability | Gross 74.15%, operating 51.74%, net 42.68% | ROA 18.41%, ROE 46.92% |
 | Balance sheet | Cash $29.61B, debt $58.38B | Current ratio 2.94, debt/equity 51.90 |
-| Valuation | P/E 42.85, forward P/E 12.95, P/S 17.91, P/B 16.97 | EV/Sales 17.74, EV/EBITDA 29.58 |
+| Valuation | P/E 42.93, forward P/E 12.97, P/S 17.95, P/B 17.00 | EV/Sales 17.74, EV/EBITDA 29.58 |
 | Growth expectations | Earnings growth 84.50%, EPS q/q 84.50% | Analyst mean target $502.07 (47 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -110,33 +110,33 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $398.90 | EV/Sales | 17.74 |
+| Price | $399.65 | EV/Sales | 17.74 |
 | Market cap | $1.91T | EV/EBITDA | 29.58 |
 | Beta | 1.50 | Gross margin | 74.15% |
-| RSI(14) | 69.1 | Operating margin | 51.74% |
-| ATR(14) | 18.27 | Profit margin | 42.68% |
-| SMA20 dist | +16.97% | ROA | 18.41% |
-| SMA50 dist | +18.78% | ROE | 46.92% |
-| SMA200 dist | +8.55% | Revenue (ttm) | $106.53B |
+| RSI(14) | 69.4 | Operating margin | 51.74% |
+| ATR(14) | 18.34 | Profit margin | 42.68% |
+| SMA20 dist | +17.18% | ROA | 18.41% |
+| SMA50 dist | +19.00% | ROE | 46.92% |
+| SMA200 dist | +8.76% | Revenue (ttm) | $106.53B |
 | 52W high | $479.05 | Revenue growth y/y | 96.70% |
 | 52W low | $290.99 | Inst. ownership | 79.56% |
-| P/E (ttm) | 42.85 | Insider ownership | 1.96% |
-| Forward P/E | 12.95 | Short float | 1.29% |
+| P/E (ttm) | 42.93 | Insider ownership | 1.96% |
+| Forward P/E | 12.97 | Short float | 1.29% |
 | PEG (trailing) | — | Avg volume | 29,151,622 |
-| P/S | 17.91 | Employees | 31,000 |
-| P/B | 16.97 | Analyst rec (1=buy..5=sell) | 1.3 |
+| P/S | 17.95 | Employees | 31,000 |
+| P/B | 17.00 | Analyst rec (1=buy..5=sell) | 1.3 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
 |---|---|---|---|
+| 2026-12-02 | main | Mizuho | Outperform → Outperform |
+| 2026-11-13 | down | Rothschild & Co | Buy → Neutral |
 | 2026-10-27 | main | Rosenblatt | Buy → Buy |
 | 2026-10-27 | up | DA Davidson | Neutral → Buy |
 | 2026-10-22 | init | Tigress Financial | — → Buy |
 | 2026-09-10 | init | Piper Sandler | — → Overweight |
 | 2026-09-04 | main | Citigroup | Buy → Buy |
 | 2026-09-04 | main | DA Davidson | Neutral → Neutral |
-| 2026-09-03 | up | Macquarie | Neutral → Outperform |
-| 2026-09-03 | main | Raymond James | Outperform → Outperform |
 
 ## 9. Conclusion
 AVGO: Moderate momentum / strong fundamentals / reasonable value / elevated risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.

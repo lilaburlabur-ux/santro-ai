@@ -1,9 +1,9 @@
 {
-  "as_of_utc": "2026-12-24T11:12:40+00:00",
-  "as_of_local": "2026-12-24 11:12:40 UTC",
+  "as_of_utc": "2026-12-24T11:17:17+00:00",
+  "as_of_local": "2026-12-24 11:17:17 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [
-    "AVGO"
+    "MU"
   ],
   "stocks": [
     {
@@ -15,6 +15,12 @@
       "market_cap": 3379439941406.25,
       "headlines": [
         {
+          "title": "Former CFTC Chair: Nothing you do with money is private anymore",
+          "url": "https://finance.yahoo.com/video/former-cftc-chair-nothing-money-110000149.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-24T11:00:00Z"
+        },
+        {
           "title": "Is Lowe's Stock a Buy Before 2027?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/lowes-stock-buy-2027-105002324.html",
           "publisher": "Motley Fool",
@@ -25,12 +31,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-berkshire-hathaway-stock-rises-103802533.html",
           "publisher": "Motley Fool",
           "published": "2026-12-24T10:38:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "price": 399.65,
+      "previous_close": 388.94,
+      "change_pct": 2.75,
+      "market_cap": 1911916100294.876,
+      "headlines": [
+        {
+          "title": "Wall Street Wrap \u2013 Analysts Favor SPCX, AVGO, DG, While NKE, NBIS And COIN Lose Confidence",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-wrap-analysts-favor-102519052.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-24T10:25:19Z"
         },
         {
-          "title": "Prediction: Bitcoin Will Hit a Price of $100,000 in 2027",
-          "url": "https://finance.yahoo.com/markets/crypto/articles/prediction-bitcoin-hit-price-100-102601673.html",
+          "title": "Nvidia\u2019s Next Big Catalyst Has Arrived, Making the Stock a No-Brainer Buy Right Now",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-next-big-catalyst-arrived-092601825.html",
           "publisher": "Motley Fool",
-          "published": "2026-12-24T10:26:01Z"
+          "published": "2026-12-24T09:26:01Z"
+        },
+        {
+          "title": "S&P 500 At 8,000 In Early 2027? Fund Manager Names NVDA, AVGO, AMZN Among Top Picks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-8-000-early-091750833.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-24T09:17:50Z"
         }
       ]
     },
@@ -59,34 +87,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/taiwans-tsmc-sell-twd6-9bn-205126980.html",
           "publisher": "IntelliNews",
           "published": "2026-12-23T20:51:26Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "price": 771.03,
-      "previous_close": 773.92,
-      "change_pct": -0.37,
-      "market_cap": 871769016372.9404,
-      "headlines": [
-        {
-          "title": "Opinion: Fundamentals Are \u201cStrong Even in Tech,\u201d per Tom Lee. Micron\u2019s Bears May Have Crowded In Too Late",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-fundamentals-strong-even-tech-101131927.html",
-          "publisher": "TIKR",
-          "published": "2026-12-24T10:11:31Z"
-        },
-        {
-          "title": "Sandisk Is Up 194% in 2026, but 70% Below Its June High. Take Profits, or Buy More?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-194-2026-70-below-095018170.html",
-          "publisher": "TIKR",
-          "published": "2026-12-24T09:50:18Z"
-        },
-        {
-          "title": "Micron, Broadcom, CrowdStrike Insiders Cash Out Millions As AI Stocks Regain Momentum",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-broadcom-crowdstrike-insiders-cash-042909168.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-24T04:29:09Z"
         }
       ]
     },
@@ -383,8 +383,8 @@
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": -0.37,
-          "price": 771.03,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -473,8 +473,8 @@
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": -0.37,
-        "price": 771.03,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -559,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 48221.77,
-      "change_pct": 2.6
+      "price": 48183.13,
+      "change_pct": 2.52
     },
     {
       "label": "Gold",
-      "price": 3664.1,
-      "change_pct": 1.26
+      "price": 3662.9,
+      "change_pct": 1.22
     },
     {
       "label": "Nasdaq100",

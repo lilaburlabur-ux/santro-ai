@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-24T00:30:26+00:00",
-  "as_of_local": "2026-12-24 00:30:26 UTC",
+  "as_of_utc": "2026-12-24T00:35:35+00:00",
+  "as_of_local": "2026-12-24 00:35:35 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -8,8 +8,8 @@
       "symbol": "NVDA",
       "name": "NVIDIA",
       "price": 140.81,
-      "previous_close": 141.44,
-      "change_pct": -0.45,
+      "previous_close": 134.93,
+      "change_pct": 4.36,
       "market_cap": 3379439941406.25,
       "headlines": [
         {
@@ -36,8 +36,8 @@
       "symbol": "AVGO",
       "name": "Broadcom",
       "price": 399.65,
-      "previous_close": 399.79,
-      "change_pct": -0.04,
+      "previous_close": 388.94,
+      "change_pct": 2.75,
       "market_cap": 1911916100294.876,
       "headlines": [
         {
@@ -64,8 +64,8 @@
       "symbol": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
       "price": 349.85,
-      "previous_close": 358.04,
-      "change_pct": -2.29,
+      "previous_close": 347.09,
+      "change_pct": 0.8,
       "market_cap": 1814487608606.619,
       "headlines": [
         {
@@ -92,8 +92,8 @@
       "symbol": "MU",
       "name": "Micron Technology",
       "price": 771.03,
-      "previous_close": 800.0,
-      "change_pct": -3.62,
+      "previous_close": 773.92,
+      "change_pct": -0.37,
       "market_cap": 871769016372.9404,
       "headlines": [
         {
@@ -120,8 +120,8 @@
       "symbol": "AMD",
       "name": "AMD",
       "price": 487.62,
-      "previous_close": 504.94,
-      "change_pct": -3.43,
+      "previous_close": 475.64,
+      "change_pct": 2.52,
       "market_cap": 807043066624.8851,
       "headlines": [
         {
@@ -148,8 +148,8 @@
       "symbol": "INTC",
       "name": "Intel",
       "price": 58.0,
-      "previous_close": 59.2,
-      "change_pct": -2.03,
+      "previous_close": 56.87,
+      "change_pct": 1.99,
       "market_cap": 308270000000.0,
       "headlines": [
         {
@@ -176,8 +176,8 @@
       "symbol": "ARM",
       "name": "Arm Holdings",
       "price": 187.6,
-      "previous_close": 197.2,
-      "change_pct": -4.87,
+      "previous_close": 187.13,
+      "change_pct": 0.25,
       "market_cap": 200732006530.76172,
       "headlines": [
         {
@@ -204,8 +204,8 @@
       "symbol": "QCOM",
       "name": "Qualcomm",
       "price": 164.19,
-      "previous_close": 165.15,
-      "change_pct": -0.58,
+      "previous_close": 161.79,
+      "change_pct": 1.48,
       "market_cap": 175683302612.3047,
       "headlines": [
         {
@@ -232,8 +232,8 @@
       "symbol": "MRVL",
       "name": "Marvell Technology",
       "price": 164.58,
-      "previous_close": 174.9,
-      "change_pct": -5.9,
+      "previous_close": 161.53,
+      "change_pct": 1.89,
       "market_cap": 148004949059.04694,
       "headlines": [
         {
@@ -260,8 +260,8 @@
       "symbol": "NXPI",
       "name": "NXP Semiconductors",
       "price": 269.74,
-      "previous_close": 272.35,
-      "change_pct": -0.96,
+      "previous_close": 265.04,
+      "change_pct": 1.77,
       "market_cap": 67988770521.66504,
       "headlines": [
         {
@@ -288,8 +288,8 @@
       "symbol": "LSCC",
       "name": "Lattice Semiconductor",
       "price": 183.9,
-      "previous_close": 190.08,
-      "change_pct": -3.25,
+      "previous_close": 187.38,
+      "change_pct": -1.86,
       "market_cap": 26155303706.823273,
       "headlines": [
         {
@@ -316,8 +316,8 @@
       "symbol": "AVAV",
       "name": "AeroVironment",
       "price": 137.47,
-      "previous_close": 143.27,
-      "change_pct": -4.05,
+      "previous_close": 139.39,
+      "change_pct": -1.38,
       "market_cap": 6985907768.863312,
       "headlines": [
         {
@@ -344,8 +344,8 @@
       "symbol": "SYNA",
       "name": "Synaptics",
       "price": 117.35,
-      "previous_close": 117.71,
-      "change_pct": -0.31,
+      "previous_close": 117.6,
+      "change_pct": -0.21,
       "market_cap": 4662141291.979095,
       "headlines": [
         {
@@ -372,8 +372,8 @@
       "symbol": "CEVA",
       "name": "CEVA",
       "price": 26.43,
-      "previous_close": 27.11,
-      "change_pct": -2.51,
+      "previous_close": 25.48,
+      "change_pct": 3.73,
       "market_cap": 753975860.5258331,
       "headlines": [
         {
@@ -402,14 +402,14 @@
       "symbol": "DRAM",
       "name": "Roundhill Memory ETF",
       "price": 40.89,
-      "change_pct": -2.78,
+      "change_pct": 1.59,
       "holdings": [
         {
           "symbol": "MU",
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": -3.62,
+          "change_pct": -0.37,
           "price": 771.03,
           "currency": "USD"
         },
@@ -418,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 1.44,
-          "price": 1194000.0,
+          "change_pct": 1.27,
+          "price": 1192000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 1.27,
-          "price": 183100.0,
+          "change_pct": 0.88,
+          "price": 182400.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -1.04,
-          "price": 9094.0,
+          "change_pct": -2.15,
+          "price": 8992.0,
           "currency": "JPY"
         },
         {
@@ -445,7 +445,7 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": -4.94,
+          "change_pct": 1.13,
           "price": 87.32,
           "currency": "USD"
         },
@@ -454,7 +454,7 @@
           "name": "Seagate Technology Holdings",
           "short": "Seagate",
           "weight_pct": 4.09,
-          "change_pct": -0.91,
+          "change_pct": 2.91,
           "price": 606.11,
           "currency": "USD"
         },
@@ -463,7 +463,7 @@
           "name": "Western Digital",
           "short": "Western",
           "weight_pct": 3.67,
-          "change_pct": -1.05,
+          "change_pct": 3.16,
           "price": 362.62,
           "currency": "USD"
         },
@@ -492,14 +492,14 @@
     "symbol": "DRAM",
     "name": "Roundhill Memory ETF",
     "price": 40.89,
-    "change_pct": -2.78,
+    "change_pct": 1.59,
     "holdings": [
       {
         "symbol": "MU",
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": -3.62,
+        "change_pct": -0.37,
         "price": 771.03,
         "currency": "USD"
       },
@@ -508,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 1.44,
-        "price": 1194000.0,
+        "change_pct": 1.27,
+        "price": 1192000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 1.27,
-        "price": 183100.0,
+        "change_pct": 0.88,
+        "price": 182400.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -1.04,
-        "price": 9094.0,
+        "change_pct": -2.15,
+        "price": 8992.0,
         "currency": "JPY"
       },
       {
@@ -535,7 +535,7 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": -4.94,
+        "change_pct": 1.13,
         "price": 87.32,
         "currency": "USD"
       },
@@ -544,7 +544,7 @@
         "name": "Seagate Technology Holdings",
         "short": "Seagate",
         "weight_pct": 4.09,
-        "change_pct": -0.91,
+        "change_pct": 2.91,
         "price": 606.11,
         "currency": "USD"
       },
@@ -553,7 +553,7 @@
         "name": "Western Digital",
         "short": "Western",
         "weight_pct": 3.67,
-        "change_pct": -1.05,
+        "change_pct": 3.16,
         "price": 362.62,
         "currency": "USD"
       },
@@ -581,22 +581,22 @@
     {
       "label": "SPX",
       "price": 7378.44,
-      "change_pct": 0.4
+      "change_pct": 0.82
     },
     {
       "label": "BTC",
-      "price": 47066.82,
-      "change_pct": -1.91
+      "price": 47064.13,
+      "change_pct": -1.92
     },
     {
       "label": "Gold",
-      "price": 3633.0,
-      "change_pct": 0.71
+      "price": 3633.4,
+      "change_pct": 0.72
     },
     {
       "label": "Nasdaq100",
       "price": 27865.04,
-      "change_pct": -0.12
+      "change_pct": 1.22
     }
   ]
 }

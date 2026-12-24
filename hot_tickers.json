@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-24T17:18:48+00:00",
+  "as_of": "2026-12-24T17:34:13+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -13,7 +13,7 @@
    "company": "NuScale Power Corp",
    "move_pct": 6.29,
    "price": 3.04,
-   "volume": 15162744,
+   "volume": 16091879,
    "volume_vs_avg": "~0.5x",
    "heat_score": 39,
    "direction": "up",
@@ -22,22 +22,6 @@
    "source_url": "https://finance.yahoo.com/markets/stocks/articles/heres-view-nuscale-power-stock-143202856.html",
    "published": "2026-12-24T14:32:02+00:00",
    "sector": "Applied AI: Industrial, Defense & Vertical"
-  },
-  {
-   "rank": 2,
-   "ticker": "SOUN",
-   "company": "SoundHound AI Inc",
-   "move_pct": 5.31,
-   "price": 2.67,
-   "volume": 9229043,
-   "volume_vs_avg": "~0.5x",
-   "heat_score": 36,
-   "direction": "up",
-   "why": "SoundHound AI (SOUN) Stock Trades At A Premium After A 77% Fall",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/soundhound-ai-soun-stock-trades-151051005.html",
-   "published": "2026-12-24T15:10:51+00:00",
-   "sector": "AI Applications & Data Software"
   }
  ]
 }

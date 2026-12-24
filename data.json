@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-24T20:31:43+00:00",
-  "as_of_local": "2026-12-24 20:31:43 UTC",
+  "as_of_utc": "2026-12-24T20:36:42+00:00",
+  "as_of_local": "2026-12-24 20:36:42 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "TSM"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -59,6 +57,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-24-174005413.html",
           "publisher": "Motley Fool",
           "published": "2026-12-24T17:40:05Z"
+        }
+      ]
+    },
+    {
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor (TSMC)",
+      "price": 348.11,
+      "previous_close": 349.85,
+      "change_pct": -0.5,
+      "market_cap": 1805463037967.6145,
+      "headlines": [
+        {
+          "title": "Cathie Wood Buys $9 Million of TSMC Stock Ahead of a Big December",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-buys-9-million-191800242.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-12-24T19:18:00Z"
+        },
+        {
+          "title": "Taiwan Semiconductor Manufacturing (TSMC) Just Posted Another Monster Month of Sales. Here's What It Says About 2027.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-manufacturing-tsmc-just-180502033.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-24T18:05:02Z"
+        },
+        {
+          "title": "Marvell's $6.1 Billion Data Center Business Fuels AI Growth",
+          "url": "https://finance.yahoo.com/technology/ai/articles/marvells-6-1-billion-data-173727448.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-12-24T17:37:27Z"
         }
       ]
     },
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 48337.49,
-      "change_pct": 2.85
+      "price": 48348.11,
+      "change_pct": 2.87
     },
     {
       "label": "Gold",

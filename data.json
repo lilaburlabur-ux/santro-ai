@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-24T04:13:56+00:00",
-  "as_of_local": "2026-12-24 04:13:56 UTC",
+  "as_of_utc": "2026-12-24T04:29:06+00:00",
+  "as_of_local": "2026-12-24 04:29:06 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "LSCC"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -287,6 +285,34 @@
       ]
     },
     {
+      "symbol": "LSCC",
+      "name": "Lattice Semiconductor",
+      "price": 183.9,
+      "previous_close": 187.38,
+      "change_pct": -1.86,
+      "market_cap": 26155303706.823273,
+      "headlines": [
+        {
+          "title": "3 Semiconductor Stocks Retail Investors Are Watching After New China AI Chip Curbs",
+          "url": "https://finance.yahoo.com/technology/articles/3-semiconductor-stocks-retail-investors-191057940.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-23T19:10:57Z"
+        },
+        {
+          "title": "Has The Story Under Lattice Stock Run Out?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/story-under-lattice-stock-run-154003584.html",
+          "publisher": "Trefis",
+          "published": "2026-12-23T15:40:03Z"
+        },
+        {
+          "title": "The AI Chip Winner Hiding in Plain Sight Isn't AMD or NVIDIA",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ai-chip-winner-hiding-plain-135800918.html",
+          "publisher": "Zacks",
+          "published": "2026-12-23T13:58:00Z"
+        }
+      ]
+    },
+    {
       "symbol": "AVAV",
       "name": "AeroVironment",
       "price": 137.47,
@@ -401,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 1.55,
-          "price": 183600.0,
+          "change_pct": 1.44,
+          "price": 183400.0,
           "currency": "KRW"
         },
         {
@@ -410,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -2.84,
-          "price": 8929.0,
+          "change_pct": -2.75,
+          "price": 8937.0,
           "currency": "JPY"
         },
         {
@@ -446,8 +472,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": -2.71,
-          "price": 269.0,
+          "change_pct": -3.07,
+          "price": 268.0,
           "currency": "TWD"
         },
         {
@@ -491,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 1.55,
-        "price": 183600.0,
+        "change_pct": 1.44,
+        "price": 183400.0,
         "currency": "KRW"
       },
       {
@@ -500,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -2.84,
-        "price": 8929.0,
+        "change_pct": -2.75,
+        "price": 8937.0,
         "currency": "JPY"
       },
       {
@@ -536,8 +562,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": -2.71,
-        "price": 269.0,
+        "change_pct": -3.07,
+        "price": 268.0,
         "currency": "TWD"
       },
       {
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 47107.27,
-      "change_pct": -1.83
+      "price": 47154.82,
+      "change_pct": -1.73
     },
     {
       "label": "Gold",
-      "price": 3648.8,
-      "change_pct": 1.15
+      "price": 3653.5,
+      "change_pct": 1.28
     },
     {
       "label": "Nasdaq100",

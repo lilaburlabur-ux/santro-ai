@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-24T00:40:30+00:00",
-  "as_of_local": "2026-12-24 00:40:30 UTC",
+  "as_of_utc": "2026-12-24T00:45:30+00:00",
+  "as_of_local": "2026-12-24 00:45:30 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AVGO"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -33,34 +35,6 @@
       ]
     },
     {
-      "symbol": "AVGO",
-      "name": "Broadcom",
-      "price": 399.65,
-      "previous_close": 388.94,
-      "change_pct": 2.75,
-      "market_cap": 1911916100294.876,
-      "headlines": [
-        {
-          "title": "Which cheap chip stocks are winning out",
-          "url": "https://finance.yahoo.com/video/which-cheap-chip-stocks-are-winning-out-181522934.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-23T18:15:22Z"
-        },
-        {
-          "title": "5 Stocks Where Reinvesting Dividends Added Over $15,000 to a $10,000 Investment",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-where-reinvesting-dividends-233527394.html",
-          "publisher": "Insider Monkey",
-          "published": "2026-12-23T23:35:27Z"
-        },
-        {
-          "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-23-231010383.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-23T23:10:10Z"
-        }
-      ]
-    },
-    {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
       "price": 349.85,
@@ -75,16 +49,16 @@
           "published": "2026-12-23T18:15:22Z"
         },
         {
+          "title": "Taiwan\u2019s Worst December in 26 Years Could Signal Trouble for Nvidia",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-worst-december-26-years-003133516.html",
+          "publisher": "BeInCrypto",
+          "published": "2026-12-24T00:31:33Z"
+        },
+        {
           "title": "Taiwan's TSMC to sell TWD6.9bn in green bonds",
           "url": "https://finance.yahoo.com/markets/stocks/articles/taiwans-tsmc-sell-twd6-9bn-205126980.html",
           "publisher": "IntelliNews",
           "published": "2026-12-23T20:51:26Z"
-        },
-        {
-          "title": "TSMC Needs About $17 Billion in December to Reach Its Forecast Midpoint",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-needs-17-billion-december-203354970.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-23T20:33:54Z"
         }
       ]
     },
@@ -401,8 +375,8 @@
     {
       "symbol": "DRAM",
       "name": "Roundhill Memory ETF",
-      "price": null,
-      "change_pct": 0.0,
+      "price": 40.89,
+      "change_pct": 1.59,
       "holdings": [
         {
           "symbol": "MU",
@@ -418,8 +392,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 1.44,
-          "price": 1194000.0,
+          "change_pct": 1.95,
+          "price": 1200000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +401,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 1.0,
-          "price": 182600.0,
+          "change_pct": 1.6,
+          "price": 183700.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +410,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -2.29,
-          "price": 8980.0,
+          "change_pct": -2.06,
+          "price": 9001.0,
           "currency": "JPY"
         },
         {
@@ -491,8 +465,8 @@
   "etf": {
     "symbol": "DRAM",
     "name": "Roundhill Memory ETF",
-    "price": null,
-    "change_pct": 0.0,
+    "price": 40.89,
+    "change_pct": 1.59,
     "holdings": [
       {
         "symbol": "MU",
@@ -508,8 +482,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 1.44,
-        "price": 1194000.0,
+        "change_pct": 1.95,
+        "price": 1200000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +491,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 1.0,
-        "price": 182600.0,
+        "change_pct": 1.6,
+        "price": 183700.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +500,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -2.29,
-        "price": 8980.0,
+        "change_pct": -2.06,
+        "price": 9001.0,
         "currency": "JPY"
       },
       {
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 47067.24,
-      "change_pct": -1.91
+      "price": 46964.43,
+      "change_pct": -2.12
     },
     {
       "label": "Gold",
-      "price": 3633.1,
-      "change_pct": 0.72
+      "price": 3630.0,
+      "change_pct": 0.63
     },
     {
       "label": "Nasdaq100",

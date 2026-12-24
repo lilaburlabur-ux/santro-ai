@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-24T10:52:00+00:00",
-  "as_of_local": "2026-12-24 10:52:00 UTC",
+  "as_of_utc": "2026-12-24T10:57:11+00:00",
+  "as_of_local": "2026-12-24 10:57:11 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "INTC"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -141,34 +143,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-052700155.html",
           "publisher": "Zacks",
           "published": "2026-12-24T05:27:00Z"
-        }
-      ]
-    },
-    {
-      "symbol": "INTC",
-      "name": "Intel",
-      "price": 58.0,
-      "previous_close": 56.87,
-      "change_pct": 1.99,
-      "market_cap": 308270000000.0,
-      "headlines": [
-        {
-          "title": "Chinese Tech Giants Reportedly Committed to Buy Over 2 Million of Intel's New Chips. Here's What I Think of the Stock Now.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/chinese-tech-giants-reportedly-committed-045402250.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-24T04:54:02Z"
-        },
-        {
-          "title": "Nvidia stumbled in China; now Intel wants its spot",
-          "url": "https://finance.yahoo.com/technology/articles/nvidia-stumbled-china-now-intel-023700783.html",
-          "publisher": "TheStreet",
-          "published": "2026-12-24T02:37:00Z"
-        },
-        {
-          "title": "5 Stocks More Popular Than Tesla Among Hedge Funds Heading Into 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-more-popular-tesla-232120132.html",
-          "publisher": "Insider Monkey",
-          "published": "2026-12-23T23:21:20Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 48311.64,
-      "change_pct": 2.79
+      "price": 48225.5,
+      "change_pct": 2.61
     },
     {
       "label": "Gold",
-      "price": 3662.2,
-      "change_pct": 1.2
+      "price": 3663.9,
+      "change_pct": 1.25
     },
     {
       "label": "Nasdaq100",

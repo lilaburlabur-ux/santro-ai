@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-24T22:08:12+00:00",
-  "as_of_local": "2026-12-24 22:08:12 UTC",
+  "as_of_utc": "2026-12-24T22:13:22+00:00",
+  "as_of_local": "2026-12-24 22:13:22 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "ARM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -169,34 +171,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/credo-technology-group-holding-crdo-160752168.html",
           "publisher": "Simply Wall St.",
           "published": "2026-12-24T16:07:52Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ARM",
-      "name": "Arm Holdings",
-      "price": 184.79,
-      "previous_close": 187.6,
-      "change_pct": -1.5,
-      "market_cap": 197725292816.1621,
-      "headlines": [
-        {
-          "title": "Can Arm Holdings' Royalty Growth Usher in a New Era of Expansion?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-royalty-growth-usher-175700422.html",
-          "publisher": "Zacks",
-          "published": "2026-12-24T17:57:00Z"
-        },
-        {
-          "title": "Sam Altman Wants a Federal Agency to Cap How Smart AI Can Get",
-          "url": "https://finance.yahoo.com/technology/ai/articles/sam-altman-wants-federal-agency-152352387.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-24T15:23:52Z"
-        },
-        {
-          "title": "Nvidia Has a Stronger Profit Shield Against a Brutal Slump",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stronger-profit-shield-against-134143661.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-24T13:41:43Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 48669.4,
-      "change_pct": 3.55
+      "price": 48712.51,
+      "change_pct": 3.65
     },
     {
       "label": "Gold",

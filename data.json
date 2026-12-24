@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-24T22:33:22+00:00",
-  "as_of_local": "2026-12-24 22:33:22 UTC",
+  "as_of_utc": "2026-12-24T22:38:33+00:00",
+  "as_of_local": "2026-12-24 22:38:33 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "INTC"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -41,6 +43,12 @@
       "market_cap": 1905840502948.3994,
       "headlines": [
         {
+          "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-24-222447302.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-24T22:24:47Z"
+        },
+        {
           "title": "Explainer-Here's what's in the China chip curbs bill Trump will sign",
           "url": "https://finance.yahoo.com/news/explainer-tougher-curbs-ai-chip-185447554.html",
           "publisher": "Reuters",
@@ -51,12 +59,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/not-nvidia-not-broadcom-stock-212002283.html",
           "publisher": "Motley Fool",
           "published": "2026-12-24T21:20:02Z"
-        },
-        {
-          "title": "Will Nvidia be able to hold on to its growth narrative in 2027?",
-          "url": "https://finance.yahoo.com/video/will-nvidia-be-able-to-hold-on-to-its-growth-narrative-in-2027-183540930.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-24T18:35:40Z"
         }
       ]
     },
@@ -125,6 +127,12 @@
       "market_cap": 796252057272.0186,
       "headlines": [
         {
+          "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-24-222447302.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-24T22:24:47Z"
+        },
+        {
           "title": "Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning",
           "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-splits-nvidia-amd-221700566.html",
           "publisher": "TheStreet",
@@ -135,40 +143,6 @@
           "url": "https://finance.yahoo.com/news/explainer-tougher-curbs-ai-chip-185447554.html",
           "publisher": "Reuters",
           "published": "2026-12-24T21:48:42Z"
-        },
-        {
-          "title": "Trump Reportedly Backs Down From Veto Threat On Sweeping Chip Export Bill: Rare-Earth Stocks Rebound",
-          "url": "https://finance.yahoo.com/technology/ai/articles/trump-reportedly-backs-down-veto-203618060.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-24T20:36:18Z"
-        }
-      ]
-    },
-    {
-      "symbol": "INTC",
-      "name": "Intel",
-      "price": 57.07,
-      "previous_close": 58.0,
-      "change_pct": -1.6,
-      "market_cap": 303327048377.9907,
-      "headlines": [
-        {
-          "title": "Intel Has Up to $22 Billion in AI Chip Commitments. Can It Deliver?",
-          "url": "https://finance.yahoo.com/technology/ai/articles/intel-22-billion-ai-chip-191748293.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-24T19:17:48Z"
-        },
-        {
-          "title": "Don't Buy IonQ Stock Just Because It Looks Cheap",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/dont-buy-ionq-stock-just-164005835.html",
-          "publisher": "Trefis",
-          "published": "2026-12-24T16:40:05Z"
-        },
-        {
-          "title": "Credo Technology Group Holding (CRDO) Appoints Jeff Richardson As Independent Director",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/credo-technology-group-holding-crdo-160752168.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-24T16:07:52Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 49325.65,
-      "change_pct": 4.95
+      "price": 49115.71,
+      "change_pct": 4.5
     },
     {
       "label": "Gold",

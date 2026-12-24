@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-24T13:34:46+00:00",
-  "as_of_local": "2026-12-24 13:34:46 UTC",
+  "as_of_utc": "2026-12-24T13:39:43+00:00",
+  "as_of_local": "2026-12-24 13:39:43 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "ARM"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -171,6 +169,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-more-popular-tesla-232120132.html",
           "publisher": "Insider Monkey",
           "published": "2026-12-23T23:21:20Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ARM",
+      "name": "Arm Holdings",
+      "price": 187.6,
+      "previous_close": 187.13,
+      "change_pct": 0.25,
+      "market_cap": 200732006530.76172,
+      "headlines": [
+        {
+          "title": "SoftBank CEO Masayoshi Son Sees AI Industry Growing 50-Fold By 2040, Says Arm Holdings Has \u2018Great Opportunity\u2019 In Chips",
+          "url": "https://finance.yahoo.com/technology/ai/articles/softbank-ceo-masayoshi-son-sees-131043058.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-23T13:10:43Z"
+        },
+        {
+          "title": "Arm's China Revenue Fell 15% While Everything Else Grew 39%",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/arms-china-revenue-fell-15-201216484.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-12-22T20:12:16Z"
+        },
+        {
+          "title": "IonQ Sinks 10% as U.S. AI Chip Export Bill Drags Quantum Stocks Lower",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ionq-sinks-10-u-ai-181804726.html",
+          "publisher": "TIKR",
+          "published": "2026-12-22T18:18:04Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 48579.4,
-      "change_pct": 3.36
+      "price": 48597.99,
+      "change_pct": 3.4
     },
     {
       "label": "Gold",
-      "price": 3652.7,
-      "change_pct": 0.94
+      "price": 3656.1,
+      "change_pct": 1.04
     },
     {
       "label": "Nasdaq100",

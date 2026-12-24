@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-24T21:27:30+00:00",
-  "as_of_local": "2026-12-24 21:27:30 UTC",
+  "as_of_utc": "2026-12-24T21:32:51+00:00",
+  "as_of_local": "2026-12-24 21:32:51 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -41,6 +41,12 @@
       "market_cap": 1905840502948.3994,
       "headlines": [
         {
+          "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
+          "url": "https://finance.yahoo.com/technology/ai/articles/not-nvidia-not-broadcom-stock-212002283.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-24T21:20:02Z"
+        },
+        {
           "title": "Will Nvidia be able to hold on to its growth narrative in 2027?",
           "url": "https://finance.yahoo.com/video/will-nvidia-be-able-to-hold-on-to-its-growth-narrative-in-2027-183540930.html",
           "publisher": "Yahoo Finance Video",
@@ -51,12 +57,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/next-coherent-stock-jump-175503392.html",
           "publisher": "Trefis",
           "published": "2026-12-24T17:55:03Z"
-        },
-        {
-          "title": "Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-24-174005413.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-24T17:40:05Z"
         }
       ]
     },
@@ -109,10 +109,10 @@
           "published": "2026-12-24T13:00:00Z"
         },
         {
-          "title": "Trump Reportedly Backs Down From Veto Threat On Sweeping Chip Export Bill: Rare-Earth Stocks Rebound",
-          "url": "https://finance.yahoo.com/technology/ai/articles/trump-reportedly-backs-down-veto-203618060.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-24T20:36:18Z"
+          "title": "Micron Just Revealed Why the AI Memory Shortage Could Last Longer Than Expected",
+          "url": "https://finance.yahoo.com/technology/ai/articles/micron-just-revealed-why-ai-212002573.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-24T21:20:02Z"
         }
       ]
     },
@@ -418,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": -0.42,
-          "price": 1177000.0,
+          "change_pct": 0.08,
+          "price": 1178000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 1.06,
-          "price": 180800.0,
+          "change_pct": 1.6,
+          "price": 183700.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 0.44,
-          "price": 9190.0,
+          "change_pct": -2.94,
+          "price": 8920.0,
           "currency": "JPY"
         },
         {
@@ -472,8 +472,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": -4.16,
-          "price": 276.5,
+          "change_pct": -2.35,
+          "price": 270.0,
           "currency": "TWD"
         },
         {
@@ -481,8 +481,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": -3.85,
-          "price": 100.0,
+          "change_pct": -1.9,
+          "price": 98.1,
           "currency": "TWD"
         }
       ]
@@ -508,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": -0.42,
-        "price": 1177000.0,
+        "change_pct": 0.08,
+        "price": 1178000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 1.06,
-        "price": 180800.0,
+        "change_pct": 1.6,
+        "price": 183700.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 0.44,
-        "price": 9190.0,
+        "change_pct": -2.94,
+        "price": 8920.0,
         "currency": "JPY"
       },
       {
@@ -562,8 +562,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": -4.16,
-        "price": 276.5,
+        "change_pct": -2.35,
+        "price": 270.0,
         "currency": "TWD"
       },
       {
@@ -571,8 +571,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": -3.85,
-        "price": 100.0,
+        "change_pct": -1.9,
+        "price": 98.1,
         "currency": "TWD"
       }
     ]
@@ -585,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 48495.99,
-      "change_pct": 3.19
+      "price": 48464.85,
+      "change_pct": 3.12
     },
     {
       "label": "Gold",

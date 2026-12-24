@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-24T22:38:33+00:00",
-  "as_of_local": "2026-12-24 22:38:33 UTC",
+  "as_of_utc": "2026-12-24T22:44:41+00:00",
+  "as_of_local": "2026-12-24 22:44:41 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "INTC"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -147,6 +145,34 @@
       ]
     },
     {
+      "symbol": "INTC",
+      "name": "Intel",
+      "price": 57.07,
+      "previous_close": 58.0,
+      "change_pct": -1.6,
+      "market_cap": 303327048377.9907,
+      "headlines": [
+        {
+          "title": "Intel Has Up to $22 Billion in AI Chip Commitments. Can It Deliver?",
+          "url": "https://finance.yahoo.com/technology/ai/articles/intel-22-billion-ai-chip-191748293.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-12-24T19:17:48Z"
+        },
+        {
+          "title": "Don't Buy IonQ Stock Just Because It Looks Cheap",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/dont-buy-ionq-stock-just-164005835.html",
+          "publisher": "Trefis",
+          "published": "2026-12-24T16:40:05Z"
+        },
+        {
+          "title": "Credo Technology Group Holding (CRDO) Appoints Jeff Richardson As Independent Director",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/credo-technology-group-holding-crdo-160752168.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-24T16:07:52Z"
+        }
+      ]
+    },
+    {
       "symbol": "ARM",
       "name": "Arm Holdings",
       "price": 184.79,
@@ -267,6 +293,12 @@
       "market_cap": 26368642243.323273,
       "headlines": [
         {
+          "title": "An Elite Semiconductor Stock Worth Considering",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/elite-semiconductor-stock-worth-considering-173416843.html",
+          "publisher": "FX Empire",
+          "published": "2026-12-24T17:34:16Z"
+        },
+        {
           "title": "Zacks Investment Ideas feature highlights: Lattice",
           "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-052700155.html",
           "publisher": "Zacks",
@@ -277,12 +309,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-guiding-60-growth-025242492.html",
           "publisher": "TIKR",
           "published": "2026-12-24T02:52:42Z"
-        },
-        {
-          "title": "3 Semiconductor Stocks Retail Investors Are Watching After New China AI Chip Curbs",
-          "url": "https://finance.yahoo.com/technology/articles/3-semiconductor-stocks-retail-investors-191057940.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-23T19:10:57Z"
         }
       ]
     },
@@ -419,8 +445,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 0.17,
-          "price": 87.46,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -509,8 +535,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 0.17,
-        "price": 87.46,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 49115.71,
-      "change_pct": 4.5
+      "price": 48933.81,
+      "change_pct": 4.12
     },
     {
       "label": "Gold",

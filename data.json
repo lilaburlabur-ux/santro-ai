@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-24T18:04:15+00:00",
-  "as_of_local": "2026-12-24 18:04:15 UTC",
+  "as_of_utc": "2026-12-24T18:09:20+00:00",
+  "as_of_local": "2026-12-24 18:09:20 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AVAV"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -313,34 +315,6 @@
       ]
     },
     {
-      "symbol": "AVAV",
-      "name": "AeroVironment",
-      "price": 135.39,
-      "previous_close": 137.47,
-      "change_pct": -1.51,
-      "market_cap": 6880206882.693344,
-      "headlines": [
-        {
-          "title": "\u2018We Continue to Invest in New Counter-Drone Technologies,\u2019 Says Ondas CEO Eric Brock. ONDS Just Rose 7% on an Army Deal Worth Up to $500 Million",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/continue-invest-counter-drone-technologies-165318946.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-24T16:53:18Z"
-        },
-        {
-          "title": "Top Robotics Stocks to Add to Your Portfolio for 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/top-robotics-stocks-add-portfolio-131400074.html",
-          "publisher": "Zacks",
-          "published": "2026-12-24T13:14:00Z"
-        },
-        {
-          "title": "Ondas Is Up 26% in a Week After a \u201cMassive Win.\u201d Is the Army Contract Really That Good?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ondas-26-week-massive-win-121812546.html",
-          "publisher": "TIKR",
-          "published": "2026-12-24T12:18:12Z"
-        }
-      ]
-    },
-    {
       "symbol": "SYNA",
       "name": "Synaptics",
       "price": 117.28,
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 49362.47,
-      "change_pct": 5.03
+      "price": 49248.52,
+      "change_pct": 4.79
     },
     {
       "label": "Gold",
-      "price": 3642.6,
-      "change_pct": 0.66
+      "price": 3645.4,
+      "change_pct": 0.74
     },
     {
       "label": "Nasdaq100",

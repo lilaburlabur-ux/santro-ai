@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-24T02:42:13+00:00",
-  "as_of_local": "2026-12-24 02:42:13 UTC",
+  "as_of_utc": "2026-12-24T02:57:23+00:00",
+  "as_of_local": "2026-12-24 02:57:23 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -153,6 +153,12 @@
       "market_cap": 308270000000.0,
       "headlines": [
         {
+          "title": "Nvidia stumbled in China; now Intel wants its spot",
+          "url": "https://finance.yahoo.com/technology/articles/nvidia-stumbled-china-now-intel-023700783.html",
+          "publisher": "TheStreet",
+          "published": "2026-12-24T02:37:00Z"
+        },
+        {
           "title": "5 Stocks More Popular Than Tesla Among Hedge Funds Heading Into 2027",
           "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-more-popular-tesla-232120132.html",
           "publisher": "Insider Monkey",
@@ -163,12 +169,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/too-much-money-intel-stock-200006983.html",
           "publisher": "Trefis",
           "published": "2026-12-23T20:00:06Z"
-        },
-        {
-          "title": "Why Did Marvell Stock Fall On Tuesday?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/why-did-marvell-stock-fall-181004762.html",
-          "publisher": "Trefis",
-          "published": "2026-12-23T18:10:04Z"
         }
       ]
     },
@@ -418,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 0.08,
-          "price": 1178000.0,
+          "change_pct": -0.04,
+          "price": 1176500.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 1.44,
-          "price": 183400.0,
+          "change_pct": 1.33,
+          "price": 183200.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -2.09,
-          "price": 8998.0,
+          "change_pct": -1.98,
+          "price": 9008.0,
           "currency": "JPY"
         },
         {
@@ -472,8 +472,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": -2.89,
-          "price": 268.5,
+          "change_pct": -2.71,
+          "price": 269.0,
           "currency": "TWD"
         },
         {
@@ -508,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 0.08,
-        "price": 1178000.0,
+        "change_pct": -0.04,
+        "price": 1176500.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 1.44,
-        "price": 183400.0,
+        "change_pct": 1.33,
+        "price": 183200.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -2.09,
-        "price": 8998.0,
+        "change_pct": -1.98,
+        "price": 9008.0,
         "currency": "JPY"
       },
       {
@@ -562,8 +562,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": -2.89,
-        "price": 268.5,
+        "change_pct": -2.71,
+        "price": 269.0,
         "currency": "TWD"
       },
       {
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 47086.81,
-      "change_pct": -1.87
+      "price": 47107.42,
+      "change_pct": -1.83
     },
     {
       "label": "Gold",
-      "price": 3639.5,
-      "change_pct": 0.89
+      "price": 3644.6,
+      "change_pct": 1.03
     },
     {
       "label": "Nasdaq100",

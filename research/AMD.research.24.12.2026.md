@@ -36,10 +36,10 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 
 | Headline | Source | Date |
 |---|---|---|
+| Trump Reportedly Backs Down From Veto Threat On Sweeping Chip Export Bill: Rare-Earth Stocks Rebound | Stocktwits | 2026-12-24 |
 | Nvidia Reportedly Gave SpaceX Bigger Rebates in Some Quarters Than All Other Customers Combined. So What’s Left for Nvidia’s Margins? | TIKR | 2026-12-24 |
 | Will Nvidia be able to hold on to its growth narrative in 2027? | Yahoo Finance Video | 2026-12-24 |
 | Healthcare Stocks Are Beating Tech in 2026 After Trailing by 43 Points in June | 24/7 Wall St. | 2026-12-24 |
-| Can Arm Holdings' Royalty Growth Usher in a New Era of Expansion? | Zacks | 2026-12-24 |
 
 ## 3. Technical Analysis
 | Technical item | Read |

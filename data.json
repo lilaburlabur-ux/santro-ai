@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-24T19:20:44+00:00",
-  "as_of_local": "2026-12-24 19:20:44 UTC",
+  "as_of_utc": "2026-12-24T19:25:42+00:00",
+  "as_of_local": "2026-12-24 19:25:42 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "INTC"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -141,34 +143,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-royalty-growth-usher-175700422.html",
           "publisher": "Zacks",
           "published": "2026-12-24T17:57:00Z"
-        }
-      ]
-    },
-    {
-      "symbol": "INTC",
-      "name": "Intel",
-      "price": 57.07,
-      "previous_close": 58.0,
-      "change_pct": -1.6,
-      "market_cap": 303327048377.9907,
-      "headlines": [
-        {
-          "title": "Don't Buy IonQ Stock Just Because It Looks Cheap",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/dont-buy-ionq-stock-just-164005835.html",
-          "publisher": "Trefis",
-          "published": "2026-12-24T16:40:05Z"
-        },
-        {
-          "title": "Credo Technology Group Holding (CRDO) Appoints Jeff Richardson As Independent Director",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/credo-technology-group-holding-crdo-160752168.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-24T16:07:52Z"
-        },
-        {
-          "title": "AMD CEO Lisa Su Sold 40,000 Shares at About $411 This Month. Now the Stock Trades Near $490 and Is Up 129% This Year",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/amd-ceo-lisa-su-sold-155104049.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-24T15:51:04Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 48391.97,
-      "change_pct": 2.96
+      "price": 48477.91,
+      "change_pct": 3.15
     },
     {
       "label": "Gold",

@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-24T22:18:19+00:00",
-  "as_of_local": "2026-12-24 22:18:19 UTC",
+  "as_of_utc": "2026-12-24T22:23:26+00:00",
+  "as_of_local": "2026-12-24 22:23:26 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -69,6 +69,12 @@
       "market_cap": 1805463037967.6145,
       "headlines": [
         {
+          "title": "Cathie Wood Loads Up on TSMC Stock, Cuts Anthropic Stake",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-loads-tsmc-stock-221006381.html",
+          "publisher": "TipRanks",
+          "published": "2026-12-24T22:10:06Z"
+        },
+        {
           "title": "Cathie Wood Buys $9 Million of TSMC Stock Ahead of a Big December",
           "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-buys-9-million-191800242.html",
           "publisher": "GuruFocus.com",
@@ -79,12 +85,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-manufacturing-tsmc-just-180502033.html",
           "publisher": "Motley Fool",
           "published": "2026-12-24T18:05:02Z"
-        },
-        {
-          "title": "Marvell's $6.1 Billion Data Center Business Fuels AI Growth",
-          "url": "https://finance.yahoo.com/technology/ai/articles/marvells-6-1-billion-data-173727448.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-24T17:37:27Z"
         }
       ]
     },
@@ -463,8 +463,8 @@
           "name": "Western Digital",
           "short": "Western",
           "weight_pct": 3.67,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": -0.79,
+          "price": 359.77,
           "currency": "USD"
         },
         {
@@ -553,8 +553,8 @@
         "name": "Western Digital",
         "short": "Western",
         "weight_pct": 3.67,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": -0.79,
+        "price": 359.77,
         "currency": "USD"
       },
       {
@@ -585,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 49033.87,
-      "change_pct": 4.33
+      "price": 49275.77,
+      "change_pct": 4.84
     },
     {
       "label": "Gold",

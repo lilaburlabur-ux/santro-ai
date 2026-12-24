@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-23T23:55:17+00:00",
+  "as_of": "2026-12-24T00:10:27+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -27,7 +27,7 @@
    "rank": 2,
    "ticker": "OKLO",
    "company": "Oklo Inc",
-   "move_pct": -6.33,
+   "move_pct": -6.31,
    "price": 20.5,
    "volume": 6655093,
    "volume_vs_avg": "~0.7x",

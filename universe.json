@@ -1,7 +1,7 @@
 {
  "meta": {
   "source": "Finviz theme:artificialintelligence",
-  "as_of": "2026-12-24 00:15 UTC",
+  "as_of": "2026-12-24 00:19 UTC",
   "total_tickers": 111,
   "min_bubble_size": 7,
   "render_spec": {
@@ -18,7 +18,7 @@
    "label": "AI Chips & Compute",
    "color": "#4F8EF7",
    "count": 14,
-   "total_market_cap_b": 9556.59,
+   "total_market_cap_b": 9556.6,
    "avg_change_pct": -1.67,
    "industries_included": [
     "Semiconductors"
@@ -734,7 +734,7 @@
    "label": "AI Software & Cloud Infrastructure",
    "color": "#9B6BF7",
    "count": 6,
-   "total_market_cap_b": 4291.93,
+   "total_market_cap_b": 4291.9,
    "avg_change_pct": 0.26,
    "industries_included": [
     "Software - Infrastructure"
@@ -1049,7 +1049,7 @@
    "label": "AI Applications & Data Software",
    "color": "#F7A14F",
    "count": 11,
-   "total_market_cap_b": 825.18,
+   "total_market_cap_b": 825.2,
    "avg_change_pct": -0.39,
    "industries_included": [
     "Software - Application"
@@ -1614,7 +1614,7 @@
    "label": "Chip Equipment & AI Hardware",
    "color": "#4FC3D9",
    "count": 13,
-   "total_market_cap_b": 3241.77,
+   "total_market_cap_b": 3241.8,
    "avg_change_pct": -2.02,
    "industries_included": [
     "Communication Equipment",
@@ -2284,7 +2284,7 @@
    "label": "AI Platforms, Internet & AdTech",
    "color": "#F75F8E",
    "count": 12,
-   "total_market_cap_b": 13775.29,
+   "total_market_cap_b": 13775.3,
    "avg_change_pct": 0.43,
    "industries_included": [
     "Advertising Agencies",
@@ -2902,7 +2902,7 @@
    "label": "Data Center, Power & Energy",
    "color": "#5FD97A",
    "count": 8,
-   "total_market_cap_b": 426.14,
+   "total_market_cap_b": 426.1,
    "avg_change_pct": 0.01,
    "industries_included": [
     "Electrical Equipment & Parts",
@@ -4046,7 +4046,7 @@
    "label": "Powering AI",
    "color": "#3BE08F",
    "count": 15,
-   "total_market_cap_b": 679.88,
+   "total_market_cap_b": 679.9,
    "avg_change_pct": 0.09,
    "industries_included": [
     "Electrical Equipment & Parts",
@@ -5502,57 +5502,6 @@
      "_note": "Seeded 2026-09-14 with the cybersecurity bubble; quotes maintained by update_quotes.py."
     },
     {
-     "ticker": "PSN",
-     "company": "Parsons Corporation",
-     "sector": "Technology",
-     "industry": "Information Technology Services",
-     "country": "USA",
-     "market_cap_b": 6.13,
-     "pe": 41.03,
-     "price": 55.0,
-     "change_pct": -3.49,
-     "volume": 687838,
-     "fwd_eps": 3.39,
-     "perf": {
-      "1W": -4.9,
-      "1M": 9.9,
-      "1Y": -12.5
-     },
-     "spark": [
-      40.97,
-      40.79,
-      42.1,
-      43.02,
-      44.6,
-      42.79,
-      44.15,
-      44.65,
-      47.8,
-      49.99,
-      50.52,
-      50.69,
-      51.76,
-      50.34,
-      51.49,
-      50.57,
-      49.72,
-      50.64,
-      51.95,
-      51.68,
-      53.26,
-      54.21,
-      56.25,
-      58.59,
-      58.96,
-      60.32,
-      59.64,
-      56.64,
-      57.45,
-      55.8
-     ],
-     "_note": "Seeded 2026-09-14 with the cybersecurity bubble; quotes maintained by update_quotes.py."
-    },
-    {
      "ticker": "TENB",
      "company": "Tenable Holdings, Inc.",
      "sector": "Technology",
@@ -5600,6 +5549,57 @@
       52.13,
       57.18,
       55.27
+     ],
+     "_note": "Seeded 2026-09-14 with the cybersecurity bubble; quotes maintained by update_quotes.py."
+    },
+    {
+     "ticker": "PSN",
+     "company": "Parsons Corporation",
+     "sector": "Technology",
+     "industry": "Information Technology Services",
+     "country": "USA",
+     "market_cap_b": 6.13,
+     "pe": 41.03,
+     "price": 55.0,
+     "change_pct": -3.49,
+     "volume": 687838,
+     "fwd_eps": 3.39,
+     "perf": {
+      "1W": -4.9,
+      "1M": 9.9,
+      "1Y": -12.5
+     },
+     "spark": [
+      40.97,
+      40.79,
+      42.1,
+      43.02,
+      44.6,
+      42.79,
+      44.15,
+      44.65,
+      47.8,
+      49.99,
+      50.52,
+      50.69,
+      51.76,
+      50.34,
+      51.49,
+      50.57,
+      49.72,
+      50.64,
+      51.95,
+      51.68,
+      53.26,
+      54.21,
+      56.25,
+      58.59,
+      58.96,
+      60.32,
+      59.64,
+      56.64,
+      57.45,
+      55.8
      ],
      "_note": "Seeded 2026-09-14 with the cybersecurity bubble; quotes maintained by update_quotes.py."
     },
@@ -5759,7 +5759,7 @@
    ],
    "count": 18,
    "avg_change_pct": 0.77,
-   "total_market_cap_b": 1181.98,
+   "total_market_cap_b": 1182.0,
    "pe_harmonic": 156.4,
    "pe_excluded": 6,
    "industries_included": [

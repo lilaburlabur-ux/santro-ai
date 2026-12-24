@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-24T00:35:35+00:00",
-  "as_of_local": "2026-12-24 00:35:35 UTC",
+  "as_of_utc": "2026-12-24T00:40:30+00:00",
+  "as_of_local": "2026-12-24 00:40:30 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -401,8 +401,8 @@
     {
       "symbol": "DRAM",
       "name": "Roundhill Memory ETF",
-      "price": 40.89,
-      "change_pct": 1.59,
+      "price": null,
+      "change_pct": 0.0,
       "holdings": [
         {
           "symbol": "MU",
@@ -418,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 1.27,
-          "price": 1192000.0,
+          "change_pct": 1.44,
+          "price": 1194000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 0.88,
-          "price": 182400.0,
+          "change_pct": 1.0,
+          "price": 182600.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -2.15,
-          "price": 8992.0,
+          "change_pct": -2.29,
+          "price": 8980.0,
           "currency": "JPY"
         },
         {
@@ -491,8 +491,8 @@
   "etf": {
     "symbol": "DRAM",
     "name": "Roundhill Memory ETF",
-    "price": 40.89,
-    "change_pct": 1.59,
+    "price": null,
+    "change_pct": 0.0,
     "holdings": [
       {
         "symbol": "MU",
@@ -508,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 1.27,
-        "price": 1192000.0,
+        "change_pct": 1.44,
+        "price": 1194000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 0.88,
-        "price": 182400.0,
+        "change_pct": 1.0,
+        "price": 182600.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -2.15,
-        "price": 8992.0,
+        "change_pct": -2.29,
+        "price": 8980.0,
         "currency": "JPY"
       },
       {
@@ -585,12 +585,12 @@
     },
     {
       "label": "BTC",
-      "price": 47064.13,
-      "change_pct": -1.92
+      "price": 47067.24,
+      "change_pct": -1.91
     },
     {
       "label": "Gold",
-      "price": 3633.4,
+      "price": 3633.1,
       "change_pct": 0.72
     },
     {

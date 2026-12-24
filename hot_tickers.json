@@ -1,27 +1,10 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-24T01:04:39+00:00",
+  "as_of": "2026-12-24T04:31:45+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
  },
- "hot_tickers": [
-  {
-   "rank": 1,
-   "ticker": "SMCI",
-   "company": "Super Micro Computer Inc",
-   "move_pct": 5.47,
-   "price": 27.4,
-   "volume": 22919900,
-   "volume_vs_avg": "~0.6x",
-   "heat_score": 37,
-   "direction": "up",
-   "why": "Supermicro (SMCI) Stock Trades Below Fair Value As AI Doubts Linger",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/supermicro-smci-stock-trades-below-220930433.html",
-   "published": "2026-12-23T22:09:30+00:00",
-   "sector": "Chip Equipment & AI Hardware"
-  }
- ]
+ "hot_tickers": []
 }

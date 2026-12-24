@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-24T00:45:30+00:00",
-  "as_of_local": "2026-12-24 00:45:30 UTC",
+  "as_of_utc": "2026-12-24T00:50:37+00:00",
+  "as_of_local": "2026-12-24 00:50:37 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AVGO"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -31,6 +29,34 @@
           "url": "https://finance.yahoo.com/video/why-jensen-huangs-apology-tour-doesnt-matter-175703591.html",
           "publisher": "Yahoo Finance Video",
           "published": "2026-12-23T17:57:03Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "price": 399.65,
+      "previous_close": 388.94,
+      "change_pct": 2.75,
+      "market_cap": 1911916100294.876,
+      "headlines": [
+        {
+          "title": "Which cheap chip stocks are winning out",
+          "url": "https://finance.yahoo.com/video/which-cheap-chip-stocks-are-winning-out-181522934.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-23T18:15:22Z"
+        },
+        {
+          "title": "5 Stocks Where Reinvesting Dividends Added Over $15,000 to a $10,000 Investment",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-where-reinvesting-dividends-233527394.html",
+          "publisher": "Insider Monkey",
+          "published": "2026-12-23T23:35:27Z"
+        },
+        {
+          "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-23-231010383.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-23T23:10:10Z"
         }
       ]
     },
@@ -77,16 +103,16 @@
           "published": "2026-12-23T18:15:22Z"
         },
         {
+          "title": "Prediction: Here's the Micron Stock Price I Expect at the End of 2028",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-heres-micron-stock-price-004302108.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-24T00:43:02Z"
+        },
+        {
           "title": "SK Hynix, Micron, or Sandisk: Which Is the Cheapest Memory Stock?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-micron-sandisk-cheapest-234002243.html",
           "publisher": "Motley Fool",
           "published": "2026-12-23T23:40:02Z"
-        },
-        {
-          "title": "Wolfspeed shares tick up after Micron formalizes 9.6% stake via SEC filing",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/wolfspeed-shares-tick-micron-formalizes-231043897.html",
-          "publisher": "Investing.com",
-          "published": "2026-12-23T23:10:43Z"
         }
       ]
     },
@@ -251,10 +277,10 @@
           "published": "2026-12-23T19:10:57Z"
         },
         {
-          "title": "Intel Or NVIDIA For The AI Build-Out?",
-          "url": "https://finance.yahoo.com/technology/ai/articles/intel-nvidia-ai-build-171005787.html",
-          "publisher": "Trefis",
-          "published": "2026-12-22T17:10:05Z"
+          "title": "AMD's Rising Embedded Sales: Can Strong Design Wins Fuel Growth?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/amds-rising-embedded-sales-strong-131300841.html",
+          "publisher": "Zacks",
+          "published": "2026-12-21T13:13:00Z"
         }
       ]
     },
@@ -392,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 1.95,
-          "price": 1200000.0,
+          "change_pct": 1.78,
+          "price": 1198000.0,
           "currency": "KRW"
         },
         {
@@ -410,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -2.06,
-          "price": 9001.0,
+          "change_pct": -2.37,
+          "price": 8972.0,
           "currency": "JPY"
         },
         {
@@ -482,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 1.95,
-        "price": 1200000.0,
+        "change_pct": 1.78,
+        "price": 1198000.0,
         "currency": "KRW"
       },
       {
@@ -500,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -2.06,
-        "price": 9001.0,
+        "change_pct": -2.37,
+        "price": 8972.0,
         "currency": "JPY"
       },
       {
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 46964.43,
-      "change_pct": -2.12
+      "price": 46953.78,
+      "change_pct": -2.15
     },
     {
       "label": "Gold",
-      "price": 3630.0,
-      "change_pct": 0.63
+      "price": 3632.0,
+      "change_pct": 0.68
     },
     {
       "label": "Nasdaq100",

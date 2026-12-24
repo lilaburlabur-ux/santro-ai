@@ -1,7 +1,7 @@
 {
  "meta": {
   "source": "Finviz theme:artificialintelligence",
-  "as_of": "2026-12-24 14:26 UTC",
+  "as_of": "2026-12-24 14:31 UTC",
   "total_tickers": 111,
   "min_bubble_size": 7,
   "render_spec": {
@@ -10,7 +10,7 @@
    "drilldown": "click bubble -> packed circles of member tickers, ticker circle size = sqrt(market_cap_b), color = change_pct",
    "tooltip": "company, ORIGINAL finviz industry, cap, P/E, price, day %"
   },
-  "session": "pre"
+  "session": "regular"
  },
  "bubbles": [
   {
@@ -18,8 +18,8 @@
    "label": "AI Chips & Compute",
    "color": "#4F8EF7",
    "count": 14,
-   "total_market_cap_b": 9514.04,
-   "avg_change_pct": -0.7,
+   "total_market_cap_b": 9546.54,
+   "avg_change_pct": -0.36,
    "industries_included": [
     "Semiconductors"
    ],
@@ -30,15 +30,15 @@
      "sector": "Technology",
      "industry": "Semiconductors",
      "country": "USA",
-     "market_cap_b": 3254.11,
+     "market_cap_b": 3275.8,
      "pe": 15.12,
-     "price": 139.54,
-     "change_pct": -0.9,
-     "volume": 198289500,
+     "price": 140.47,
+     "change_pct": -0.24,
+     "volume": 9379491,
      "perf": {
-      "1W": 13.2,
-      "1M": -15.3,
-      "1Y": -25.7
+      "1W": 2.0,
+      "1M": -9.5,
+      "1Y": -25.2
      },
      "spark": [
       230.49,
@@ -80,15 +80,15 @@
      "sector": "Technology",
      "industry": "Semiconductors",
      "country": "USA",
-     "market_cap_b": 1885.1,
+     "market_cap_b": 1882.12,
      "pe": 42.93,
-     "price": 398.5,
-     "change_pct": -0.29,
-     "volume": 18112300,
+     "price": 397.87,
+     "change_pct": -0.45,
+     "volume": 667907,
      "perf": {
-      "1W": 10.7,
-      "1M": 27.3,
-      "1Y": 14.6
+      "1W": 2.5,
+      "1M": 32.4,
+      "1Y": 14.4
      },
      "spark": [
       343.01,
@@ -130,15 +130,15 @@
      "sector": "Technology",
      "industry": "Semiconductors",
      "country": "Taiwan",
-     "market_cap_b": 1818.13,
+     "market_cap_b": 1830.4,
      "pe": 22.67,
-     "price": 348.08,
-     "change_pct": -0.51,
-     "volume": 8130100,
+     "price": 350.43,
+     "change_pct": 0.17,
+     "volume": 378846,
      "perf": {
-      "1W": 4.4,
-      "1M": -4.0,
-      "1Y": 17.8
+      "1W": -1.9,
+      "1M": 0.7,
+      "1Y": 18.6
      },
      "spark": [
       457.77,
@@ -180,15 +180,15 @@
      "sector": "Technology",
      "industry": "Semiconductors",
      "country": "USA",
-     "market_cap_b": 836.53,
+     "market_cap_b": 841.08,
      "pe": 6.95,
-     "price": 763.52,
-     "change_pct": -0.97,
-     "volume": 23402300,
+     "price": 767.67,
+     "change_pct": -0.44,
+     "volume": 1140521,
      "perf": {
-      "1W": -4.8,
-      "1M": 7.9,
-      "1Y": 166.6
+      "1W": -10.7,
+      "1M": 21.9,
+      "1Y": 168.1
      },
      "spark": [
       1097.22,
@@ -230,15 +230,15 @@
      "sector": "Technology",
      "industry": "Semiconductors",
      "country": "USA",
-     "market_cap_b": 794.43,
+     "market_cap_b": 795.59,
      "pe": 104.19,
-     "price": 482.7,
-     "change_pct": -1.01,
-     "volume": 15691400,
+     "price": 483.4,
+     "change_pct": -0.86,
+     "volume": 518534,
      "perf": {
-      "1W": 6.2,
-      "1M": 6.4,
-      "1Y": 124.5
+      "1W": -4.7,
+      "1M": 17.0,
+      "1Y": 124.8
      },
      "spark": [
       615.73,
@@ -280,15 +280,15 @@
      "sector": "Technology",
      "industry": "Semiconductors",
      "country": "USA",
-     "market_cap_b": 284.65,
+     "market_cap_b": 283.48,
      "pe": null,
-     "price": 57.4,
-     "change_pct": -1.03,
-     "volume": 64209600,
+     "price": 57.17,
+     "change_pct": -1.44,
+     "volume": 2552322,
      "perf": {
-      "1W": 7.0,
-      "1M": -3.8,
-      "1Y": 58.7
+      "1W": -2.4,
+      "1M": 4.3,
+      "1Y": 58.1
      },
      "spark": [
       120.0,
@@ -330,15 +330,15 @@
      "sector": "Technology",
      "industry": "Semiconductors",
      "country": "United Kingdom",
-     "market_cap_b": 200.41,
+     "market_cap_b": 199.19,
      "pe": 215.63,
-     "price": 186.64,
-     "change_pct": -0.51,
-     "volume": 3687400,
+     "price": 185.5,
+     "change_pct": -1.12,
+     "volume": 123303,
      "perf": {
-      "1W": 9.3,
-      "1M": 5.6,
-      "1Y": 67.3
+      "1W": -3.7,
+      "1M": 14.8,
+      "1Y": 66.3
      },
      "spark": [
       292.34,
@@ -380,14 +380,14 @@
      "sector": "Technology",
      "industry": "Semiconductors",
      "country": "USA",
-     "market_cap_b": 172.86,
+     "market_cap_b": 172.92,
      "pe": 12.93,
-     "price": 163.06,
-     "change_pct": -0.69,
-     "volume": 6282800,
+     "price": 163.12,
+     "change_pct": -0.65,
+     "volume": 68073,
      "perf": {
-      "1W": 3.7,
-      "1M": -0.9,
+      "1W": -2.9,
+      "1M": -0.6,
       "1Y": -4.7
      },
      "spark": [
@@ -430,15 +430,15 @@
      "sector": "Technology",
      "industry": "Semiconductors",
      "country": "USA",
-     "market_cap_b": 140.29,
+     "market_cap_b": 139.6,
      "pe": 103.51,
-     "price": 162.83,
-     "change_pct": -1.06,
-     "volume": 12142000,
+     "price": 162.03,
+     "change_pct": -1.55,
+     "volume": 703384,
      "perf": {
-      "1W": 2.3,
-      "1M": 12.5,
-      "1Y": 88.6
+      "1W": -8.3,
+      "1M": 23.2,
+      "1Y": 87.7
      },
      "spark": [
       268.02,
@@ -480,15 +480,15 @@
      "sector": "Technology",
      "industry": "Semiconductors",
      "country": "Netherlands",
-     "market_cap_b": 67.23,
+     "market_cap_b": 66.68,
      "pe": 21.22,
-     "price": 271.23,
-     "change_pct": 0.55,
-     "volume": 2132200,
+     "price": 269.03,
+     "change_pct": -0.26,
+     "volume": 18428,
      "perf": {
-      "1W": 7.4,
-      "1M": 6.4,
-      "1Y": 22.5
+      "1W": -1.4,
+      "1M": 12.8,
+      "1Y": 21.5
      },
      "spark": [
       238.24,
@@ -530,15 +530,15 @@
      "sector": "Technology",
      "industry": "Semiconductors",
      "country": "USA",
-     "market_cap_b": 30.87,
+     "market_cap_b": 30.59,
      "pe": 565.67,
-     "price": 129.17,
-     "change_pct": -0.87,
-     "volume": 4348000,
+     "price": 128.0,
+     "change_pct": -1.77,
+     "volume": 170786,
      "fwd_eps": 1.87,
      "perf": {
-      "1W": 1.2,
-      "1M": 31.1,
+      "1W": -9.5,
+      "1M": 44.2,
       "1Y": null
      },
      "spark": [
@@ -581,15 +581,15 @@
      "sector": "Technology",
      "industry": "Semiconductors",
      "country": "USA",
-     "market_cap_b": 24.4,
+     "market_cap_b": 24.07,
      "pe": 593.23,
-     "price": 183.99,
-     "change_pct": 0.05,
-     "volume": 5332900,
+     "price": 181.47,
+     "change_pct": -1.32,
+     "volume": 40963,
      "perf": {
-      "1W": 7.9,
-      "1M": 62.9,
-      "1Y": 140.3
+      "1W": 0.1,
+      "1M": 80.8,
+      "1Y": 137.0
      },
      "spark": [
       128.86,
@@ -633,13 +633,13 @@
      "country": "USA",
      "market_cap_b": 4.32,
      "pe": null,
-     "price": 117.35,
-     "change_pct": 0.0,
-     "volume": 549200,
+     "price": 117.25,
+     "change_pct": -0.09,
+     "volume": 2838,
      "perf": {
-      "1W": 0.3,
-      "1M": 0.3,
-      "1Y": 58.9
+      "1W": -0.6,
+      "1M": 0.4,
+      "1Y": 58.7
      },
      "spark": [
       106.15,
@@ -681,15 +681,15 @@
      "sector": "Technology",
      "industry": "Semiconductors",
      "country": "USA",
-     "market_cap_b": 0.71,
+     "market_cap_b": 0.7,
      "pe": null,
-     "price": 26.81,
-     "change_pct": 1.44,
+     "price": 26.29,
+     "change_pct": -0.53,
      "volume": 439800,
      "perf": {
-      "1W": 4.0,
-      "1M": 5.3,
-      "1Y": 22.9
+      "1W": -4.3,
+      "1M": 14.1,
+      "1Y": 20.5
      },
      "spark": [
       35.52,
@@ -726,7 +726,7 @@
      "fwd_eps": 0.75
     }
    ],
-   "pe_harmonic": 19.0,
+   "pe_harmonic": 18.9,
    "pe_excluded": 3
   },
   {
@@ -734,8 +734,8 @@
    "label": "AI Software & Cloud Infrastructure",
    "color": "#9B6BF7",
    "count": 6,
-   "total_market_cap_b": 4290.56,
-   "avg_change_pct": 0.13,
+   "total_market_cap_b": 4326.44,
+   "avg_change_pct": 0.96,
    "industries_included": [
     "Software - Infrastructure"
    ],
@@ -746,15 +746,15 @@
      "sector": "Technology",
      "industry": "Software - Infrastructure",
      "country": "USA",
-     "market_cap_b": 3436.52,
+     "market_cap_b": 3464.08,
      "pe": 24.02,
-     "price": 461.3,
-     "change_pct": 0.24,
-     "volume": 12445700,
+     "price": 465.0,
+     "change_pct": 1.04,
+     "volume": 406658,
      "perf": {
-      "1W": 9.2,
+      "1W": 5.9,
       "1M": -6.3,
-      "1Y": -4.7
+      "1Y": -3.9
      },
      "spark": [
       511.81,
@@ -796,15 +796,15 @@
      "sector": "Technology",
      "industry": "Software - Infrastructure",
      "country": "USA",
-     "market_cap_b": 493.14,
+     "market_cap_b": 496.5,
      "pe": 136.73,
-     "price": 206.75,
-     "change_pct": -0.52,
-     "volume": 18166600,
+     "price": 208.16,
+     "change_pct": 0.16,
+     "volume": 561615,
      "perf": {
-      "1W": 13.0,
-      "1M": 29.7,
-      "1Y": 6.5
+      "1W": 6.9,
+      "1M": 29.1,
+      "1Y": 7.2
      },
      "spark": [
       190.04,
@@ -846,15 +846,15 @@
      "sector": "Technology",
      "industry": "Software - Infrastructure",
      "country": "USA",
-     "market_cap_b": 332.86,
+     "market_cap_b": 337.68,
      "pe": 20.11,
-     "price": 117.77,
-     "change_pct": -0.04,
-     "volume": 12505400,
+     "price": 119.47,
+     "change_pct": 1.4,
+     "volume": 1047254,
      "perf": {
-      "1W": 4.8,
-      "1M": 3.6,
-      "1Y": -39.6
+      "1W": -0.4,
+      "1M": 9.1,
+      "1Y": -38.7
      },
      "spark": [
       137.56,
@@ -896,15 +896,15 @@
      "sector": "Technology",
      "industry": "Software - Infrastructure",
      "country": "USA",
-     "market_cap_b": 22.49,
+     "market_cap_b": 22.59,
      "pe": 189.38,
-     "price": 282.0,
-     "change_pct": -0.06,
-     "volume": 1106400,
+     "price": 283.3,
+     "change_pct": 0.4,
+     "volume": 8480,
      "perf": {
-      "1W": 8.8,
-      "1M": -9.8,
-      "1Y": -35.2
+      "1W": 5.0,
+      "1M": -8.2,
+      "1Y": -34.9
      },
      "spark": [
       351.73,
@@ -946,15 +946,15 @@
      "sector": "Technology",
      "industry": "Software - Infrastructure",
      "country": "USA",
-     "market_cap_b": 4.46,
+     "market_cap_b": 4.5,
      "pe": 18.35,
-     "price": 8.98,
-     "change_pct": -0.09,
-     "volume": 14476200,
+     "price": 9.06,
+     "change_pct": 0.78,
+     "volume": 135918,
      "perf": {
-      "1W": 0.1,
-      "1M": -24.1,
-      "1Y": -47.7
+      "1W": 0.8,
+      "1M": -24.4,
+      "1Y": -47.2
      },
      "spark": [
       13.32,
@@ -998,12 +998,12 @@
      "country": "USA",
      "market_cap_b": 1.09,
      "pe": null,
-     "price": 4.82,
-     "change_pct": -0.55,
-     "volume": 4333400,
+     "price": 4.84,
+     "change_pct": -0.31,
+     "volume": 126434,
      "perf": {
-      "1W": 4.0,
-      "1M": -51.6,
+      "1W": -0.3,
+      "1M": -50.9,
       "1Y": -65.6
      },
      "spark": [
@@ -1049,8 +1049,8 @@
    "label": "AI Applications & Data Software",
    "color": "#F7A14F",
    "count": 11,
-   "total_market_cap_b": 824.45,
-   "avg_change_pct": -0.03,
+   "total_market_cap_b": 831.7,
+   "avg_change_pct": 0.85,
    "industries_included": [
     "Software - Application"
    ],
@@ -1061,15 +1061,15 @@
      "sector": "Technology",
      "industry": "Software - Application",
      "country": "Germany",
-     "market_cap_b": 246.34,
+     "market_cap_b": 247.23,
      "pe": 25.22,
-     "price": 202.52,
-     "change_pct": -0.0,
+     "price": 203.25,
+     "change_pct": 0.36,
      "volume": 1093200,
      "perf": {
-      "1W": 4.8,
-      "1M": -0.4,
-      "1Y": -16.1
+      "1W": 3.7,
+      "1M": -2.6,
+      "1Y": -15.8
      },
      "spark": [
       210.79,
@@ -1111,15 +1111,15 @@
      "sector": "Technology",
      "industry": "Software - Application",
      "country": "USA",
-     "market_cap_b": 125.8,
+     "market_cap_b": 126.79,
      "pe": 13.71,
-     "price": 153.98,
-     "change_pct": 0.12,
-     "volume": 6885900,
+     "price": 155.19,
+     "change_pct": 0.9,
+     "volume": 147923,
      "perf": {
-      "1W": -1.5,
-      "1M": -16.7,
-      "1Y": -41.4
+      "1W": -2.5,
+      "1M": -19.5,
+      "1Y": -40.9
      },
      "spark": [
       236.03,
@@ -1161,15 +1161,15 @@
      "sector": "Technology",
      "industry": "Software - Application",
      "country": "USA",
-     "market_cap_b": 100.65,
+     "market_cap_b": 101.31,
      "pe": null,
-     "price": 292.2,
-     "change_pct": -0.26,
-     "volume": 1848100,
+     "price": 294.12,
+     "change_pct": 0.4,
+     "volume": 57789,
      "perf": {
-      "1W": 4.0,
-      "1M": 7.7,
-      "1Y": 31.7
+      "1W": 3.2,
+      "1M": 8.5,
+      "1Y": 32.5
      },
      "spark": [
       341.99,
@@ -1211,15 +1211,15 @@
      "sector": "Technology",
      "industry": "Software - Application",
      "country": "USA",
-     "market_cap_b": 80.91,
+     "market_cap_b": 82.55,
      "pe": 11.22,
-     "price": 204.65,
-     "change_pct": -0.2,
-     "volume": 3210400,
+     "price": 208.79,
+     "change_pct": 1.82,
+     "volume": 103095,
      "perf": {
-      "1W": 1.7,
-      "1M": -8.6,
-      "1Y": -42.0
+      "1W": 3.1,
+      "1M": -10.0,
+      "1Y": -40.8
      },
      "spark": [
       241.28,
@@ -1261,15 +1261,15 @@
      "sector": "Technology",
      "industry": "Software - Application",
      "country": "USA",
-     "market_cap_b": 80.04,
+     "market_cap_b": 80.98,
      "pe": 56.17,
-     "price": 78.16,
-     "change_pct": 0.1,
-     "volume": 12637700,
+     "price": 79.08,
+     "change_pct": 1.28,
+     "volume": 284799,
      "perf": {
-      "1W": 3.0,
-      "1M": -14.8,
-      "1Y": -48.8
+      "1W": -0.1,
+      "1M": -13.8,
+      "1Y": -48.2
      },
      "spark": [
       137.76,
@@ -1311,15 +1311,15 @@
      "sector": "Technology",
      "industry": "Software - Application",
      "country": "USA",
-     "market_cap_b": 76.7,
+     "market_cap_b": 77.76,
      "pe": 15.88,
-     "price": 279.0,
-     "change_pct": 0.0,
-     "volume": 2670500,
+     "price": 282.85,
+     "change_pct": 1.38,
+     "volume": 52220,
      "perf": {
-      "1W": 3.4,
-      "1M": 1.3,
-      "1Y": -58.1
+      "1W": 3.2,
+      "1M": 1.2,
+      "1Y": -57.5
      },
      "spark": [
       281.47,
@@ -1361,15 +1361,15 @@
      "sector": "Technology",
      "industry": "Software - Application",
      "country": "USA",
-     "market_cap_b": 69.82,
+     "market_cap_b": 70.27,
      "pe": 267.4,
-     "price": 195.0,
-     "change_pct": -0.1,
-     "volume": 2120900,
+     "price": 196.25,
+     "change_pct": 0.54,
+     "volume": 26649,
      "perf": {
-      "1W": 4.7,
-      "1M": 15.4,
-      "1Y": 41.3
+      "1W": -2.5,
+      "1M": 18.7,
+      "1Y": 42.2
      },
      "spark": [
       276.46,
@@ -1411,15 +1411,15 @@
      "sector": "Technology",
      "industry": "Software - Application",
      "country": "USA",
-     "market_cap_b": 41.36,
+     "market_cap_b": 41.95,
      "pe": 32.95,
-     "price": 162.77,
-     "change_pct": -0.0,
-     "volume": 1690200,
+     "price": 165.1,
+     "change_pct": 1.43,
+     "volume": 15348,
      "perf": {
-      "1W": 1.5,
-      "1M": -7.6,
-      "1Y": -24.9
+      "1W": 1.6,
+      "1M": -7.9,
+      "1Y": -23.9
      },
      "spark": [
       186.75,
@@ -1461,15 +1461,15 @@
      "sector": "Technology",
      "industry": "Software - Application",
      "country": "USA",
-     "market_cap_b": 1.24,
+     "market_cap_b": 1.25,
      "pe": null,
-     "price": 23.95,
-     "change_pct": -0.0,
-     "volume": 257700,
+     "price": 24.23,
+     "change_pct": 1.17,
+     "volume": 4644,
      "perf": {
-      "1W": 6.2,
-      "1M": 18.9,
-      "1Y": 165.8
+      "1W": 3.8,
+      "1M": 24.5,
+      "1Y": 168.9
      },
      "spark": [
       19.18,
@@ -1511,15 +1511,15 @@
      "sector": "Technology",
      "industry": "Software - Application",
      "country": "USA",
-     "market_cap_b": 1.05,
+     "market_cap_b": 1.06,
      "pe": null,
-     "price": 2.55,
-     "change_pct": 0.39,
-     "volume": 18455600,
+     "price": 2.56,
+     "change_pct": 0.92,
+     "volume": 550180,
      "perf": {
-      "1W": 9.0,
-      "1M": -11.9,
-      "1Y": -76.6
+      "1W": -1.8,
+      "1M": -2.3,
+      "1Y": -76.5
      },
      "spark": [
       6.05,
@@ -1561,15 +1561,15 @@
      "sector": "Technology",
      "industry": "Software - Application",
      "country": "USA",
-     "market_cap_b": 0.54,
+     "market_cap_b": 0.55,
      "pe": null,
-     "price": 7.99,
-     "change_pct": 0.0,
-     "volume": 600300,
+     "price": 8.15,
+     "change_pct": 1.99,
+     "volume": 7965,
      "perf": {
-      "1W": -3.3,
-      "1M": 21.1,
-      "1Y": -29.5
+      "1W": -7.3,
+      "1M": 26.9,
+      "1Y": -28.1
      },
      "spark": [
       8.1,
@@ -1606,7 +1606,7 @@
      "fwd_eps": 1.09
     }
    ],
-   "pe_harmonic": 21.3,
+   "pe_harmonic": 21.2,
    "pe_excluded": 4
   },
   {
@@ -1614,8 +1614,8 @@
    "label": "Chip Equipment & AI Hardware",
    "color": "#4FC3D9",
    "count": 13,
-   "total_market_cap_b": 3218.5,
-   "avg_change_pct": -0.48,
+   "total_market_cap_b": 3211.93,
+   "avg_change_pct": -0.68,
    "industries_included": [
     "Communication Equipment",
     "Computer Hardware",
@@ -1628,17 +1628,17 @@
      "sector": "Technology",
      "industry": "Semiconductors - Memory",
      "country": "South Korea",
-     "market_cap_b": 881.72,
+     "market_cap_b": 879.19,
      "pe": 7.06,
-     "price": 125.62,
-     "change_pct": -1.47,
-     "volume": 8624300,
+     "price": 125.26,
+     "change_pct": -1.75,
+     "volume": 740245,
      "base_close": 149.0,
      "seed": true,
      "_note": "ADR converted to SKHY (was SKHYV until 2026-07-13). base_close = $149 ADS pricing (reported).",
      "perf": {
-      "1W": -2.1,
-      "1M": 1.1,
+      "1W": -8.4,
+      "1M": 11.9,
       "1Y": null
      },
      "spark": [
@@ -1681,15 +1681,15 @@
      "sector": "Technology",
      "industry": "Semiconductor Equipment & Materials",
      "country": "Netherlands",
-     "market_cap_b": 520.13,
+     "market_cap_b": 518.39,
      "pe": 33.69,
-     "price": 1362.5,
-     "change_pct": -0.18,
-     "volume": 1150400,
+     "price": 1357.95,
+     "change_pct": -0.52,
+     "volume": 22920,
      "perf": {
-      "1W": 2.5,
-      "1M": -1.5,
-      "1Y": 28.7
+      "1W": -2.7,
+      "1M": 1.6,
+      "1Y": 28.2
      },
      "spark": [
       1806.11,
@@ -1731,15 +1731,15 @@
      "sector": "Technology",
      "industry": "Communication Equipment",
      "country": "USA",
-     "market_cap_b": 512.78,
+     "market_cap_b": 513.82,
      "pe": 34.86,
-     "price": 131.13,
-     "change_pct": 0.03,
-     "volume": 43253700,
+     "price": 131.4,
+     "change_pct": 0.23,
+     "volume": 240537,
      "perf": {
-      "1W": 9.1,
-      "1M": 35.5,
-      "1Y": 71.2
+      "1W": 4.9,
+      "1M": 39.8,
+      "1Y": 71.5
      },
      "spark": [
       108.34,
@@ -1781,15 +1781,15 @@
      "sector": "Technology",
      "industry": "Computer Hardware",
      "country": "USA",
-     "market_cap_b": 290.41,
+     "market_cap_b": 289.64,
      "pe": 60.37,
-     "price": 232.5,
-     "change_pct": 0.29,
-     "volume": 4756200,
+     "price": 231.88,
+     "change_pct": 0.02,
+     "volume": 112052,
      "perf": {
-      "1W": 13.9,
-      "1M": 30.4,
-      "1Y": 77.8
+      "1W": 5.6,
+      "1M": 37.6,
+      "1Y": 77.3
      },
      "spark": [
       204.49,
@@ -1831,15 +1831,15 @@
      "sector": "Technology",
      "industry": "Semiconductor Equipment & Materials",
      "country": "USA",
-     "market_cap_b": 236.47,
+     "market_cap_b": 234.85,
      "pe": 23.94,
-     "price": 301.13,
-     "change_pct": -0.33,
-     "volume": 5474300,
+     "price": 299.07,
+     "change_pct": -1.01,
+     "volume": 144632,
      "perf": {
-      "1W": -1.2,
-      "1M": -13.2,
-      "1Y": 16.1
+      "1W": -8.4,
+      "1M": -7.6,
+      "1Y": 15.3
      },
      "spark": [
       528.5,
@@ -1881,15 +1881,15 @@
      "sector": "Technology",
      "industry": "Computer Hardware",
      "country": "USA",
-     "market_cap_b": 234.52,
+     "market_cap_b": 235.37,
      "pe": 15.51,
-     "price": 359.93,
-     "change_pct": -0.23,
-     "volume": 4372000,
+     "price": 361.24,
+     "change_pct": 0.13,
+     "volume": 124329,
      "perf": {
-      "1W": 11.5,
-      "1M": 7.5,
-      "1Y": 183.3
+      "1W": 3.3,
+      "1M": 22.3,
+      "1Y": 184.4
      },
      "spark": [
       540.99,
@@ -1931,15 +1931,15 @@
      "sector": "Technology",
      "industry": "Semiconductor Equipment & Materials",
      "country": "USA",
-     "market_cap_b": 224.31,
+     "market_cap_b": 223.75,
      "pe": 27.02,
-     "price": 180.62,
-     "change_pct": -0.36,
-     "volume": 8910600,
+     "price": 180.17,
+     "change_pct": -0.61,
+     "volume": 140582,
      "perf": {
-      "1W": -2.3,
-      "1M": -13.8,
-      "1Y": 2.3
+      "1W": -9.8,
+      "1M": -8.0,
+      "1Y": 2.1
      },
      "spark": [
       339.56,
@@ -1981,15 +1981,15 @@
      "sector": "Technology",
      "industry": "Semiconductor Equipment & Materials",
      "country": "USA",
-     "market_cap_b": 185.33,
+     "market_cap_b": 183.82,
      "pe": 34.88,
-     "price": 140.75,
-     "change_pct": 0.13,
-     "volume": 5592300,
+     "price": 139.6,
+     "change_pct": -0.69,
+     "volume": 119522,
      "perf": {
-      "1W": -0.1,
-      "1M": -3.5,
-      "1Y": 10.8
+      "1W": -7.7,
+      "1M": 4.5,
+      "1Y": 9.9
      },
      "spark": [
       200.03,
@@ -2031,15 +2031,15 @@
      "sector": "Technology",
      "industry": "Communication Equipment",
      "country": "USA",
-     "market_cap_b": 63.73,
+     "market_cap_b": 63.92,
      "pe": 16.27,
-     "price": 49.85,
-     "change_pct": -0.2,
-     "volume": 16459900,
+     "price": 50.0,
+     "change_pct": 0.1,
+     "volume": 133011,
      "perf": {
-      "1W": 12.4,
-      "1M": 4.2,
-      "1Y": 107.2
+      "1W": 6.0,
+      "1M": 24.9,
+      "1Y": 107.8
      },
      "spark": [
       64.35,
@@ -2081,15 +2081,15 @@
      "sector": "Technology",
      "industry": "Semiconductor Equipment & Materials",
      "country": "USA",
-     "market_cap_b": 35.99,
+     "market_cap_b": 35.88,
      "pe": 26.02,
-     "price": 224.53,
-     "change_pct": -0.82,
-     "volume": 2011000,
+     "price": 223.83,
+     "change_pct": -1.13,
+     "volume": 48733,
      "perf": {
-      "1W": -5.5,
-      "1M": -3.8,
-      "1Y": 13.3
+      "1W": -12.3,
+      "1M": 5.0,
+      "1Y": 12.9
      },
      "spark": [
       415.53,
@@ -2131,15 +2131,15 @@
      "sector": "Technology",
      "industry": "Computer Hardware",
      "country": "USA",
-     "market_cap_b": 16.26,
+     "market_cap_b": 16.39,
      "pe": 5.97,
-     "price": 27.22,
-     "change_pct": -0.66,
-     "volume": 23001700,
+     "price": 27.43,
+     "change_pct": 0.12,
+     "volume": 773989,
      "perf": {
-      "1W": 18.1,
-      "1M": 11.0,
-      "1Y": -10.9
+      "1W": 7.8,
+      "1M": 21.3,
+      "1Y": -10.2
      },
      "spark": [
       41.92,
@@ -2181,15 +2181,15 @@
      "sector": "Technology",
      "industry": "Communication Equipment",
      "country": "USA",
-     "market_cap_b": 15.42,
+     "market_cap_b": 15.49,
      "pe": 26.25,
-     "price": 324.69,
-     "change_pct": -0.0,
-     "volume": 232800,
+     "price": 326.27,
+     "change_pct": 0.49,
+     "volume": 2013,
      "perf": {
-      "1W": 4.5,
-      "1M": 1.4,
-      "1Y": 32.0
+      "1W": 1.0,
+      "1M": 3.6,
+      "1Y": 32.7
      },
      "spark": [
       375.45,
@@ -2231,15 +2231,15 @@
      "sector": "Technology",
      "industry": "Semiconductor Equipment & Materials",
      "country": "USA",
-     "market_cap_b": 1.43,
+     "market_cap_b": 1.42,
      "pe": null,
-     "price": 33.28,
-     "change_pct": 0.15,
-     "volume": 1360100,
+     "price": 33.07,
+     "change_pct": -0.48,
+     "volume": 16923,
      "perf": {
-      "1W": 0.8,
-      "1M": -40.1,
-      "1Y": -53.6
+      "1W": -4.3,
+      "1M": -25.6,
+      "1Y": -53.9
      },
      "spark": [
       70.3,
@@ -2284,8 +2284,8 @@
    "label": "AI Platforms, Internet & AdTech",
    "color": "#F75F8E",
    "count": 12,
-   "total_market_cap_b": 13763.44,
-   "avg_change_pct": -0.06,
+   "total_market_cap_b": 13845.08,
+   "avg_change_pct": 0.53,
    "industries_included": [
     "Advertising Agencies",
     "Consumer Electronics",
@@ -2299,15 +2299,15 @@
      "sector": "Technology",
      "industry": "Consumer Electronics",
      "country": "USA",
-     "market_cap_b": 5017.33,
+     "market_cap_b": 5030.52,
      "pe": 38.13,
-     "price": 342.42,
-     "change_pct": -0.0,
-     "volume": 24380300,
+     "price": 343.32,
+     "change_pct": 0.26,
+     "volume": 598243,
      "perf": {
-      "1W": 4.9,
-      "1M": -1.9,
-      "1Y": 25.5
+      "1W": 4.4,
+      "1M": -3.0,
+      "1Y": 25.8
      },
      "spark": [
       330.07,
@@ -2349,15 +2349,15 @@
      "sector": "Communication Services",
      "industry": "Internet Content & Information",
      "country": "USA",
-     "market_cap_b": 3569.23,
+     "market_cap_b": 3611.38,
      "pe": 15.13,
-     "price": 288.79,
-     "change_pct": -0.22,
-     "volume": 19762400,
+     "price": 292.2,
+     "change_pct": 0.96,
+     "volume": 909456,
      "perf": {
-      "1W": 8.6,
-      "1M": 2.5,
-      "1Y": -7.8
+      "1W": 4.4,
+      "1M": 4.8,
+      "1Y": -6.7
      },
      "spark": [
       337.98,
@@ -2399,15 +2399,15 @@
      "sector": "Consumer Cyclical",
      "industry": "Internet Retail",
      "country": "USA",
-     "market_cap_b": 2901.16,
+     "market_cap_b": 2917.28,
      "pe": 22.09,
-     "price": 273.48,
-     "change_pct": 0.09,
-     "volume": 22809800,
+     "price": 275.0,
+     "change_pct": 0.64,
+     "volume": 1124412,
      "perf": {
-      "1W": 9.3,
-      "1M": 7.1,
-      "1Y": 17.7
+      "1W": 6.0,
+      "1M": 9.0,
+      "1Y": 18.3
      },
      "spark": [
       248.23,
@@ -2449,15 +2449,15 @@
      "sector": "Communication Services",
      "industry": "Internet Content & Information",
      "country": "USA",
-     "market_cap_b": 1847.8,
+     "market_cap_b": 1856.39,
      "pe": 24.91,
-     "price": 728.86,
-     "change_pct": -0.19,
-     "volume": 8104900,
+     "price": 732.25,
+     "change_pct": 0.28,
+     "volume": 346167,
      "perf": {
-      "1W": 7.5,
-      "1M": 22.1,
-      "1Y": 9.5
+      "1W": 4.0,
+      "1M": 24.2,
+      "1Y": 10.1
      },
      "spark": [
       725.38,
@@ -2499,14 +2499,14 @@
      "sector": "Consumer Cyclical",
      "industry": "Internet Retail",
      "country": "China",
-     "market_cap_b": 203.73,
+     "market_cap_b": 203.8,
      "pe": 12.65,
-     "price": 85.39,
-     "change_pct": 0.31,
-     "volume": 7934700,
+     "price": 85.42,
+     "change_pct": 0.35,
+     "volume": 406406,
      "perf": {
-      "1W": 3.0,
-      "1M": -0.8,
+      "1W": 2.2,
+      "1M": 0.7,
       "1Y": -42.6
      },
      "spark": [
@@ -2549,15 +2549,15 @@
      "sector": "Communication Services",
      "industry": "Advertising Agencies",
      "country": "USA",
-     "market_cap_b": 165.09,
+     "market_cap_b": 166.32,
      "pe": 33.43,
-     "price": 496.06,
-     "change_pct": -0.09,
-     "volume": 3941000,
+     "price": 499.76,
+     "change_pct": 0.66,
+     "volume": 59278,
      "perf": {
-      "1W": 10.7,
-      "1M": 32.7,
-      "1Y": -31.8
+      "1W": 11.0,
+      "1M": 31.1,
+      "1Y": -31.3
      },
      "spark": [
       281.31,
@@ -2599,14 +2599,14 @@
      "sector": "Communication Services",
      "industry": "Internet Content & Information",
      "country": "China",
-     "market_cap_b": 21.27,
+     "market_cap_b": 21.28,
      "pe": 19.28,
-     "price": 63.05,
-     "change_pct": 0.33,
-     "volume": 2335100,
+     "price": 63.07,
+     "change_pct": 0.36,
+     "volume": 82885,
      "perf": {
-      "1W": 2.6,
-      "1M": -3.5,
+      "1W": 1.9,
+      "1M": -0.7,
       "1Y": -48.9
      },
      "spark": [
@@ -2649,15 +2649,15 @@
      "sector": "Communication Services",
      "industry": "Internet Content & Information",
      "country": "USA",
-     "market_cap_b": 13.63,
+     "market_cap_b": 13.65,
      "pe": null,
-     "price": 5.83,
-     "change_pct": 0.17,
-     "volume": 20533200,
+     "price": 5.84,
+     "change_pct": 0.31,
+     "volume": 320101,
      "perf": {
-      "1W": 9.8,
-      "1M": 18.5,
-      "1Y": -25.7
+      "1W": 4.6,
+      "1M": 19.4,
+      "1Y": -25.6
      },
      "spark": [
       5.65,
@@ -2699,15 +2699,15 @@
      "sector": "Communication Services",
      "industry": "Internet Content & Information",
      "country": "USA",
-     "market_cap_b": 10.71,
+     "market_cap_b": 10.82,
      "pe": 85.25,
-     "price": 20.3,
-     "change_pct": -0.78,
-     "volume": 5747000,
+     "price": 20.5,
+     "change_pct": 0.2,
+     "volume": 58645,
      "perf": {
-      "1W": 6.7,
-      "1M": 20.1,
-      "1Y": -22.3
+      "1W": 3.4,
+      "1M": 10.8,
+      "1Y": -21.5
      },
      "spark": [
       19.46,
@@ -2749,15 +2749,15 @@
      "sector": "Communication Services",
      "industry": "Advertising Agencies",
      "country": "USA",
-     "market_cap_b": 7.36,
+     "market_cap_b": 7.46,
      "pe": 22.09,
-     "price": 14.97,
-     "change_pct": -0.31,
-     "volume": 15492800,
+     "price": 15.18,
+     "change_pct": 1.03,
+     "volume": 191654,
      "perf": {
-      "1W": 4.6,
-      "1M": 6.5,
-      "1Y": -60.7
+      "1W": 3.4,
+      "1M": 7.9,
+      "1Y": -60.2
      },
      "spark": [
       12.1,
@@ -2799,15 +2799,15 @@
      "sector": "Communication Services",
      "industry": "Advertising Agencies",
      "country": "USA",
-     "market_cap_b": 4.24,
+     "market_cap_b": 4.29,
      "pe": 25.61,
-     "price": 31.45,
-     "change_pct": -0.16,
-     "volume": 2518900,
+     "price": 31.83,
+     "change_pct": 1.03,
+     "volume": 21103,
      "perf": {
-      "1W": 0.7,
-      "1M": 19.7,
-      "1Y": 90.4
+      "1W": -3.5,
+      "1M": 21.0,
+      "1Y": 92.6
      },
      "spark": [
       25.44,
@@ -2894,7 +2894,7 @@
      "fwd_eps": 1.19
     }
    ],
-   "pe_harmonic": 23.1,
+   "pe_harmonic": 23.0,
    "pe_excluded": 1
   },
   {
@@ -2902,8 +2902,8 @@
    "label": "Data Center, Power & Energy",
    "color": "#5FD97A",
    "count": 8,
-   "total_market_cap_b": 425.64,
-   "avg_change_pct": -0.1,
+   "total_market_cap_b": 425.8,
+   "avg_change_pct": -0.06,
    "industries_included": [
     "Electrical Equipment & Parts",
     "Engineering & Construction",
@@ -2919,14 +2919,14 @@
      "sector": "Real Estate",
      "industry": "REIT - Specialty",
      "country": "USA",
-     "market_cap_b": 102.51,
+     "market_cap_b": 102.52,
      "pe": 63.47,
-     "price": 1061.93,
-     "change_pct": -0.0,
-     "volume": 285200,
+     "price": 1062.0,
+     "change_pct": 0.01,
+     "volume": 2046,
      "perf": {
-      "1W": 2.7,
-      "1M": 6.3,
+      "1W": 1.2,
+      "1M": 8.1,
       "1Y": 42.8
      },
      "spark": [
@@ -2969,15 +2969,15 @@
      "sector": "Industrials",
      "industry": "Engineering & Construction",
      "country": "USA",
-     "market_cap_b": 100.17,
+     "market_cap_b": 100.33,
      "pe": 60.17,
-     "price": 665.25,
-     "change_pct": 0.06,
-     "volume": 1161100,
+     "price": 666.29,
+     "change_pct": 0.22,
+     "volume": 8844,
      "perf": {
-      "1W": 9.8,
-      "1M": 9.2,
-      "1Y": 53.6
+      "1W": 2.1,
+      "1M": 13.0,
+      "1Y": 53.8
      },
      "spark": [
       662.6,
@@ -3019,14 +3019,14 @@
      "sector": "Industrials",
      "industry": "Electrical Equipment & Parts",
      "country": "USA",
-     "market_cap_b": 70.3,
+     "market_cap_b": 70.33,
      "pe": 37.54,
-     "price": 185.65,
-     "change_pct": -0.71,
-     "volume": 3604000,
+     "price": 185.72,
+     "change_pct": -0.67,
+     "volume": 89914,
      "perf": {
-      "1W": 2.5,
-      "1M": -0.3,
+      "1W": -2.4,
+      "1M": 6.8,
       "1Y": 11.4
      },
      "spark": [
@@ -3069,15 +3069,15 @@
      "sector": "Real Estate",
      "industry": "REIT - Specialty",
      "country": "USA",
-     "market_cap_b": 61.1,
+     "market_cap_b": 61.06,
      "pe": 73.32,
-     "price": 173.76,
-     "change_pct": 0.0,
-     "volume": 1115300,
+     "price": 173.63,
+     "change_pct": -0.07,
+     "volume": 8170,
      "perf": {
-      "1W": 3.6,
-      "1M": 4.6,
-      "1Y": 15.1
+      "1W": 0.9,
+      "1M": 5.8,
+      "1Y": 15.0
      },
      "spark": [
       175.15,
@@ -3119,15 +3119,15 @@
      "sector": "Utilities",
      "industry": "Utilities - Regulated Electric",
      "country": "USA",
-     "market_cap_b": 57.26,
+     "market_cap_b": 57.31,
      "pe": 21.78,
-     "price": 66.64,
-     "change_pct": 0.0,
-     "volume": 6059600,
+     "price": 66.7,
+     "change_pct": 0.09,
+     "volume": 14562,
      "perf": {
-      "1W": 5.1,
-      "1M": 0.7,
-      "1Y": 17.6
+      "1W": 3.3,
+      "1M": 0.1,
+      "1Y": 17.7
      },
      "spark": [
       60.18,
@@ -3169,15 +3169,15 @@
      "sector": "Utilities",
      "industry": "Utilities - Independent Power Producers",
      "country": "USA",
-     "market_cap_b": 19.88,
+     "market_cap_b": 19.9,
      "pe": null,
-     "price": 437.54,
-     "change_pct": -0.0,
-     "volume": 901700,
+     "price": 438.01,
+     "change_pct": 0.11,
+     "volume": 5733,
      "perf": {
-      "1W": 16.6,
-      "1M": 19.9,
-      "1Y": 14.1
+      "1W": 12.4,
+      "1M": 26.0,
+      "1Y": 14.2
      },
      "spark": [
       323.09,
@@ -3269,15 +3269,15 @@
      "sector": "Utilities",
      "industry": "Utilities - Independent Power Producers",
      "country": "USA",
-     "market_cap_b": 4.29,
+     "market_cap_b": 4.22,
      "pe": null,
-     "price": 20.45,
-     "change_pct": -0.15,
-     "volume": 6668000,
+     "price": 20.12,
+     "change_pct": -1.76,
+     "volume": 271110,
      "perf": {
-      "1W": 9.9,
-      "1M": -1.5,
-      "1Y": -74.8
+      "1W": -0.5,
+      "1M": 4.8,
+      "1Y": -75.3
      },
      "spark": [
       36.14,
@@ -3322,8 +3322,8 @@
    "label": "Applied AI: Industrial, Defense & Vertical",
    "color": "#D9C84F",
    "count": 14,
-   "total_market_cap_b": 4070.88,
-   "avg_change_pct": -0.0,
+   "total_market_cap_b": 4094.84,
+   "avg_change_pct": 0.59,
    "industries_included": [
     "Aerospace & Defense",
     "Auto Manufacturers",
@@ -3342,14 +3342,14 @@
      "sector": "Industrials",
      "industry": "Aerospace & Defense",
      "country": "USA",
-     "market_cap_b": 2040.77,
+     "market_cap_b": 2044.0,
      "pe": 645.46,
-     "price": 155.03,
-     "change_pct": 0.07,
-     "volume": 112392400,
+     "price": 155.27,
+     "change_pct": 0.24,
+     "volume": 4554758,
      "perf": {
-      "1W": 5.3,
-      "1M": 16.3,
+      "1W": 1.9,
+      "1M": 23.4,
       "1Y": null
      },
      "spark": [
@@ -3393,15 +3393,15 @@
      "sector": "Consumer Cyclical",
      "industry": "Auto Manufacturers",
      "country": "USA",
-     "market_cap_b": 1471.48,
+     "market_cap_b": 1490.1,
      "pe": 437.8,
-     "price": 393.55,
-     "change_pct": -0.12,
-     "volume": 20822700,
+     "price": 398.53,
+     "change_pct": 1.14,
+     "volume": 1802543,
      "perf": {
-      "1W": 8.2,
-      "1M": 2.1,
-      "1Y": -18.9
+      "1W": 6.0,
+      "1M": 3.6,
+      "1Y": -17.9
      },
      "spark": [
       354.11,
@@ -3443,15 +3443,15 @@
      "sector": "Technology",
      "industry": "Information Technology Services",
      "country": "USA",
-     "market_cap_b": 262.5,
+     "market_cap_b": 263.55,
      "pe": 23.9,
-     "price": 280.66,
-     "change_pct": 0.21,
-     "volume": 2901200,
+     "price": 281.78,
+     "change_pct": 0.61,
+     "volume": 52040,
      "perf": {
-      "1W": 4.8,
-      "1M": 20.5,
-      "1Y": -5.3
+      "1W": 4.0,
+      "1M": 19.6,
+      "1Y": -4.9
      },
      "spark": [
       224.07,
@@ -3493,15 +3493,15 @@
      "sector": "Healthcare",
      "industry": "Medical Instruments & Supplies",
      "country": "USA",
-     "market_cap_b": 153.12,
+     "market_cap_b": 154.12,
      "pe": 52.72,
-     "price": 435.06,
-     "change_pct": -0.22,
-     "volume": 2127900,
+     "price": 437.9,
+     "change_pct": 0.44,
+     "volume": 17973,
      "perf": {
-      "1W": 6.8,
-      "1M": 4.5,
-      "1Y": -24.6
+      "1W": 6.7,
+      "1M": 0.8,
+      "1Y": -24.1
      },
      "spark": [
       401.24,
@@ -3543,15 +3543,15 @@
      "sector": "Industrials",
      "industry": "Conglomerates",
      "country": "USA",
-     "market_cap_b": 73.48,
+     "market_cap_b": 73.73,
      "pe": 11.17,
-     "price": 231.64,
-     "change_pct": -0.08,
-     "volume": 1577700,
+     "price": 232.42,
+     "change_pct": 0.26,
+     "volume": 19979,
      "perf": {
-      "1W": 7.3,
-      "1M": 4.4,
-      "1Y": 14.0
+      "1W": 5.1,
+      "1M": 3.4,
+      "1Y": 14.4
      },
      "spark": [
       213.13,
@@ -3593,14 +3593,14 @@
      "sector": "Industrials",
      "industry": "Specialty Industrial Machinery",
      "country": "USA",
-     "market_cap_b": 43.58,
+     "market_cap_b": 43.55,
      "pe": 32.18,
-     "price": 403.0,
-     "change_pct": 0.03,
+     "price": 402.74,
+     "change_pct": -0.03,
      "volume": 585700,
      "perf": {
-      "1W": 6.0,
-      "1M": 5.4,
+      "1W": 3.3,
+      "1M": 5.5,
       "1Y": 2.5
      },
      "spark": [
@@ -3643,15 +3643,15 @@
      "sector": "Technology",
      "industry": "Scientific & Technical Instruments",
      "country": "USA",
-     "market_cap_b": 7.77,
+     "market_cap_b": 7.8,
      "pe": 34.04,
-     "price": 48.9,
-     "change_pct": 0.45,
-     "volume": 1211700,
+     "price": 49.08,
+     "change_pct": 0.82,
+     "volume": 11389,
      "perf": {
-      "1W": 3.2,
-      "1M": 0.9,
-      "1Y": 34.4
+      "1W": -0.2,
+      "1M": 5.6,
+      "1Y": 34.9
      },
      "spark": [
       62.11,
@@ -3693,15 +3693,15 @@
      "sector": "Industrials",
      "industry": "Aerospace & Defense",
      "country": "USA",
-     "market_cap_b": 6.6,
+     "market_cap_b": 6.51,
      "pe": null,
-     "price": 137.3,
-     "change_pct": -0.12,
-     "volume": 741400,
+     "price": 135.4,
+     "change_pct": -1.51,
+     "volume": 19519,
      "perf": {
-      "1W": 11.2,
-      "1M": 51.4,
-      "1Y": -47.3
+      "1W": 1.1,
+      "1M": 51.5,
+      "1Y": -48.1
      },
      "spark": [
       140.31,
@@ -3743,15 +3743,15 @@
      "sector": "Industrials",
      "industry": "Specialty Industrial Machinery",
      "country": "USA",
-     "market_cap_b": 4.34,
+     "market_cap_b": 4.3,
      "pe": 160.1,
-     "price": 33.75,
-     "change_pct": 0.39,
-     "volume": 2257400,
+     "price": 33.42,
+     "change_pct": -0.61,
+     "volume": 35523,
      "perf": {
-      "1W": 7.4,
-      "1M": -3.5,
-      "1Y": -42.1
+      "1W": 2.1,
+      "1M": -10.6,
+      "1Y": -42.7
      },
      "spark": [
       43.17,
@@ -3795,13 +3795,13 @@
      "country": "USA",
      "market_cap_b": 1.99,
      "pe": 29.92,
-     "price": 18.27,
-     "change_pct": 0.1,
-     "volume": 3676100,
+     "price": 18.3,
+     "change_pct": 0.27,
+     "volume": 35947,
      "perf": {
-      "1W": 11.0,
-      "1M": 7.6,
-      "1Y": -62.1
+      "1W": 5.1,
+      "1M": 9.1,
+      "1Y": -62.0
      },
      "spark": [
       22.95,
@@ -3843,15 +3843,15 @@
      "sector": "Healthcare",
      "industry": "Biotechnology",
      "country": "USA",
-     "market_cap_b": 1.87,
+     "market_cap_b": 1.82,
      "pe": null,
-     "price": 2.93,
-     "change_pct": 1.06,
-     "volume": 14059800,
+     "price": 2.86,
+     "change_pct": -1.49,
+     "volume": 849485,
      "perf": {
-      "1W": 8.9,
-      "1M": 10.0,
-      "1Y": -33.4
+      "1W": -5.7,
+      "1M": 6.6,
+      "1Y": -35.1
      },
      "spark": [
       4.07,
@@ -3893,15 +3893,15 @@
      "sector": "Industrials",
      "industry": "Specialty Industrial Machinery",
      "country": "USA",
-     "market_cap_b": 1.26,
+     "market_cap_b": 1.24,
      "pe": null,
-     "price": 2.85,
-     "change_pct": -0.35,
-     "volume": 28977800,
+     "price": 2.8,
+     "change_pct": -2.1,
+     "volume": 986910,
      "perf": {
-      "1W": 7.5,
-      "1M": -19.3,
-      "1Y": -82.3
+      "1W": 4.5,
+      "1M": -15.2,
+      "1Y": -82.6
      },
      "spark": [
       7.79,
@@ -3945,12 +3945,12 @@
      "country": "USA",
      "market_cap_b": 1.19,
      "pe": 22.95,
-     "price": 31.89,
-     "change_pct": 0.69,
-     "volume": 603100,
+     "price": 31.9,
+     "change_pct": 0.73,
+     "volume": 20697,
      "perf": {
-      "1W": 7.2,
-      "1M": -1.0,
+      "1W": 2.5,
+      "1M": 1.7,
       "1Y": -40.4
      },
      "spark": [
@@ -3993,15 +3993,15 @@
      "sector": "Technology",
      "industry": "Information Technology Services",
      "country": "USA",
-     "market_cap_b": 0.93,
+     "market_cap_b": 0.94,
      "pe": null,
-     "price": 1.62,
-     "change_pct": 0.52,
-     "volume": 24966900,
+     "price": 1.63,
+     "change_pct": 1.24,
+     "volume": 380011,
      "perf": {
-      "1W": 7.2,
-      "1M": -1.9,
-      "1Y": -73.2
+      "1W": 1.9,
+      "1M": 5.8,
+      "1Y": -73.0
      },
      "spark": [
       2.74,
@@ -4038,7 +4038,7 @@
      "fwd_eps": -0.16
     }
    ],
-   "pe_harmonic": 141.4,
+   "pe_harmonic": 141.6,
    "pe_excluded": 4
   },
   {
@@ -4046,8 +4046,8 @@
    "label": "Powering AI",
    "color": "#3BE08F",
    "count": 15,
-   "total_market_cap_b": 680.46,
-   "avg_change_pct": 0.01,
+   "total_market_cap_b": 679.64,
+   "avg_change_pct": -0.06,
    "industries_included": [
     "Electrical Equipment & Parts",
     "Engineering & Construction",
@@ -4063,17 +4063,17 @@
      "sector": "Industrials",
      "industry": "Specialty Industrial Machinery",
      "country": "United States",
-     "market_cap_b": 120.13,
+     "market_cap_b": 120.39,
      "pe": 21.39,
-     "price": 811.18,
-     "change_pct": -0.44,
-     "volume": 1577400,
+     "price": 812.96,
+     "change_pct": -0.22,
+     "volume": 53735,
      "sub_theme": "electrical_turbines",
      "seed": true,
      "perf": {
-      "1W": 5.8,
-      "1M": 7.2,
-      "1Y": 21.9
+      "1W": 1.0,
+      "1M": 12.8,
+      "1Y": 22.1
      },
      "spark": [
       986.87,
@@ -4115,17 +4115,17 @@
      "sector": "Industrials",
      "industry": "Specialty Industrial Machinery",
      "country": "United States",
-     "market_cap_b": 118.09,
+     "market_cap_b": 117.04,
      "pe": 33.56,
-     "price": 338.0,
-     "change_pct": 0.63,
-     "volume": 1719200,
+     "price": 335.0,
+     "change_pct": -0.26,
+     "volume": 31034,
      "sub_theme": "electrical_turbines",
      "seed": true,
      "perf": {
-      "1W": 7.2,
-      "1M": 0.5,
-      "1Y": 5.6
+      "1W": 1.0,
+      "1M": 4.9,
+      "1Y": 4.7
      },
      "spark": [
       435.94,
@@ -4167,17 +4167,17 @@
      "sector": "Utilities",
      "industry": "Utilities - Regulated Electric",
      "country": "United States",
-     "market_cap_b": 103.05,
+     "market_cap_b": 103.19,
      "pe": 22.64,
-     "price": 281.66,
-     "change_pct": -0.0,
-     "volume": 2374500,
+     "price": 282.03,
+     "change_pct": 0.13,
+     "volume": 39817,
      "sub_theme": "nuclear_ipp",
      "seed": true,
      "perf": {
-      "1W": 11.8,
-      "1M": 11.9,
-      "1Y": -22.1
+      "1W": 5.2,
+      "1M": 15.2,
+      "1Y": -22.0
      },
      "spark": [
       258.53,
@@ -4219,17 +4219,17 @@
      "sector": "Utilities",
      "industry": "Utilities - Regulated Electric",
      "country": "United States",
-     "market_cap_b": 97.47,
+     "market_cap_b": 97.42,
      "pe": 21.33,
-     "price": 93.49,
-     "change_pct": 0.06,
-     "volume": 2817100,
+     "price": 93.44,
+     "change_pct": 0.01,
+     "volume": 36366,
      "sub_theme": "grid_utilities",
      "seed": true,
      "perf": {
-      "1W": 3.0,
-      "1M": 0.4,
-      "1Y": 10.8
+      "1W": 1.9,
+      "1M": -0.7,
+      "1Y": 10.7
      },
      "spark": [
       82.79,
@@ -4271,17 +4271,17 @@
      "sector": "Utilities",
      "industry": "Utilities - Independent Power Producers",
      "country": "United States",
-     "market_cap_b": 65.08,
+     "market_cap_b": 64.74,
      "pe": 19.99,
-     "price": 148.03,
-     "change_pct": 0.07,
-     "volume": 3099700,
+     "price": 147.25,
+     "change_pct": -0.45,
+     "volume": 50634,
      "sub_theme": "nuclear_ipp",
      "seed": true,
      "perf": {
-      "1W": 13.8,
-      "1M": 19.7,
-      "1Y": -8.1
+      "1W": 8.8,
+      "1M": 22.2,
+      "1Y": -8.5
      },
      "spark": [
       139.53,
@@ -4323,17 +4323,17 @@
      "sector": "Utilities",
      "industry": "Utilities - Regulated Electric",
      "country": "United States",
-     "market_cap_b": 39.31,
+     "market_cap_b": 39.43,
      "pe": 20.96,
-     "price": 75.02,
-     "change_pct": 0.0,
-     "volume": 4276400,
+     "price": 75.24,
+     "change_pct": 0.29,
+     "volume": 9810,
      "sub_theme": "nuclear_ipp",
      "seed": true,
      "perf": {
-      "1W": 4.4,
-      "1M": 1.6,
-      "1Y": -3.8
+      "1W": 3.5,
+      "1M": 1.3,
+      "1Y": -3.5
      },
      "spark": [
       67.29,
@@ -4378,7 +4378,7 @@
      "market_cap_b": 36.88,
      "pe": 24.12,
      "price": 105.42,
-     "change_pct": 0.0,
+     "change_pct": 1.01,
      "volume": 1658600,
      "sub_theme": "grid_utilities",
      "seed": true,
@@ -4427,17 +4427,17 @@
      "sector": "Energy",
      "industry": "Uranium",
      "country": "United States",
-     "market_cap_b": 32.64,
+     "market_cap_b": 32.55,
      "pe": 102.58,
-     "price": 67.5,
-     "change_pct": -0.3,
-     "volume": 2035300,
+     "price": 67.31,
+     "change_pct": -0.58,
+     "volume": 27372,
      "sub_theme": "uranium_fuel",
      "seed": true,
      "perf": {
-      "1W": 5.0,
-      "1M": 10.0,
-      "1Y": -27.5
+      "1W": -0.8,
+      "1M": 12.9,
+      "1Y": -27.7
      },
      "spark": [
       85.46,
@@ -4479,17 +4479,17 @@
      "sector": "Utilities",
      "industry": "Utilities - Independent Power Producers",
      "country": "United States",
-     "market_cap_b": 23.37,
+     "market_cap_b": 23.19,
      "pe": 19.02,
-     "price": 109.81,
-     "change_pct": 0.94,
-     "volume": 1709200,
+     "price": 108.94,
+     "change_pct": 0.14,
+     "volume": 9366,
      "sub_theme": "nuclear_ipp",
      "seed": true,
      "perf": {
-      "1W": 5.8,
-      "1M": 12.4,
-      "1Y": -30.6
+      "1W": 2.7,
+      "1M": 19.9,
+      "1Y": -31.1
      },
      "spark": [
       96.45,
@@ -4531,17 +4531,17 @@
      "sector": "Industrials",
      "industry": "Engineering & Construction",
      "country": "United States",
-     "market_cap_b": 16.5,
+     "market_cap_b": 16.84,
      "pe": 26.11,
-     "price": 1182.13,
-     "change_pct": -2.13,
-     "volume": 286000,
+     "price": 1206.19,
+     "change_pct": -0.14,
+     "volume": 2278,
      "sub_theme": "dc_infra",
      "seed": true,
      "perf": {
-      "1W": 2.5,
-      "1M": 2.0,
-      "1Y": 23.7
+      "1W": -0.3,
+      "1M": 10.0,
+      "1Y": 26.2
      },
      "spark": [
       1683.84,
@@ -4583,17 +4583,17 @@
      "sector": "Industrials",
      "industry": "Electrical Equipment & Parts",
      "country": "United States",
-     "market_cap_b": 15.28,
+     "market_cap_b": 15.39,
      "pe": 29.32,
-     "price": 121.15,
-     "change_pct": -0.21,
-     "volume": 1927200,
+     "price": 122.0,
+     "change_pct": 0.49,
+     "volume": 11573,
      "sub_theme": "electrical_turbines",
      "seed": true,
      "perf": {
-      "1W": 4.9,
-      "1M": 8.2,
-      "1Y": 17.3
+      "1W": 1.6,
+      "1M": 16.7,
+      "1Y": 18.1
      },
      "spark": [
       165.5,
@@ -4635,17 +4635,17 @@
      "sector": "Energy",
      "industry": "Uranium",
      "country": "United States",
-     "market_cap_b": 4.81,
+     "market_cap_b": 4.77,
      "pe": null,
-     "price": 7.48,
-     "change_pct": 0.68,
-     "volume": 3985700,
+     "price": 7.42,
+     "change_pct": -0.13,
+     "volume": 60319,
      "sub_theme": "uranium_fuel",
      "seed": true,
      "perf": {
-      "1W": 5.2,
-      "1M": 10.5,
-      "1Y": -20.8
+      "1W": 0.7,
+      "1M": 8.6,
+      "1Y": -21.5
      },
      "spark": [
       8.87,
@@ -4687,17 +4687,17 @@
      "sector": "Industrials",
      "industry": "Electrical Equipment & Parts",
      "country": "United States",
-     "market_cap_b": 3.61,
+     "market_cap_b": 3.6,
      "pe": 28.01,
-     "price": 170.0,
-     "change_pct": 0.5,
+     "price": 169.47,
+     "change_pct": 0.18,
      "volume": 500000,
      "sub_theme": "electrical_turbines",
      "seed": true,
      "perf": {
-      "1W": 7.4,
-      "1M": 5.0,
-      "1Y": 52.0
+      "1W": 2.3,
+      "1M": 10.1,
+      "1Y": 51.5
      },
      "spark": [
       190.49,
@@ -4739,17 +4739,17 @@
      "sector": "Energy",
      "industry": "Uranium",
      "country": "United States",
-     "market_cap_b": 2.29,
+     "market_cap_b": 2.27,
      "pe": null,
-     "price": 5.76,
-     "change_pct": -0.35,
-     "volume": 11098500,
+     "price": 5.7,
+     "change_pct": -1.38,
+     "volume": 216279,
      "sub_theme": "uranium_fuel",
      "seed": true,
      "perf": {
-      "1W": 11.8,
-      "1M": -1.4,
-      "1Y": -53.5
+      "1W": 3.4,
+      "1M": 2.3,
+      "1Y": -54.0
      },
      "spark": [
       9.36,
@@ -4791,17 +4791,17 @@
      "sector": "Energy",
      "industry": "Uranium",
      "country": "United States",
-     "market_cap_b": 1.95,
+     "market_cap_b": 1.94,
      "pe": 22.84,
-     "price": 79.5,
-     "change_pct": 0.01,
-     "volume": 768800,
+     "price": 79.0,
+     "change_pct": -0.61,
+     "volume": 18233,
      "sub_theme": "uranium_fuel",
      "seed": true,
      "perf": {
-      "1W": 14.9,
-      "1M": -8.4,
-      "1Y": -69.4
+      "1W": 6.6,
+      "1M": -6.0,
+      "1Y": -69.6
      },
      "spark": [
       139.11,
@@ -4852,15 +4852,15 @@
      "sector": "Technology",
      "industry": "Software - Infrastructure",
      "country": "USA",
-     "market_cap_b": 402.7,
+     "market_cap_b": 405.72,
      "pe": 871.23,
-     "price": 495.28,
-     "change_pct": -0.27,
-     "volume": 4206400,
+     "price": 499.0,
+     "change_pct": 0.48,
+     "volume": 162696,
      "perf": {
-      "1W": 8.8,
-      "1M": 40.1,
-      "1Y": 164.5
+      "1W": 7.1,
+      "1M": 41.4,
+      "1Y": 166.5
      },
      "spark": [
       396.25,
@@ -4902,15 +4902,15 @@
      "sector": "Technology",
      "industry": "Software - Infrastructure",
      "country": "USA",
-     "market_cap_b": 261.63,
+     "market_cap_b": 264.46,
      "pe": 2142.25,
-     "price": 256.5,
-     "change_pct": -0.22,
-     "volume": 5526700,
+     "price": 259.27,
+     "change_pct": 0.86,
+     "volume": 225909,
      "perf": {
-      "1W": 9.1,
-      "1M": 22.7,
-      "1Y": 115.0
+      "1W": 7.5,
+      "1M": 23.0,
+      "1Y": 117.4
      },
      "spark": [
       266.09,
@@ -4952,15 +4952,15 @@
      "sector": "Technology",
      "industry": "Software - Infrastructure",
      "country": "USA",
-     "market_cap_b": 146.05,
+     "market_cap_b": 146.91,
      "pe": 65.17,
-     "price": 199.35,
-     "change_pct": -0.03,
-     "volume": 3420900,
+     "price": 200.52,
+     "change_pct": 0.56,
+     "volume": 82311,
      "perf": {
-      "1W": 14.5,
-      "1M": 52.1,
-      "1Y": 145.6
+      "1W": 11.7,
+      "1M": 51.3,
+      "1Y": 147.0
      },
      "spark": [
       178.72,
@@ -5002,15 +5002,15 @@
      "sector": "Technology",
      "industry": "Software - Infrastructure",
      "country": "USA",
-     "market_cap_b": 137.1,
+     "market_cap_b": 137.63,
      "pe": null,
-     "price": 394.5,
-     "change_pct": -0.22,
-     "volume": 1819600,
+     "price": 396.02,
+     "change_pct": 0.16,
+     "volume": 125028,
      "perf": {
-      "1W": 13.2,
-      "1M": 35.5,
-      "1Y": 94.7
+      "1W": 8.2,
+      "1M": 37.8,
+      "1Y": 95.4
      },
      "spark": [
       351.0,
@@ -5052,15 +5052,15 @@
      "sector": "Technology",
      "industry": "Software - Infrastructure",
      "country": "USA",
-     "market_cap_b": 46.61,
+     "market_cap_b": 46.9,
      "pe": null,
-     "price": 287.74,
-     "change_pct": 0.17,
-     "volume": 880900,
+     "price": 289.56,
+     "change_pct": 0.81,
+     "volume": 26209,
      "perf": {
-      "1W": 9.8,
-      "1M": 25.5,
-      "1Y": 25.3
+      "1W": 7.7,
+      "1M": 25.0,
+      "1Y": 26.1
      },
      "spark": [
       198.78,
@@ -5102,15 +5102,15 @@
      "sector": "Technology",
      "industry": "Software - Infrastructure",
      "country": "USA",
-     "market_cap_b": 40.06,
+     "market_cap_b": 40.13,
      "pe": 103.16,
-     "price": 231.01,
-     "change_pct": -0.03,
-     "volume": 1943300,
+     "price": 231.43,
+     "change_pct": 0.16,
+     "volume": 98664,
      "perf": {
-      "1W": 10.2,
-      "1M": 12.0,
-      "1Y": 161.4
+      "1W": 8.8,
+      "1M": 16.8,
+      "1Y": 161.8
      },
      "spark": [
       212.63,
@@ -5152,16 +5152,16 @@
      "sector": "Technology",
      "industry": "Software - Infrastructure",
      "country": "USA",
-     "market_cap_b": 28.31,
+     "market_cap_b": 28.11,
      "pe": null,
-     "price": 141.0,
-     "change_pct": -0.18,
-     "volume": 3048400,
+     "price": 140.0,
+     "change_pct": -0.88,
+     "volume": 52440,
      "fwd_eps": 0.87,
      "perf": {
-      "1W": 24.3,
-      "1M": 24.0,
-      "1Y": 78.9
+      "1W": 17.0,
+      "1M": 26.5,
+      "1Y": 77.7
      },
      "spark": [
       115.4,
@@ -5203,16 +5203,16 @@
      "sector": "Technology",
      "industry": "Software - Infrastructure",
      "country": "USA",
-     "market_cap_b": 25.41,
+     "market_cap_b": 25.63,
      "pe": 34.84,
-     "price": 448.04,
-     "change_pct": -0.0,
-     "volume": 509500,
+     "price": 452.0,
+     "change_pct": 0.88,
+     "volume": 4532,
      "fwd_eps": 19.32,
      "perf": {
-      "1W": 2.5,
-      "1M": 39.5,
-      "1Y": 70.8
+      "1W": 2.3,
+      "1M": 42.6,
+      "1Y": 72.3
      },
      "spark": [
       443.68,
@@ -5254,15 +5254,15 @@
      "sector": "Technology",
      "industry": "Software - Infrastructure",
      "country": "Israel",
-     "market_cap_b": 19.14,
+     "market_cap_b": 19.22,
      "pe": 22.27,
-     "price": 185.7,
-     "change_pct": 0.35,
-     "volume": 1289800,
+     "price": 186.51,
+     "change_pct": 0.78,
+     "volume": 22901,
      "perf": {
-      "1W": 12.4,
-      "1M": 16.6,
-      "1Y": -1.5
+      "1W": 11.7,
+      "1M": 17.1,
+      "1Y": -1.1
      },
      "spark": [
       130.73,
@@ -5304,16 +5304,16 @@
      "sector": "Technology",
      "industry": "Software - Infrastructure",
      "country": "USA",
-     "market_cap_b": 16.04,
+     "market_cap_b": 16.07,
      "pe": null,
-     "price": 27.85,
-     "change_pct": 0.32,
-     "volume": 4087800,
+     "price": 27.9,
+     "change_pct": 0.5,
+     "volume": 62595,
      "fwd_eps": 0.41,
      "perf": {
-      "1W": 16.7,
-      "1M": 26.5,
-      "1Y": 32.2
+      "1W": 8.6,
+      "1M": 26.9,
+      "1Y": 32.4
      },
      "spark": [
       20.58,
@@ -5355,16 +5355,16 @@
      "sector": "Industrials",
      "industry": "Consulting Services",
      "country": "USA",
-     "market_cap_b": 12.75,
+     "market_cap_b": 12.84,
      "pe": 16.51,
-     "price": 106.28,
-     "change_pct": -0.04,
-     "volume": 1482500,
+     "price": 106.99,
+     "change_pct": 0.63,
+     "volume": 9672,
      "fwd_eps": 6.75,
      "perf": {
-      "1W": 3.5,
-      "1M": 29.1,
-      "1Y": 28.5
+      "1W": 4.8,
+      "1M": 26.7,
+      "1Y": 29.4
      },
      "spark": [
       69.99,
@@ -5406,15 +5406,15 @@
      "sector": "Technology",
      "industry": "Software - Infrastructure",
      "country": "USA",
-     "market_cap_b": 12.1,
+     "market_cap_b": 12.06,
      "pe": null,
-     "price": 34.36,
-     "change_pct": 0.12,
-     "volume": 5064300,
+     "price": 34.26,
+     "change_pct": -0.19,
+     "volume": 110748,
      "perf": {
-      "1W": 7.9,
-      "1M": 40.3,
-      "1Y": 131.4
+      "1W": 6.8,
+      "1M": 42.7,
+      "1Y": 130.7
      },
      "spark": [
       24.67,
@@ -5456,16 +5456,16 @@
      "sector": "Technology",
      "industry": "Software - Application",
      "country": "USA",
-     "market_cap_b": 7.32,
+     "market_cap_b": 7.38,
      "pe": 31.15,
-     "price": 53.35,
-     "change_pct": 0.76,
-     "volume": 1977500,
+     "price": 53.82,
+     "change_pct": 1.64,
+     "volume": 9558,
      "fwd_eps": 2.79,
      "perf": {
-      "1W": 1.6,
-      "1M": -0.0,
-      "1Y": 49.8
+      "1W": 3.1,
+      "1M": 5.3,
+      "1Y": 51.2
      },
      "spark": [
       41.63,
@@ -5507,16 +5507,16 @@
      "sector": "Technology",
      "industry": "Software - Infrastructure",
      "country": "USA",
-     "market_cap_b": 6.14,
+     "market_cap_b": 6.19,
      "pe": 425.15,
-     "price": 55.23,
-     "change_pct": -0.07,
-     "volume": 1381500,
+     "price": 55.66,
+     "change_pct": 0.71,
+     "volume": 46342,
      "fwd_eps": 2.47,
      "perf": {
-      "1W": 5.9,
-      "1M": 20.6,
-      "1Y": 128.5
+      "1W": 5.0,
+      "1M": 23.1,
+      "1Y": 130.3
      },
      "spark": [
       36.11,
@@ -5558,16 +5558,16 @@
      "sector": "Technology",
      "industry": "Information Technology Services",
      "country": "USA",
-     "market_cap_b": 6.13,
+     "market_cap_b": 6.2,
      "pe": 41.03,
-     "price": 55.0,
-     "change_pct": -1.43,
-     "volume": 687800,
+     "price": 55.63,
+     "change_pct": -0.3,
+     "volume": 3965,
      "fwd_eps": 3.39,
      "perf": {
-      "1W": -2.9,
-      "1M": 6.4,
-      "1Y": -12.5
+      "1W": -1.5,
+      "1M": 7.7,
+      "1Y": -11.5
      },
      "spark": [
       41.01,
@@ -5611,14 +5611,14 @@
      "country": "USA",
      "market_cap_b": 5.75,
      "pe": null,
-     "price": 49.74,
-     "change_pct": -0.0,
-     "volume": 7022600,
+     "price": 49.76,
+     "change_pct": 0.03,
+     "volume": 200753,
      "fwd_eps": 0.43,
      "perf": {
-      "1W": 0.1,
-      "1M": 0.7,
-      "1Y": 48.7
+      "1W": -0.1,
+      "1M": 1.0,
+      "1Y": 48.8
      },
      "spark": [
       47.45,
@@ -5660,16 +5660,16 @@
      "sector": "Technology",
      "industry": "Software - Infrastructure",
      "country": "USA",
-     "market_cap_b": 3.63,
+     "market_cap_b": 3.67,
      "pe": 72.62,
-     "price": 46.3,
-     "change_pct": -0.38,
+     "price": 46.81,
+     "change_pct": 0.72,
      "volume": 1137300,
      "fwd_eps": 1.26,
      "perf": {
-      "1W": 16.6,
-      "1M": 44.5,
-      "1Y": 159.7
+      "1W": 15.6,
+      "1M": 51.3,
+      "1Y": 162.5
      },
      "spark": [
       27.54,
@@ -5711,16 +5711,16 @@
      "sector": "Technology",
      "industry": "Software - Infrastructure",
      "country": "USA",
-     "market_cap_b": 1.16,
+     "market_cap_b": 1.17,
      "pe": 91.38,
-     "price": 19.45,
-     "change_pct": 1.35,
-     "volume": 2125700,
+     "price": 19.67,
+     "change_pct": 2.5,
+     "volume": 26599,
      "fwd_eps": 1.83,
      "perf": {
-      "1W": 5.3,
-      "1M": 26.5,
-      "1Y": 26.9
+      "1W": 3.9,
+      "1M": 26.1,
+      "1Y": 28.3
      },
      "spark": [
       12.06,
@@ -5758,9 +5758,9 @@
     }
    ],
    "count": 18,
-   "avg_change_pct": -0.16,
-   "total_market_cap_b": 1178.03,
-   "pe_harmonic": 154.4,
+   "avg_change_pct": 0.52,
+   "total_market_cap_b": 1186.04,
+   "pe_harmonic": 154.7,
    "pe_excluded": 6,
    "industries_included": [
     "Consulting Services",

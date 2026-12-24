@@ -1,19 +1,23 @@
 {
-  "as_of_utc": "2026-12-24T14:56:01+00:00",
-  "as_of_local": "2026-12-24 14:56:01 UTC",
+  "as_of_utc": "2026-12-24T15:01:03+00:00",
+  "as_of_local": "2026-12-24 15:01:03 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "LSCC"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
       "name": "NVIDIA",
-      "price": 142.66,
+      "price": 142.79,
       "previous_close": 140.81,
-      "change_pct": 1.32,
-      "market_cap": 3424079956054.6875,
+      "change_pct": 1.41,
+      "market_cap": 3426239868164.0625,
       "headlines": [
+        {
+          "title": "Magnificent 7 stocks need this to go right in 2027 to get their magic back",
+          "url": "https://finance.yahoo.com/video/magnificent-7-stocks-need-this-to-go-right-in-2027-to-get-their-magic-back-145702556.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-24T14:57:02Z"
+        },
         {
           "title": "Nvidia's Jensen Huang lost the crown as Apple's boring business keeps printing money",
           "url": "https://finance.yahoo.com/markets/stocks/article/nvidias-jensen-huang-lost-the-crown-as-apples-boring-business-keeps-printing-money-144500356.html",
@@ -25,22 +29,16 @@
           "url": "https://finance.yahoo.com/markets/article/nvidias-biggest-fans-keep-buying-the-dip-as-the-pros-turn-to-micron-141000669.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-24T14:10:00Z"
-        },
-        {
-          "title": "Bradley Tusk wants Nvidia CEO Jensen Huang out, and Mohamed El-Erian says he should stop talking",
-          "url": "https://finance.yahoo.com/markets/stocks/article/bradley-tusk-wants-nvidia-ceo-jensen-huang-out-and-mohamed-el-erian-says-he-should-stop-talking-133253716.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-24T13:32:53Z"
         }
       ]
     },
     {
       "symbol": "AVGO",
       "name": "Broadcom",
-      "price": 398.91,
+      "price": 399.47,
       "previous_close": 399.65,
-      "change_pct": -0.18,
-      "market_cap": 1908376004549.1746,
+      "change_pct": -0.05,
+      "market_cap": 1911294160016.2266,
       "headlines": [
         {
           "title": "Broadcom CEO Hock Tan Sells $17 Million of AVGO Stock Near $400",
@@ -65,10 +63,10 @@
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
-      "price": 352.17,
+      "price": 352.22,
       "previous_close": 349.85,
-      "change_pct": 0.66,
-      "market_cap": 1826597978729.6025,
+      "change_pct": 0.68,
+      "market_cap": 1826274932117.6409,
       "headlines": [
         {
           "title": "Strong Earnings Growth and Reasonable Valuation Strengthen Taiwan Semiconductor Manufacturing Co (TSM)",
@@ -93,10 +91,10 @@
     {
       "symbol": "MU",
       "name": "Micron Technology",
-      "price": 777.57,
+      "price": 777.2,
       "previous_close": 771.03,
-      "change_pct": 0.85,
-      "market_cap": 879282172426.3582,
+      "change_pct": 0.8,
+      "market_cap": 878411614944.4404,
       "headlines": [
         {
           "title": "Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years",
@@ -121,11 +119,17 @@
     {
       "symbol": "AMD",
       "name": "AMD",
-      "price": 490.07,
+      "price": 489.72,
       "previous_close": 487.62,
-      "change_pct": 0.5,
-      "market_cap": 811553130413.0287,
+      "change_pct": 0.43,
+      "market_cap": 810154597983.5,
       "headlines": [
+        {
+          "title": "Wall Street Expects AMD Stock to Jump 33% by the End of 2027. Can It Deliver?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-expects-amd-stock-145002435.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-24T14:50:02Z"
+        },
         {
           "title": "Prediction: The Biggest Stock Market Surprise of 2027 Could Be AMD",
           "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-biggest-stock-market-surprise-143347811.html",
@@ -137,22 +141,16 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-stock-holders-sell-over-143030623.html",
           "publisher": "Trefis",
           "published": "2026-12-24T14:30:30Z"
-        },
-        {
-          "title": "\u2018Broadcom Is a Natural Winner as NVIDIA\u2019s Reign Fades,\u2019 Says Michael Burry. The Stock Is Up 28% in a Month. Here\u2019s What It Means for a 65-Year-Old With $150,000 in AVGO",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-natural-winner-nvidia-reign-140805472.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-24T14:08:05Z"
         }
       ]
     },
     {
       "symbol": "INTC",
       "name": "Intel",
-      "price": 57.92,
+      "price": 57.97,
       "previous_close": 58.0,
-      "change_pct": -0.13,
-      "market_cap": 307924532299.04175,
+      "change_pct": -0.05,
+      "market_cap": 307951640129.08936,
       "headlines": [
         {
           "title": "Alphabet Has One of the Cheapest AI Valuations in Big Tech. Here's What the Market Is Missing.",
@@ -177,10 +175,10 @@
     {
       "symbol": "ARM",
       "name": "Arm Holdings",
-      "price": 186.29,
+      "price": 186.0,
       "previous_close": 187.6,
-      "change_pct": -0.7,
-      "market_cap": 199326341705.32227,
+      "change_pct": -0.85,
+      "market_cap": 199020000000.0,
       "headlines": [
         {
           "title": "Nvidia Has a Stronger Profit Shield Against a Brutal Slump",
@@ -205,10 +203,10 @@
     {
       "symbol": "QCOM",
       "name": "Qualcomm",
-      "price": 165.19,
+      "price": 165.05,
       "previous_close": 164.19,
-      "change_pct": 0.61,
-      "market_cap": 176753302612.3047,
+      "change_pct": 0.52,
+      "market_cap": 176469753265.38086,
       "headlines": [
         {
           "title": "Should Qualcomm Stock Holders Sell Over A Halved Number?",
@@ -233,10 +231,10 @@
     {
       "symbol": "MRVL",
       "name": "Marvell Technology",
-      "price": 163.19,
+      "price": 163.0,
       "previous_close": 164.58,
-      "change_pct": -0.84,
-      "market_cap": 146718958968.17688,
+      "change_pct": -0.96,
+      "market_cap": 146584071140.0,
       "headlines": [
         {
           "title": "\u2018Broadcom Is a Natural Winner as NVIDIA\u2019s Reign Fades,\u2019 Says Michael Burry. The Stock Is Up 28% in a Month. Here\u2019s What It Means for a 65-Year-Old With $150,000 in AVGO",
@@ -261,10 +259,10 @@
     {
       "symbol": "NXPI",
       "name": "NXP Semiconductors",
-      "price": 269.55,
+      "price": 269.75,
       "previous_close": 269.74,
-      "change_pct": -0.07,
-      "market_cap": 67940879838.5813,
+      "change_pct": 0.0,
+      "market_cap": 67938364539.29309,
       "headlines": [
         {
           "title": "Chipmaker NXP landed Austin\u2019s biggest office lease of 2026",
@@ -287,12 +285,40 @@
       ]
     },
     {
+      "symbol": "LSCC",
+      "name": "Lattice Semiconductor",
+      "price": 185.77,
+      "previous_close": 183.9,
+      "change_pct": 1.02,
+      "market_cap": 26421267224.72371,
+      "headlines": [
+        {
+          "title": "Zacks Investment Ideas feature highlights: Lattice",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-052700155.html",
+          "publisher": "Zacks",
+          "published": "2026-12-24T05:27:00Z"
+        },
+        {
+          "title": "Lattice Semiconductor Is \u201cGuiding to 60% Growth\u201d With Backlog Into 2028, per Josh Brown. Time to Buy?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-guiding-60-growth-025242492.html",
+          "publisher": "TIKR",
+          "published": "2026-12-24T02:52:42Z"
+        },
+        {
+          "title": "3 Semiconductor Stocks Retail Investors Are Watching After New China AI Chip Curbs",
+          "url": "https://finance.yahoo.com/technology/articles/3-semiconductor-stocks-retail-investors-191057940.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-23T19:10:57Z"
+        }
+      ]
+    },
+    {
       "symbol": "AVAV",
       "name": "AeroVironment",
-      "price": 136.0,
+      "price": 135.85,
       "previous_close": 137.47,
-      "change_pct": -1.07,
-      "market_cap": 6911205704.0,
+      "change_pct": -1.18,
+      "market_cap": 6903583360.816559,
       "headlines": [
         {
           "title": "Top Robotics Stocks to Add to Your Portfolio for 2027",
@@ -345,10 +371,10 @@
     {
       "symbol": "CEVA",
       "name": "CEVA",
-      "price": 26.1,
+      "price": 26.27,
       "previous_close": 26.43,
-      "change_pct": -1.25,
-      "market_cap": 744561862.2822914,
+      "change_pct": -0.61,
+      "market_cap": 749411501.0387497,
       "headlines": [
         {
           "title": "Cadence (CDNS) Stock Down 14%: Overreaction After Chip Bill?",
@@ -375,16 +401,16 @@
     {
       "symbol": "DRAM",
       "name": "Roundhill Memory ETF",
-      "price": 40.96,
-      "change_pct": 0.17,
+      "price": 40.98,
+      "change_pct": 0.22,
       "holdings": [
         {
           "symbol": "MU",
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": 0.85,
-          "price": 777.57,
+          "change_pct": 0.8,
+          "price": 777.2,
           "currency": "USD"
         },
         {
@@ -392,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 0.08,
-          "price": 1178000.0,
+          "change_pct": -0.42,
+          "price": 1177000.0,
           "currency": "KRW"
         },
         {
@@ -401,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 1.6,
-          "price": 183700.0,
+          "change_pct": 1.06,
+          "price": 180800.0,
           "currency": "KRW"
         },
         {
@@ -410,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -2.94,
-          "price": 8920.0,
+          "change_pct": 0.44,
+          "price": 9190.0,
           "currency": "JPY"
         },
         {
@@ -419,8 +445,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 3.46,
-          "price": 90.34,
+          "change_pct": 3.76,
+          "price": 90.6,
           "currency": "USD"
         },
         {
@@ -429,7 +455,7 @@
           "short": "Seagate",
           "weight_pct": 4.09,
           "change_pct": 0.38,
-          "price": 608.41,
+          "price": 608.4,
           "currency": "USD"
         },
         {
@@ -437,8 +463,8 @@
           "name": "Western Digital",
           "short": "Western",
           "weight_pct": 3.67,
-          "change_pct": 0.35,
-          "price": 363.87,
+          "change_pct": 0.31,
+          "price": 363.74,
           "currency": "USD"
         },
         {
@@ -465,16 +491,16 @@
   "etf": {
     "symbol": "DRAM",
     "name": "Roundhill Memory ETF",
-    "price": 40.96,
-    "change_pct": 0.17,
+    "price": 40.98,
+    "change_pct": 0.22,
     "holdings": [
       {
         "symbol": "MU",
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": 0.85,
-        "price": 777.57,
+        "change_pct": 0.8,
+        "price": 777.2,
         "currency": "USD"
       },
       {
@@ -482,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 0.08,
-        "price": 1178000.0,
+        "change_pct": -0.42,
+        "price": 1177000.0,
         "currency": "KRW"
       },
       {
@@ -491,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 1.6,
-        "price": 183700.0,
+        "change_pct": 1.06,
+        "price": 180800.0,
         "currency": "KRW"
       },
       {
@@ -500,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -2.94,
-        "price": 8920.0,
+        "change_pct": 0.44,
+        "price": 9190.0,
         "currency": "JPY"
       },
       {
@@ -509,8 +535,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 3.46,
-        "price": 90.34,
+        "change_pct": 3.76,
+        "price": 90.6,
         "currency": "USD"
       },
       {
@@ -519,7 +545,7 @@
         "short": "Seagate",
         "weight_pct": 4.09,
         "change_pct": 0.38,
-        "price": 608.41,
+        "price": 608.4,
         "currency": "USD"
       },
       {
@@ -527,8 +553,8 @@
         "name": "Western Digital",
         "short": "Western",
         "weight_pct": 3.67,
-        "change_pct": 0.35,
-        "price": 363.87,
+        "change_pct": 0.31,
+        "price": 363.74,
         "currency": "USD"
       },
       {
@@ -554,23 +580,23 @@
   "tape": [
     {
       "label": "SPX",
-      "price": 7417.99,
-      "change_pct": 0.54
+      "price": 7419.57,
+      "change_pct": 0.56
     },
     {
       "label": "BTC",
-      "price": 48894.08,
-      "change_pct": 4.03
+      "price": 49118.36,
+      "change_pct": 4.51
     },
     {
       "label": "Gold",
-      "price": 3647.9,
-      "change_pct": 0.81
+      "price": 3651.3,
+      "change_pct": 0.9
     },
     {
       "label": "Nasdaq100",
-      "price": 28053.04,
-      "change_pct": 0.67
+      "price": 28056.58,
+      "change_pct": 0.69
     }
   ]
 }

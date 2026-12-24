@@ -4,8 +4,8 @@ Signed file: `NXPI.research.24.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $nan (2026-12-24, ~15-min delayed) |
-| Market cap | $67.99B |
+| Current price | $267.52 (2026-12-24, ~15-min delayed) |
+| Market cap | $67.43B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Moderate technical momentum, strong fundamentals, value: reasonable, risk: elevated. |
@@ -15,11 +15,11 @@ Signed file: `NXPI.research.24.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Moderate | 1Y +nan%; price +nan% vs SMA200. |
-| Fresh setup quality | Moderate / wait | +nan% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | Moderate | 1Y +20.42%; price +6.89% vs SMA200. |
+| Fresh setup quality | Moderate / wait | -18.62% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Strong | Profit margin 23.39%, revenue growth 19.30%. |
-| Value attractiveness | Reasonable | Forward P/E 14.70, EV/Sales 5.46. |
-| Risk level | Elevated | Beta 1.84, ATR nan% of price, short float 3.20%. |
+| Value attractiveness | Reasonable | Forward P/E 14.58, EV/Sales 5.46. |
+| Risk level | Elevated | Beta 1.84, ATR 4.6% of price, short float 3.20%. |
 
 **Bottom line:** Moderate technical momentum, strong fundamentals, value: reasonable, risk: elevated.
 
@@ -36,30 +36,30 @@ NXP Semiconductors N.V. provides semiconductor products in the United States, Ge
 
 | Headline | Source | Date |
 |---|---|---|
+| Chipmaker NXP landed Austin’s biggest office lease of 2026 | The Real Deal | 2026-12-24 |
 | Is Too Much Of Your Money In Intel Stock? | Trefis | 2026-12-23 |
 | 3 Semiconductor Stocks Retail Investors Are Watching After New China AI Chip Curbs | Simply Wall St. | 2026-12-23 |
 | Intel Or NVIDIA For The AI Build-Out? | Trefis | 2026-12-22 |
-| AMD's Rising Embedded Sales: Can Strong Design Wins Fuel Growth? | Zacks | 2026-12-21 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $nan; 52w high $328.75 (+nan%); 52w low $185.18 (+nan%) |
-| Trend | +nan% vs SMA200, +nan% vs SMA50, +nan% vs SMA20 |
-| Momentum | RSI(14) 53.6 (neutral) |
-| Volatility | ATR(14) 13.08 (~nan% of price); beta 1.84 |
-| Setup perspective | +nan% from 52w high; no clean fresh pivot by default. |
+| Price vs 52-week range | Close $267.52; 52w high $328.75 (-18.62%); 52w low $185.18 (+44.46%) |
+| Trend | +6.89% vs SMA200, +5.34% vs SMA50, +2.38% vs SMA20 |
+| Momentum | RSI(14) 54.4 (neutral) |
+| Volatility | ATR(14) 12.38 (~4.6% of price); beta 1.84 |
+| Setup perspective | -18.62% from 52w high; no clean fresh pivot by default. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +nan% |
-| Month | +nan% |
-| Quarter | +nan% |
-| Half Y | +nan% |
-| 1Y | +nan% |
-| YTD | +nan% |
+| Week | -1.9% |
+| Month | +12.2% |
+| Quarter | +12.8% |
+| Half Y | -2.6% |
+| 1Y | +20.4% |
+| YTD | +23.0% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ NXP Semiconductors N.V. provides semiconductor products in the United States, Ge
 | Revenue (ttm) | $13.80B | Revenue growth 19.30% y/y |
 | Profitability | Gross 56.46%, operating 33.84%, net 23.39% | ROA 10.82%, ROE 28.67% |
 | Balance sheet | Cash $3.94B, debt $10.98B | Current ratio 2.12, debt/equity 88.07 |
-| Valuation | P/E 21.12, forward P/E 14.70, P/S 4.93, P/B 5.62 | EV/Sales 5.46, EV/EBITDA 14.00 |
+| Valuation | P/E 20.95, forward P/E 14.58, P/S 4.89, P/B 5.58 | EV/Sales 5.46, EV/EBITDA 14.00 |
 | Growth expectations | Earnings growth 40.30%, EPS q/q 40.10% | Analyst mean target $301.21 (29 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ NXP Semiconductors N.V. provides semiconductor products in the United States, Ge
 | Boston Partners | 5,095,582 | 2.02% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 1.84, ATR nan% of price, short float 3.20%. Size positions accordingly.
+- **Volatility risk:** Beta 1.84, ATR 4.6% of price, short float 3.20%. Size positions accordingly.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
 ### Setup checklist for your journal
@@ -110,21 +110,21 @@ NXP Semiconductors N.V. provides semiconductor products in the United States, Ge
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $nan | EV/Sales | 5.46 |
-| Market cap | $67.99B | EV/EBITDA | 14.00 |
+| Price | $267.52 | EV/Sales | 5.46 |
+| Market cap | $67.43B | EV/EBITDA | 14.00 |
 | Beta | 1.84 | Gross margin | 56.46% |
-| RSI(14) | 53.6 | Operating margin | 33.84% |
-| ATR(14) | 13.08 | Profit margin | 23.39% |
-| SMA20 dist | +nan% | ROA | 10.82% |
-| SMA50 dist | +nan% | ROE | 28.67% |
-| SMA200 dist | +nan% | Revenue (ttm) | $13.80B |
+| RSI(14) | 54.4 | Operating margin | 33.84% |
+| ATR(14) | 12.38 | Profit margin | 23.39% |
+| SMA20 dist | +2.38% | ROA | 10.82% |
+| SMA50 dist | +5.34% | ROE | 28.67% |
+| SMA200 dist | +6.89% | Revenue (ttm) | $13.80B |
 | 52W high | $328.75 | Revenue growth y/y | 19.30% |
 | 52W low | $185.18 | Inst. ownership | 101.14% |
-| P/E (ttm) | 21.12 | Insider ownership | 0.39% |
-| Forward P/E | 14.70 | Short float | 3.20% |
-| PEG (trailing) | — | Avg volume | 4,761,677 |
-| P/S | 4.93 | Employees | 32,169 |
-| P/B | 5.62 | Analyst rec (1=buy..5=sell) | 1.9 |
+| P/E (ttm) | 20.95 | Insider ownership | 0.39% |
+| Forward P/E | 14.58 | Short float | 3.20% |
+| PEG (trailing) | — | Avg volume | 4,734,111 |
+| P/S | 4.89 | Employees | 32,169 |
+| P/B | 5.58 | Analyst rec (1=buy..5=sell) | 1.9 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

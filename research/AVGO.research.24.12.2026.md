@@ -4,7 +4,7 @@ Signed file: `AVGO.research.24.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $nan (2026-12-24, ~15-min delayed) |
+| Current price | $398.38 (2026-12-24, ~15-min delayed) |
 | Market cap | $1.91T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
@@ -15,11 +15,11 @@ Signed file: `AVGO.research.24.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Moderate | 1Y +nan%; price +nan% vs SMA200. |
-| Fresh setup quality | Moderate / wait | +nan% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | Moderate | 1Y +14.88%; price +8.25% vs SMA200. |
+| Fresh setup quality | Moderate / wait | -16.84% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Strong | Profit margin 42.68%, revenue growth 96.70%. |
-| Value attractiveness | Reasonable | Forward P/E 12.97, EV/Sales 18.22. |
-| Risk level | Elevated | Beta 1.50, ATR nan% of price, short float 1.29%. |
+| Value attractiveness | Reasonable | Forward P/E 12.93, EV/Sales 18.22. |
+| Risk level | Elevated | Beta 1.50, ATR 4.4% of price, short float 1.29%. |
 
 **Bottom line:** Moderate technical momentum, strong fundamentals, value: reasonable, risk: elevated.
 
@@ -36,30 +36,30 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 
 | Headline | Source | Date |
 |---|---|---|
-| Which cheap chip stocks are winning out | Yahoo Finance Video | 2026-12-23 |
-| 5 Stocks Where Reinvesting Dividends Added Over $15,000 to a $10,000 Investment | Insider Monkey | 2026-12-23 |
-| Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order | Motley Fool | 2026-12-23 |
-| Sell iShares Tech ETF (IGM) 15% Below Its High? | Trefis | 2026-12-23 |
+| Will Nvidia be able to hold on to its growth narrative in 2027? | Yahoo Finance Video | 2026-12-24 |
+| What Next For Coherent Stock After The Jump? | Trefis | 2026-12-24 |
+| Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension | Motley Fool | 2026-12-24 |
+| Michael Burry Bets Big on Broadcom Stock After Rival Exit | GuruFocus.com | 2026-12-24 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $nan; 52w high $479.05 (+nan%); 52w low $290.99 (+nan%) |
-| Trend | +nan% vs SMA200, +nan% vs SMA50, +nan% vs SMA20 |
-| Momentum | RSI(14) 64.5 (neutral) |
-| Volatility | ATR(14) 18.65 (~nan% of price); beta 1.50 |
-| Setup perspective | +nan% from 52w high; no clean fresh pivot by default. |
+| Price vs 52-week range | Close $398.38; 52w high $479.05 (-16.84%); 52w low $290.99 (+36.90%) |
+| Trend | +8.25% vs SMA200, +18.02% vs SMA50, +13.70% vs SMA20 |
+| Momentum | RSI(14) 66.4 (neutral) |
+| Volatility | ATR(14) 17.54 (~4.4% of price); beta 1.50 |
+| Setup perspective | -16.84% from 52w high; no clean fresh pivot by default. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +nan% |
-| Month | +nan% |
-| Quarter | +nan% |
-| Half Y | +nan% |
-| 1Y | +nan% |
-| YTD | +nan% |
+| Week | +2.6% |
+| Month | +32.6% |
+| Quarter | +13.1% |
+| Half Y | +9.5% |
+| 1Y | +14.9% |
+| YTD | +15.4% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Revenue (ttm) | $106.53B | Revenue growth 96.70% y/y |
 | Profitability | Gross 74.15%, operating 51.74%, net 42.68% | ROA 18.41%, ROE 46.92% |
 | Balance sheet | Cash $29.61B, debt $58.38B | Current ratio 2.94, debt/equity 51.90 |
-| Valuation | P/E 42.93, forward P/E 12.97, P/S 17.95, P/B 17.00 | EV/Sales 18.22, EV/EBITDA 30.38 |
+| Valuation | P/E 42.79, forward P/E 12.93, P/S 17.89, P/B 16.94 | EV/Sales 18.22, EV/EBITDA 30.38 |
 | Growth expectations | Earnings growth 84.50%, EPS q/q 84.50% | Analyst mean target $502.07 (47 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Capital International Investors | 82,221,573 | 1.72% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 1.50, ATR nan% of price, short float 1.29%. Size positions accordingly.
+- **Volatility risk:** Beta 1.50, ATR 4.4% of price, short float 1.29%. Size positions accordingly.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
 ### Setup checklist for your journal
@@ -110,21 +110,21 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $nan | EV/Sales | 18.22 |
+| Price | $398.38 | EV/Sales | 18.22 |
 | Market cap | $1.91T | EV/EBITDA | 30.38 |
 | Beta | 1.50 | Gross margin | 74.15% |
-| RSI(14) | 64.5 | Operating margin | 51.74% |
-| ATR(14) | 18.65 | Profit margin | 42.68% |
-| SMA20 dist | +nan% | ROA | 18.41% |
-| SMA50 dist | +nan% | ROE | 46.92% |
-| SMA200 dist | +nan% | Revenue (ttm) | $106.53B |
+| RSI(14) | 66.4 | Operating margin | 51.74% |
+| ATR(14) | 17.54 | Profit margin | 42.68% |
+| SMA20 dist | +13.70% | ROA | 18.41% |
+| SMA50 dist | +18.02% | ROE | 46.92% |
+| SMA200 dist | +8.25% | Revenue (ttm) | $106.53B |
 | 52W high | $479.05 | Revenue growth y/y | 96.70% |
 | 52W low | $290.99 | Inst. ownership | 79.56% |
-| P/E (ttm) | 42.93 | Insider ownership | 1.96% |
-| Forward P/E | 12.97 | Short float | 1.29% |
-| PEG (trailing) | — | Avg volume | 29,151,622 |
-| P/S | 17.95 | Employees | 31,000 |
-| P/B | 17.00 | Analyst rec (1=buy..5=sell) | 1.3 |
+| P/E (ttm) | 42.79 | Insider ownership | 1.96% |
+| Forward P/E | 12.93 | Short float | 1.29% |
+| PEG (trailing) | — | Avg volume | 29,053,968 |
+| P/S | 17.89 | Employees | 31,000 |
+| P/B | 16.94 | Analyst rec (1=buy..5=sell) | 1.3 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

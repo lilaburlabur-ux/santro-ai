@@ -4,24 +4,24 @@ Signed file: `MU.research.24.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $nan (2026-12-24, ~15-min delayed) |
-| Market cap | $871.77B |
+| Current price | $760.19 (2026-12-24, ~15-min delayed) |
+| Market cap | $859.51B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
-| Current stance | Moderate technical momentum, strong fundamentals, value: reasonable, risk: high. |
+| Current stance | High technical momentum, strong fundamentals, value: reasonable, risk: high. |
 
 > Research journal, not financial advice. For education and decision journaling only — not a recommendation to buy, hold, or sell. Public Yahoo Finance data retrieved 2026-12-24.
 
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Moderate | 1Y +nan%; price +nan% vs SMA200. |
-| Fresh setup quality | Moderate / wait | +nan% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | High | 1Y +175.47%; price -6.14% vs SMA200. |
+| Fresh setup quality | Poor / broken | -37.34% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 69.31%, revenue growth 366.30%. |
-| Value attractiveness | Reasonable | Forward P/E 3.75, EV/Sales 4.38. |
-| Risk level | High | Beta 2.46, ATR nan% of price, short float 2.16%. |
+| Value attractiveness | Reasonable | Forward P/E 3.69, EV/Sales 4.38. |
+| Risk level | High | Beta 2.46, ATR 7.4% of price, short float 2.16%. |
 
-**Bottom line:** Moderate technical momentum, strong fundamentals, value: reasonable, risk: high.
+**Bottom line:** High technical momentum, strong fundamentals, value: reasonable, risk: high.
 
 **Key questions before any trade (standard):**
 - Is the stock forming a new tight base, or is it simply extended after news-driven gaps?
@@ -36,30 +36,30 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 
 | Headline | Source | Date |
 |---|---|---|
-| Which cheap chip stocks are winning out | Yahoo Finance Video | 2026-12-23 |
-| Jeep-maker price hike sends big signal to Micron, SanDisk stocks | TheStreet | 2026-12-24 |
-| Prediction: Here's the Micron Stock Price I Expect at the End of 2028 | Motley Fool | 2026-12-24 |
-| SK Hynix, Micron, or Sandisk: Which Is the Cheapest Memory Stock? | Motley Fool | 2026-12-23 |
+| Trump says he will sign the chip export bill. Will that reveal more Nvidias? | Yahoo Finance Video | 2026-12-24 |
+| Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years | Yahoo Finance | 2026-12-24 |
+| Here's What a $10,000 Investment Made in Micron Today Could Be Worth by the End of 2027 | Motley Fool | 2026-12-24 |
+| Micron Takes 9.6% Wolfspeed Stake for $200 Million. What Does It Get? | GuruFocus.com | 2026-12-24 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $nan; 52w high $1,213.18 (+nan%); 52w low $275.96 (+nan%) |
-| Trend | +nan% vs SMA200, +nan% vs SMA50, +nan% vs SMA20 |
-| Momentum | RSI(14) 51.4 (neutral) |
-| Volatility | ATR(14) 61.42 (~nan% of price); beta 2.46 |
-| Setup perspective | +nan% from 52w high; no clean fresh pivot by default. |
+| Price vs 52-week range | Close $760.19; 52w high $1,213.18 (-37.34%); 52w low $284.47 (+167.23%) |
+| Trend | -6.14% vs SMA200, -2.07% vs SMA50, +2.17% vs SMA20 |
+| Momentum | RSI(14) 49.9 (neutral) |
+| Volatility | ATR(14) 56.48 (~7.4% of price); beta 2.46 |
+| Setup perspective | -37.34% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +nan% |
-| Month | +nan% |
-| Quarter | +nan% |
-| Half Y | +nan% |
-| 1Y | +nan% |
-| YTD | +nan% |
+| Week | -11.6% |
+| Month | +20.7% |
+| Quarter | -29.7% |
+| Half Y | -32.8% |
+| 1Y | +175.5% |
+| YTD | +141.2% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 | Revenue (ttm) | $183.16B | Revenue growth 366.30% y/y |
 | Profitability | Gross 84.64%, operating 79.70%, net 69.31% | ROA 51.94%, ROE 104.48% |
 | Balance sheet | Cash $74.91B, debt $4.74B | Current ratio 4.11, debt/equity 2.58 |
-| Valuation | P/E 7.19, forward P/E 3.75, P/S 4.76, P/B 4.75 | EV/Sales 4.38, EV/EBITDA 5.14 |
+| Valuation | P/E 6.86, forward P/E 3.69, P/S 4.69, P/B 4.68 | EV/Sales 4.38, EV/EBITDA 5.14 |
 | Growth expectations | Earnings growth 795.40%, EPS q/q 801.00% | Analyst mean target $1,287.37 (46 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,8 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 | Primecap Management Company | 18,621,420 | 1.65% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 2.46, ATR nan% of price, short float 2.16%. Size positions accordingly.
+- **Volatility risk:** Beta 2.46, ATR 7.4% of price, short float 2.16%. Size positions accordingly.
+- **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
 ### Setup checklist for your journal
@@ -110,21 +111,21 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $nan | EV/Sales | 4.38 |
-| Market cap | $871.77B | EV/EBITDA | 5.14 |
+| Price | $760.19 | EV/Sales | 4.38 |
+| Market cap | $859.51B | EV/EBITDA | 5.14 |
 | Beta | 2.46 | Gross margin | 84.64% |
-| RSI(14) | 51.4 | Operating margin | 79.70% |
-| ATR(14) | 61.42 | Profit margin | 69.31% |
-| SMA20 dist | +nan% | ROA | 51.94% |
-| SMA50 dist | +nan% | ROE | 104.48% |
-| SMA200 dist | +nan% | Revenue (ttm) | $183.16B |
+| RSI(14) | 49.9 | Operating margin | 79.70% |
+| ATR(14) | 56.48 | Profit margin | 69.31% |
+| SMA20 dist | +2.17% | ROA | 51.94% |
+| SMA50 dist | -2.07% | ROE | 104.48% |
+| SMA200 dist | -6.14% | Revenue (ttm) | $183.16B |
 | 52W high | $1,213.18 | Revenue growth y/y | 366.30% |
-| 52W low | $275.96 | Inst. ownership | 79.94% |
-| P/E (ttm) | 7.19 | Insider ownership | 0.27% |
-| Forward P/E | 3.75 | Short float | 2.16% |
-| PEG (trailing) | — | Avg volume | 33,649,377 |
-| P/S | 4.76 | Employees | 61,000 |
-| P/B | 4.75 | Analyst rec (1=buy..5=sell) | 1.4 |
+| 52W low | $284.47 | Inst. ownership | 79.94% |
+| P/E (ttm) | 6.86 | Insider ownership | 0.27% |
+| Forward P/E | 3.69 | Short float | 2.16% |
+| PEG (trailing) | — | Avg volume | 33,602,566 |
+| P/S | 4.69 | Employees | 61,000 |
+| P/B | 4.68 | Analyst rec (1=buy..5=sell) | 1.4 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
@@ -139,7 +140,7 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 | 2026-10-01 | reit | RBC Capital | Outperform → Outperform |
 
 ## 9. Conclusion
-MU: Moderate momentum / strong fundamentals / reasonable value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
+MU: High momentum / strong fundamentals / reasonable value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
 
 ## Sources
 | Source | URL | Used for |

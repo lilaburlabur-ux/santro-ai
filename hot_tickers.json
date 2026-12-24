@@ -1,59 +1,10 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-24T00:30:29+00:00",
+  "as_of": "2026-12-24T00:46:08+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
  },
- "hot_tickers": [
-  {
-   "rank": 1,
-   "ticker": "CBRS",
-   "company": "Cerebras Systems Inc",
-   "move_pct": -7.6,
-   "price": 130.64,
-   "volume": 4339360,
-   "volume_vs_avg": "~0.3x",
-   "heat_score": 43,
-   "direction": "down",
-   "why": "What Do New US AI Export Rules Mean For Cerebras Systems (CBRS)?",
-   "catalyst_type": "regulatory",
-   "source_url": "https://finance.yahoo.com/technology/ai/articles/us-ai-export-rules-mean-220905783.html",
-   "published": "2026-12-23T22:09:05+00:00",
-   "sector": "AI Chips & Compute"
-  },
-  {
-   "rank": 2,
-   "ticker": "OKLO",
-   "company": "Oklo Inc",
-   "move_pct": -6.33,
-   "price": 20.5,
-   "volume": 6655093,
-   "volume_vs_avg": "~0.7x",
-   "heat_score": 41,
-   "direction": "down",
-   "why": "Oklo's First Aurora Reactor Targets 2028. Here Are the Regulatory Milestones That Decide Whether It Gets There.",
-   "catalyst_type": "regulatory",
-   "source_url": "https://finance.yahoo.com/energy/articles/oklos-first-aurora-reactor-targets-223201024.html",
-   "published": "2026-12-23T22:32:01+00:00",
-   "sector": "Data Center, Power & Energy"
-  },
-  {
-   "rank": 3,
-   "ticker": "LRCX",
-   "company": "Lam Research Corp",
-   "move_pct": -5.01,
-   "price": 181.56,
-   "volume": 8880971,
-   "volume_vs_avg": "~0.7x",
-   "heat_score": 36,
-   "direction": "down",
-   "why": "How One $43 Lam Research (LRCX) Dividend Grew to $673",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/one-43-lam-research-lrcx-233707224.html",
-   "published": "2026-12-23T23:37:07+00:00",
-   "sector": "Chip Equipment & AI Hardware"
-  }
- ]
+ "hot_tickers": []
 }

@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-24T18:44:58+00:00",
-  "as_of_local": "2026-12-24 18:44:58 UTC",
+  "as_of_utc": "2026-12-24T18:49:51+00:00",
+  "as_of_local": "2026-12-24 18:49:51 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "ARM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -169,34 +171,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/amd-ceo-lisa-su-sold-155104049.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-24T15:51:04Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ARM",
-      "name": "Arm Holdings",
-      "price": 184.79,
-      "previous_close": 187.6,
-      "change_pct": -1.5,
-      "market_cap": 197725292816.1621,
-      "headlines": [
-        {
-          "title": "Sam Altman Wants a Federal Agency to Cap How Smart AI Can Get",
-          "url": "https://finance.yahoo.com/technology/ai/articles/sam-altman-wants-federal-agency-152352387.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-24T15:23:52Z"
-        },
-        {
-          "title": "Nvidia Has a Stronger Profit Shield Against a Brutal Slump",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stronger-profit-shield-against-134143661.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-24T13:41:43Z"
-        },
-        {
-          "title": "SoftBank CEO Masayoshi Son Sees AI Industry Growing 50-Fold By 2040, Says Arm Holdings Has \u2018Great Opportunity\u2019 In Chips",
-          "url": "https://finance.yahoo.com/technology/ai/articles/softbank-ceo-masayoshi-son-sees-131043058.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-23T13:10:43Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 48609.73,
-      "change_pct": 3.43
+      "price": 48686.32,
+      "change_pct": 3.59
     },
     {
       "label": "Gold",

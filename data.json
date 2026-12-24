@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-24T03:58:56+00:00",
-  "as_of_local": "2026-12-24 03:58:56 UTC",
+  "as_of_utc": "2026-12-24T04:13:56+00:00",
+  "as_of_local": "2026-12-24 04:13:56 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "LSCC"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -75,16 +77,16 @@
           "published": "2026-12-23T18:15:22Z"
         },
         {
+          "title": "TSM Gets A $9M ARK Vote Of Confidence As Cathie Wood Trims Shopify And Anthropic",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/tsm-gets-9m-ark-vote-034858836.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-24T03:48:58Z"
+        },
+        {
           "title": "Taiwan\u2019s Worst December in 26 Years Could Signal Trouble for Nvidia",
           "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-worst-december-26-years-003133516.html",
           "publisher": "BeInCrypto",
           "published": "2026-12-24T00:31:33Z"
-        },
-        {
-          "title": "Taiwan's TSMC to sell TWD6.9bn in green bonds",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/taiwans-tsmc-sell-twd6-9bn-205126980.html",
-          "publisher": "IntelliNews",
-          "published": "2026-12-23T20:51:26Z"
         }
       ]
     },
@@ -285,34 +287,6 @@
       ]
     },
     {
-      "symbol": "LSCC",
-      "name": "Lattice Semiconductor",
-      "price": 183.9,
-      "previous_close": 187.38,
-      "change_pct": -1.86,
-      "market_cap": 26155303706.823273,
-      "headlines": [
-        {
-          "title": "3 Semiconductor Stocks Retail Investors Are Watching After New China AI Chip Curbs",
-          "url": "https://finance.yahoo.com/technology/articles/3-semiconductor-stocks-retail-investors-191057940.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-23T19:10:57Z"
-        },
-        {
-          "title": "Has The Story Under Lattice Stock Run Out?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/story-under-lattice-stock-run-154003584.html",
-          "publisher": "Trefis",
-          "published": "2026-12-23T15:40:03Z"
-        },
-        {
-          "title": "The AI Chip Winner Hiding in Plain Sight Isn't AMD or NVIDIA",
-          "url": "https://finance.yahoo.com/technology/ai/articles/ai-chip-winner-hiding-plain-135800918.html",
-          "publisher": "Zacks",
-          "published": "2026-12-23T13:58:00Z"
-        }
-      ]
-    },
-    {
       "symbol": "AVAV",
       "name": "AeroVironment",
       "price": 137.47,
@@ -418,8 +392,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 0.04,
-          "price": 1177500.0,
+          "change_pct": 0.17,
+          "price": 1179000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +401,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 1.49,
-          "price": 183500.0,
+          "change_pct": 1.55,
+          "price": 183600.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +410,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -2.36,
-          "price": 8973.0,
+          "change_pct": -2.84,
+          "price": 8929.0,
           "currency": "JPY"
         },
         {
@@ -481,8 +455,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": -1.5,
-          "price": 98.5,
+          "change_pct": -1.6,
+          "price": 98.4,
           "currency": "TWD"
         }
       ]
@@ -508,8 +482,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 0.04,
-        "price": 1177500.0,
+        "change_pct": 0.17,
+        "price": 1179000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +491,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 1.49,
-        "price": 183500.0,
+        "change_pct": 1.55,
+        "price": 183600.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +500,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -2.36,
-        "price": 8973.0,
+        "change_pct": -2.84,
+        "price": 8929.0,
         "currency": "JPY"
       },
       {
@@ -571,8 +545,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": -1.5,
-        "price": 98.5,
+        "change_pct": -1.6,
+        "price": 98.4,
         "currency": "TWD"
       }
     ]
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 47135.88,
-      "change_pct": -1.77
+      "price": 47107.27,
+      "change_pct": -1.83
     },
     {
       "label": "Gold",
-      "price": 3646.5,
-      "change_pct": 1.09
+      "price": 3648.8,
+      "change_pct": 1.15
     },
     {
       "label": "Nasdaq100",

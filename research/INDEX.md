@@ -10,7 +10,7 @@
 | AMD | $796.25B | +124% | 27.3 | 17% | High | Fair-to-demanding | High |
 | INTC | $303.33B | +57% | 31.8 | -20% | Low | Fair-to-demanding | High |
 | ARM | $197.73B | +65% | 59.7 | 17% | High | Low (expensive) | High |
-| MRVL | $144.43B | +83% | 18.5 | 14% | High | Reasonable | High |
+| MRVL | $144.43B | +83% | 18.6 | 14% | High | Reasonable | High |
 | QCOM | $176.40B | -4% | 13.6 | 32% | Low | Reasonable | Elevated |
 | NXPI | $67.43B | +20% | 14.6 | 23% | Moderate | Reasonable | Elevated |
 | LSCC | $26.37B | +142% | 42.2 | 6% | High | Low (expensive) | High |

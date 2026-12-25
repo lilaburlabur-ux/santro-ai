@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-25T01:11:31+00:00",
-  "as_of_local": "2026-12-25 01:11:31 UTC",
+  "as_of_utc": "2026-12-25T01:17:00+00:00",
+  "as_of_local": "2026-12-25 01:17:00 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AVGO"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -31,6 +29,34 @@
           "url": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-24T18:33:42Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "price": 399.65,
+      "previous_close": 388.94,
+      "change_pct": 2.75,
+      "market_cap": 1905840479589.14,
+      "headlines": [
+        {
+          "title": "This Analyst Picks Bloom Energy As His \u2018Single Best Idea\u2019 For 2027, Broadcom \u2018Safest\u2019 Bet",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/analyst-picks-bloom-energy-single-223622195.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-24T22:36:22Z"
+        },
+        {
+          "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-24-222447302.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-24T22:24:47Z"
+        },
+        {
+          "title": "Explainer-Here's what's in the China chip curbs bill Trump will sign",
+          "url": "https://finance.yahoo.com/news/explainer-tougher-curbs-ai-chip-185447554.html",
+          "publisher": "Reuters",
+          "published": "2026-12-24T21:48:42Z"
         }
       ]
     },
@@ -410,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -1.07,
-          "price": 8825.0,
+          "change_pct": -0.55,
+          "price": 8871.0,
           "currency": "JPY"
         },
         {
@@ -500,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -1.07,
-        "price": 8825.0,
+        "change_pct": -0.55,
+        "price": 8871.0,
         "currency": "JPY"
       },
       {
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 49443.81,
-      "change_pct": 5.2
+      "price": 49480.18,
+      "change_pct": 5.28
     },
     {
       "label": "Gold",

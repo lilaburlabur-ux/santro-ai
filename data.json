@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-25T23:50:27+00:00",
-  "as_of_local": "2026-12-25 23:50:27 UTC",
+  "as_of_utc": "2026-12-25T23:55:24+00:00",
+  "as_of_local": "2026-12-25 23:55:24 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "LSCC"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -69,22 +71,22 @@
       "market_cap": 1805463037967.6145,
       "headlines": [
         {
-          "title": "3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report",
-          "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-watch-200945838.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-25T20:09:45Z"
-        },
-        {
-          "title": "Opinion: AI\u2019s Capex Boom Will Probably \u201cCrest\u201d by End of 2027, per Gary Gensler. That\u2019s a Warning for Nvidia Holders",
-          "url": "https://finance.yahoo.com/technology/ai/articles/opinion-ai-capex-boom-probably-175556107.html",
-          "publisher": "TIKR",
-          "published": "2026-12-25T17:55:56Z"
-        },
-        {
           "title": "\u2018We\u2019re Essentially Going to Be Renting the Product,\u2019 Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here\u2019s What It Means for a 65-Year-Old With $150,000 in NVDA",
           "url": "https://finance.yahoo.com/markets/stocks/articles/essentially-going-renting-product-says-160512366.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-25T16:05:12Z"
+        },
+        {
+          "title": "Taiwan Semiconductor (TSM) Stock Makes a Statistical Case for a Comeback",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-tsm-stock-makes-131502678.html",
+          "publisher": "Barchart",
+          "published": "2026-12-25T13:15:02Z"
+        },
+        {
+          "title": "5 Best Long-Term Stocks To Buy According to English Capital Management",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-long-term-stocks-034302708.html",
+          "publisher": "Insider Monkey",
+          "published": "2026-12-25T03:43:02Z"
         }
       ]
     },
@@ -281,34 +283,6 @@
           "url": "https://finance.yahoo.com/technology/articles/3-semiconductor-stocks-retail-investors-191057940.html",
           "publisher": "Simply Wall St.",
           "published": "2026-12-23T19:10:57Z"
-        }
-      ]
-    },
-    {
-      "symbol": "LSCC",
-      "name": "Lattice Semiconductor",
-      "price": 185.4,
-      "previous_close": 183.9,
-      "change_pct": 0.82,
-      "market_cap": 26368642243.323273,
-      "headlines": [
-        {
-          "title": "An Elite Semiconductor Stock Worth Considering",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/elite-semiconductor-stock-worth-considering-173416843.html",
-          "publisher": "FX Empire",
-          "published": "2026-12-24T17:34:16Z"
-        },
-        {
-          "title": "Zacks Investment Ideas feature highlights: Lattice",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-052700155.html",
-          "publisher": "Zacks",
-          "published": "2026-12-24T05:27:00Z"
-        },
-        {
-          "title": "Lattice Semiconductor Is \u201cGuiding to 60% Growth\u201d With Backlog Into 2028, per Josh Brown. Time to Buy?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-guiding-60-growth-025242492.html",
-          "publisher": "TIKR",
-          "published": "2026-12-24T02:52:42Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 49926.35,
-      "change_pct": 1.5
+      "price": 49872.73,
+      "change_pct": 1.39
     },
     {
       "label": "Gold",

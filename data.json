@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-25T21:10:19+00:00",
-  "as_of_local": "2026-12-25 21:10:19 UTC",
+  "as_of_utc": "2026-12-25T21:15:19+00:00",
+  "as_of_local": "2026-12-25 21:15:19 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AMD"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -115,6 +113,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/3-best-stocks-buy-184901921.html",
           "publisher": "Motley Fool",
           "published": "2026-12-25T18:49:01Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AMD",
+      "name": "AMD",
+      "price": 481.1,
+      "previous_close": 487.62,
+      "change_pct": -1.34,
+      "market_cap": 796252057272.0186,
+      "headlines": [
+        {
+          "title": "Hold AMD Near $480: Export Headlines Keep Volatility High\u2014Here\u2019s What I Need to See to Add More",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/hold-amd-near-480-export-174751086.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-25T17:47:51Z"
+        },
+        {
+          "title": "\u2018We\u2019re Essentially Going to Be Renting the Product,\u2019 Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here\u2019s What It Means for a 65-Year-Old With $150,000 in NVDA",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/essentially-going-renting-product-says-160512366.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-25T16:05:12Z"
+        },
+        {
+          "title": "$10,000 in AMD Became $22,460 in 2026. The Same in Nvidia Is $7,600",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/10-000-amd-became-22-155738930.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-25T15:57:38Z"
         }
       ]
     },
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 49433.34,
-      "change_pct": 0.5
+      "price": 49428.18,
+      "change_pct": 0.49
     },
     {
       "label": "Gold",

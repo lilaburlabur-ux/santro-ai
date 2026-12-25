@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-25T17:52:10+00:00",
-  "as_of_local": "2026-12-25 17:52:10 UTC",
+  "as_of_utc": "2026-12-25T17:57:14+00:00",
+  "as_of_local": "2026-12-25 17:57:14 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "SYNA"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -341,34 +343,6 @@
       ]
     },
     {
-      "symbol": "SYNA",
-      "name": "Synaptics",
-      "price": 117.28,
-      "previous_close": 117.35,
-      "change_pct": -0.06,
-      "market_cap": 4659360307.983276,
-      "headlines": [
-        {
-          "title": "onsemi Declines 46% in 6 Months: Buy, Sell or Hold the Stock?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/onsemi-declines-46-6-months-155700409.html",
-          "publisher": "Zacks",
-          "published": "2026-12-22T15:57:00Z"
-        },
-        {
-          "title": "ON Semiconductor Could Be Positioned for a Bigger Recovery Than Investors Expect",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/semiconductor-could-positioned-bigger-recovery-140431642.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-22T14:04:31Z"
-        },
-        {
-          "title": "onsemi Sees AI Data Center Revenue Doubling in 2027 as Industrial Demand Improves",
-          "url": "https://finance.yahoo.com/technology/ai/articles/onsemi-sees-ai-data-center-131314669.html",
-          "publisher": "MarketBeat",
-          "published": "2026-12-09T13:13:14Z"
-        }
-      ]
-    },
-    {
       "symbol": "CEVA",
       "name": "CEVA",
       "price": 25.35,
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 49364.04,
-      "change_pct": 0.36
+      "price": 49310.05,
+      "change_pct": 0.25
     },
     {
       "label": "Gold",

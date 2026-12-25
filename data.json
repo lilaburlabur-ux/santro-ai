@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-25T18:07:20+00:00",
-  "as_of_local": "2026-12-25 18:07:20 UTC",
+  "as_of_utc": "2026-12-25T18:12:29+00:00",
+  "as_of_local": "2026-12-25 18:12:29 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AVGO"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -23,34 +25,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/servicenow-vs-palantir-ai-software-162808659.html",
           "publisher": "Motley Fool",
           "published": "2026-12-25T16:28:08Z"
-        },
-        {
-          "title": "\u2018We\u2019re Essentially Going to Be Renting the Product,\u2019 Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here\u2019s What It Means for a 65-Year-Old With $150,000 in NVDA",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/essentially-going-renting-product-says-160512366.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-25T16:05:12Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AVGO",
-      "name": "Broadcom",
-      "price": 398.38,
-      "previous_close": 399.65,
-      "change_pct": -0.32,
-      "market_cap": 1905840502948.3994,
-      "headlines": [
-        {
-          "title": "Buy Broadcom at $398: Why Michael Burry\u2019s Value Math Matters More Than Today\u2019s Multiple",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/buy-broadcom-398-why-michael-172918485.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-25T17:29:18Z"
-        },
-        {
-          "title": "Broadcom Just Gained 32% in a Month: Take Profits, or Buy More?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-just-gained-32-month-162106247.html",
-          "publisher": "TIKR",
-          "published": "2026-12-25T16:21:06Z"
         },
         {
           "title": "\u2018We\u2019re Essentially Going to Be Renting the Product,\u2019 Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here\u2019s What It Means for a 65-Year-Old With $150,000 in NVDA",
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 49321.39,
-      "change_pct": 0.27
+      "price": 49370.1,
+      "change_pct": 0.37
     },
     {
       "label": "Gold",

@@ -1,9 +1,9 @@
 {
-  "as_of_utc": "2026-12-25T23:14:41+00:00",
-  "as_of_local": "2026-12-25 23:14:41 UTC",
+  "as_of_utc": "2026-12-25T23:19:43+00:00",
+  "as_of_local": "2026-12-25 23:19:43 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [
-    "INTC"
+    "QCOM"
   ],
   "stocks": [
     {
@@ -147,6 +147,34 @@
       ]
     },
     {
+      "symbol": "INTC",
+      "name": "Intel",
+      "price": 57.07,
+      "previous_close": 58.0,
+      "change_pct": -1.6,
+      "market_cap": 303327048377.9907,
+      "headlines": [
+        {
+          "title": "New Nancy Pelosi? A Congresswoman Just Disclosed 3,013 Stock Trades at Once",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nancy-pelosi-congresswoman-just-disclosed-153842617.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-25T15:38:42Z"
+        },
+        {
+          "title": "The Brutal Choice Between Intel and Broadcom: Burn $20B in Concrete or Print $45.3B in Cash",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/brutal-choice-between-intel-broadcom-134931559.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-25T13:49:31Z"
+        },
+        {
+          "title": "This Analyst Picks Bloom Energy As His \u2018Single Best Idea\u2019 For 2027, Broadcom \u2018Safest\u2019 Bet",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/analyst-picks-bloom-energy-single-223622195.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-24T22:36:22Z"
+        }
+      ]
+    },
+    {
       "symbol": "ARM",
       "name": "Arm Holdings",
       "price": 184.79,
@@ -171,34 +199,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/sam-altman-wants-federal-agency-152352387.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-24T15:23:52Z"
-        }
-      ]
-    },
-    {
-      "symbol": "QCOM",
-      "name": "Qualcomm",
-      "price": 164.86,
-      "previous_close": 164.19,
-      "change_pct": 0.41,
-      "market_cap": 176400200653.07617,
-      "headlines": [
-        {
-          "title": "Qualcomm or ABM Industries: I Can Only Pick One Dividend Stock for the Next 10 Years. Here\u2019s Mine",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-abm-industries-only-pick-183700775.html",
-          "publisher": "TIKR",
-          "published": "2026-12-25T18:37:00Z"
-        },
-        {
-          "title": "Can Arm Holdings' Royalty Growth Usher in a New Era of Expansion?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-royalty-growth-usher-175700422.html",
-          "publisher": "Zacks",
-          "published": "2026-12-24T17:57:00Z"
-        },
-        {
-          "title": "How Investors Are Reacting To Qualcomm Stock After New AI Chip Export Limits",
-          "url": "https://finance.yahoo.com/technology/ai/articles/investors-reacting-qualcomm-stock-ai-170839801.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-24T17:08:39Z"
         }
       ]
     },
@@ -559,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 49980.55,
-      "change_pct": 1.61
+      "price": 49912.95,
+      "change_pct": 1.47
     },
     {
       "label": "Gold",

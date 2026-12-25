@@ -1,11 +1,37 @@
 {
-  "as_of_utc": "2026-12-25T22:49:09+00:00",
-  "as_of_local": "2026-12-25 22:49:09 UTC",
+  "as_of_utc": "2026-12-25T22:54:12+00:00",
+  "as_of_local": "2026-12-25 22:54:12 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "NVDA"
-  ],
+  "errors": [],
   "stocks": [
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "price": 141.83,
+      "previous_close": 140.81,
+      "change_pct": 0.72,
+      "market_cap": 3403920043945.3125,
+      "headlines": [
+        {
+          "title": "My Christmas message to investors: Jensen Huang isn't your investment strategy",
+          "url": "https://finance.yahoo.com/markets/stocks/article/my-christmas-message-to-investors-jensen-huang-isnt-your-investment-strategy-140000647.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-25T14:00:00Z"
+        },
+        {
+          "title": "Prediction: This Will Be the Top-Performing \"Magnificent Seven\" Stock in 2027 (Hint: It's Not Nvidia)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-top-performing-magnificent-seven-222501989.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-25T22:25:01Z"
+        },
+        {
+          "title": "If You Invest $300 a Month in the Vanguard Morningstar Growth ETF Starting in January 2027, Here's What History Says You Could Have in 25 Years",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/invest-300-month-vanguard-morningstar-222501983.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-25T22:25:01Z"
+        }
+      ]
+    },
     {
       "symbol": "AVGO",
       "name": "Broadcom",
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 49822.63,
-      "change_pct": 1.29
+      "price": 49793.94,
+      "change_pct": 1.23
     },
     {
       "label": "Gold",

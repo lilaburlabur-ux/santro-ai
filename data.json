@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-25T07:11:47+00:00",
-  "as_of_local": "2026-12-25 07:11:47 UTC",
+  "as_of_utc": "2026-12-25T07:26:59+00:00",
+  "as_of_local": "2026-12-25 07:26:59 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "TSM"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -59,6 +57,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-24-222447302.html",
           "publisher": "Motley Fool",
           "published": "2026-12-24T22:24:47Z"
+        }
+      ]
+    },
+    {
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor (TSMC)",
+      "price": 348.11,
+      "previous_close": 349.85,
+      "change_pct": -0.5,
+      "market_cap": 1805463037967.6145,
+      "headlines": [
+        {
+          "title": "5 Best Long-Term Stocks To Buy According to English Capital Management",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-long-term-stocks-034302708.html",
+          "publisher": "Insider Monkey",
+          "published": "2026-12-25T03:43:02Z"
+        },
+        {
+          "title": "5 Stocks That Will Make You Rich Over the Next 5 Years",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-rich-over-next-021021479.html",
+          "publisher": "Insider Monkey",
+          "published": "2026-12-25T02:10:21Z"
+        },
+        {
+          "title": "Cathie Wood Loads Up on TSMC Stock, Cuts Anthropic Stake",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-loads-tsmc-stock-221006381.html",
+          "publisher": "TipRanks",
+          "published": "2026-12-24T22:10:06Z"
         }
       ]
     },
@@ -237,7 +263,26 @@
       "previous_close": 269.74,
       "change_pct": -0.82,
       "market_cap": 67429212580.62317,
-      "headlines": []
+      "headlines": [
+        {
+          "title": "Chipmaker NXP landed Austin\u2019s biggest office lease of 2026",
+          "url": "https://finance.yahoo.com/real-estate/articles/chipmaker-nxp-landed-austin-biggest-140000815.html",
+          "publisher": "The Real Deal",
+          "published": "2026-12-24T14:00:00Z"
+        },
+        {
+          "title": "Is Too Much Of Your Money In Intel Stock?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/too-much-money-intel-stock-200006983.html",
+          "publisher": "Trefis",
+          "published": "2026-12-23T20:00:06Z"
+        },
+        {
+          "title": "3 Semiconductor Stocks Retail Investors Are Watching After New China AI Chip Curbs",
+          "url": "https://finance.yahoo.com/technology/articles/3-semiconductor-stocks-retail-investors-191057940.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-23T19:10:57Z"
+        }
+      ]
     },
     {
       "symbol": "LSCC",
@@ -540,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 49762.46,
-      "change_pct": 5.88
+      "price": 49623.56,
+      "change_pct": 0.89
     },
     {
       "label": "Gold",

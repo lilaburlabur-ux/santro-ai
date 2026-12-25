@@ -1,37 +1,11 @@
 {
-  "as_of_utc": "2026-12-25T21:40:53+00:00",
-  "as_of_local": "2026-12-25 21:40:53 UTC",
+  "as_of_utc": "2026-12-25T21:46:01+00:00",
+  "as_of_local": "2026-12-25 21:46:01 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "NVDA"
+  ],
   "stocks": [
-    {
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "price": 141.83,
-      "previous_close": 140.81,
-      "change_pct": 0.72,
-      "market_cap": 3403920043945.3125,
-      "headlines": [
-        {
-          "title": "My Christmas message to investors: Jensen Huang isn't your investment strategy",
-          "url": "https://finance.yahoo.com/markets/stocks/article/my-christmas-message-to-investors-jensen-huang-isnt-your-investment-strategy-140000647.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-25T14:00:00Z"
-        },
-        {
-          "title": "Every S&P 500 Sector Is Up This Quarter Except Tech, and It\u2019s Dragging the Whole Market Down",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/every-p-500-sector-quarter-210245442.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-25T21:02:45Z"
-        },
-        {
-          "title": "The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990",
-          "url": "https://finance.yahoo.com/markets/options/articles/vix-just-fell-59-five-203244476.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-25T20:32:44Z"
-        }
-      ]
-    },
     {
       "symbol": "AVGO",
       "name": "Broadcom",
@@ -436,8 +410,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -2.94,
-          "price": 8920.0,
+          "change_pct": -0.82,
+          "price": 8847.0,
           "currency": "JPY"
         },
         {
@@ -526,8 +500,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -2.94,
-        "price": 8920.0,
+        "change_pct": -0.82,
+        "price": 8847.0,
         "currency": "JPY"
       },
       {
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 49876.03,
-      "change_pct": 1.4
+      "price": 49674.1,
+      "change_pct": 0.99
     },
     {
       "label": "Gold",

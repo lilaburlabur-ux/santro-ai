@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-25T12:40:58+00:00",
-  "as_of_local": "2026-12-25 12:40:58 UTC",
+  "as_of_utc": "2026-12-25T12:46:24+00:00",
+  "as_of_local": "2026-12-25 12:46:24 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "MRVL"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -225,34 +227,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-stock-holders-sell-over-143030623.html",
           "publisher": "Trefis",
           "published": "2026-12-24T14:30:30Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MRVL",
-      "name": "Marvell Technology",
-      "price": 160.61,
-      "previous_close": 164.58,
-      "change_pct": -2.41,
-      "market_cap": 144434771504.6823,
-      "headlines": [
-        {
-          "title": "Trump Will Sign the Chip Bill. Lumentum\u2019s $115 Billion Marvell Deal Still Needs Beijing\u2019s Approval",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/trump-sign-chip-bill-lumentum-094925677.html",
-          "publisher": "TIKR",
-          "published": "2026-12-25T09:49:25Z"
-        },
-        {
-          "title": "NVIDIA Stock And 2 AI Infrastructure Picks For Data Center Growth",
-          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-stock-2-ai-infrastructure-091130534.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-25T09:11:30Z"
-        },
-        {
-          "title": "Bull of the Day: Marvell Technology (MRVL)",
-          "url": "https://finance.yahoo.com/technology/ai/articles/bull-day-marvell-technology-mrvl-080000047.html",
-          "publisher": "Zacks",
-          "published": "2026-12-25T08:00:00Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 50345.9,
-      "change_pct": 2.36
+      "price": 50278.65,
+      "change_pct": 2.22
     },
     {
       "label": "Gold",

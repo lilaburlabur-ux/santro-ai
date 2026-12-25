@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-25T15:28:44+00:00",
-  "as_of_local": "2026-12-25 15:28:44 UTC",
+  "as_of_utc": "2026-12-25T15:33:45+00:00",
+  "as_of_local": "2026-12-25 15:33:45 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AVAV"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -21,16 +19,16 @@
           "published": "2026-12-25T14:00:00Z"
         },
         {
+          "title": "2 Dividend Stocks to Buy Now and Never Sell",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/2-dividend-stocks-buy-now-152002749.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-25T15:20:02Z"
+        },
+        {
           "title": "Supermicro Is Shipping More AI Systems Than Ever. Could Its Stock Follow?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/supermicro-shipping-more-ai-systems-150319263.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-25T15:03:19Z"
-        },
-        {
-          "title": "Is Berkshire Hathaway Stock a Buy Heading Into 2027?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-stock-buy-heading-144601665.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-25T14:46:01Z"
         }
       ]
     },
@@ -315,6 +313,34 @@
       ]
     },
     {
+      "symbol": "AVAV",
+      "name": "AeroVironment",
+      "price": 135.39,
+      "previous_close": 137.47,
+      "change_pct": -1.51,
+      "market_cap": 6880206882.693344,
+      "headlines": [
+        {
+          "title": "Ondas Soars 10% as Drone Stocks Rally and It Confirms Up to $500 Million Army Contract",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ondas-soars-10-drone-stocks-214042172.html",
+          "publisher": "TIKR",
+          "published": "2026-12-24T21:40:42Z"
+        },
+        {
+          "title": "\u2018We Continue to Invest in New Counter-Drone Technologies,\u2019 Says Ondas CEO Eric Brock. ONDS Just Rose 7% on an Army Deal Worth Up to $500 Million",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/continue-invest-counter-drone-technologies-165318946.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-24T16:53:18Z"
+        },
+        {
+          "title": "Top Robotics Stocks to Add to Your Portfolio for 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/top-robotics-stocks-add-portfolio-131400074.html",
+          "publisher": "Zacks",
+          "published": "2026-12-24T13:14:00Z"
+        }
+      ]
+    },
+    {
       "symbol": "SYNA",
       "name": "Synaptics",
       "price": 117.28,
@@ -559,18 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 49337.03,
-      "change_pct": 0.3
+      "price": 49303.06,
+      "change_pct": 0.23
     },
     {
       "label": "Gold",
       "price": 3646.7,
       "change_pct": 0.78
-    },
-    {
-      "label": "Nasdaq100",
-      "price": 28003.51,
-      "change_pct": 0.5
     }
   ]
 }

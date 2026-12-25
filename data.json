@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-25T22:06:07+00:00",
-  "as_of_local": "2026-12-25 22:06:07 UTC",
+  "as_of_utc": "2026-12-25T22:08:39+00:00",
+  "as_of_local": "2026-12-25 22:08:39 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "MRVL"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -227,6 +225,34 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/investors-reacting-qualcomm-stock-ai-170839801.html",
           "publisher": "Simply Wall St.",
           "published": "2026-12-24T17:08:39Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MRVL",
+      "name": "Marvell Technology",
+      "price": 160.61,
+      "previous_close": 164.58,
+      "change_pct": -2.41,
+      "market_cap": 144434771504.6823,
+      "headlines": [
+        {
+          "title": "The AI Memory Bottleneck Could Create a Bigger Opportunity for Rambus",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ai-memory-bottleneck-could-create-163331007.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-25T16:33:31Z"
+        },
+        {
+          "title": "Marvell Is Up 89% in 2026 Yet Half Off Its High. Jim Cramer Says \u201cBuy Half a Position Right Here\u201d",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-89-2026-yet-half-140654096.html",
+          "publisher": "TIKR",
+          "published": "2026-12-25T14:06:54Z"
+        },
+        {
+          "title": "Marvell Still Down 38% Over 3 Months Despite Recent Rebound: KeyBanc Analyst Expects 120% Gains Within 12 Months",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-still-down-38-over-123730390.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-25T12:37:30Z"
         }
       ]
     },
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 50046.59,
-      "change_pct": 1.75
+      "price": 50113.47,
+      "change_pct": 1.88
     },
     {
       "label": "Gold",

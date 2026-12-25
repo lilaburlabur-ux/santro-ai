@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-25T02:07:20+00:00",
-  "as_of_local": "2026-12-25 02:07:20 UTC",
+  "as_of_utc": "2026-12-25T02:16:25+00:00",
+  "as_of_local": "2026-12-25 02:16:25 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -69,6 +69,12 @@
       "market_cap": 1805463113941.34,
       "headlines": [
         {
+          "title": "5 Stocks That Will Make You Rich Over the Next 5 Years",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-rich-over-next-021021479.html",
+          "publisher": "Insider Monkey",
+          "published": "2026-12-25T02:10:21Z"
+        },
+        {
           "title": "Cathie Wood Loads Up on TSMC Stock, Cuts Anthropic Stake",
           "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-loads-tsmc-stock-221006381.html",
           "publisher": "TipRanks",
@@ -79,12 +85,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-buys-9-million-191800242.html",
           "publisher": "GuruFocus.com",
           "published": "2026-12-24T19:18:00Z"
-        },
-        {
-          "title": "Taiwan Semiconductor Manufacturing (TSMC) Just Posted Another Monster Month of Sales. Here's What It Says About 2027.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-manufacturing-tsmc-just-180502033.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-24T18:05:02Z"
         }
       ]
     },
@@ -436,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -1.31,
-          "price": 8803.0,
+          "change_pct": -1.19,
+          "price": 8814.0,
           "currency": "JPY"
         },
         {
@@ -526,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -1.31,
-        "price": 8803.0,
+        "change_pct": -1.19,
+        "price": 8814.0,
         "currency": "JPY"
       },
       {
@@ -585,18 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 49545.67,
-      "change_pct": 5.42
+      "price": 49489.64,
+      "change_pct": 5.3
     },
     {
       "label": "Gold",
       "price": 3646.7,
       "change_pct": 0.78
-    },
-    {
-      "label": "Nasdaq100",
-      "price": 28003.51,
-      "change_pct": 0.5
     }
   ]
 }

@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-25T18:22:41+00:00",
-  "as_of_local": "2026-12-25 18:22:41 UTC",
+  "as_of_utc": "2026-12-25T18:27:44+00:00",
+  "as_of_local": "2026-12-25 18:27:44 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "CEVA"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -367,34 +369,6 @@
           "published": "2026-12-09T13:13:14Z"
         }
       ]
-    },
-    {
-      "symbol": "CEVA",
-      "name": "CEVA",
-      "price": 25.35,
-      "previous_close": 26.43,
-      "change_pct": -4.09,
-      "market_cap": 723166406.7822914,
-      "headlines": [
-        {
-          "title": "Cadence (CDNS) Stock Down 14%: Overreaction After Chip Bill?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cadence-cdns-stock-down-14-131236998.html",
-          "publisher": "Trefis",
-          "published": "2026-12-23T13:12:36Z"
-        },
-        {
-          "title": "CEVA: 3 Key Takeaways for Long-Term Investors",
-          "url": "https://finance.yahoo.com/technology/ai/articles/ceva-3-key-takeaways-long-223124392.html",
-          "publisher": "Motley Fool",
-          "published": "2026-11-29T22:31:24Z"
-        },
-        {
-          "title": "Why Is CEVA (CEVA) Stock Down Today? AI Chip Selloff Drags Shares",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/why-ceva-ceva-stock-down-204653822.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-11-24T20:46:53Z"
-        }
-      ]
     }
   ],
   "etfs": [
@@ -582,6 +556,11 @@
       "label": "SPX",
       "price": 7430.93,
       "change_pct": 0.71
+    },
+    {
+      "label": "BTC",
+      "price": 49454.47,
+      "change_pct": 0.54
     },
     {
       "label": "Gold",

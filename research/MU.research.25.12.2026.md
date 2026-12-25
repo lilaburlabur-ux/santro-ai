@@ -4,24 +4,24 @@ Signed file: `MU.research.25.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $nan (2026-12-25, ~15-min delayed) |
+| Current price | $760.19 (2026-12-25, ~15-min delayed) |
 | Market cap | $859.51B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
-| Current stance | Moderate technical momentum, strong fundamentals, value: reasonable, risk: high. |
+| Current stance | High technical momentum, strong fundamentals, value: reasonable, risk: high. |
 
 > Research journal, not financial advice. For education and decision journaling only — not a recommendation to buy, hold, or sell. Public Yahoo Finance data retrieved 2026-12-25.
 
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Moderate | 1Y +nan%; price +nan% vs SMA200. |
-| Fresh setup quality | Moderate / wait | +nan% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | High | 1Y +175.47%; price -6.14% vs SMA200. |
+| Fresh setup quality | Poor / broken | -37.34% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 69.31%, revenue growth 366.30%. |
 | Value attractiveness | Reasonable | Forward P/E 3.69, EV/Sales 4.31. |
-| Risk level | High | Beta 2.46, ATR nan% of price, short float 2.16%. |
+| Risk level | High | Beta 2.46, ATR 7.4% of price, short float 2.16%. |
 
-**Bottom line:** Moderate technical momentum, strong fundamentals, value: reasonable, risk: high.
+**Bottom line:** High technical momentum, strong fundamentals, value: reasonable, risk: high.
 
 **Key questions before any trade (standard):**
 - Is the stock forming a new tight base, or is it simply extended after news-driven gaps?
@@ -36,30 +36,30 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 
 | Headline | Source | Date |
 |---|---|---|
-| Trump says he will sign the chip export bill. Will that reveal more Nvidias? | Yahoo Finance Video | 2026-12-24 |
-| Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years | Yahoo Finance | 2026-12-24 |
-| This Analyst Picks Bloom Energy As His ‘Single Best Idea’ For 2027, Broadcom ‘Safest’ Bet | Stocktwits | 2026-12-24 |
-| Micron Just Revealed Why the AI Memory Shortage Could Last Longer Than Expected | Motley Fool | 2026-12-24 |
+| Micron Is Up 225% in the Past Year. Has the Window to Buy the Stock Closed? | Motley Fool | 2026-12-25 |
+| The 3 Best Stocks to Buy Before the New Year | Motley Fool | 2026-12-25 |
+| Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows | 24/7 Wall St. | 2026-12-25 |
+| Investor: Sandisk Is Now His “Top Pick and Largest Position” After Selling Anthropic. Its $88.9 Billion of Contracts Explain Why | TIKR | 2026-12-25 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $nan; 52w high $1,213.18 (+nan%); 52w low $284.47 (+nan%) |
-| Trend | +nan% vs SMA200, +nan% vs SMA50, +nan% vs SMA20 |
-| Momentum | RSI(14) 51.1 (neutral) |
-| Volatility | ATR(14) 58.68 (~nan% of price); beta 2.46 |
-| Setup perspective | +nan% from 52w high; no clean fresh pivot by default. |
+| Price vs 52-week range | Close $760.19; 52w high $1,213.18 (-37.34%); 52w low $284.47 (+167.23%) |
+| Trend | -6.14% vs SMA200, -2.07% vs SMA50, +2.17% vs SMA20 |
+| Momentum | RSI(14) 49.9 (neutral) |
+| Volatility | ATR(14) 56.50 (~7.4% of price); beta 2.46 |
+| Setup perspective | -37.34% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +nan% |
-| Month | +nan% |
-| Quarter | +nan% |
-| Half Y | +nan% |
-| 1Y | +nan% |
-| YTD | +nan% |
+| Week | -11.6% |
+| Month | +20.7% |
+| Quarter | -29.7% |
+| Half Y | -32.8% |
+| 1Y | +175.5% |
+| YTD | +141.2% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -95,7 +95,8 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 | Primecap Management Company | 18,621,420 | 1.65% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 2.46, ATR nan% of price, short float 2.16%. Size positions accordingly.
+- **Volatility risk:** Beta 2.46, ATR 7.4% of price, short float 2.16%. Size positions accordingly.
+- **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
 ### Setup checklist for your journal
@@ -110,36 +111,36 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $nan | EV/Sales | 4.31 |
+| Price | $760.19 | EV/Sales | 4.31 |
 | Market cap | $859.51B | EV/EBITDA | 5.07 |
 | Beta | 2.46 | Gross margin | 84.64% |
-| RSI(14) | 51.1 | Operating margin | 79.70% |
-| ATR(14) | 58.68 | Profit margin | 69.31% |
-| SMA20 dist | +nan% | ROA | 51.94% |
-| SMA50 dist | +nan% | ROE | 104.48% |
-| SMA200 dist | +nan% | Revenue (ttm) | $183.16B |
+| RSI(14) | 49.9 | Operating margin | 79.70% |
+| ATR(14) | 56.50 | Profit margin | 69.31% |
+| SMA20 dist | +2.17% | ROA | 51.94% |
+| SMA50 dist | -2.07% | ROE | 104.48% |
+| SMA200 dist | -6.14% | Revenue (ttm) | $183.16B |
 | 52W high | $1,213.18 | Revenue growth y/y | 366.30% |
 | 52W low | $284.47 | Inst. ownership | 79.94% |
 | P/E (ttm) | 6.86 | Insider ownership | 0.27% |
 | Forward P/E | 3.69 | Short float | 2.16% |
-| PEG (trailing) | — | Avg volume | 33,602,566 |
+| PEG (trailing) | — | Avg volume | 33,520,665 |
 | P/S | 4.69 | Employees | 61,000 |
 | P/B | 4.68 | Analyst rec (1=buy..5=sell) | 1.4 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
 |---|---|---|---|
+| 2026-12-09 | main | RBC Capital | Outperform → Outperform |
+| 2026-12-08 | main | Stifel | Buy → Buy |
+| 2026-12-07 | main | Mizuho | Outperform → Outperform |
+| 2026-12-07 | down | Bernstein | Outperform → Market Perform |
+| 2026-12-03 | up | Goldman Sachs | Neutral → Buy |
+| 2026-11-18 | reit | RBC Capital | Outperform → Outperform |
 | 2026-10-22 | main | Rosenblatt | Buy → Buy |
 | 2026-10-22 | reit | Needham | Buy → Buy |
-| 2026-10-13 | main | Rosenblatt | Buy → Buy |
-| 2026-10-07 | main | DA Davidson | Buy → Buy |
-| 2026-10-01 | main | Mizuho | Outperform → Outperform |
-| 2026-10-01 | reit | Morgan Stanley | Overweight → Overweight |
-| 2026-10-01 | reit | TD Cowen | Buy → Buy |
-| 2026-10-01 | reit | RBC Capital | Outperform → Outperform |
 
 ## 9. Conclusion
-MU: Moderate momentum / strong fundamentals / reasonable value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
+MU: High momentum / strong fundamentals / reasonable value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
 
 ## Sources
 | Source | URL | Used for |

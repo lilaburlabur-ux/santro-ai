@@ -4,24 +4,24 @@ Signed file: `INTC.research.25.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $nan (2026-12-25, ~15-min delayed) |
+| Current price | $57.07 (2026-12-25, ~15-min delayed) |
 | Market cap | $303.33B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
-| Current stance | Moderate technical momentum, weak fundamentals, value: fair-to-demanding, risk: high. |
+| Current stance | Low technical momentum, weak fundamentals, value: fair-to-demanding, risk: high. |
 
 > Research journal, not financial advice. For education and decision journaling only — not a recommendation to buy, hold, or sell. Public Yahoo Finance data retrieved 2026-12-25.
 
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Moderate | 1Y +nan%; price +nan% vs SMA200. |
-| Fresh setup quality | Moderate / wait | +nan% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | Low | Below SMA200 (-35.74%) with negative half-year (-55.53%). |
+| Fresh setup quality | Poor / broken | -59.51% from 52w high — base needs to rebuild. |
 | Fundamental quality | Weak | Negative profit margin (-20.09%). |
 | Value attractiveness | Fair-to-demanding | Forward P/E 31.81, EV/Sales 5.28. |
-| Risk level | High | Beta 2.44, ATR nan% of price, short float 3.37%. |
+| Risk level | High | Beta 2.44, ATR 6.6% of price, short float 3.37%. |
 
-**Bottom line:** Moderate technical momentum, weak fundamentals, value: fair-to-demanding, risk: high.
+**Bottom line:** Low technical momentum, weak fundamentals, value: fair-to-demanding, risk: high.
 
 **Key questions before any trade (standard):**
 - Is the stock forming a new tight base, or is it simply extended after news-driven gaps?
@@ -36,30 +36,30 @@ Intel Corporation designs, develops, manufactures, markets, sells, and services 
 
 | Headline | Source | Date |
 |---|---|---|
+| New Nancy Pelosi? A Congresswoman Just Disclosed 3,013 Stock Trades at Once | 24/7 Wall St. | 2026-12-25 |
+| The Brutal Choice Between Intel and Broadcom: Burn $20B in Concrete or Print $45.3B in Cash | 24/7 Wall St. | 2026-12-25 |
 | This Analyst Picks Bloom Energy As His ‘Single Best Idea’ For 2027, Broadcom ‘Safest’ Bet | Stocktwits | 2026-12-24 |
 | Intel Has Up to $22 Billion in AI Chip Commitments. Can It Deliver? | GuruFocus.com | 2026-12-24 |
-| Don't Buy IonQ Stock Just Because It Looks Cheap | Trefis | 2026-12-24 |
-| Credo Technology Group Holding (CRDO) Appoints Jeff Richardson As Independent Director | Simply Wall St. | 2026-12-24 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $nan; 52w high $140.94 (+nan%); 52w low $36.16 (+nan%) |
-| Trend | +nan% vs SMA200, +nan% vs SMA50, +nan% vs SMA20 |
-| Momentum | RSI(14) 47.8 (neutral) |
-| Volatility | ATR(14) 3.93 (~nan% of price); beta 2.44 |
-| Setup perspective | +nan% from 52w high; no clean fresh pivot by default. |
+| Price vs 52-week range | Close $57.07; 52w high $140.94 (-59.51%); 52w low $36.16 (+57.83%) |
+| Trend | -35.74% vs SMA200, -12.05% vs SMA50, -0.14% vs SMA20 |
+| Momentum | RSI(14) 46.4 (neutral) |
+| Volatility | ATR(14) 3.77 (~6.6% of price); beta 2.44 |
+| Setup perspective | -59.51% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +nan% |
-| Month | +nan% |
-| Quarter | +nan% |
-| Half Y | +nan% |
-| 1Y | +nan% |
-| YTD | +nan% |
+| Week | -2.6% |
+| Month | +4.1% |
+| Quarter | -53.6% |
+| Half Y | -55.5% |
+| 1Y | +57.0% |
+| YTD | +44.9% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -96,8 +96,9 @@ Intel Corporation designs, develops, manufactures, markets, sells, and services 
 
 ## 6. Risk Review and Setup Plan
 - **Valuation risk:** Forward P/E 31.81, EV/Sales 5.28. Multiple compression is the main downside if growth disappoints.
-- **Volatility risk:** Beta 2.44, ATR nan% of price, short float 3.37%. Size positions accordingly.
+- **Volatility risk:** Beta 2.44, ATR 6.6% of price, short float 3.37%. Size positions accordingly.
 - **Profitability risk:** trailing margins are negative; not yet a proven compounding earnings story.
+- **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
 ### Setup checklist for your journal
@@ -112,19 +113,19 @@ Intel Corporation designs, develops, manufactures, markets, sells, and services 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $nan | EV/Sales | 5.28 |
+| Price | $57.07 | EV/Sales | 5.28 |
 | Market cap | $303.33B | EV/EBITDA | 16.52 |
 | Beta | 2.44 | Gross margin | 40.15% |
-| RSI(14) | 47.8 | Operating margin | 10.32% |
-| ATR(14) | 3.93 | Profit margin | -20.09% |
-| SMA20 dist | +nan% | ROA | 1.78% |
-| SMA50 dist | +nan% | ROE | -9.62% |
-| SMA200 dist | +nan% | Revenue (ttm) | $59.89B |
+| RSI(14) | 46.4 | Operating margin | 10.32% |
+| ATR(14) | 3.77 | Profit margin | -20.09% |
+| SMA20 dist | -0.14% | ROA | 1.78% |
+| SMA50 dist | -12.05% | ROE | -9.62% |
+| SMA200 dist | -35.74% | Revenue (ttm) | $59.89B |
 | 52W high | $140.94 | Revenue growth y/y | 20.90% |
 | 52W low | $36.16 | Inst. ownership | 69.10% |
 | P/E (ttm) | — | Insider ownership | 12.91% |
 | Forward P/E | 31.81 | Short float | 3.37% |
-| PEG (trailing) | — | Avg volume | 116,949,371 |
+| PEG (trailing) | — | Avg volume | 116,033,190 |
 | P/S | 5.06 | Employees | 81,100 |
 | P/B | 2.64 | Analyst rec (1=buy..5=sell) | 2.5 |
 
@@ -141,7 +142,7 @@ Intel Corporation designs, develops, manufactures, markets, sells, and services 
 | 2026-10-30 | main | Rosenblatt | Sell → Sell |
 
 ## 9. Conclusion
-INTC: Moderate momentum / weak fundamentals / fair-to-demanding value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
+INTC: Low momentum / weak fundamentals / fair-to-demanding value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
 
 ## Sources
 | Source | URL | Used for |

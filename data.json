@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-25T06:00:58+00:00",
-  "as_of_local": "2026-12-25 06:00:58 UTC",
+  "as_of_utc": "2026-12-25T06:16:13+00:00",
+  "as_of_local": "2026-12-25 06:16:13 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "NXPI"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -259,6 +257,34 @@
       ]
     },
     {
+      "symbol": "NXPI",
+      "name": "NXP Semiconductors",
+      "price": 267.52,
+      "previous_close": 269.74,
+      "change_pct": -0.82,
+      "market_cap": 67429212580.62317,
+      "headlines": [
+        {
+          "title": "Chipmaker NXP landed Austin\u2019s biggest office lease of 2026",
+          "url": "https://finance.yahoo.com/real-estate/articles/chipmaker-nxp-landed-austin-biggest-140000815.html",
+          "publisher": "The Real Deal",
+          "published": "2026-12-24T14:00:00Z"
+        },
+        {
+          "title": "Is Too Much Of Your Money In Intel Stock?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/too-much-money-intel-stock-200006983.html",
+          "publisher": "Trefis",
+          "published": "2026-12-23T20:00:06Z"
+        },
+        {
+          "title": "3 Semiconductor Stocks Retail Investors Are Watching After New China AI Chip Curbs",
+          "url": "https://finance.yahoo.com/technology/articles/3-semiconductor-stocks-retail-investors-191057940.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-23T19:10:57Z"
+        }
+      ]
+    },
+    {
       "symbol": "LSCC",
       "name": "Lattice Semiconductor",
       "price": 185.4,
@@ -410,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -0.53,
-          "price": 8873.0,
+          "change_pct": -0.33,
+          "price": 8891.0,
           "currency": "JPY"
         },
         {
@@ -500,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -0.53,
-        "price": 8873.0,
+        "change_pct": -0.33,
+        "price": 8891.0,
         "currency": "JPY"
       },
       {
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 49668.6,
-      "change_pct": 5.68
+      "price": 49729.01,
+      "change_pct": 5.81
     },
     {
       "label": "Gold",

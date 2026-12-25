@@ -1,11 +1,37 @@
 {
-  "as_of_utc": "2026-12-25T10:09:30+00:00",
-  "as_of_local": "2026-12-25 10:09:30 UTC",
+  "as_of_utc": "2026-12-25T10:13:48+00:00",
+  "as_of_local": "2026-12-25 10:13:48 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "NVDA"
-  ],
+  "errors": [],
   "stocks": [
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "price": 141.83,
+      "previous_close": 140.81,
+      "change_pct": 0.72,
+      "market_cap": 3403920043945.3125,
+      "headlines": [
+        {
+          "title": "Investors shouldn't obsess over CEOs. Look at Nvidia and American Express.",
+          "url": "https://finance.yahoo.com/video/investors-shouldnt-obsess-over-ceos-look-at-nvidia-and-american-express-183727717.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-24T18:37:27Z"
+        },
+        {
+          "title": "Will Nvidia be able to hold on to its growth narrative in 2027?",
+          "url": "https://finance.yahoo.com/video/will-nvidia-be-able-to-hold-on-to-its-growth-narrative-in-2027-183540930.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-24T18:35:40Z"
+        },
+        {
+          "title": "Trump says he'll sign sweeping AI chips export bill: Report",
+          "url": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-24T18:33:42Z"
+        }
+      ]
+    },
     {
       "symbol": "AVGO",
       "name": "Broadcom",
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 50270.25,
-      "change_pct": 2.2
+      "price": 50396.37,
+      "change_pct": 2.46
     },
     {
       "label": "Gold",

@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-25T10:28:55+00:00",
-  "as_of_local": "2026-12-25 10:28:55 UTC",
+  "as_of_utc": "2026-12-25T10:33:58+00:00",
+  "as_of_local": "2026-12-25 10:33:58 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "MU"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -85,34 +87,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-loads-tsmc-stock-221006381.html",
           "publisher": "TipRanks",
           "published": "2026-12-24T22:10:06Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "price": 760.19,
-      "previous_close": 771.03,
-      "change_pct": -1.41,
-      "market_cap": 859512684984.8284,
-      "headlines": [
-        {
-          "title": "Trump says he will sign the chip export bill. Will that reveal more Nvidias?",
-          "url": "https://finance.yahoo.com/video/trump-says-he-will-sign-the-chip-export-bill-will-that-reveal-more-nvidias-182918658.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-24T18:29:18Z"
-        },
-        {
-          "title": "Falling P/Es Mean Stocks \u201cTend to Miss or Disappoint,\u201d per Michael Batnick. Micron\u2019s Shrinking Multiple Is a Warning",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/falling-p-es-mean-stocks-072241565.html",
-          "publisher": "TIKR",
-          "published": "2026-12-25T07:22:41Z"
-        },
-        {
-          "title": "Do Longer Contracts Make Micron Stock a Buy?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/longer-contracts-micron-stock-buy-053701026.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-25T05:37:01Z"
         }
       ]
     },
@@ -409,8 +383,8 @@
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": -1.41,
-          "price": 760.19,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -499,8 +473,8 @@
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": -1.41,
-        "price": 760.19,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 50505.4,
-      "change_pct": 2.68
+      "price": 50483.0,
+      "change_pct": 2.63
     },
     {
       "label": "Gold",

@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-25T15:08:18+00:00",
-  "as_of_local": "2026-12-25 15:08:18 UTC",
+  "as_of_utc": "2026-12-25T15:13:12+00:00",
+  "as_of_local": "2026-12-25 15:13:12 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "MU"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -89,34 +91,6 @@
       ]
     },
     {
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "price": 760.19,
-      "previous_close": 771.03,
-      "change_pct": -1.41,
-      "market_cap": 859512684984.8284,
-      "headlines": [
-        {
-          "title": "Opinion: Buy \u201cthe Best Memory,\u201d Not the Whole AI Basket, per Stuart Kaiser. So Which Memory Stock Makes the Cut?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-buy-best-memory-not-143717450.html",
-          "publisher": "TIKR",
-          "published": "2026-12-25T14:37:17Z"
-        },
-        {
-          "title": "Micron Now Holds a 9.6% Stake in Wolfspeed After Its $600 Million Deal. Memory Profits Are Buying Into Silicon Carbide",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-now-holds-9-6-143714534.html",
-          "publisher": "TIKR",
-          "published": "2026-12-25T14:37:14Z"
-        },
-        {
-          "title": "Cathie Wood: AI Faces \u201cChip Shortages That Could Persist,\u201d Not the Telecom Bubble\u2019s Glut. Micron\u2019s Bears Should Listen",
-          "url": "https://finance.yahoo.com/technology/ai/articles/cathie-wood-ai-faces-chip-143709705.html",
-          "publisher": "TIKR",
-          "published": "2026-12-25T14:37:09Z"
-        }
-      ]
-    },
-    {
       "symbol": "AMD",
       "name": "AMD",
       "price": 481.1,
@@ -137,10 +111,10 @@
           "published": "2026-12-25T12:37:01Z"
         },
         {
-          "title": "Opinion: 2027 Brings \u201ca Supply Chain Squeeze Unlike Anything We\u2019ve Seen Yet,\u201d per Beth Kindig. Micron\u2019s Pricing Power Gets Stronger",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-2027-brings-supply-chain-102025793.html",
-          "publisher": "TIKR",
-          "published": "2026-12-25T10:20:25Z"
+          "title": "AI Chips Today - Nvidia Shifts Payment Terms Amid Financial Scrutiny",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ai-chips-today-nvidia-shifts-113715784.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-25T11:37:15Z"
         }
       ]
     },
@@ -409,8 +383,8 @@
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": -1.41,
-          "price": 760.19,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -499,8 +473,8 @@
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": -1.41,
-        "price": 760.19,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 49368.85,
-      "change_pct": 0.37
+      "price": 49282.4,
+      "change_pct": 0.19
     },
     {
       "label": "Gold",

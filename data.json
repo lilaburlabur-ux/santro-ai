@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-25T19:48:54+00:00",
-  "as_of_local": "2026-12-25 19:48:54 UTC",
+  "as_of_utc": "2026-12-25T19:54:20+00:00",
+  "as_of_local": "2026-12-25 19:54:20 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -69,6 +69,12 @@
       "market_cap": 1805463037967.6145,
       "headlines": [
         {
+          "title": "Opinion: AI\u2019s Capex Boom Will Probably \u201cCrest\u201d by End of 2027, per Gary Gensler. That\u2019s a Warning for Nvidia Holders",
+          "url": "https://finance.yahoo.com/technology/ai/articles/opinion-ai-capex-boom-probably-175556107.html",
+          "publisher": "TIKR",
+          "published": "2026-12-25T17:55:56Z"
+        },
+        {
           "title": "\u2018We\u2019re Essentially Going to Be Renting the Product,\u2019 Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here\u2019s What It Means for a 65-Year-Old With $150,000 in NVDA",
           "url": "https://finance.yahoo.com/markets/stocks/articles/essentially-going-renting-product-says-160512366.html",
           "publisher": "24/7 Wall St.",
@@ -79,12 +85,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-tsm-stock-makes-131502678.html",
           "publisher": "Barchart",
           "published": "2026-12-25T13:15:02Z"
-        },
-        {
-          "title": "5 Best Long-Term Stocks To Buy According to English Capital Management",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-long-term-stocks-034302708.html",
-          "publisher": "Insider Monkey",
-          "published": "2026-12-25T03:43:02Z"
         }
       ]
     },
@@ -481,8 +481,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": -1.9,
-          "price": 98.1,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "TWD"
         }
       ]
@@ -571,8 +571,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": -1.9,
-        "price": 98.1,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "TWD"
       }
     ]
@@ -585,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 49435.35,
-      "change_pct": 0.5
+      "price": 49437.01,
+      "change_pct": 0.51
     },
     {
       "label": "Gold",

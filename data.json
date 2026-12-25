@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-25T00:10:49+00:00",
-  "as_of_local": "2026-12-25 00:10:49 UTC",
+  "as_of_utc": "2026-12-25T00:15:49+00:00",
+  "as_of_local": "2026-12-25 00:15:49 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "MU"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -85,34 +87,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-manufacturing-tsmc-just-180502033.html",
           "publisher": "Motley Fool",
           "published": "2026-12-24T18:05:02Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "price": 760.19,
-      "previous_close": 771.03,
-      "change_pct": -1.41,
-      "market_cap": 859512684984.8284,
-      "headlines": [
-        {
-          "title": "Trump says he will sign the chip export bill. Will that reveal more Nvidias?",
-          "url": "https://finance.yahoo.com/video/trump-says-he-will-sign-the-chip-export-bill-will-that-reveal-more-nvidias-182918658.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-24T18:29:18Z"
-        },
-        {
-          "title": "Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years",
-          "url": "https://finance.yahoo.com/markets/article/modernas-700-moonshot-and-nvidias-12-trillion-free-fall-are-making-2026-the-stock-markets-wildest-ride-in-years-130000242.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-24T13:00:00Z"
-        },
-        {
-          "title": "This Analyst Picks Bloom Energy As His \u2018Single Best Idea\u2019 For 2027, Broadcom \u2018Safest\u2019 Bet",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/analyst-picks-bloom-energy-single-223622195.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-24T22:36:22Z"
         }
       ]
     },
@@ -409,8 +383,8 @@
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": -1.41,
-          "price": 760.19,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -436,7 +410,7 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -2.94,
+          "change_pct": 0.0,
           "price": 8920.0,
           "currency": "JPY"
         },
@@ -499,8 +473,8 @@
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": -1.41,
-        "price": 760.19,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -526,7 +500,7 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -2.94,
+        "change_pct": 0.0,
         "price": 8920.0,
         "currency": "JPY"
       },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 49177.42,
-      "change_pct": 4.64
+      "price": 49131.65,
+      "change_pct": 4.54
     },
     {
       "label": "Gold",

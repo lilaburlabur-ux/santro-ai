@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-25T03:14:15+00:00",
-  "as_of_local": "2026-12-25 03:14:15 UTC",
+  "as_of_utc": "2026-12-25T03:29:24+00:00",
+  "as_of_local": "2026-12-25 03:29:24 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "QCOM"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -199,6 +197,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stronger-profit-shield-against-134143661.html",
           "publisher": "GuruFocus.com",
           "published": "2026-12-24T13:41:43Z"
+        }
+      ]
+    },
+    {
+      "symbol": "QCOM",
+      "name": "Qualcomm",
+      "price": 164.86,
+      "previous_close": 164.19,
+      "change_pct": 0.41,
+      "market_cap": 176400200653.07617,
+      "headlines": [
+        {
+          "title": "Can Arm Holdings' Royalty Growth Usher in a New Era of Expansion?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-royalty-growth-usher-175700422.html",
+          "publisher": "Zacks",
+          "published": "2026-12-24T17:57:00Z"
+        },
+        {
+          "title": "How Investors Are Reacting To Qualcomm Stock After New AI Chip Export Limits",
+          "url": "https://finance.yahoo.com/technology/ai/articles/investors-reacting-qualcomm-stock-ai-170839801.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-24T17:08:39Z"
+        },
+        {
+          "title": "Should Qualcomm Stock Holders Sell Over A Halved Number?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-stock-holders-sell-over-143030623.html",
+          "publisher": "Trefis",
+          "published": "2026-12-24T14:30:30Z"
         }
       ]
     },
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 49218.78,
-      "change_pct": 4.72
+      "price": 49253.4,
+      "change_pct": 4.8
     },
     {
       "label": "Gold",

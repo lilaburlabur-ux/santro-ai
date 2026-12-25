@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-25T19:28:42+00:00",
-  "as_of_local": "2026-12-25 19:28:42 UTC",
+  "as_of_utc": "2026-12-25T19:33:43+00:00",
+  "as_of_local": "2026-12-25 19:33:43 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AVGO"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -29,34 +31,6 @@
           "url": "https://finance.yahoo.com/technology/articles/michael-burry-buying-chip-supplier-184700647.html",
           "publisher": "TheStreet",
           "published": "2026-12-25T18:47:00Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AVGO",
-      "name": "Broadcom",
-      "price": 398.38,
-      "previous_close": 399.65,
-      "change_pct": -0.32,
-      "market_cap": 1905840502948.3994,
-      "headlines": [
-        {
-          "title": "The 3 Best Stocks to Buy Before the New Year",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/3-best-stocks-buy-184901921.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-25T18:49:01Z"
-        },
-        {
-          "title": "Michael Burry is buying a chip supplier to Google",
-          "url": "https://finance.yahoo.com/technology/articles/michael-burry-buying-chip-supplier-184700647.html",
-          "publisher": "TheStreet",
-          "published": "2026-12-25T18:47:00Z"
-        },
-        {
-          "title": "Buy Broadcom at $398: Why Michael Burry\u2019s Value Math Matters More Than Today\u2019s Multiple",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/buy-broadcom-398-why-michael-172918485.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-25T17:29:18Z"
         }
       ]
     },
@@ -181,6 +155,12 @@
       "market_cap": 197725292816.1621,
       "headlines": [
         {
+          "title": "3 Semiconductor Stocks to Watch as US China Chip Export Rules Tighten",
+          "url": "https://finance.yahoo.com/technology/articles/3-semiconductor-stocks-watch-us-190855073.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-25T19:08:55Z"
+        },
+        {
           "title": "Can Arm Holdings' Royalty Growth Usher in a New Era of Expansion?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-royalty-growth-usher-175700422.html",
           "publisher": "Zacks",
@@ -191,12 +171,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/sam-altman-wants-federal-agency-152352387.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-24T15:23:52Z"
-        },
-        {
-          "title": "Nvidia Has a Stronger Profit Shield Against a Brutal Slump",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stronger-profit-shield-against-134143661.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-24T13:41:43Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 49374.85,
-      "change_pct": 0.38
+      "price": 49445.49,
+      "change_pct": 0.52
     },
     {
       "label": "Gold",

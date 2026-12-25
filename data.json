@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-25T09:03:24+00:00",
-  "as_of_local": "2026-12-25 09:03:24 UTC",
+  "as_of_utc": "2026-12-25T09:08:12+00:00",
+  "as_of_local": "2026-12-25 09:08:12 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AVAV"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -313,34 +315,6 @@
       ]
     },
     {
-      "symbol": "AVAV",
-      "name": "AeroVironment",
-      "price": 135.39,
-      "previous_close": 137.47,
-      "change_pct": -1.51,
-      "market_cap": 6880206882.693344,
-      "headlines": [
-        {
-          "title": "Ondas Soars 10% as Drone Stocks Rally and It Confirms Up to $500 Million Army Contract",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ondas-soars-10-drone-stocks-214042172.html",
-          "publisher": "TIKR",
-          "published": "2026-12-24T21:40:42Z"
-        },
-        {
-          "title": "\u2018We Continue to Invest in New Counter-Drone Technologies,\u2019 Says Ondas CEO Eric Brock. ONDS Just Rose 7% on an Army Deal Worth Up to $500 Million",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/continue-invest-counter-drone-technologies-165318946.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-24T16:53:18Z"
-        },
-        {
-          "title": "Top Robotics Stocks to Add to Your Portfolio for 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/top-robotics-stocks-add-portfolio-131400074.html",
-          "publisher": "Zacks",
-          "published": "2026-12-24T13:14:00Z"
-        }
-      ]
-    },
-    {
       "symbol": "SYNA",
       "name": "Synaptics",
       "price": 117.28,
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 49995.13,
-      "change_pct": 1.64
+      "price": 49950.26,
+      "change_pct": 1.55
     },
     {
       "label": "Gold",

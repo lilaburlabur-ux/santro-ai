@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-25T23:19:43+00:00",
-  "as_of_local": "2026-12-25 23:19:43 UTC",
+  "as_of_utc": "2026-12-25T23:24:44+00:00",
+  "as_of_local": "2026-12-25 23:24:44 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "QCOM"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -43,6 +41,12 @@
       "market_cap": 1905840502948.3994,
       "headlines": [
         {
+          "title": "How Investors Are Reacting To Broadcom (AVGO) AI Chip Growth",
+          "url": "https://finance.yahoo.com/technology/ai/articles/investors-reacting-broadcom-avgo-ai-230904051.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-25T23:09:04Z"
+        },
+        {
           "title": "Should AI Chip Growth Require Action From Broadcom (AVGO) Investors?",
           "url": "https://finance.yahoo.com/technology/ai/articles/ai-chip-growth-require-action-220749950.html",
           "publisher": "Simply Wall St.",
@@ -53,12 +57,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/3-best-stocks-buy-184901921.html",
           "publisher": "Motley Fool",
           "published": "2026-12-25T18:49:01Z"
-        },
-        {
-          "title": "Michael Burry is buying a chip supplier to Google",
-          "url": "https://finance.yahoo.com/technology/articles/michael-burry-buying-chip-supplier-184700647.html",
-          "publisher": "TheStreet",
-          "published": "2026-12-25T18:47:00Z"
         }
       ]
     },
@@ -71,22 +69,22 @@
       "market_cap": 1805463037967.6145,
       "headlines": [
         {
-          "title": "3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report",
-          "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-watch-200945838.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-25T20:09:45Z"
-        },
-        {
-          "title": "Opinion: AI\u2019s Capex Boom Will Probably \u201cCrest\u201d by End of 2027, per Gary Gensler. That\u2019s a Warning for Nvidia Holders",
-          "url": "https://finance.yahoo.com/technology/ai/articles/opinion-ai-capex-boom-probably-175556107.html",
-          "publisher": "TIKR",
-          "published": "2026-12-25T17:55:56Z"
-        },
-        {
           "title": "\u2018We\u2019re Essentially Going to Be Renting the Product,\u2019 Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here\u2019s What It Means for a 65-Year-Old With $150,000 in NVDA",
           "url": "https://finance.yahoo.com/markets/stocks/articles/essentially-going-renting-product-says-160512366.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-25T16:05:12Z"
+        },
+        {
+          "title": "Taiwan Semiconductor (TSM) Stock Makes a Statistical Case for a Comeback",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-tsm-stock-makes-131502678.html",
+          "publisher": "Barchart",
+          "published": "2026-12-25T13:15:02Z"
+        },
+        {
+          "title": "5 Best Long-Term Stocks To Buy According to English Capital Management",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-long-term-stocks-034302708.html",
+          "publisher": "Insider Monkey",
+          "published": "2026-12-25T03:43:02Z"
         }
       ]
     },
@@ -199,6 +197,34 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/sam-altman-wants-federal-agency-152352387.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-24T15:23:52Z"
+        }
+      ]
+    },
+    {
+      "symbol": "QCOM",
+      "name": "Qualcomm",
+      "price": 164.86,
+      "previous_close": 164.19,
+      "change_pct": 0.41,
+      "market_cap": 176400200653.07617,
+      "headlines": [
+        {
+          "title": "Qualcomm or ABM Industries: I Can Only Pick One Dividend Stock for the Next 10 Years. Here\u2019s Mine",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-abm-industries-only-pick-183700775.html",
+          "publisher": "TIKR",
+          "published": "2026-12-25T18:37:00Z"
+        },
+        {
+          "title": "Can Arm Holdings' Royalty Growth Usher in a New Era of Expansion?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-royalty-growth-usher-175700422.html",
+          "publisher": "Zacks",
+          "published": "2026-12-24T17:57:00Z"
+        },
+        {
+          "title": "How Investors Are Reacting To Qualcomm Stock After New AI Chip Export Limits",
+          "url": "https://finance.yahoo.com/technology/ai/articles/investors-reacting-qualcomm-stock-ai-170839801.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-24T17:08:39Z"
         }
       ]
     },
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 49912.95,
-      "change_pct": 1.47
+      "price": 49832.82,
+      "change_pct": 1.31
     },
     {
       "label": "Gold",

@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-25T14:17:30+00:00",
-  "as_of_local": "2026-12-25 14:17:30 UTC",
+  "as_of_utc": "2026-12-25T14:22:37+00:00",
+  "as_of_local": "2026-12-25 14:22:37 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AVGO"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -29,34 +31,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/robinhoods-retail-investors-picked-favorite-134101182.html",
           "publisher": "Motley Fool",
           "published": "2026-12-25T13:41:01Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AVGO",
-      "name": "Broadcom",
-      "price": 398.38,
-      "previous_close": 399.65,
-      "change_pct": -0.32,
-      "market_cap": 1905840502948.3994,
-      "headlines": [
-        {
-          "title": "The Brutal Choice Between Intel and Broadcom: Burn $20B in Concrete or Print $45.3B in Cash",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/brutal-choice-between-intel-broadcom-134931559.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-25T13:49:31Z"
-        },
-        {
-          "title": "Marvell Still Down 38% Over 3 Months Despite Recent Rebound: KeyBanc Analyst Expects 120% Gains Within 12 Months",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-still-down-38-over-123730390.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-25T12:37:30Z"
-        },
-        {
-          "title": "Opinion: OpenAI May \u201cHave to Accept the Valuation of $700 Billion\u201d Instead of $1.25 Trillion. Microsoft\u2019s Stake Shrinks With It",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-openai-may-accept-valuation-121828035.html",
-          "publisher": "TIKR",
-          "published": "2026-12-25T12:18:28Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 49779.17,
-      "change_pct": 1.2
+      "price": 49612.33,
+      "change_pct": 0.86
     },
     {
       "label": "Gold",

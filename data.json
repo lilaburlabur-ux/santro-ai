@@ -1,11 +1,37 @@
 {
-  "as_of_utc": "2026-12-25T11:45:04+00:00",
-  "as_of_local": "2026-12-25 11:45:04 UTC",
+  "as_of_utc": "2026-12-25T11:50:05+00:00",
+  "as_of_local": "2026-12-25 11:50:05 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "NVDA"
-  ],
+  "errors": [],
   "stocks": [
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "price": 141.83,
+      "previous_close": 140.81,
+      "change_pct": 0.72,
+      "market_cap": 3403920043945.3125,
+      "headlines": [
+        {
+          "title": "Is Nvidia Stock a Buy Right Now?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-buy-now-112003582.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-25T11:20:03Z"
+        },
+        {
+          "title": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/10-000-savings-account-earned-111101145.html",
+          "publisher": "International Business Times",
+          "published": "2026-12-25T11:11:01Z"
+        },
+        {
+          "title": "4 Stocks With Over 50% Upside to Buy Before 2027, According to Wall Street",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/4-stocks-over-50-upside-103201582.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-25T10:32:01Z"
+        }
+      ]
+    },
     {
       "symbol": "AVGO",
       "name": "Broadcom",
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 50292.18,
-      "change_pct": 2.25
+      "price": 50257.52,
+      "change_pct": 2.18
     },
     {
       "label": "Gold",

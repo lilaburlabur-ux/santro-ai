@@ -36,10 +36,10 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 
 | Headline | Source | Date |
 |---|---|---|
-| 3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report | Simply Wall St. | 2026-12-25 |
-| Opinion: AI’s Capex Boom Will Probably “Crest” by End of 2027, per Gary Gensler. That’s a Warning for Nvidia Holders | TIKR | 2026-12-25 |
 | ‘We’re Essentially Going to Be Renting the Product,’ Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here’s What It Means for a 65-Year-Old With $150,000 in NVDA | 24/7 Wall St. | 2026-12-25 |
 | Taiwan Semiconductor (TSM) Stock Makes a Statistical Case for a Comeback | Barchart | 2026-12-25 |
+| 5 Best Long-Term Stocks To Buy According to English Capital Management | Insider Monkey | 2026-12-25 |
+| 5 Stocks That Will Make You Rich Over the Next 5 Years | Insider Monkey | 2026-12-25 |
 
 ## 3. Technical Analysis
 | Technical item | Read |

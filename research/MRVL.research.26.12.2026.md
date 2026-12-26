@@ -18,7 +18,7 @@ Signed file: `MRVL.research.26.12.2026`
 | Technical momentum | High | 1Y +83.49%; price -18.38% vs SMA200. |
 | Fresh setup quality | Poor / broken | -49.22% from 52w high — base needs to rebuild. |
 | Fundamental quality | Mixed | Profit margin 13.59%, revenue growth 52.10%. |
-| Value attractiveness | Reasonable | Forward P/E 18.53, EV/Sales 13.52. |
+| Value attractiveness | Reasonable | Forward P/E 18.56, EV/Sales 13.52. |
 | Risk level | High | Beta 2.40, ATR 7.2% of price, short float 4.79%. |
 
 **Bottom line:** High technical momentum, mixed fundamentals, value: reasonable, risk: high.
@@ -68,7 +68,7 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 | Revenue (ttm) | $10.53B | Revenue growth 52.10% y/y |
 | Profitability | Gross 52.53%, operating 18.00%, net 13.59% | ROA 4.73%, ROE 8.64% |
 | Balance sheet | Cash $3.92B, debt $5.30B | Current ratio 3.02, debt/equity 27.78 |
-| Valuation | P/E 100.38, forward P/E 18.53, P/S 13.72, P/B 7.40 | EV/Sales 13.52, EV/EBITDA 45.16 |
+| Valuation | P/E 100.38, forward P/E 18.56, P/S 13.72, P/B 7.40 | EV/Sales 13.52, EV/EBITDA 45.16 |
 | Growth expectations | Earnings growth -65.90%, EPS q/q -63.50% | Analyst mean target $254.86 (38 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -122,7 +122,7 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 | 52W high | $316.28 | Revenue growth y/y | 52.10% |
 | 52W low | $73.66 | Inst. ownership | 80.78% |
 | P/E (ttm) | 100.38 | Insider ownership | 0.50% |
-| Forward P/E | 18.53 | Short float | 4.79% |
+| Forward P/E | 18.56 | Short float | 4.79% |
 | PEG (trailing) | — | Avg volume | 26,618,433 |
 | P/S | 13.72 | Employees | 7,480 |
 | P/B | 7.40 | Analyst rec (1=buy..5=sell) | 1.4 |
@@ -130,14 +130,14 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
 |---|---|---|---|
-| 2026-12-02 | main | Jefferies | Buy → Buy |
-| 2026-12-02 | main | Raymond James | Strong Buy → Strong Buy |
-| 2026-12-02 | main | Morgan Stanley | Equal-Weight → Equal-Weight |
-| 2026-12-02 | main | Stifel | Buy → Buy |
-| 2026-12-02 | main | Piper Sandler | Overweight → Overweight |
-| 2026-12-02 | main | UBS | Buy → Buy |
-| 2026-12-02 | main | Wells Fargo | Overweight → Overweight |
-| 2026-12-02 | reit | RBC Capital | Outperform → Outperform |
+| 2026-11-09 | main | B. Riley Securities | Buy → Buy |
+| 2026-11-03 | main | B. Riley Securities | Buy → Buy |
+| 2026-11-03 | main | Wells Fargo | Overweight → Overweight |
+| 2026-11-03 | down | TD Cowen | Buy → Hold |
+| 2026-11-03 | main | RBC Capital | Outperform → Outperform |
+| 2026-11-03 | main | Susquehanna | Positive → Positive |
+| 2026-11-03 | main | Rosenblatt | Buy → Buy |
+| 2026-11-03 | main | Cantor Fitzgerald | Neutral → Neutral |
 
 ## 9. Conclusion
 MRVL: High momentum / mixed fundamentals / reasonable value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.

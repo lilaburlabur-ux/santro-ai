@@ -18,7 +18,7 @@ Signed file: `NXPI.research.26.12.2026`
 | Technical momentum | Moderate | 1Y +20.42%; price +6.89% vs SMA200. |
 | Fresh setup quality | Moderate / wait | -18.62% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Strong | Profit margin 23.39%, revenue growth 19.30%. |
-| Value attractiveness | Reasonable | Forward P/E 14.57, EV/Sales 5.42. |
+| Value attractiveness | Reasonable | Forward P/E 14.58, EV/Sales 5.42. |
 | Risk level | Elevated | Beta 1.84, ATR 4.6% of price, short float 3.20%. |
 
 **Bottom line:** Moderate technical momentum, strong fundamentals, value: reasonable, risk: elevated.
@@ -68,7 +68,7 @@ NXP Semiconductors N.V. provides semiconductor products in the United States, Ge
 | Revenue (ttm) | $13.80B | Revenue growth 19.30% y/y |
 | Profitability | Gross 56.46%, operating 33.84%, net 23.39% | ROA 10.82%, ROE 28.67% |
 | Balance sheet | Cash $3.94B, debt $10.98B | Current ratio 2.12, debt/equity 88.07 |
-| Valuation | P/E 21.05, forward P/E 14.57, P/S 4.89, P/B 5.58 | EV/Sales 5.42, EV/EBITDA 13.89 |
+| Valuation | P/E 20.95, forward P/E 14.58, P/S 4.89, P/B 5.58 | EV/Sales 5.42, EV/EBITDA 13.89 |
 | Growth expectations | Earnings growth 40.30%, EPS q/q 40.10% | Analyst mean target $301.21 (29 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -120,8 +120,8 @@ NXP Semiconductors N.V. provides semiconductor products in the United States, Ge
 | SMA200 dist | +6.89% | Revenue (ttm) | $13.80B |
 | 52W high | $328.75 | Revenue growth y/y | 19.30% |
 | 52W low | $185.18 | Inst. ownership | 101.14% |
-| P/E (ttm) | 21.05 | Insider ownership | 0.39% |
-| Forward P/E | 14.57 | Short float | 3.20% |
+| P/E (ttm) | 20.95 | Insider ownership | 0.39% |
+| Forward P/E | 14.58 | Short float | 3.20% |
 | PEG (trailing) | — | Avg volume | 4,712,442 |
 | P/S | 4.89 | Employees | 32,169 |
 | P/B | 5.58 | Analyst rec (1=buy..5=sell) | 1.9 |
@@ -129,14 +129,14 @@ NXP Semiconductors N.V. provides semiconductor products in the United States, Ge
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
 |---|---|---|---|
-| 2026-12-03 | down | Goldman Sachs | Buy → Neutral |
-| 2026-11-19 | init | StoneX | — → Buy |
 | 2026-10-28 | main | Jefferies | Buy → Buy |
 | 2026-10-28 | main | Citigroup | Neutral → Neutral |
 | 2026-10-28 | main | Truist Securities | Buy → Buy |
 | 2026-10-28 | main | TD Cowen | Buy → Buy |
 | 2026-10-28 | main | Stifel | Hold → Hold |
 | 2026-10-28 | main | Wells Fargo | Equal-Weight → Equal-Weight |
+| 2026-10-28 | main | Evercore ISI Group | Outperform → Outperform |
+| 2026-10-28 | main | Keybanc | Overweight → Overweight |
 
 ## 9. Conclusion
 NXPI: Moderate momentum / strong fundamentals / reasonable value / elevated risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.

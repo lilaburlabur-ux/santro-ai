@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-26T11:31:28+00:00",
-  "as_of_local": "2026-12-26 11:31:28 UTC",
+  "as_of_utc": "2026-12-26T11:46:41+00:00",
+  "as_of_local": "2026-12-26 11:46:41 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AVGO"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -21,16 +19,44 @@
           "published": "2026-12-26T10:48:01Z"
         },
         {
+          "title": "Opinion: Top Five Hyperscalers Spend \u201cOver $1 Trillion\u201d Next Year, per Jim Lebenthal. That Floor Should Steady Nvidia Holders",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-top-five-hyperscalers-spend-104022963.html",
+          "publisher": "TIKR",
+          "published": "2026-12-26T10:40:22Z"
+        },
+        {
           "title": "Nvidia Stock: Wall Street Analysts Are Cutting Price Targets. Time to Sell?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-wall-street-analysts-103201245.html",
           "publisher": "Motley Fool",
           "published": "2026-12-26T10:32:01Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "price": 398.38,
+      "previous_close": 399.65,
+      "change_pct": -0.32,
+      "market_cap": 1905840502948.3994,
+      "headlines": [
+        {
+          "title": "Michael Burry Warns Netflix Could Make A 'Big Dumb Deal' After Warner Bros Discovery Setback \u2014 Turns Bullish On Broadcom",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-warns-netflix-could-071953599.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-26T07:19:53Z"
         },
         {
-          "title": "Walmart Is a Top-10 Holding in Vanguard's Value ETF. Is the Stock Still a Value?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-top-10-holding-vanguards-102502023.html",
+          "title": "Opinion: Chip Stocks Are \u201cWay Oversold\u201d Against the AI Build-Out, per Dan Ives. Time to Buy Nvidia?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-chip-stocks-way-oversold-060000660.html",
+          "publisher": "TIKR",
+          "published": "2026-12-26T06:00:00Z"
+        },
+        {
+          "title": "2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/2027-banner-broadcom-time-buy-042002228.html",
           "publisher": "Motley Fool",
-          "published": "2026-12-26T10:25:02Z"
+          "published": "2026-12-26T04:20:02Z"
         }
       ]
     },
@@ -43,22 +69,22 @@
       "market_cap": 1805463037967.6145,
       "headlines": [
         {
-          "title": "3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report",
-          "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-watch-200945838.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-25T20:09:45Z"
-        },
-        {
-          "title": "Opinion: AI\u2019s Capex Boom Will Probably \u201cCrest\u201d by End of 2027, per Gary Gensler. That\u2019s a Warning for Nvidia Holders",
-          "url": "https://finance.yahoo.com/technology/ai/articles/opinion-ai-capex-boom-probably-175556107.html",
-          "publisher": "TIKR",
-          "published": "2026-12-25T17:55:56Z"
-        },
-        {
           "title": "\u2018We\u2019re Essentially Going to Be Renting the Product,\u2019 Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here\u2019s What It Means for a 65-Year-Old With $150,000 in NVDA",
           "url": "https://finance.yahoo.com/markets/stocks/articles/essentially-going-renting-product-says-160512366.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-25T16:05:12Z"
+        },
+        {
+          "title": "Taiwan Semiconductor (TSM) Stock Makes a Statistical Case for a Comeback",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-tsm-stock-makes-131502678.html",
+          "publisher": "Barchart",
+          "published": "2026-12-25T13:15:02Z"
+        },
+        {
+          "title": "5 Best Long-Term Stocks To Buy According to English Capital Management",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-long-term-stocks-034302708.html",
+          "publisher": "Insider Monkey",
+          "published": "2026-12-25T03:43:02Z"
         }
       ]
     },
@@ -428,8 +454,8 @@
           "name": "Seagate Technology Holdings",
           "short": "Seagate",
           "weight_pct": 4.09,
-          "change_pct": -0.84,
-          "price": 601.03,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -518,8 +544,8 @@
         "name": "Seagate Technology Holdings",
         "short": "Seagate",
         "weight_pct": 4.09,
-        "change_pct": -0.84,
-        "price": 601.03,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 49233.27,
-      "change_pct": -1.25
+      "price": 49240.43,
+      "change_pct": -1.23
     },
     {
       "label": "Gold",

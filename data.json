@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-26T13:42:51+00:00",
-  "as_of_local": "2026-12-26 13:42:51 UTC",
+  "as_of_utc": "2026-12-26T13:57:48+00:00",
+  "as_of_local": "2026-12-26 13:57:48 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -13,6 +13,12 @@
       "market_cap": 3403920043945.3125,
       "headlines": [
         {
+          "title": "Michael Dell Wins CEO of the Year. The Last Winner\u2019s Stock Fell 47%",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/michael-dell-wins-ceo-last-133256813.html",
+          "publisher": "BeInCrypto",
+          "published": "2026-12-26T13:32:56Z"
+        },
+        {
           "title": "Waiting for a Recession in 2027 to Buy Stocks? That\u2019s Riskier Than It Sounds.",
           "url": "https://finance.yahoo.com/markets/stocks/articles/waiting-recession-2027-buy-stocks-132002874.html",
           "publisher": "Motley Fool",
@@ -23,12 +29,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-down-24-rest-p-131828712.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-26T13:18:28Z"
-        },
-        {
-          "title": "Opinion: Semis Are \u201cthe Area That Could See More Buybacks\u201d This Year. Nvidia and Broadcom Holders Should Collect",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-semis-area-could-see-125057590.html",
-          "publisher": "TIKR",
-          "published": "2026-12-26T12:50:57Z"
         }
       ]
     },
@@ -418,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 0.08,
-          "price": 1178000.0,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "KRW"
         },
         {
@@ -508,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 0.08,
-        "price": 1178000.0,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "KRW"
       },
       {
@@ -585,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 49294.61,
-      "change_pct": -1.13
+      "price": 49367.73,
+      "change_pct": -0.98
     },
     {
       "label": "Gold",

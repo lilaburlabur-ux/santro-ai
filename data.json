@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-26T19:15:53+00:00",
-  "as_of_local": "2026-12-26 19:15:53 UTC",
+  "as_of_utc": "2026-12-26T19:31:02+00:00",
+  "as_of_local": "2026-12-26 19:31:02 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "LSCC"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -15,6 +13,12 @@
       "market_cap": 3403920043945.3125,
       "headlines": [
         {
+          "title": "Growth Stocks vs. Value Stocks: Which Should You Buy in 2027?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/growth-stocks-vs-value-stocks-192002290.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-26T19:20:02Z"
+        },
+        {
           "title": "The Stock Market Just Flashed a Signal Seen Only 4 Times Since 1929. Here's What Investors Should Know.",
           "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-just-flashed-signal-182003018.html",
           "publisher": "Motley Fool",
@@ -23,12 +27,6 @@
         {
           "title": "Broadcom's Dividend Keeps Growing. Is It the Best AI Income Stock?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/broadcoms-dividend-keeps-growing-best-175002837.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-26T17:50:02Z"
-        },
-        {
-          "title": "Donald Trump Is About to Face a Divided Washington. Here's What History Says Could Happen to the S&P 500 in 2027.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/donald-trump-face-divided-washington-175002356.html",
           "publisher": "Motley Fool",
           "published": "2026-12-26T17:50:02Z"
         }
@@ -283,6 +281,34 @@
           "url": "https://finance.yahoo.com/technology/articles/3-semiconductor-stocks-retail-investors-191057940.html",
           "publisher": "Simply Wall St.",
           "published": "2026-12-23T19:10:57Z"
+        }
+      ]
+    },
+    {
+      "symbol": "LSCC",
+      "name": "Lattice Semiconductor",
+      "price": 185.4,
+      "previous_close": 183.9,
+      "change_pct": 0.82,
+      "market_cap": 26368642243.323273,
+      "headlines": [
+        {
+          "title": "An Elite Semiconductor Stock Worth Considering",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/elite-semiconductor-stock-worth-considering-173416843.html",
+          "publisher": "FX Empire",
+          "published": "2026-12-24T17:34:16Z"
+        },
+        {
+          "title": "Zacks Investment Ideas feature highlights: Lattice",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-052700155.html",
+          "publisher": "Zacks",
+          "published": "2026-12-24T05:27:00Z"
+        },
+        {
+          "title": "Lattice Semiconductor Is \u201cGuiding to 60% Growth\u201d With Backlog Into 2028, per Josh Brown. Time to Buy?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-guiding-60-growth-025242492.html",
+          "publisher": "TIKR",
+          "published": "2026-12-24T02:52:42Z"
         }
       ]
     },
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 49456.25,
-      "change_pct": -0.8
+      "price": 49446.07,
+      "change_pct": -0.82
     },
     {
       "label": "Gold",

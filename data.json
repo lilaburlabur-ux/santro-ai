@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-26T11:26:19+00:00",
-  "as_of_local": "2026-12-26 11:26:19 UTC",
+  "as_of_utc": "2026-12-26T11:31:28+00:00",
+  "as_of_local": "2026-12-26 11:31:28 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AVGO"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -29,34 +31,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-top-10-holding-vanguards-102502023.html",
           "publisher": "Motley Fool",
           "published": "2026-12-26T10:25:02Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AVGO",
-      "name": "Broadcom",
-      "price": 398.38,
-      "previous_close": 399.65,
-      "change_pct": -0.32,
-      "market_cap": 1905840502948.3994,
-      "headlines": [
-        {
-          "title": "Michael Burry Warns Netflix Could Make A 'Big Dumb Deal' After Warner Bros Discovery Setback \u2014 Turns Bullish On Broadcom",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-warns-netflix-could-071953599.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-26T07:19:53Z"
-        },
-        {
-          "title": "Opinion: Chip Stocks Are \u201cWay Oversold\u201d Against the AI Build-Out, per Dan Ives. Time to Buy Nvidia?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-chip-stocks-way-oversold-060000660.html",
-          "publisher": "TIKR",
-          "published": "2026-12-26T06:00:00Z"
-        },
-        {
-          "title": "2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/2027-banner-broadcom-time-buy-042002228.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-26T04:20:02Z"
         }
       ]
     },
@@ -579,9 +553,14 @@
   },
   "tape": [
     {
+      "label": "SPX",
+      "price": 7430.93,
+      "change_pct": 0.71
+    },
+    {
       "label": "BTC",
-      "price": 49261.8,
-      "change_pct": -1.19
+      "price": 49233.27,
+      "change_pct": -1.25
     },
     {
       "label": "Gold",

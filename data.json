@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-26T10:35:49+00:00",
-  "as_of_local": "2026-12-26 10:35:49 UTC",
+  "as_of_utc": "2026-12-26T10:41:05+00:00",
+  "as_of_local": "2026-12-26 10:41:05 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "MU"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -15,6 +13,12 @@
       "market_cap": 3403920043945.3125,
       "headlines": [
         {
+          "title": "Nvidia Stock: Wall Street Analysts Are Cutting Price Targets. Time to Sell?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-wall-street-analysts-103201245.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-26T10:32:01Z"
+        },
+        {
           "title": "Walmart Is a Top-10 Holding in Vanguard's Value ETF. Is the Stock Still a Value?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-top-10-holding-vanguards-102502023.html",
           "publisher": "Motley Fool",
@@ -23,12 +27,6 @@
         {
           "title": "Wall Street's 2027 Wish List: 3 Healthcare Stocks Worth Unwrapping Now",
           "url": "https://finance.yahoo.com/healthcare/articles/wall-streets-2027-wish-list-102201519.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-26T10:22:01Z"
-        },
-        {
-          "title": "Should You Forget Nvidia and Buy This Other AI Semiconductor Stock Instead?",
-          "url": "https://finance.yahoo.com/technology/ai/articles/forget-nvidia-buy-other-ai-102201150.html",
           "publisher": "Motley Fool",
           "published": "2026-12-26T10:22:01Z"
         }
@@ -87,6 +85,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-long-term-stocks-034302708.html",
           "publisher": "Insider Monkey",
           "published": "2026-12-25T03:43:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "price": 760.19,
+      "previous_close": 771.03,
+      "change_pct": -1.41,
+      "market_cap": 859512684984.8284,
+      "headlines": [
+        {
+          "title": "Micron's Stock Fell After Earnings. Here's Why It Could Be a Buying Opportunity.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/microns-stock-fell-earnings-heres-082002261.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-26T08:20:02Z"
+        },
+        {
+          "title": "South Korea's chipmakers turn their Big Tech customers into lenders - IntelliNews Lambda",
+          "url": "https://finance.yahoo.com/technology/articles/south-koreas-chipmakers-turn-big-065119870.html",
+          "publisher": "IntelliNews",
+          "published": "2026-12-26T06:51:19Z"
+        },
+        {
+          "title": "Chips Are \u201cForecast to Have Somewhere Around 80% Growth\u201d Next Year, Says CIO. Micron Can\u2019t Be the One That Misses",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/chips-forecast-somewhere-around-80-060611292.html",
+          "publisher": "TIKR",
+          "published": "2026-12-26T06:06:11Z"
         }
       ]
     },
@@ -383,8 +409,8 @@
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": -1.41,
+          "price": 760.19,
           "currency": "USD"
         },
         {
@@ -437,8 +463,8 @@
           "name": "Western Digital",
           "short": "Western",
           "weight_pct": 3.67,
-          "change_pct": -0.79,
-          "price": 359.77,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -473,8 +499,8 @@
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": -1.41,
+        "price": 760.19,
         "currency": "USD"
       },
       {
@@ -527,8 +553,8 @@
         "name": "Western Digital",
         "short": "Western",
         "weight_pct": 3.67,
-        "change_pct": -0.79,
-        "price": 359.77,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 49018.67,
-      "change_pct": -1.68
+      "price": 49002.07,
+      "change_pct": -1.71
     },
     {
       "label": "Gold",

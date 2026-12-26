@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-26T21:08:46+00:00",
-  "as_of_local": "2026-12-26 21:08:46 UTC",
+  "as_of_utc": "2026-12-26T21:23:48+00:00",
+  "as_of_local": "2026-12-26 21:23:48 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -13,6 +13,12 @@
       "market_cap": 3403920043945.3125,
       "headlines": [
         {
+          "title": "If I Were in My 50s, These 3 Dividend Kings Would Be the Core of My Portfolio",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/were-50s-3-dividend-kings-210502886.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-26T21:05:02Z"
+        },
+        {
           "title": "Michael Burry Sold His Nvidia Stake Within a Week, and He\u2019s Building a New Position in This AI Chip Stock Instead",
           "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-sold-nvidia-stake-205002164.html",
           "publisher": "Motley Fool",
@@ -23,12 +29,6 @@
           "url": "https://finance.yahoo.com/technology/articles/taiwan-semiconductor-tsmc-makes-chips-203502458.html",
           "publisher": "Motley Fool",
           "published": "2026-12-26T20:35:02Z"
-        },
-        {
-          "title": "SpaceX Is Worth $2 Trillion but Isn't in the S&P 500. Here's What It Needs to Get In.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-worth-2-trillion-isnt-200502866.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-26T20:05:02Z"
         }
       ]
     },
@@ -582,6 +582,11 @@
       "label": "SPX",
       "price": 7430.93,
       "change_pct": 0.71
+    },
+    {
+      "label": "BTC",
+      "price": 49225.74,
+      "change_pct": -1.26
     },
     {
       "label": "Gold",

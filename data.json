@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-26T00:20:33+00:00",
-  "as_of_local": "2026-12-26 00:20:33 UTC",
+  "as_of_utc": "2026-12-26T00:35:36+00:00",
+  "as_of_local": "2026-12-26 00:35:36 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "MRVL"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -19,16 +21,16 @@
           "published": "2026-12-25T14:00:00Z"
         },
         {
+          "title": "Could Investing $300 a Month in SpaceX Help You Retire a Millionaire?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/could-investing-300-month-spacex-002002295.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-26T00:20:02Z"
+        },
+        {
           "title": "Here's What $10,000 in NextEra Energy Would Pay You in Dividends in 2027",
           "url": "https://finance.yahoo.com/energy/articles/heres-10-000-nextera-energy-225001407.html",
           "publisher": "Motley Fool",
           "published": "2026-12-25T22:50:01Z"
-        },
-        {
-          "title": "Prediction: This Will Be the Top-Performing \"Magnificent Seven\" Stock in 2027 (Hint: It's Not Nvidia)",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-top-performing-magnificent-seven-222501989.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-25T22:25:01Z"
         }
       ]
     },
@@ -225,34 +227,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/investors-reacting-qualcomm-stock-ai-170839801.html",
           "publisher": "Simply Wall St.",
           "published": "2026-12-24T17:08:39Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MRVL",
-      "name": "Marvell Technology",
-      "price": 160.61,
-      "previous_close": 164.58,
-      "change_pct": -2.41,
-      "market_cap": 144434771504.6823,
-      "headlines": [
-        {
-          "title": "The AI Memory Bottleneck Could Create a Bigger Opportunity for Rambus",
-          "url": "https://finance.yahoo.com/technology/ai/articles/ai-memory-bottleneck-could-create-163331007.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-25T16:33:31Z"
-        },
-        {
-          "title": "Marvell Is Up 89% in 2026 Yet Half Off Its High. Jim Cramer Says \u201cBuy Half a Position Right Here\u201d",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-89-2026-yet-half-140654096.html",
-          "publisher": "TIKR",
-          "published": "2026-12-25T14:06:54Z"
-        },
-        {
-          "title": "Marvell Still Down 38% Over 3 Months Despite Recent Rebound: KeyBanc Analyst Expects 120% Gains Within 12 Months",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-still-down-38-over-123730390.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-25T12:37:30Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 49791.05,
-      "change_pct": 1.23
+      "price": 49912.11,
+      "change_pct": 1.47
     },
     {
       "label": "Gold",

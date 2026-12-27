@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-27T07:29:45+00:00",
-  "as_of_local": "2026-12-27 07:29:45 UTC",
+  "as_of_utc": "2026-12-27T07:44:37+00:00",
+  "as_of_local": "2026-12-27 07:44:37 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -13,6 +13,12 @@
       "market_cap": 3403920043945.3125,
       "headlines": [
         {
+          "title": "The Last Time Nvidia Was This Far Below Its High, It Took 6 Months to Recover. Here's What That Could Mean for 2027.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/last-time-nvidia-far-below-072901205.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-27T07:29:01Z"
+        },
+        {
           "title": "The $120.5 Billion Deal Linking SpaceX and Anthropic, and What It Could Mean for Both Stocks by Year-End 2027",
           "url": "https://finance.yahoo.com/technology/ai/articles/120-5-billion-deal-linking-064002721.html",
           "publisher": "Motley Fool",
@@ -23,12 +29,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/nvidias-highest-lowest-2027-price-052002259.html",
           "publisher": "Motley Fool",
           "published": "2026-12-27T05:20:02Z"
-        },
-        {
-          "title": "Trump Defends Backing Jensen Huang: \u201cI Don\u2019t Want to Preside Over a Depression.\u201d Is Nvidia Too Big to Fail?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/trump-defends-backing-jensen-huang-045340820.html",
-          "publisher": "TIKR",
-          "published": "2026-12-27T04:53:40Z"
         }
       ]
     },
@@ -579,9 +579,14 @@
   },
   "tape": [
     {
+      "label": "SPX",
+      "price": 7430.93,
+      "change_pct": 0.71
+    },
+    {
       "label": "BTC",
-      "price": 49488.82,
-      "change_pct": 0.39
+      "price": 49593.03,
+      "change_pct": 0.6
     },
     {
       "label": "Gold",

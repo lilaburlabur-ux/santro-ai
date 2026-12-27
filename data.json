@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-27T15:55:34+00:00",
-  "as_of_local": "2026-12-27 15:55:34 UTC",
+  "as_of_utc": "2026-12-27T16:10:28+00:00",
+  "as_of_local": "2026-12-27 16:10:28 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AVGO"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -13,14 +15,14 @@
       "market_cap": 3403920043945.3125,
       "headlines": [
         {
-          "title": "Warren Buffett Sold Airline Stocks in 2020. Berkshire Now Owns More Than 10% of One of Them, and It Could Keep Buying in 2027.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-sold-airline-stocks-153502325.html",
+          "title": "Hormel Just Raised Its Dividend for the 61st Straight Year. Is the Stock a Buy?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/hormel-just-raised-dividend-61st-153502237.html",
           "publisher": "Motley Fool",
           "published": "2026-12-27T15:35:02Z"
         },
         {
-          "title": "Hormel Just Raised Its Dividend for the 61st Straight Year. Is the Stock a Buy?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/hormel-just-raised-dividend-61st-153502237.html",
+          "title": "Warren Buffett Sold Airline Stocks in 2020. Berkshire Now Owns More Than 10% of One of Them, and It Could Keep Buying in 2027.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-sold-airline-stocks-153502325.html",
           "publisher": "Motley Fool",
           "published": "2026-12-27T15:35:02Z"
         },
@@ -29,34 +31,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/amd-fell-6-2-week-152009002.html",
           "publisher": "TIKR",
           "published": "2026-12-27T15:20:09Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AVGO",
-      "name": "Broadcom",
-      "price": 398.38,
-      "previous_close": 399.65,
-      "change_pct": -0.32,
-      "market_cap": 1905840502948.3994,
-      "headlines": [
-        {
-          "title": "Broadcom Stock and 2 AI Chip Picks Riding The Next Hardware Buildout",
-          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-stock-2-ai-chip-150837510.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-27T15:08:37Z"
-        },
-        {
-          "title": "Burry Just Bought Broadcom, Calling It a \u201cNatural Winner.\u201d Its $43 Billion Backstop Is the Catch",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/burry-just-bought-broadcom-calling-150648972.html",
-          "publisher": "TIKR",
-          "published": "2026-12-27T15:06:48Z"
-        },
-        {
-          "title": "Alphabet Burned $9.1 Billion in Q3. February\u2019s Report Has to Show What the 2027 Bill Buys",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-burned-9-1-billion-145009229.html",
-          "publisher": "TIKR",
-          "published": "2026-12-27T14:50:09Z"
         }
       ]
     },
@@ -81,10 +55,10 @@
           "published": "2026-12-26T15:20:22Z"
         },
         {
-          "title": "3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report",
-          "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-watch-200945838.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-25T20:09:45Z"
+          "title": "\u2018We\u2019re Essentially Going to Be Renting the Product,\u2019 Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here\u2019s What It Means for a 65-Year-Old With $150,000 in NVDA",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/essentially-going-renting-product-says-160512366.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-25T16:05:12Z"
         }
       ]
     },
@@ -97,6 +71,12 @@
       "market_cap": 859512684984.8284,
       "headlines": [
         {
+          "title": "Energy Stocks Are Up 43% And Still The Cheapest",
+          "url": "https://finance.yahoo.com/energy/articles/energy-stocks-43-still-cheapest-155507870.html",
+          "publisher": "Trefis",
+          "published": "2026-12-27T15:55:07Z"
+        },
+        {
           "title": "Warning for Micron: \u201cValue Guys Start Pitching Memory Names\u201d at the Tail End of the Cycle, per Porter Collins",
           "url": "https://finance.yahoo.com/markets/stocks/articles/warning-micron-value-guys-start-152033936.html",
           "publisher": "TIKR",
@@ -107,12 +87,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/best-performing-ai-stocks-2026-152002318.html",
           "publisher": "Motley Fool",
           "published": "2026-12-27T15:20:02Z"
-        },
-        {
-          "title": "The stock market's biggest 2027 trap could be hiding behind the S&P 500 rally",
-          "url": "https://finance.yahoo.com/markets/article/the-stock-markets-biggest-2027-trap-could-be-hiding-behind-the-sp-500-rally-120000644.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-27T12:00:00Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 49896.93,
-      "change_pct": 1.22
+      "price": 49948.46,
+      "change_pct": 1.32
     },
     {
       "label": "Gold",

@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-27T06:03:38+00:00",
-  "as_of_local": "2026-12-27 06:03:38 UTC",
+  "as_of_utc": "2026-12-27T06:08:48+00:00",
+  "as_of_local": "2026-12-27 06:08:48 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AVAV"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -315,6 +313,34 @@
       ]
     },
     {
+      "symbol": "AVAV",
+      "name": "AeroVironment",
+      "price": 135.39,
+      "previous_close": 137.47,
+      "change_pct": -1.51,
+      "market_cap": 6880206882.693344,
+      "headlines": [
+        {
+          "title": "What AeroVironment (AVAV) Holders Got Wrong Before The Slide",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/aerovironment-avav-holders-got-wrong-050856132.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-26T05:08:56Z"
+        },
+        {
+          "title": "Ondas Soars 10% as Drone Stocks Rally and It Confirms Up to $500 Million Army Contract",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ondas-soars-10-drone-stocks-214042172.html",
+          "publisher": "TIKR",
+          "published": "2026-12-24T21:40:42Z"
+        },
+        {
+          "title": "\u2018We Continue to Invest in New Counter-Drone Technologies,\u2019 Says Ondas CEO Eric Brock. ONDS Just Rose 7% on an Army Deal Worth Up to $500 Million",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/continue-invest-counter-drone-technologies-165318946.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-24T16:53:18Z"
+        }
+      ]
+    },
+    {
       "symbol": "SYNA",
       "name": "Synaptics",
       "price": 117.28,
@@ -559,7 +585,7 @@
     },
     {
       "label": "BTC",
-      "price": 49229.6,
+      "price": 49228.37,
       "change_pct": -1.26
     },
     {

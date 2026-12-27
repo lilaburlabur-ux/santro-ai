@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-27T05:48:37+00:00",
-  "as_of_local": "2026-12-27 05:48:37 UTC",
+  "as_of_utc": "2026-12-27T06:03:38+00:00",
+  "as_of_local": "2026-12-27 06:03:38 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AVAV"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -153,12 +155,6 @@
       "market_cap": 303327048377.9907,
       "headlines": [
         {
-          "title": "Trump's government portfolio set to end 2026 with stakes in 41 companies after 30 additions this year",
-          "url": "https://finance.yahoo.com/markets/article/trumps-government-portfolio-set-to-end-2026-with-stakes-in-41-companies-after-30-additions-this-year-140000876.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-26T14:00:00Z"
-        },
-        {
           "title": "3 Export Stocks With Limited China Exposure as Recession Fears Rise",
           "url": "https://finance.yahoo.com/markets/stocks/articles/3-export-stocks-limited-china-040925553.html",
           "publisher": "Simply Wall St.",
@@ -169,6 +165,12 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-why-fresh-development-180559703.html",
           "publisher": "Simply Wall St.",
           "published": "2026-12-26T18:05:59Z"
+        },
+        {
+          "title": "Intel (INTC) Stock Gets Fair Value Trim As Analysts Debate Data Center Strength",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-stock-gets-fair-170757526.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-26T17:07:57Z"
         }
       ]
     },
@@ -309,34 +311,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-guiding-60-growth-025242492.html",
           "publisher": "TIKR",
           "published": "2026-12-24T02:52:42Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AVAV",
-      "name": "AeroVironment",
-      "price": 135.39,
-      "previous_close": 137.47,
-      "change_pct": -1.51,
-      "market_cap": 6880206882.693344,
-      "headlines": [
-        {
-          "title": "What AeroVironment (AVAV) Holders Got Wrong Before The Slide",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/aerovironment-avav-holders-got-wrong-050856132.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-26T05:08:56Z"
-        },
-        {
-          "title": "Ondas Soars 10% as Drone Stocks Rally and It Confirms Up to $500 Million Army Contract",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ondas-soars-10-drone-stocks-214042172.html",
-          "publisher": "TIKR",
-          "published": "2026-12-24T21:40:42Z"
-        },
-        {
-          "title": "\u2018We Continue to Invest in New Counter-Drone Technologies,\u2019 Says Ondas CEO Eric Brock. ONDS Just Rose 7% on an Army Deal Worth Up to $500 Million",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/continue-invest-counter-drone-technologies-165318946.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-24T16:53:18Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 49232.62,
-      "change_pct": -1.25
+      "price": 49229.6,
+      "change_pct": -1.26
     },
     {
       "label": "Gold",

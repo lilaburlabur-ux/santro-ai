@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-27T01:29:05+00:00",
-  "as_of_local": "2026-12-27 01:29:05 UTC",
+  "as_of_utc": "2026-12-27T01:44:14+00:00",
+  "as_of_local": "2026-12-27 01:44:14 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "MU"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -85,34 +87,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-watch-200945838.html",
           "publisher": "Simply Wall St.",
           "published": "2026-12-25T20:09:45Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "price": 760.19,
-      "previous_close": 771.03,
-      "change_pct": -1.41,
-      "market_cap": 859512684984.8284,
-      "headlines": [
-        {
-          "title": "\u201cThe Company Is Paying You to Wait\u201d: Micron\u2019s Buyback Lets Holders Sit Through the Cycle Debate",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/company-paying-wait-micron-buyback-235856320.html",
-          "publisher": "TIKR",
-          "published": "2026-12-26T23:58:56Z"
-        },
-        {
-          "title": "Micron Stock Is Up More Than 160% in 2026. Should You Wait Until January to Sell?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-more-160-2026-214701833.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-26T21:47:01Z"
-        },
-        {
-          "title": "Micron Has Rallied in 2026. Here\u2019s How High MU Stock Can Go in 2027.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-rallied-2026-high-mu-183003771.html",
-          "publisher": "Barchart",
-          "published": "2026-12-26T18:30:03Z"
         }
       ]
     },
@@ -409,8 +383,8 @@
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": -1.41,
-          "price": 760.19,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -499,8 +473,8 @@
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": -1.41,
-        "price": 760.19,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -585,7 +559,7 @@
     },
     {
       "label": "BTC",
-      "price": 49263.27,
+      "price": 49261.29,
       "change_pct": -1.19
     },
     {

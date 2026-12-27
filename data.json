@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-27T16:32:27+00:00",
-  "as_of_local": "2026-12-27 16:32:27 UTC",
+  "as_of_utc": "2026-12-27T16:40:45+00:00",
+  "as_of_local": "2026-12-27 16:40:45 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "ARM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -81,10 +83,10 @@
           "published": "2026-12-26T15:20:22Z"
         },
         {
-          "title": "3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report",
-          "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-watch-200945838.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-25T20:09:45Z"
+          "title": "\u2018We\u2019re Essentially Going to Be Renting the Product,\u2019 Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here\u2019s What It Means for a 65-Year-Old With $150,000 in NVDA",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/essentially-going-renting-product-says-160512366.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-25T16:05:12Z"
         }
       ]
     },
@@ -97,6 +99,12 @@
       "market_cap": 859512684984.8284,
       "headlines": [
         {
+          "title": "Micron Is Down More Than 30% From Its Peak. Is It Time to Buy the Stock?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-down-more-30-peak-162501945.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-27T16:25:01Z"
+        },
+        {
           "title": "Energy Stocks Are Up 43% And Still The Cheapest",
           "url": "https://finance.yahoo.com/energy/articles/energy-stocks-43-still-cheapest-155507870.html",
           "publisher": "Trefis",
@@ -107,12 +115,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/warning-micron-value-guys-start-152033936.html",
           "publisher": "TIKR",
           "published": "2026-12-27T15:20:33Z"
-        },
-        {
-          "title": "The Best-Performing AI Stocks of 2026 Were Memory Stocks. Are They Buys for 2027?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/best-performing-ai-stocks-2026-152002318.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-27T15:20:02Z"
         }
       ]
     },
@@ -173,34 +175,6 @@
       ]
     },
     {
-      "symbol": "ARM",
-      "name": "Arm Holdings",
-      "price": 184.79,
-      "previous_close": 187.6,
-      "change_pct": -1.5,
-      "market_cap": 197725292816.1621,
-      "headlines": [
-        {
-          "title": "Linked to Nvidia\u2019s Top Job, Arm\u2019s CEO Is Now Up for a $273 Million Package",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/linked-nvidia-top-job-arm-155738652.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-26T15:57:38Z"
-        },
-        {
-          "title": "3 Semiconductor Stocks to Watch as US China Chip Export Rules Tighten",
-          "url": "https://finance.yahoo.com/technology/articles/3-semiconductor-stocks-watch-us-190855073.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-25T19:08:55Z"
-        },
-        {
-          "title": "Can Arm Holdings' Royalty Growth Usher in a New Era of Expansion?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-royalty-growth-usher-175700422.html",
-          "publisher": "Zacks",
-          "published": "2026-12-24T17:57:00Z"
-        }
-      ]
-    },
-    {
       "symbol": "QCOM",
       "name": "Qualcomm",
       "price": 164.86,
@@ -237,6 +211,12 @@
       "market_cap": 144434771504.6823,
       "headlines": [
         {
+          "title": "Jensen Huang: Nvidia Is Going to Be a \u201cFrontier AI Model Company.\u201d Its Reported Biggest Customer, SpaceX, Becomes a Rival",
+          "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-nvidia-going-frontier-155126937.html",
+          "publisher": "TIKR",
+          "published": "2026-12-27T15:51:26Z"
+        },
+        {
           "title": "\u201cAnother 100x\u201d in AI Compute Over 4 to 5 Years, Says AMD CEO Lisa Su. Time to Buy AMD?",
           "url": "https://finance.yahoo.com/technology/ai/articles/another-100x-ai-compute-over-091025111.html",
           "publisher": "TIKR",
@@ -247,12 +227,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-technology-stock-soared-80-142601814.html",
           "publisher": "Motley Fool",
           "published": "2026-12-26T14:26:01Z"
-        },
-        {
-          "title": "Should You Forget Nvidia and Buy This Other AI Semiconductor Stock Instead?",
-          "url": "https://finance.yahoo.com/technology/ai/articles/forget-nvidia-buy-other-ai-102201150.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-26T10:22:01Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 49871.59,
-      "change_pct": 1.16
+      "price": 49820.84,
+      "change_pct": 1.06
     },
     {
       "label": "Gold",

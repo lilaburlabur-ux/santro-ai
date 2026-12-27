@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-27T09:29:01+00:00",
-  "as_of_local": "2026-12-27 09:29:01 UTC",
+  "as_of_utc": "2026-12-27T09:31:00+00:00",
+  "as_of_local": "2026-12-27 09:31:00 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "SYNA"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -12,6 +14,12 @@
       "change_pct": 0.72,
       "market_cap": 3403920043945.3125,
       "headlines": [
+        {
+          "title": "Nvidia Stock Has a History of Big January Price Swings. Here's What to Expect for 2027.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-history-big-january-092602060.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-27T09:26:02Z"
+        },
         {
           "title": "Nvidia Stock Is Closing Out a Losing Year. Here's Where I Think It Will Be in 3 Years.",
           "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-closing-losing-heres-085702063.html",
@@ -23,12 +31,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/ultimate-dividend-growth-stock-investors-085702379.html",
           "publisher": "Motley Fool",
           "published": "2026-12-27T08:57:02Z"
-        },
-        {
-          "title": "The Last Time Nvidia Was This Far Below Its High, It Took 6 Months to Recover. Here's What That Could Mean for 2027.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/last-time-nvidia-far-below-072901205.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-27T07:29:01Z"
         }
       ]
     },
@@ -81,10 +83,10 @@
           "published": "2026-12-26T15:20:22Z"
         },
         {
-          "title": "3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report",
-          "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-watch-200945838.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-25T20:09:45Z"
+          "title": "\u2018We\u2019re Essentially Going to Be Renting the Product,\u2019 Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here\u2019s What It Means for a 65-Year-Old With $150,000 in NVDA",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/essentially-going-renting-product-says-160512366.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-25T16:05:12Z"
         }
       ]
     },
@@ -341,34 +343,6 @@
       ]
     },
     {
-      "symbol": "SYNA",
-      "name": "Synaptics",
-      "price": 117.28,
-      "previous_close": 117.35,
-      "change_pct": -0.06,
-      "market_cap": 4659360307.983276,
-      "headlines": [
-        {
-          "title": "onsemi Declines 46% in 6 Months: Buy, Sell or Hold the Stock?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/onsemi-declines-46-6-months-155700409.html",
-          "publisher": "Zacks",
-          "published": "2026-12-22T15:57:00Z"
-        },
-        {
-          "title": "ON Semiconductor Could Be Positioned for a Bigger Recovery Than Investors Expect",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/semiconductor-could-positioned-bigger-recovery-140431642.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-22T14:04:31Z"
-        },
-        {
-          "title": "onsemi Sees AI Data Center Revenue Doubling in 2027 as Industrial Demand Improves",
-          "url": "https://finance.yahoo.com/technology/ai/articles/onsemi-sees-ai-data-center-131314669.html",
-          "publisher": "MarketBeat",
-          "published": "2026-12-09T13:13:14Z"
-        }
-      ]
-    },
-    {
       "symbol": "CEVA",
       "name": "CEVA",
       "price": 25.35,
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 49802.58,
-      "change_pct": 1.02
+      "price": 49753.93,
+      "change_pct": 0.93
     },
     {
       "label": "Gold",

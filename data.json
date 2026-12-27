@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-27T12:48:33+00:00",
-  "as_of_local": "2026-12-27 12:48:33 UTC",
+  "as_of_utc": "2026-12-27T13:03:54+00:00",
+  "as_of_local": "2026-12-27 13:03:54 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -41,6 +41,12 @@
       "market_cap": 1905840502948.3994,
       "headlines": [
         {
+          "title": "Barclays Sees Anthropic\u2019s Growth Slowing. That\u2019s Bad News for Broadcom, Which Backstops Its Racks",
+          "url": "https://finance.yahoo.com/technology/ai/articles/barclays-sees-anthropic-growth-slowing-122019610.html",
+          "publisher": "TIKR",
+          "published": "2026-12-27T12:20:19Z"
+        },
+        {
           "title": "Barclays Sees Anthropic\u2019s Quarterly Growth Slowing to About 14%: \u201cWe See 4Q as the Trough.\u201d Time to Buy?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/barclays-sees-anthropic-quarterly-growth-111204869.html",
           "publisher": "TIKR",
@@ -51,12 +57,6 @@
           "url": "https://finance.yahoo.com/technology/articles/taiwan-semiconductor-tsmc-makes-chips-203502458.html",
           "publisher": "Motley Fool",
           "published": "2026-12-26T20:35:02Z"
-        },
-        {
-          "title": "Broadcom's Dividend Keeps Growing. Is It the Best AI Income Stock?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/broadcoms-dividend-keeps-growing-best-175002837.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-26T17:50:02Z"
         }
       ]
     },
@@ -81,10 +81,10 @@
           "published": "2026-12-26T15:20:22Z"
         },
         {
-          "title": "\u2018We\u2019re Essentially Going to Be Renting the Product,\u2019 Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here\u2019s What It Means for a 65-Year-Old With $150,000 in NVDA",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/essentially-going-renting-product-says-160512366.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-25T16:05:12Z"
+          "title": "3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report",
+          "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-watch-200945838.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-25T20:09:45Z"
         }
       ]
     },
@@ -401,8 +401,8 @@
     {
       "symbol": "DRAM",
       "name": "Roundhill Memory ETF",
-      "price": null,
-      "change_pct": 0.0,
+      "price": 40.37,
+      "change_pct": -1.27,
       "holdings": [
         {
           "symbol": "MU",
@@ -491,8 +491,8 @@
   "etf": {
     "symbol": "DRAM",
     "name": "Roundhill Memory ETF",
-    "price": null,
-    "change_pct": 0.0,
+    "price": 40.37,
+    "change_pct": -1.27,
     "holdings": [
       {
         "symbol": "MU",
@@ -585,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 49812.86,
-      "change_pct": 1.05
+      "price": 49779.39,
+      "change_pct": 0.98
     },
     {
       "label": "Gold",

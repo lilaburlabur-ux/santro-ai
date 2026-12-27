@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-27T18:15:11+00:00",
-  "as_of_local": "2026-12-27 18:15:11 UTC",
+  "as_of_utc": "2026-12-27T18:30:22+00:00",
+  "as_of_local": "2026-12-27 18:30:22 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "LSCC"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -287,6 +285,34 @@
       ]
     },
     {
+      "symbol": "LSCC",
+      "name": "Lattice Semiconductor",
+      "price": 185.4,
+      "previous_close": 183.9,
+      "change_pct": 0.82,
+      "market_cap": 26368642243.323273,
+      "headlines": [
+        {
+          "title": "Is Lattice Semiconductor (LSCC) Expensive On AI Optimism And A 14% Overvalued View?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-lscc-expensive-ai-150732905.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-27T15:07:32Z"
+        },
+        {
+          "title": "Lattice Semiconductor (LSCC) Stock Looks Fully Priced As AI Security Hopes Build",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-lscc-stock-looks-120731192.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-27T12:07:31Z"
+        },
+        {
+          "title": "An Elite Semiconductor Stock Worth Considering",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/elite-semiconductor-stock-worth-considering-173416843.html",
+          "publisher": "FX Empire",
+          "published": "2026-12-24T17:34:16Z"
+        }
+      ]
+    },
+    {
       "symbol": "AVAV",
       "name": "AeroVironment",
       "price": 135.39,
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 50186.77,
-      "change_pct": 1.8
+      "price": 50150.86,
+      "change_pct": 1.73
     },
     {
       "label": "Gold",

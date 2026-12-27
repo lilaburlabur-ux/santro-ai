@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-27T12:13:09+00:00",
-  "as_of_local": "2026-12-27 12:13:09 UTC",
+  "as_of_utc": "2026-12-27T12:28:20+00:00",
+  "as_of_local": "2026-12-27 12:28:20 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -13,6 +13,12 @@
       "market_cap": 3403920043945.3125,
       "headlines": [
         {
+          "title": "SK Hynix (NasdaqGS:SKHY) Unveils $10 Billion AI And Semiconductor Fund",
+          "url": "https://finance.yahoo.com/technology/ai/articles/sk-hynix-nasdaqgs-skhy-unveils-120730896.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-27T12:07:30Z"
+        },
+        {
           "title": "Worried About a Recession? 2 Dividend Stocks Investors Can Count on No Matter What 2027 Brings",
           "url": "https://finance.yahoo.com/markets/stocks/articles/worried-recession-2-dividend-stocks-114002260.html",
           "publisher": "Motley Fool",
@@ -23,12 +29,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/buy-nvidia-stock-now-114002508.html",
           "publisher": "Motley Fool",
           "published": "2026-12-27T11:40:02Z"
-        },
-        {
-          "title": "Jim Chanos Asks Why Any \u201cAI Business Wholly-Dependent\u201d on Nvidia Should Trade Above It. That\u2019s Bad News for CoreWeave",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/jim-chanos-asks-why-ai-110745941.html",
-          "publisher": "TIKR",
-          "published": "2026-12-27T11:07:45Z"
         }
       ]
     },
@@ -81,10 +81,10 @@
           "published": "2026-12-26T15:20:22Z"
         },
         {
-          "title": "\u2018We\u2019re Essentially Going to Be Renting the Product,\u2019 Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here\u2019s What It Means for a 65-Year-Old With $150,000 in NVDA",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/essentially-going-renting-product-says-160512366.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-25T16:05:12Z"
+          "title": "3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report",
+          "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-watch-200945838.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-25T20:09:45Z"
         }
       ]
     },
@@ -293,6 +293,12 @@
       "market_cap": 26368642243.323273,
       "headlines": [
         {
+          "title": "Lattice Semiconductor (LSCC) Stock Looks Fully Priced As AI Security Hopes Build",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-lscc-stock-looks-120731192.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-27T12:07:31Z"
+        },
+        {
           "title": "An Elite Semiconductor Stock Worth Considering",
           "url": "https://finance.yahoo.com/markets/stocks/articles/elite-semiconductor-stock-worth-considering-173416843.html",
           "publisher": "FX Empire",
@@ -303,12 +309,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-052700155.html",
           "publisher": "Zacks",
           "published": "2026-12-24T05:27:00Z"
-        },
-        {
-          "title": "Lattice Semiconductor Is \u201cGuiding to 60% Growth\u201d With Backlog Into 2028, per Josh Brown. Time to Buy?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-guiding-60-growth-025242492.html",
-          "publisher": "TIKR",
-          "published": "2026-12-24T02:52:42Z"
         }
       ]
     },
@@ -427,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 1.6,
-          "price": 183700.0,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "KRW"
         },
         {
@@ -517,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 1.6,
-        "price": 183700.0,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "KRW"
       },
       {
@@ -585,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 49926.75,
-      "change_pct": 1.28
+      "price": 49712.93,
+      "change_pct": 0.84
     },
     {
       "label": "Gold",

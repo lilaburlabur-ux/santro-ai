@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-28T23:10:24+00:00",
-  "as_of_local": "2026-12-28 23:10:24 UTC",
+  "as_of_utc": "2026-12-28T23:15:26+00:00",
+  "as_of_local": "2026-12-28 23:15:26 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -47,16 +47,16 @@
           "published": "2026-12-28T15:21:01Z"
         },
         {
+          "title": "SITM Stock's Dip Pays Only If The Cash Follows",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/sitm-stocks-dip-pays-only-225317761.html",
+          "publisher": "Trefis",
+          "published": "2026-12-28T22:53:17Z"
+        },
+        {
           "title": "What Does Broadcom (AVGO) Joining AI Infrastructure Talks Mean As Debt Risk Rises?",
           "url": "https://finance.yahoo.com/technology/ai/articles/does-broadcom-avgo-joining-ai-200740597.html",
           "publisher": "Simply Wall St.",
           "published": "2026-12-28T20:07:40Z"
-        },
-        {
-          "title": "Warren Buffett Wanted a Moat. This $12 Billion ETF Owns Only Companies Morningstar Says Have One, and Has Averaged About 13.8% a Year Since 2012",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-wanted-moat-12-193326151.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-28T19:33:26Z"
         }
       ]
     },
@@ -418,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": -3.74,
+          "price": 1134000.0,
           "currency": "KRW"
         },
         {
@@ -508,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": -3.74,
+        "price": 1134000.0,
         "currency": "KRW"
       },
       {
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 48669.1,
-      "change_pct": -1.15
+      "price": 48658.0,
+      "change_pct": -1.18
     },
     {
       "label": "Gold",
-      "price": 3608.3,
-      "change_pct": -1.05
+      "price": 3606.4,
+      "change_pct": -1.11
     },
     {
       "label": "Nasdaq100",

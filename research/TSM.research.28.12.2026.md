@@ -36,10 +36,10 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 
 | Headline | Source | Date |
 |---|---|---|
+| Nvidia, TSMC flat as Taiwan 'just became a riskier bet' for the AI boom | Yahoo Finance Video | 2026-12-28 |
 | Chip stocks fall as Trump lets AI chip export limits on China become law | Yahoo Finance | 2026-12-28 |
 | TSMC Needs About NT$546 Billion in December Sales to Reach Its Forecast Midpoint | GuruFocus.com | 2026-12-28 |
 | Cathie Wood Just Bought Another $9 Million of This Red-Hot Chip Stock | GuruFocus.com | 2026-12-28 |
-| 3 Utility Dividend Stocks to Buy in January Including One Yielding Nearly 6% | 24/7 Wall St. | 2026-12-28 |
 
 ## 3. Technical Analysis
 | Technical item | Read |

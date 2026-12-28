@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-28T00:18:42+00:00",
-  "as_of_local": "2026-12-28 00:18:42 UTC",
+  "as_of_utc": "2026-12-28T00:23:42+00:00",
+  "as_of_local": "2026-12-28 00:23:42 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "SYNA"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -341,34 +343,6 @@
       ]
     },
     {
-      "symbol": "SYNA",
-      "name": "Synaptics",
-      "price": 117.28,
-      "previous_close": 117.35,
-      "change_pct": -0.06,
-      "market_cap": 4659360307.983276,
-      "headlines": [
-        {
-          "title": "onsemi Declines 46% in 6 Months: Buy, Sell or Hold the Stock?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/onsemi-declines-46-6-months-155700409.html",
-          "publisher": "Zacks",
-          "published": "2026-12-22T15:57:00Z"
-        },
-        {
-          "title": "ON Semiconductor Could Be Positioned for a Bigger Recovery Than Investors Expect",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/semiconductor-could-positioned-bigger-recovery-140431642.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-22T14:04:31Z"
-        },
-        {
-          "title": "onsemi Sees AI Data Center Revenue Doubling in 2027 as Industrial Demand Improves",
-          "url": "https://finance.yahoo.com/technology/ai/articles/onsemi-sees-ai-data-center-131314669.html",
-          "publisher": "MarketBeat",
-          "published": "2026-12-09T13:13:14Z"
-        }
-      ]
-    },
-    {
       "symbol": "CEVA",
       "name": "CEVA",
       "price": 25.35,
@@ -418,8 +392,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 0.08,
-          "price": 1178000.0,
+          "change_pct": -1.7,
+          "price": 1158000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +401,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 1.6,
-          "price": 183700.0,
+          "change_pct": -1.85,
+          "price": 180300.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +410,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -1.29,
-          "price": 8733.0,
+          "change_pct": -0.51,
+          "price": 8802.0,
           "currency": "JPY"
         },
         {
@@ -508,8 +482,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 0.08,
-        "price": 1178000.0,
+        "change_pct": -1.7,
+        "price": 1158000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +491,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 1.6,
-        "price": 183700.0,
+        "change_pct": -1.85,
+        "price": 180300.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +500,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -1.29,
-        "price": 8733.0,
+        "change_pct": -0.51,
+        "price": 8802.0,
         "currency": "JPY"
       },
       {
@@ -585,12 +559,12 @@
     },
     {
       "label": "BTC",
-      "price": 49155.9,
-      "change_pct": -0.29
+      "price": 49169.49,
+      "change_pct": -0.26
     },
     {
       "label": "Gold",
-      "price": 3633.4,
+      "price": 3633.5,
       "change_pct": -0.36
     },
     {

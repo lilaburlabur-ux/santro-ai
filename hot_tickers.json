@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-28T17:32:48+00:00",
+  "as_of": "2026-12-28T17:48:09+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -13,7 +13,7 @@
    "company": "Cerebras Systems Inc",
    "move_pct": -7.71,
    "price": 121.18,
-   "volume": 3983022,
+   "volume": 4093589,
    "volume_vs_avg": "~0.3x",
    "heat_score": 44,
    "direction": "down",
@@ -22,22 +22,6 @@
    "source_url": "https://finance.yahoo.com/markets/stocks/articles/cerebras-sinks-9-openai-reported-154041051.html",
    "published": "2026-12-28T15:40:41+00:00",
    "sector": "AI Chips & Compute"
-  },
-  {
-   "rank": 2,
-   "ticker": "SNAP",
-   "company": "Snap Inc",
-   "move_pct": -5.98,
-   "price": 5.5,
-   "volume": 12759289,
-   "volume_vs_avg": "~0.4x",
-   "heat_score": 38,
-   "direction": "down",
-   "why": "SNAP near-term technical setup: cautiously bullish",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/snap-near-term-technical-setup-133308369.html",
-   "published": "2026-12-28T13:33:08+00:00",
-   "sector": "AI Platforms, Internet & AdTech"
   }
  ]
 }

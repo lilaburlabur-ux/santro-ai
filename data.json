@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-28T08:24:28+00:00",
-  "as_of_local": "2026-12-28 08:24:28 UTC",
+  "as_of_utc": "2026-12-28T08:29:29+00:00",
+  "as_of_local": "2026-12-28 08:29:29 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "TSM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -12,6 +14,12 @@
       "change_pct": 0.72,
       "market_cap": 3403920043945.3125,
       "headlines": [
+        {
+          "title": "3 AI Software Stocks Investors Are Watching As Chip Controls Reshape Demand",
+          "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-software-stocks-investors-080550790.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-28T08:05:50Z"
+        },
         {
           "title": "Not Micron. Not AMD. The Hottest Stock in the S&P 500 Is a COVID-19 Darling Now Up Roughly 750% This Year",
           "url": "https://finance.yahoo.com/healthcare/articles/not-micron-not-amd-hottest-074802729.html",
@@ -23,12 +31,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-stock-headed-losing-history-072901957.html",
           "publisher": "Motley Fool",
           "published": "2026-12-28T07:29:01Z"
-        },
-        {
-          "title": "Asian stocks sink as Trump to allow US chip bill to become law",
-          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-sink-trump-allow-024553679.html",
-          "publisher": "AFP",
-          "published": "2026-12-28T07:23:22Z"
         }
       ]
     },
@@ -57,34 +59,6 @@
           "url": "https://finance.yahoo.com/markets/options/articles/ai-debt-insurance-surges-record-170000759.html",
           "publisher": "Financial Times",
           "published": "2026-12-27T17:00:00Z"
-        }
-      ]
-    },
-    {
-      "symbol": "TSM",
-      "name": "Taiwan Semiconductor (TSMC)",
-      "price": 348.11,
-      "previous_close": 349.85,
-      "change_pct": -0.5,
-      "market_cap": 1805463037967.6145,
-      "headlines": [
-        {
-          "title": "Taiwan Semiconductor Stock Has Done the Same Thing Every January Since 2021. History Says What to Expect in 2027.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-stock-done-same-235402729.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-27T23:54:02Z"
-        },
-        {
-          "title": "Trump won't sign chip export control bill, saying it 'does serious damage' to US-China relations",
-          "url": "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-27T22:15:12Z"
-        },
-        {
-          "title": "How a Chinese Attack on Taiwan Could Hit US Stocks as White House Sounds Alarm",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/chinese-attack-taiwan-could-hit-214500826.html",
-          "publisher": "BeInCrypto",
-          "published": "2026-12-27T21:45:00Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 47995.57,
-      "change_pct": -2.52
+      "price": 47939.65,
+      "change_pct": -2.63
     },
     {
       "label": "Gold",
-      "price": 3612.4,
-      "change_pct": -0.94
+      "price": 3613.5,
+      "change_pct": -0.91
     },
     {
       "label": "Nasdaq100",

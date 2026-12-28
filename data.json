@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-28T11:15:43+00:00",
-  "as_of_local": "2026-12-28 11:15:43 UTC",
+  "as_of_utc": "2026-12-28T11:21:12+00:00",
+  "as_of_local": "2026-12-28 11:21:12 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "ARM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -97,6 +99,12 @@
       "market_cap": 859512684984.8284,
       "headlines": [
         {
+          "title": "Counterpoint\u2019s 2027 HBM Forecast Moves 9 Points From SK Hynix to Samsung. Micron\u2019s Slice Comes Through Untouched",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/counterpoint-2027-hbm-forecast-moves-104632419.html",
+          "publisher": "TIKR",
+          "published": "2026-12-28T10:46:32Z"
+        },
+        {
           "title": "Not Micron. Not AMD. The Hottest Stock in the S&P 500 Is a COVID-19 Darling Now Up Roughly 750% This Year",
           "url": "https://finance.yahoo.com/healthcare/articles/not-micron-not-amd-hottest-074802729.html",
           "publisher": "Motley Fool",
@@ -107,12 +115,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/usar-mp-uuuu-stocks-jump-050227086.html",
           "publisher": "Stocktwits",
           "published": "2026-12-28T05:02:27Z"
-        },
-        {
-          "title": "SKHY Stock In Focus: South Korean Giant Starts Mass Production Of New Memory Chip Ahead Of Schedule",
-          "url": "https://finance.yahoo.com/technology/articles/skhy-stock-focus-south-korean-020509004.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-28T02:05:09Z"
         }
       ]
     },
@@ -125,6 +127,12 @@
       "market_cap": 796252057272.0186,
       "headlines": [
         {
+          "title": "Counterpoint\u2019s 2027 HBM Forecast Moves 9 Points From SK Hynix to Samsung. Micron\u2019s Slice Comes Through Untouched",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/counterpoint-2027-hbm-forecast-moves-104632419.html",
+          "publisher": "TIKR",
+          "published": "2026-12-28T10:46:32Z"
+        },
+        {
           "title": "Trump Lets the Chip Bill Pass, Warns China Will \u201cGreatly Accelerate Their Chipmaking.\u201d Nvidia\u2019s China Sales Aren\u2019t Coming Back",
           "url": "https://finance.yahoo.com/technology/articles/trump-lets-chip-bill-pass-103316355.html",
           "publisher": "TIKR",
@@ -135,12 +143,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/amd-vs-sk-hynix-one-094301769.html",
           "publisher": "Motley Fool",
           "published": "2026-12-28T09:43:01Z"
-        },
-        {
-          "title": "Not Micron. Not AMD. The Hottest Stock in the S&P 500 Is a COVID-19 Darling Now Up Roughly 750% This Year",
-          "url": "https://finance.yahoo.com/healthcare/articles/not-micron-not-amd-hottest-074802729.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-28T07:48:02Z"
         }
       ]
     },
@@ -169,34 +171,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/spcx-googl-amzn-meta-intc-021345081.html",
           "publisher": "Stocktwits",
           "published": "2026-12-28T02:13:45Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ARM",
-      "name": "Arm Holdings",
-      "price": 184.79,
-      "previous_close": 187.6,
-      "change_pct": -1.5,
-      "market_cap": 197725292816.1621,
-      "headlines": [
-        {
-          "title": "Linked to Nvidia\u2019s Top Job, Arm\u2019s CEO Is Now Up for a $273 Million Package",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/linked-nvidia-top-job-arm-155738652.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-26T15:57:38Z"
-        },
-        {
-          "title": "3 Semiconductor Stocks to Watch as US China Chip Export Rules Tighten",
-          "url": "https://finance.yahoo.com/technology/articles/3-semiconductor-stocks-watch-us-190855073.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-25T19:08:55Z"
-        },
-        {
-          "title": "Can Arm Holdings' Royalty Growth Usher in a New Era of Expansion?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-royalty-growth-usher-175700422.html",
-          "publisher": "Zacks",
-          "published": "2026-12-24T17:57:00Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 48291.7,
-      "change_pct": -1.92
+      "price": 48319.51,
+      "change_pct": -1.86
     },
     {
       "label": "Gold",
-      "price": 3613.4,
-      "change_pct": -0.91
+      "price": 3612.3,
+      "change_pct": -0.94
     },
     {
       "label": "Nasdaq100",

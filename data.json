@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-28T09:34:04+00:00",
-  "as_of_local": "2026-12-28 09:34:04 UTC",
+  "as_of_utc": "2026-12-28T09:39:27+00:00",
+  "as_of_local": "2026-12-28 09:39:27 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -13,6 +13,12 @@
       "market_cap": 3403920043945.3125,
       "headlines": [
         {
+          "title": "Dollar strengthens amid fragile sentiment,\u00a0yen on intervention watch",
+          "url": "https://finance.yahoo.com/markets/currencies/articles/risk-sensitive-currencies-slide-chip-053234787.html",
+          "publisher": "Reuters",
+          "published": "2026-12-28T09:32:24Z"
+        },
+        {
           "title": "Should You Buy Bitcoin While It's Under $50,000?",
           "url": "https://finance.yahoo.com/markets/crypto/articles/buy-bitcoin-while-under-50-091501995.html",
           "publisher": "Motley Fool",
@@ -23,12 +29,6 @@
           "url": "https://finance.yahoo.com/healthcare/articles/prediction-healthcare-stock-could-double-091501859.html",
           "publisher": "Motley Fool",
           "published": "2026-12-28T09:15:01Z"
-        },
-        {
-          "title": "Broadcom Stock Is Headed for Another Winning Fourth Quarter. History Says What Tends to Happen After New Year's.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-stock-headed-another-winning-090101024.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-28T09:01:01Z"
         }
       ]
     },
@@ -463,8 +463,8 @@
           "name": "Western Digital",
           "short": "Western",
           "weight_pct": 3.67,
-          "change_pct": -0.79,
-          "price": 359.77,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -553,8 +553,8 @@
         "name": "Western Digital",
         "short": "Western",
         "weight_pct": 3.67,
-        "change_pct": -0.79,
-        "price": 359.77,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 48322.24,
-      "change_pct": -1.86
+      "price": 48298.4,
+      "change_pct": -1.91
     },
     {
       "label": "Gold",
-      "price": 3616.7,
-      "change_pct": -0.82
+      "price": 3617.0,
+      "change_pct": -0.81
     },
     {
       "label": "Nasdaq100",

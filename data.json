@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-28T08:58:28+00:00",
-  "as_of_local": "2026-12-28 08:58:28 UTC",
+  "as_of_utc": "2026-12-28T09:03:35+00:00",
+  "as_of_local": "2026-12-28 09:03:35 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "ARM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -169,34 +171,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/spcx-googl-amzn-meta-intc-021345081.html",
           "publisher": "Stocktwits",
           "published": "2026-12-28T02:13:45Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ARM",
-      "name": "Arm Holdings",
-      "price": 184.79,
-      "previous_close": 187.6,
-      "change_pct": -1.5,
-      "market_cap": 197725292816.1621,
-      "headlines": [
-        {
-          "title": "Linked to Nvidia\u2019s Top Job, Arm\u2019s CEO Is Now Up for a $273 Million Package",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/linked-nvidia-top-job-arm-155738652.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-26T15:57:38Z"
-        },
-        {
-          "title": "3 Semiconductor Stocks to Watch as US China Chip Export Rules Tighten",
-          "url": "https://finance.yahoo.com/technology/articles/3-semiconductor-stocks-watch-us-190855073.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-25T19:08:55Z"
-        },
-        {
-          "title": "Can Arm Holdings' Royalty Growth Usher in a New Era of Expansion?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-royalty-growth-usher-175700422.html",
-          "publisher": "Zacks",
-          "published": "2026-12-24T17:57:00Z"
         }
       ]
     },
@@ -585,12 +559,12 @@
     },
     {
       "label": "BTC",
-      "price": 48156.44,
-      "change_pct": -2.19
+      "price": 48200.78,
+      "change_pct": -2.1
     },
     {
       "label": "Gold",
-      "price": 3616.2,
+      "price": 3616.1,
       "change_pct": -0.84
     },
     {

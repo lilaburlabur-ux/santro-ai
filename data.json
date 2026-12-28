@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-28T02:40:47+00:00",
-  "as_of_local": "2026-12-28 02:40:47 UTC",
+  "as_of_utc": "2026-12-28T02:55:45+00:00",
+  "as_of_local": "2026-12-28 02:55:45 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AMD"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -14,6 +12,12 @@
       "change_pct": 0.72,
       "market_cap": 3403920043945.3125,
       "headlines": [
+        {
+          "title": "Asian stocks sink as Trump to allow US chip bill to become law",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-sink-trump-allow-024553679.html",
+          "publisher": "AFP",
+          "published": "2026-12-28T02:45:53Z"
+        },
         {
           "title": "Not IonQ. Not Rigetti. This Is the Quantum Stock I'd Buy for 2027 and Beyond.",
           "url": "https://finance.yahoo.com/markets/stocks/articles/not-ionq-not-rigetti-quantum-022002643.html",
@@ -25,12 +29,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/trump-says-china-chip-bill-015220510.html",
           "publisher": "Stocktwits",
           "published": "2026-12-28T01:52:20Z"
-        },
-        {
-          "title": "3 Chip Stocks Tied To Non China AI Demand After New US Export Curbs",
-          "url": "https://finance.yahoo.com/technology/ai/articles/3-chip-stocks-tied-non-010526936.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-28T01:05:26Z"
         }
       ]
     },
@@ -115,6 +113,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/where-micron-stock-5-years-182302795.html",
           "publisher": "Motley Fool",
           "published": "2026-12-27T18:23:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AMD",
+      "name": "AMD",
+      "price": 481.1,
+      "previous_close": 487.62,
+      "change_pct": -1.34,
+      "market_cap": 796252057272.0186,
+      "headlines": [
+        {
+          "title": "Trump Says China Chip Bill Is \u2018Bad And Dangerous\u2019 But Will Let It Pass \u2013 NVDA, AMD, INTC Stocks Slip, While USAR, UUUU, MP Shares Gain",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/trump-says-china-chip-bill-015220510.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-28T01:52:20Z"
+        },
+        {
+          "title": "5 Stocks Jim Cramer Prefers Over Their Rivals",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-jim-cramer-prefers-191245305.html",
+          "publisher": "Insider Monkey",
+          "published": "2026-12-27T19:12:45Z"
+        },
+        {
+          "title": "Bernstein Sees Server CPUs Hitting $223 Billion by 2030, 3.5x 2026. That\u2019s Great News for AMD and Arm",
+          "url": "https://finance.yahoo.com/technology/articles/bernstein-sees-server-cpus-hitting-190149418.html",
+          "publisher": "TIKR",
+          "published": "2026-12-27T19:01:49Z"
         }
       ]
     },
@@ -392,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": -3.06,
-          "price": 1142000.0,
+          "change_pct": -2.29,
+          "price": 1151000.0,
           "currency": "KRW"
         },
         {
@@ -401,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": -1.91,
-          "price": 180200.0,
+          "change_pct": -1.58,
+          "price": 180800.0,
           "currency": "KRW"
         },
         {
@@ -410,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -2.01,
-          "price": 8669.0,
+          "change_pct": -2.29,
+          "price": 8644.0,
           "currency": "JPY"
         },
         {
@@ -446,8 +472,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": -1.48,
-          "price": 266.0,
+          "change_pct": 0.19,
+          "price": 270.5,
           "currency": "TWD"
         },
         {
@@ -455,8 +481,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": -1.22,
-          "price": 96.9,
+          "change_pct": -0.1,
+          "price": 98.0,
           "currency": "TWD"
         }
       ]
@@ -482,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": -3.06,
-        "price": 1142000.0,
+        "change_pct": -2.29,
+        "price": 1151000.0,
         "currency": "KRW"
       },
       {
@@ -491,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": -1.91,
-        "price": 180200.0,
+        "change_pct": -1.58,
+        "price": 180800.0,
         "currency": "KRW"
       },
       {
@@ -500,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -2.01,
-        "price": 8669.0,
+        "change_pct": -2.29,
+        "price": 8644.0,
         "currency": "JPY"
       },
       {
@@ -536,8 +562,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": -1.48,
-        "price": 266.0,
+        "change_pct": 0.19,
+        "price": 270.5,
         "currency": "TWD"
       },
       {
@@ -545,8 +571,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": -1.22,
-        "price": 96.9,
+        "change_pct": -0.1,
+        "price": 98.0,
         "currency": "TWD"
       }
     ]
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 48664.14,
-      "change_pct": -1.29
+      "price": 48506.56,
+      "change_pct": -1.6
     },
     {
       "label": "Gold",
-      "price": 3620.6,
-      "change_pct": -0.72
+      "price": 3614.5,
+      "change_pct": -0.88
     },
     {
       "label": "Nasdaq100",

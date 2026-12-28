@@ -1,27 +1,10 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-28T13:54:03+00:00",
+  "as_of": "2026-12-28T14:09:15+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
  },
- "hot_tickers": [
-  {
-   "rank": 1,
-   "ticker": "SMCI",
-   "company": "Super Micro Computer Inc",
-   "move_pct": -5.35,
-   "price": 26.2,
-   "volume": 14677700,
-   "volume_vs_avg": "~0.4x",
-   "heat_score": 36,
-   "direction": "down",
-   "why": "US Strike On Cuba Weighs On Stocks \u2014 NVDA, SMCI, MSFT, SKHY In Focus",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/us-strike-cuba-weighs-stocks-111929441.html",
-   "published": "2026-12-28T11:19:29+00:00",
-   "sector": "Chip Equipment & AI Hardware"
-  }
- ]
+ "hot_tickers": []
 }

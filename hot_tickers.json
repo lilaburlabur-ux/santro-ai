@@ -1,27 +1,10 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-28T19:29:36+00:00",
+  "as_of": "2026-12-28T19:44:51+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
  },
- "hot_tickers": [
-  {
-   "rank": 1,
-   "ticker": "CBRS",
-   "company": "Cerebras Systems Inc",
-   "move_pct": -6.8,
-   "price": 122.38,
-   "volume": 4590549,
-   "volume_vs_avg": "~0.4x",
-   "heat_score": 41,
-   "direction": "down",
-   "why": "Cerebras Sinks 9% as OpenAI\u2019s Reported $13.5 Billion Cash Burn and Chip Export Bill Hit AI Stocks",
-   "catalyst_type": "regulatory",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/cerebras-sinks-9-openai-reported-154041051.html",
-   "published": "2026-12-28T15:40:41+00:00",
-   "sector": "AI Chips & Compute"
-  }
- ]
+ "hot_tickers": []
 }

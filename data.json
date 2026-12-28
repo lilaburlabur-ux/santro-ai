@@ -1,9 +1,9 @@
 {
-  "as_of_utc": "2026-12-28T08:29:29+00:00",
-  "as_of_local": "2026-12-28 08:29:29 UTC",
+  "as_of_utc": "2026-12-28T08:34:46+00:00",
+  "as_of_local": "2026-12-28 08:34:46 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [
-    "TSM"
+    "AVAV"
   ],
   "stocks": [
     {
@@ -15,22 +15,22 @@
       "market_cap": 3403920043945.3125,
       "headlines": [
         {
+          "title": "Stocks hit as US chip bill to become law, Trump announces Cuba strikes",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-sink-trump-allow-024553679.html",
+          "publisher": "AFP",
+          "published": "2026-12-28T08:25:41Z"
+        },
+        {
+          "title": "Apple Beats Nvidia In AI\u2019s Biggest Year \u2014 Dan Niles Says AI Stocks Could Hit A \u2018Rough\u2019 Patch In Q1 2027 Before The Rebound",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/apple-beats-nvidia-ai-biggest-081142439.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-28T08:11:42Z"
+        },
+        {
           "title": "3 AI Software Stocks Investors Are Watching As Chip Controls Reshape Demand",
           "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-software-stocks-investors-080550790.html",
           "publisher": "Simply Wall St.",
           "published": "2026-12-28T08:05:50Z"
-        },
-        {
-          "title": "Not Micron. Not AMD. The Hottest Stock in the S&P 500 Is a COVID-19 Darling Now Up Roughly 750% This Year",
-          "url": "https://finance.yahoo.com/healthcare/articles/not-micron-not-amd-hottest-074802729.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-28T07:48:02Z"
-        },
-        {
-          "title": "Alphabet Stock Is Headed for a Losing Year. History Says What Happens to \"Magnificent Seven\" Stocks After One.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-stock-headed-losing-history-072901957.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-28T07:29:01Z"
         }
       ]
     },
@@ -59,6 +59,34 @@
           "url": "https://finance.yahoo.com/markets/options/articles/ai-debt-insurance-surges-record-170000759.html",
           "publisher": "Financial Times",
           "published": "2026-12-27T17:00:00Z"
+        }
+      ]
+    },
+    {
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor (TSMC)",
+      "price": 348.11,
+      "previous_close": 349.85,
+      "change_pct": -0.5,
+      "market_cap": 1805463037967.6145,
+      "headlines": [
+        {
+          "title": "Taiwan Semiconductor Stock Has Done the Same Thing Every January Since 2021. History Says What to Expect in 2027.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-stock-done-same-235402729.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-27T23:54:02Z"
+        },
+        {
+          "title": "Trump won't sign chip export control bill, saying it 'does serious damage' to US-China relations",
+          "url": "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-27T22:15:12Z"
+        },
+        {
+          "title": "How a Chinese Attack on Taiwan Could Hit US Stocks as White House Sounds Alarm",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/chinese-attack-taiwan-could-hit-214500826.html",
+          "publisher": "BeInCrypto",
+          "published": "2026-12-27T21:45:00Z"
         }
       ]
     },
@@ -283,34 +311,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/elite-semiconductor-stock-worth-considering-173416843.html",
           "publisher": "FX Empire",
           "published": "2026-12-24T17:34:16Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AVAV",
-      "name": "AeroVironment",
-      "price": 135.39,
-      "previous_close": 137.47,
-      "change_pct": -1.51,
-      "market_cap": 6880206882.693344,
-      "headlines": [
-        {
-          "title": "Forget the Charts: These 3 Drone Stocks Are Quietly Growing by Double Digits",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/forget-charts-3-drone-stocks-134000740.html",
-          "publisher": "MarketBeat",
-          "published": "2026-12-26T13:40:00Z"
-        },
-        {
-          "title": "What AeroVironment (AVAV) Holders Got Wrong Before The Slide",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/aerovironment-avav-holders-got-wrong-050856132.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-26T05:08:56Z"
-        },
-        {
-          "title": "Ondas Soars 10% as Drone Stocks Rally and It Confirms Up to $500 Million Army Contract",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ondas-soars-10-drone-stocks-214042172.html",
-          "publisher": "TIKR",
-          "published": "2026-12-24T21:40:42Z"
         }
       ]
     },
@@ -559,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 47939.65,
-      "change_pct": -2.63
+      "price": 47911.79,
+      "change_pct": -2.69
     },
     {
       "label": "Gold",
-      "price": 3613.5,
-      "change_pct": -0.91
+      "price": 3611.8,
+      "change_pct": -0.96
     },
     {
       "label": "Nasdaq100",

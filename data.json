@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-28T10:40:30+00:00",
-  "as_of_local": "2026-12-28 10:40:30 UTC",
+  "as_of_utc": "2026-12-28T10:45:34+00:00",
+  "as_of_local": "2026-12-28 10:45:34 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "MU"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -85,34 +87,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/chinese-attack-taiwan-could-hit-214500826.html",
           "publisher": "BeInCrypto",
           "published": "2026-12-27T21:45:00Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "price": 760.19,
-      "previous_close": 771.03,
-      "change_pct": -1.41,
-      "market_cap": 859512684984.8284,
-      "headlines": [
-        {
-          "title": "Not Micron. Not AMD. The Hottest Stock in the S&P 500 Is a COVID-19 Darling Now Up Roughly 750% This Year",
-          "url": "https://finance.yahoo.com/healthcare/articles/not-micron-not-amd-hottest-074802729.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-28T07:48:02Z"
-        },
-        {
-          "title": "USAR, MP, UUUU Stocks Jump Overnight After Trump\u2019s China Chip Move: Retail Traders Speculate Nvidia, Micron, Sandisk, Broadcom Could Back US Suppliers",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/usar-mp-uuuu-stocks-jump-050227086.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-28T05:02:27Z"
-        },
-        {
-          "title": "SKHY Stock In Focus: South Korean Giant Starts Mass Production Of New Memory Chip Ahead Of Schedule",
-          "url": "https://finance.yahoo.com/technology/articles/skhy-stock-focus-south-korean-020509004.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-28T02:05:09Z"
         }
       ]
     },
@@ -409,8 +383,8 @@
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": -1.41,
-          "price": 760.19,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -499,8 +473,8 @@
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": -1.41,
-        "price": 760.19,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 48157.24,
-      "change_pct": -2.19
+      "price": 48120.95,
+      "change_pct": -2.27
     },
     {
       "label": "Gold",
-      "price": 3613.0,
-      "change_pct": -0.92
+      "price": 3611.0,
+      "change_pct": -0.98
     },
     {
       "label": "Nasdaq100",

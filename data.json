@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-28T05:42:11+00:00",
-  "as_of_local": "2026-12-28 05:42:11 UTC",
+  "as_of_utc": "2026-12-28T05:47:35+00:00",
+  "as_of_local": "2026-12-28 05:47:35 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -13,6 +13,12 @@
       "market_cap": 3403920043945.3125,
       "headlines": [
         {
+          "title": "Risk-sensitive currencies slide on chip worries; yen on intervention watch",
+          "url": "https://finance.yahoo.com/markets/currencies/articles/risk-sensitive-currencies-slide-chip-053234787.html",
+          "publisher": "Reuters",
+          "published": "2026-12-28T05:32:34Z"
+        },
+        {
           "title": "NVDA, INTC, MU Re-rating Coming? World Trade Securities Sees Chip Recovery In 2027 As Earnings, Backlog Signal Expansion Despite Stock Correction",
           "url": "https://finance.yahoo.com/technology/articles/nvda-intc-mu-rating-coming-051036185.html",
           "publisher": "Stocktwits",
@@ -23,12 +29,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/usar-mp-uuuu-stocks-jump-050227086.html",
           "publisher": "Stocktwits",
           "published": "2026-12-28T05:02:27Z"
-        },
-        {
-          "title": "Singapore charges Megaspeed with financial crimes",
-          "url": "https://finance.yahoo.com/technology/ai/articles/singapore-charges-megaspeed-financial-crimes-042801553.html",
-          "publisher": "AFP",
-          "published": "2026-12-28T04:28:01Z"
         }
       ]
     },
@@ -418,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": -3.99,
-          "price": 1131000.0,
+          "change_pct": -3.9,
+          "price": 1132000.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -3.64,
-          "price": 8525.0,
+          "change_pct": -3.73,
+          "price": 8517.0,
           "currency": "JPY"
         },
         {
@@ -472,8 +472,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": -0.37,
-          "price": 269.0,
+          "change_pct": 0.37,
+          "price": 271.0,
           "currency": "TWD"
         },
         {
@@ -481,8 +481,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": -1.33,
-          "price": 96.8,
+          "change_pct": -1.43,
+          "price": 96.7,
           "currency": "TWD"
         }
       ]
@@ -508,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": -3.99,
-        "price": 1131000.0,
+        "change_pct": -3.9,
+        "price": 1132000.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -3.64,
-        "price": 8525.0,
+        "change_pct": -3.73,
+        "price": 8517.0,
         "currency": "JPY"
       },
       {
@@ -562,8 +562,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": -0.37,
-        "price": 269.0,
+        "change_pct": 0.37,
+        "price": 271.0,
         "currency": "TWD"
       },
       {
@@ -571,8 +571,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": -1.33,
-        "price": 96.8,
+        "change_pct": -1.43,
+        "price": 96.7,
         "currency": "TWD"
       }
     ]
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 48252.71,
-      "change_pct": -2.12
+      "price": 48328.38,
+      "change_pct": -1.97
     },
     {
       "label": "Gold",
-      "price": 3615.3,
-      "change_pct": -0.86
+      "price": 3612.6,
+      "change_pct": -0.94
     },
     {
       "label": "Nasdaq100",

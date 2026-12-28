@@ -4,7 +4,7 @@ Signed file: `SYNA.research.28.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $117.28 (2026-12-28, ~15-min delayed) |
+| Current price | $117.39 (2026-12-28, ~15-min delayed) |
 | Market cap | $4.66B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
@@ -15,10 +15,10 @@ Signed file: `SYNA.research.28.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Moderate | 1Y +58.77%; price +7.31% vs SMA200. |
-| Fresh setup quality | Moderate / wait | -20.53% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | Moderate | 1Y +58.91%; price +7.41% vs SMA200. |
+| Fresh setup quality | Moderate / wait | -20.45% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Weak | Negative profit margin (-40.70%). |
-| Value attractiveness | Reasonable | Forward P/E 18.30, EV/Sales 4.31. |
+| Value attractiveness | Reasonable | Forward P/E 18.54, EV/Sales 4.31. |
 | Risk level | High | Beta 2.00, ATR 0.7% of price, short float 16.93%. |
 
 **Bottom line:** Moderate technical momentum, weak fundamentals, value: reasonable, risk: high.
@@ -44,22 +44,22 @@ Synaptics Incorporated develops, markets, and sells semiconductor products world
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $117.28; 52w high $147.57 (-20.53%); 52w low $65.08 (+80.21%) |
-| Trend | +7.31% vs SMA200, +0.19% vs SMA50, +0.56% vs SMA20 |
-| Momentum | RSI(14) 54.7 (neutral) |
-| Volatility | ATR(14) 0.87 (~0.7% of price); beta 2.00 |
-| Setup perspective | -20.53% from 52w high; no clean fresh pivot by default. |
+| Price vs 52-week range | Close $117.39; 52w high $147.57 (-20.45%); 52w low $65.08 (+80.38%) |
+| Trend | +7.41% vs SMA200, +0.28% vs SMA50, +0.65% vs SMA20 |
+| Momentum | RSI(14) 55.5 (neutral) |
+| Volatility | ATR(14) 0.88 (~0.7% of price); beta 2.00 |
+| Setup perspective | -20.45% from 52w high; no clean fresh pivot by default. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | -0.4% |
-| Month | +0.6% |
-| Quarter | +16.9% |
-| Half Y | -0.1% |
-| 1Y | +58.8% |
-| YTD | +54.8% |
+| Week | -0.3% |
+| Month | +0.7% |
+| Quarter | +17.0% |
+| Half Y | +0.0% |
+| 1Y | +58.9% |
+| YTD | +55.0% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Synaptics Incorporated develops, markets, and sells semiconductor products world
 | Revenue (ttm) | $1.20B | Revenue growth 0.50% y/y |
 | Profitability | Gross 45.98%, operating -2.90%, net -40.70% | ROA -0.94%, ROE -42.09% |
 | Balance sheet | Cash $367.70M, debt $877.00M | Current ratio 1.15, debt/equity 95.54 |
-| Valuation | P/E —, forward P/E 18.30, P/S 3.89, P/B 5.07 | EV/Sales 4.31, EV/EBITDA 51.69 |
+| Valuation | P/E —, forward P/E 18.54, P/S 3.89, P/B 5.08 | EV/Sales 4.31, EV/EBITDA 51.69 |
 | Growth expectations | Earnings growth —, EPS q/q — | Analyst mean target $130.12 (8 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -112,21 +112,21 @@ Synaptics Incorporated develops, markets, and sells semiconductor products world
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $117.28 | EV/Sales | 4.31 |
+| Price | $117.39 | EV/Sales | 4.31 |
 | Market cap | $4.66B | EV/EBITDA | 51.69 |
 | Beta | 2.00 | Gross margin | 45.98% |
-| RSI(14) | 54.7 | Operating margin | -2.90% |
-| ATR(14) | 0.87 | Profit margin | -40.70% |
-| SMA20 dist | +0.56% | ROA | -0.94% |
-| SMA50 dist | +0.19% | ROE | -42.09% |
-| SMA200 dist | +7.31% | Revenue (ttm) | $1.20B |
+| RSI(14) | 55.5 | Operating margin | -2.90% |
+| ATR(14) | 0.88 | Profit margin | -40.70% |
+| SMA20 dist | +0.65% | ROA | -0.94% |
+| SMA50 dist | +0.28% | ROE | -42.09% |
+| SMA200 dist | +7.41% | Revenue (ttm) | $1.20B |
 | 52W high | $147.57 | Revenue growth y/y | 0.50% |
 | 52W low | $65.08 | Inst. ownership | 100.99% |
 | P/E (ttm) | — | Insider ownership | 1.03% |
-| Forward P/E | 18.30 | Short float | 16.93% |
+| Forward P/E | 18.54 | Short float | 16.93% |
 | PEG (trailing) | — | Avg volume | 1,355,575 |
 | P/S | 3.89 | Employees | 1,700 |
-| P/B | 5.07 | Analyst rec (1=buy..5=sell) | — |
+| P/B | 5.08 | Analyst rec (1=buy..5=sell) | — |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

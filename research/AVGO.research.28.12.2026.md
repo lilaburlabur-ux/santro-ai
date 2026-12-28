@@ -4,8 +4,8 @@ Signed file: `AVGO.research.28.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $402.21 (2026-12-28, ~15-min delayed) |
-| Market cap | $1.92T |
+| Current price | $404.12 (2026-12-28, ~15-min delayed) |
+| Market cap | $1.93T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Moderate technical momentum, strong fundamentals, value: reasonable, risk: elevated. |
@@ -15,10 +15,10 @@ Signed file: `AVGO.research.28.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Moderate | 1Y +15.69%; price +9.19% vs SMA200. |
-| Fresh setup quality | Moderate / wait | -16.04% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | Moderate | 1Y +16.24%; price +9.70% vs SMA200. |
+| Fresh setup quality | Moderate / wait | -15.64% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Strong | Profit margin 42.68%, revenue growth 96.70%. |
-| Value attractiveness | Reasonable | Forward P/E 13.06, EV/Sales 18.16. |
+| Value attractiveness | Reasonable | Forward P/E 13.12, EV/Sales 18.16. |
 | Risk level | Elevated | Beta 1.50, ATR 4.2% of price, short float 1.36%. |
 
 **Bottom line:** Moderate technical momentum, strong fundamentals, value: reasonable, risk: elevated.
@@ -37,29 +37,29 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Headline | Source | Date |
 |---|---|---|
 | Chip stocks fall as Trump lets AI chip export limits on China become law | Yahoo Finance | 2026-12-28 |
+| What Does Broadcom (AVGO) Joining AI Infrastructure Talks Mean As Debt Risk Rises? | Simply Wall St. | 2026-12-28 |
 | Warren Buffett Wanted a Moat. This $12 Billion ETF Owns Only Companies Morningstar Says Have One, and Has Averaged About 13.8% a Year Since 2012 | 24/7 Wall St. | 2026-12-28 |
 | Prediction: A $10,000 Investment in Broadcom Stock Will Be Worth This Much by Year-End 2027 | Motley Fool | 2026-12-28 |
-| Is Broadcom Stock a Buy Right Now? | Motley Fool | 2026-12-28 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $402.21; 52w high $479.05 (-16.04%); 52w low $290.99 (+38.22%) |
-| Trend | +9.19% vs SMA200, +18.74% vs SMA50, +13.33% vs SMA20 |
-| Momentum | RSI(14) 67.4 (neutral) |
-| Volatility | ATR(14) 16.90 (~4.2% of price); beta 1.50 |
-| Setup perspective | -16.04% from 52w high; no clean fresh pivot by default. |
+| Price vs 52-week range | Close $404.12; 52w high $479.05 (-15.64%); 52w low $290.99 (+38.88%) |
+| Trend | +9.70% vs SMA200, +19.29% vs SMA50, +13.83% vs SMA20 |
+| Momentum | RSI(14) 67.8 (neutral) |
+| Volatility | ATR(14) 17.07 (~4.2% of price); beta 1.50 |
+| Setup perspective | -15.64% from 52w high; no clean fresh pivot by default. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +3.0% |
-| Month | +33.9% |
-| Quarter | +15.3% |
-| Half Y | +8.4% |
-| 1Y | +15.7% |
-| YTD | +16.6% |
+| Week | +3.5% |
+| Month | +34.6% |
+| Quarter | +15.8% |
+| Half Y | +8.9% |
+| 1Y | +16.2% |
+| YTD | +17.1% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Revenue (ttm) | $106.53B | Revenue growth 96.70% y/y |
 | Profitability | Gross 74.15%, operating 51.74%, net 42.68% | ROA 18.41%, ROE 46.92% |
 | Balance sheet | Cash $29.61B, debt $58.38B | Current ratio 2.94, debt/equity 51.90 |
-| Valuation | P/E 43.20, forward P/E 13.06, P/S 18.06, P/B 17.11 | EV/Sales 18.16, EV/EBITDA 30.28 |
+| Valuation | P/E 43.41, forward P/E 13.12, P/S 18.15, P/B 17.19 | EV/Sales 18.16, EV/EBITDA 30.28 |
 | Growth expectations | Earnings growth 84.50%, EPS q/q 84.50% | Analyst mean target $502.07 (47 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -110,33 +110,33 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $402.21 | EV/Sales | 18.16 |
-| Market cap | $1.92T | EV/EBITDA | 30.28 |
+| Price | $404.12 | EV/Sales | 18.16 |
+| Market cap | $1.93T | EV/EBITDA | 30.28 |
 | Beta | 1.50 | Gross margin | 74.15% |
-| RSI(14) | 67.4 | Operating margin | 51.74% |
-| ATR(14) | 16.90 | Profit margin | 42.68% |
-| SMA20 dist | +13.33% | ROA | 18.41% |
-| SMA50 dist | +18.74% | ROE | 46.92% |
-| SMA200 dist | +9.19% | Revenue (ttm) | $106.53B |
+| RSI(14) | 67.8 | Operating margin | 51.74% |
+| ATR(14) | 17.07 | Profit margin | 42.68% |
+| SMA20 dist | +13.83% | ROA | 18.41% |
+| SMA50 dist | +19.29% | ROE | 46.92% |
+| SMA200 dist | +9.70% | Revenue (ttm) | $106.53B |
 | 52W high | $479.05 | Revenue growth y/y | 96.70% |
 | 52W low | $290.99 | Inst. ownership | 79.56% |
-| P/E (ttm) | 43.20 | Insider ownership | 1.95% |
-| Forward P/E | 13.06 | Short float | 1.36% |
+| P/E (ttm) | 43.41 | Insider ownership | 1.95% |
+| Forward P/E | 13.12 | Short float | 1.36% |
 | PEG (trailing) | — | Avg volume | 29,072,137 |
-| P/S | 18.06 | Employees | 31,000 |
-| P/B | 17.11 | Analyst rec (1=buy..5=sell) | 1.3 |
+| P/S | 18.15 | Employees | 31,000 |
+| P/B | 17.19 | Analyst rec (1=buy..5=sell) | 1.3 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
 |---|---|---|---|
+| 2026-12-02 | main | Mizuho | Outperform → Outperform |
+| 2026-11-13 | down | Rothschild & Co | Buy → Neutral |
 | 2026-10-27 | main | Rosenblatt | Buy → Buy |
 | 2026-10-27 | up | DA Davidson | Neutral → Buy |
 | 2026-10-22 | init | Tigress Financial | — → Buy |
 | 2026-09-10 | init | Piper Sandler | — → Overweight |
 | 2026-09-04 | main | Citigroup | Buy → Buy |
 | 2026-09-04 | main | DA Davidson | Neutral → Neutral |
-| 2026-09-03 | up | Macquarie | Neutral → Outperform |
-| 2026-09-03 | main | Raymond James | Outperform → Outperform |
 
 ## 9. Conclusion
 AVGO: Moderate momentum / strong fundamentals / reasonable value / elevated risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.

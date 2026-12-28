@@ -4,8 +4,8 @@ Signed file: `NVDA.research.28.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $142.10 (2026-12-28, ~15-min delayed) |
-| Market cap | $3.41T |
+| Current price | $141.85 (2026-12-28, ~15-min delayed) |
+| Market cap | $3.40T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, strong fundamentals, value: reasonable, risk: high. |
@@ -15,10 +15,10 @@ Signed file: `NVDA.research.28.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-28.00%) with negative half-year (-26.92%). |
-| Fresh setup quality | Poor / broken | -40.51% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-28.13%) with negative half-year (-27.05%). |
+| Fresh setup quality | Poor / broken | -40.61% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 62.53%, revenue growth 103.20%. |
-| Value attractiveness | Reasonable | Forward P/E 8.54, EV/Sales 9.30. |
+| Value attractiveness | Reasonable | Forward P/E 8.52, EV/Sales 9.30. |
 | Risk level | High | Beta 2.32, ATR 5.8% of price, short float 1.60%. |
 
 **Bottom line:** Low technical momentum, strong fundamentals, value: reasonable, risk: high.
@@ -36,30 +36,30 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 
 | Headline | Source | Date |
 |---|---|---|
+| Semiconductor stocks just had their wildest year since the dot-com bust | Yahoo Finance | 2026-12-28 |
 | AI narratives for 2027, 10-year yields and gold ignoring Cuba strikes | Yahoo Finance Video | 2026-12-28 |
 | Anthropic, Nvidia soar — but OpenAI growth stalls and AI risk warnings mount | Yahoo Finance Video | 2026-12-28 |
 | Chip stocks are booming, but are they predictable? | Yahoo Finance Video | 2026-12-28 |
-| Why Nvidia, Intel, and crypto stocks are sliding as chip standoff 'gets ugly' | Yahoo Finance Video | 2026-12-28 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $142.10; 52w high $238.86 (-40.51%); 52w low $119.22 (+19.19%) |
-| Trend | -28.00% vs SMA200, -14.15% vs SMA50, +3.62% vs SMA20 |
-| Momentum | RSI(14) 47.6 (neutral) |
-| Volatility | ATR(14) 8.29 (~5.8% of price); beta 2.32 |
-| Setup perspective | -40.51% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $141.85; 52w high $238.86 (-40.61%); 52w low $119.22 (+18.98%) |
+| Trend | -28.13% vs SMA200, -14.30% vs SMA50, +3.45% vs SMA20 |
+| Momentum | RSI(14) 47.5 (neutral) |
+| Volatility | ATR(14) 8.30 (~5.8% of price); beta 2.32 |
+| Setup perspective | -40.61% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +0.6% |
-| Month | -4.7% |
-| Quarter | -37.8% |
-| Half Y | -26.9% |
-| 1Y | -24.4% |
-| YTD | -24.5% |
+| Week | +0.4% |
+| Month | -4.8% |
+| Quarter | -37.9% |
+| Half Y | -27.0% |
+| 1Y | -24.5% |
+| YTD | -24.6% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 | Revenue (ttm) | $361.81B | Revenue growth 103.20% y/y |
 | Profitability | Gross 74.92%, operating 66.08%, net 62.53% | ROA 56.04%, ROE 117.36% |
 | Balance sheet | Cash $76.73B, debt $38.71B | Current ratio 4.08, debt/equity 14.52 |
-| Valuation | P/E 15.26, forward P/E 8.54, P/S 9.43, P/B 12.82 | EV/Sales 9.30, EV/EBITDA 13.84 |
+| Valuation | P/E 15.24, forward P/E 8.52, P/S 9.41, P/B 12.80 | EV/Sales 9.30, EV/EBITDA 13.84 |
 | Growth expectations | Earnings growth 107.70%, EPS q/q 104.60% | Analyst mean target $233.39 (59 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -111,33 +111,33 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $142.10 | EV/Sales | 9.30 |
-| Market cap | $3.41T | EV/EBITDA | 13.84 |
+| Price | $141.85 | EV/Sales | 9.30 |
+| Market cap | $3.40T | EV/EBITDA | 13.84 |
 | Beta | 2.32 | Gross margin | 74.92% |
-| RSI(14) | 47.6 | Operating margin | 66.08% |
-| ATR(14) | 8.29 | Profit margin | 62.53% |
-| SMA20 dist | +3.62% | ROA | 56.04% |
-| SMA50 dist | -14.15% | ROE | 117.36% |
-| SMA200 dist | -28.00% | Revenue (ttm) | $361.81B |
+| RSI(14) | 47.5 | Operating margin | 66.08% |
+| ATR(14) | 8.30 | Profit margin | 62.53% |
+| SMA20 dist | +3.45% | ROA | 56.04% |
+| SMA50 dist | -14.30% | ROE | 117.36% |
+| SMA200 dist | -28.13% | Revenue (ttm) | $361.81B |
 | 52W high | $238.86 | Revenue growth y/y | 103.20% |
 | 52W low | $119.22 | Inst. ownership | 71.94% |
-| P/E (ttm) | 15.26 | Insider ownership | 4.05% |
-| Forward P/E | 8.54 | Short float | 1.60% |
+| P/E (ttm) | 15.24 | Insider ownership | 4.05% |
+| Forward P/E | 8.52 | Short float | 1.60% |
 | PEG (trailing) | — | Avg volume | 234,132,043 |
-| P/S | 9.43 | Employees | 42,000 |
-| P/B | 12.82 | Analyst rec (1=buy..5=sell) | 1.7 |
+| P/S | 9.41 | Employees | 42,000 |
+| P/B | 12.80 | Analyst rec (1=buy..5=sell) | 1.7 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
 |---|---|---|---|
-| 2026-11-12 | down | Melius Research | Buy → Hold |
-| 2026-11-12 | main | DA Davidson | Buy → Buy |
-| 2026-11-12 | down | Craig-Hallum | Buy → Hold |
-| 2026-11-12 | main | B of A Securities | Buy → Buy |
-| 2026-11-12 | main | BMO Capital | Outperform → Outperform |
-| 2026-11-12 | reit | Baird | Neutral → Neutral |
-| 2026-11-12 | main | Goldman Sachs | Buy → Buy |
-| 2026-11-12 | main | Citigroup | Buy → Buy |
+| 2026-12-09 | init | Canaccord Genuity | — → Buy |
+| 2026-12-08 | main | Argus Research | Buy → Buy |
+| 2026-12-07 | main | UBS | Buy → Buy |
+| 2026-12-07 | main | Citigroup | Buy → Buy |
+| 2026-12-07 | main | Baird | Neutral → Neutral |
+| 2026-11-24 | up | StoneX | Hold → Buy |
+| 2026-11-24 | main | Rosenblatt | Buy → Buy |
+| 2026-11-23 | reit | Needham | Buy → Buy |
 
 ## 9. Conclusion
 NVDA: Low momentum / strong fundamentals / reasonable value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.

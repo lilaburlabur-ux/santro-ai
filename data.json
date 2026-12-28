@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-28T01:14:41+00:00",
-  "as_of_local": "2026-12-28 01:14:41 UTC",
+  "as_of_utc": "2026-12-28T01:30:03+00:00",
+  "as_of_local": "2026-12-28 01:30:03 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AVAV"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -14,6 +12,12 @@
       "change_pct": 0.72,
       "market_cap": 3403920043945.3125,
       "headlines": [
+        {
+          "title": "3 Chip Stocks Tied To Non China AI Demand After New US Export Curbs",
+          "url": "https://finance.yahoo.com/technology/ai/articles/3-chip-stocks-tied-non-010526936.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-28T01:05:26Z"
+        },
         {
           "title": "Is Nvidia (NVDA) $12.93 Billion AI Deal About To Redraw Open Source AI?",
           "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-12-93-billion-001727836.html",
@@ -25,12 +29,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-stock-done-same-235402729.html",
           "publisher": "Motley Fool",
           "published": "2026-12-27T23:54:02Z"
-        },
-        {
-          "title": "One Nvidia Supplier Just Made a Move That Could Boost NVDA Stock in 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/one-nvidia-supplier-just-made-233000197.html",
-          "publisher": "BeInCrypto",
-          "published": "2026-12-27T23:30:00Z"
         }
       ]
     },
@@ -211,6 +209,12 @@
       "market_cap": 176400200653.07617,
       "headlines": [
         {
+          "title": "3 Chip Stocks Tied To Non China AI Demand After New US Export Curbs",
+          "url": "https://finance.yahoo.com/technology/ai/articles/3-chip-stocks-tied-non-010526936.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-28T01:05:26Z"
+        },
+        {
           "title": "Better Dividend Stock for Retirees: PepsiCo vs. Qualcomm",
           "url": "https://finance.yahoo.com/markets/stocks/articles/better-dividend-stock-retirees-pepsico-101054675.html",
           "publisher": "TIKR",
@@ -221,12 +225,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-micron-china-slide-054737338.html",
           "publisher": "TIKR",
           "published": "2026-12-26T05:47:37Z"
-        },
-        {
-          "title": "Qualcomm or ABM Industries: I Can Only Pick One Dividend Stock for the Next 10 Years. Here\u2019s Mine",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-abm-industries-only-pick-183700775.html",
-          "publisher": "TIKR",
-          "published": "2026-12-25T18:37:00Z"
         }
       ]
     },
@@ -315,6 +313,34 @@
       ]
     },
     {
+      "symbol": "AVAV",
+      "name": "AeroVironment",
+      "price": 135.39,
+      "previous_close": 137.47,
+      "change_pct": -1.51,
+      "market_cap": 6880206882.693344,
+      "headlines": [
+        {
+          "title": "Forget the Charts: These 3 Drone Stocks Are Quietly Growing by Double Digits",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/forget-charts-3-drone-stocks-134000740.html",
+          "publisher": "MarketBeat",
+          "published": "2026-12-26T13:40:00Z"
+        },
+        {
+          "title": "What AeroVironment (AVAV) Holders Got Wrong Before The Slide",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/aerovironment-avav-holders-got-wrong-050856132.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-26T05:08:56Z"
+        },
+        {
+          "title": "Ondas Soars 10% as Drone Stocks Rally and It Confirms Up to $500 Million Army Contract",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ondas-soars-10-drone-stocks-214042172.html",
+          "publisher": "TIKR",
+          "published": "2026-12-24T21:40:42Z"
+        }
+      ]
+    },
+    {
       "symbol": "SYNA",
       "name": "Synaptics",
       "price": 117.28,
@@ -392,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": -1.95,
-          "price": 1155000.0,
+          "change_pct": -1.44,
+          "price": 1161000.0,
           "currency": "KRW"
         },
         {
@@ -401,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": -1.52,
-          "price": 180900.0,
+          "change_pct": -0.93,
+          "price": 182000.0,
           "currency": "KRW"
         },
         {
@@ -410,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -1.47,
-          "price": 8717.0,
+          "change_pct": -1.44,
+          "price": 8720.0,
           "currency": "JPY"
         },
         {
@@ -446,8 +472,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": -2.35,
-          "price": 270.0,
+          "change_pct": -0.74,
+          "price": 268.0,
           "currency": "TWD"
         },
         {
@@ -455,8 +481,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": -1.9,
-          "price": 98.1,
+          "change_pct": 0.51,
+          "price": 98.6,
           "currency": "TWD"
         }
       ]
@@ -482,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": -1.95,
-        "price": 1155000.0,
+        "change_pct": -1.44,
+        "price": 1161000.0,
         "currency": "KRW"
       },
       {
@@ -491,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": -1.52,
-        "price": 180900.0,
+        "change_pct": -0.93,
+        "price": 182000.0,
         "currency": "KRW"
       },
       {
@@ -500,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -1.47,
-        "price": 8717.0,
+        "change_pct": -1.44,
+        "price": 8720.0,
         "currency": "JPY"
       },
       {
@@ -536,8 +562,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": -2.35,
-        "price": 270.0,
+        "change_pct": -0.74,
+        "price": 268.0,
         "currency": "TWD"
       },
       {
@@ -545,8 +571,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": -1.9,
-        "price": 98.1,
+        "change_pct": 0.51,
+        "price": 98.6,
         "currency": "TWD"
       }
     ]
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 49189.46,
-      "change_pct": -0.22
+      "price": 48997.92,
+      "change_pct": -0.61
     },
     {
       "label": "Gold",
-      "price": 3654.2,
-      "change_pct": 0.21
+      "price": 3644.2,
+      "change_pct": -0.07
     },
     {
       "label": "Nasdaq100",

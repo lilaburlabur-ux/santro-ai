@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-28T10:50:23+00:00",
-  "as_of_local": "2026-12-28 10:50:23 UTC",
+  "as_of_utc": "2026-12-28T10:55:27+00:00",
+  "as_of_local": "2026-12-28 10:55:27 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "LSCC"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -12,6 +14,12 @@
       "change_pct": 0.72,
       "market_cap": 3403920043945.3125,
       "headlines": [
+        {
+          "title": "Trump Lets the Chip Bill Pass, Warns China Will \u201cGreatly Accelerate Their Chipmaking.\u201d Nvidia\u2019s China Sales Aren\u2019t Coming Back",
+          "url": "https://finance.yahoo.com/technology/articles/trump-lets-chip-bill-pass-103316355.html",
+          "publisher": "TIKR",
+          "published": "2026-12-28T10:33:16Z"
+        },
         {
           "title": "The Stock Market Just Did Something for Only the 5th Time in 40 Years. History Says This Will Happen in 2027.",
           "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-just-did-something-103202475.html",
@@ -23,12 +31,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/once-decade-investment-opportunity-10-102002984.html",
           "publisher": "Motley Fool",
           "published": "2026-12-28T10:20:02Z"
-        },
-        {
-          "title": "AMD vs. SK hynix: One Offers Explosive Growth Potential, the Other a Compelling Valuation. Which Stock Wins in 2027?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/amd-vs-sk-hynix-one-094301769.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-28T09:43:01Z"
         }
       ]
     },
@@ -125,6 +127,12 @@
       "market_cap": 796252057272.0186,
       "headlines": [
         {
+          "title": "Trump Lets the Chip Bill Pass, Warns China Will \u201cGreatly Accelerate Their Chipmaking.\u201d Nvidia\u2019s China Sales Aren\u2019t Coming Back",
+          "url": "https://finance.yahoo.com/technology/articles/trump-lets-chip-bill-pass-103316355.html",
+          "publisher": "TIKR",
+          "published": "2026-12-28T10:33:16Z"
+        },
+        {
           "title": "AMD vs. SK hynix: One Offers Explosive Growth Potential, the Other a Compelling Valuation. Which Stock Wins in 2027?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/amd-vs-sk-hynix-one-094301769.html",
           "publisher": "Motley Fool",
@@ -135,12 +143,6 @@
           "url": "https://finance.yahoo.com/healthcare/articles/not-micron-not-amd-hottest-074802729.html",
           "publisher": "Motley Fool",
           "published": "2026-12-28T07:48:02Z"
-        },
-        {
-          "title": "Stock Market News for Dec 28, 2026",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-28-065500909.html",
-          "publisher": "Zacks",
-          "published": "2026-12-28T06:55:00Z"
         }
       ]
     },
@@ -281,34 +283,6 @@
           "url": "https://finance.yahoo.com/technology/articles/3-semiconductor-stocks-retail-investors-191057940.html",
           "publisher": "Simply Wall St.",
           "published": "2026-12-23T19:10:57Z"
-        }
-      ]
-    },
-    {
-      "symbol": "LSCC",
-      "name": "Lattice Semiconductor",
-      "price": 185.4,
-      "previous_close": 183.9,
-      "change_pct": 0.82,
-      "market_cap": 26368642243.323273,
-      "headlines": [
-        {
-          "title": "Is Lattice Semiconductor (LSCC) Expensive On AI Optimism And A 14% Overvalued View?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-lscc-expensive-ai-150732905.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-27T15:07:32Z"
-        },
-        {
-          "title": "Lattice Semiconductor (LSCC) Stock Looks Fully Priced As AI Security Hopes Build",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-lscc-stock-looks-120731192.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-27T12:07:31Z"
-        },
-        {
-          "title": "An Elite Semiconductor Stock Worth Considering",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/elite-semiconductor-stock-worth-considering-173416843.html",
-          "publisher": "FX Empire",
-          "published": "2026-12-24T17:34:16Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 48157.65,
-      "change_pct": -2.19
+      "price": 48154.47,
+      "change_pct": -2.2
     },
     {
       "label": "Gold",
-      "price": 3611.0,
-      "change_pct": -0.98
+      "price": 3612.0,
+      "change_pct": -0.95
     },
     {
       "label": "Nasdaq100",

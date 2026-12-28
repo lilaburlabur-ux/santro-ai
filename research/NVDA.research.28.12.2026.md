@@ -4,7 +4,7 @@ Signed file: `NVDA.research.28.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $142.09 (2026-12-28, ~15-min delayed) |
+| Current price | $142.10 (2026-12-28, ~15-min delayed) |
 | Market cap | $3.41T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
@@ -44,8 +44,8 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $142.09; 52w high $238.86 (-40.51%); 52w low $119.22 (+19.18%) |
-| Trend | -28.00% vs SMA200, -14.16% vs SMA50, +3.61% vs SMA20 |
+| Price vs 52-week range | Close $142.10; 52w high $238.86 (-40.51%); 52w low $119.22 (+19.19%) |
+| Trend | -28.00% vs SMA200, -14.15% vs SMA50, +3.62% vs SMA20 |
 | Momentum | RSI(14) 47.6 (neutral) |
 | Volatility | ATR(14) 8.29 (~5.8% of price); beta 2.32 |
 | Setup perspective | -40.51% from 52w high — base needs to rebuild. |
@@ -111,13 +111,13 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $142.09 | EV/Sales | 9.30 |
+| Price | $142.10 | EV/Sales | 9.30 |
 | Market cap | $3.41T | EV/EBITDA | 13.84 |
 | Beta | 2.32 | Gross margin | 74.92% |
 | RSI(14) | 47.6 | Operating margin | 66.08% |
 | ATR(14) | 8.29 | Profit margin | 62.53% |
-| SMA20 dist | +3.61% | ROA | 56.04% |
-| SMA50 dist | -14.16% | ROE | 117.36% |
+| SMA20 dist | +3.62% | ROA | 56.04% |
+| SMA50 dist | -14.15% | ROE | 117.36% |
 | SMA200 dist | -28.00% | Revenue (ttm) | $361.81B |
 | 52W high | $238.86 | Revenue growth y/y | 103.20% |
 | 52W low | $119.22 | Inst. ownership | 71.94% |
@@ -130,14 +130,14 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
 |---|---|---|---|
-| 2026-12-09 | init | Canaccord Genuity | — → Buy |
-| 2026-12-08 | main | Argus Research | Buy → Buy |
-| 2026-12-07 | main | UBS | Buy → Buy |
-| 2026-12-07 | main | Citigroup | Buy → Buy |
-| 2026-12-07 | main | Baird | Neutral → Neutral |
-| 2026-11-24 | up | StoneX | Hold → Buy |
-| 2026-11-24 | main | Rosenblatt | Buy → Buy |
-| 2026-11-23 | reit | Needham | Buy → Buy |
+| 2026-11-12 | down | Melius Research | Buy → Hold |
+| 2026-11-12 | main | DA Davidson | Buy → Buy |
+| 2026-11-12 | down | Craig-Hallum | Buy → Hold |
+| 2026-11-12 | main | B of A Securities | Buy → Buy |
+| 2026-11-12 | main | BMO Capital | Outperform → Outperform |
+| 2026-11-12 | reit | Baird | Neutral → Neutral |
+| 2026-11-12 | main | Goldman Sachs | Buy → Buy |
+| 2026-11-12 | main | Citigroup | Buy → Buy |
 
 ## 9. Conclusion
 NVDA: Low momentum / strong fundamentals / reasonable value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.

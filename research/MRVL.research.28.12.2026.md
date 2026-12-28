@@ -4,8 +4,8 @@ Signed file: `MRVL.research.28.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $160.40 (2026-12-28, ~15-min delayed) |
-| Market cap | $144.25B |
+| Current price | $160.49 (2026-12-28, ~15-min delayed) |
+| Market cap | $144.33B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | High technical momentum, mixed fundamentals, value: reasonable, risk: high. |
@@ -15,10 +15,10 @@ Signed file: `MRVL.research.28.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | High | 1Y +85.77%; price -18.64% vs SMA200. |
-| Fresh setup quality | Poor / broken | -49.29% from 52w high — base needs to rebuild. |
+| Technical momentum | High | 1Y +85.87%; price -18.59% vs SMA200. |
+| Fresh setup quality | Poor / broken | -49.26% from 52w high — base needs to rebuild. |
 | Fundamental quality | Mixed | Profit margin 13.59%, revenue growth 52.10%. |
-| Value attractiveness | Reasonable | Forward P/E 18.51, EV/Sales 13.52. |
+| Value attractiveness | Reasonable | Forward P/E 18.55, EV/Sales 13.52. |
 | Risk level | High | Beta 2.40, ATR 6.9% of price, short float 5.46%. |
 
 **Bottom line:** High technical momentum, mixed fundamentals, value: reasonable, risk: high.
@@ -44,22 +44,22 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $160.40; 52w high $316.28 (-49.29%); 52w low $73.66 (+117.76%) |
-| Trend | -18.64% vs SMA200, -5.74% vs SMA50, +2.26% vs SMA20 |
-| Momentum | RSI(14) 49.4 (neutral) |
+| Price vs 52-week range | Close $160.49; 52w high $316.28 (-49.26%); 52w low $73.66 (+117.88%) |
+| Trend | -18.59% vs SMA200, -5.68% vs SMA50, +2.32% vs SMA20 |
+| Momentum | RSI(14) 49.5 (neutral) |
 | Volatility | ATR(14) 11.12 (~6.9% of price); beta 2.40 |
-| Setup perspective | -49.29% from 52w high — base needs to rebuild. |
+| Setup perspective | -49.26% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
 | Week | -8.4% |
-| Month | +22.5% |
+| Month | +22.6% |
 | Quarter | -36.3% |
 | Half Y | -42.2% |
-| 1Y | +85.8% |
-| YTD | +79.7% |
+| 1Y | +85.9% |
+| YTD | +79.8% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 | Revenue (ttm) | $10.53B | Revenue growth 52.10% y/y |
 | Profitability | Gross 52.53%, operating 18.00%, net 13.59% | ROA 4.73%, ROE 8.64% |
 | Balance sheet | Cash $3.92B, debt $5.30B | Current ratio 3.02, debt/equity 27.78 |
-| Valuation | P/E 100.25, forward P/E 18.51, P/S 13.70, P/B 7.39 | EV/Sales 13.52, EV/EBITDA 45.16 |
+| Valuation | P/E 100.31, forward P/E 18.55, P/S 13.70, P/B 7.39 | EV/Sales 13.52, EV/EBITDA 45.16 |
 | Growth expectations | Earnings growth -65.90%, EPS q/q -63.50% | Analyst mean target $254.86 (38 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -112,18 +112,18 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $160.40 | EV/Sales | 13.52 |
-| Market cap | $144.25B | EV/EBITDA | 45.16 |
+| Price | $160.49 | EV/Sales | 13.52 |
+| Market cap | $144.33B | EV/EBITDA | 45.16 |
 | Beta | 2.40 | Gross margin | 52.53% |
-| RSI(14) | 49.4 | Operating margin | 18.00% |
+| RSI(14) | 49.5 | Operating margin | 18.00% |
 | ATR(14) | 11.12 | Profit margin | 13.59% |
-| SMA20 dist | +2.26% | ROA | 4.73% |
-| SMA50 dist | -5.74% | ROE | 8.64% |
-| SMA200 dist | -18.64% | Revenue (ttm) | $10.53B |
+| SMA20 dist | +2.32% | ROA | 4.73% |
+| SMA50 dist | -5.68% | ROE | 8.64% |
+| SMA200 dist | -18.59% | Revenue (ttm) | $10.53B |
 | 52W high | $316.28 | Revenue growth y/y | 52.10% |
 | 52W low | $73.66 | Inst. ownership | 80.78% |
-| P/E (ttm) | 100.25 | Insider ownership | 0.50% |
-| Forward P/E | 18.51 | Short float | 5.46% |
+| P/E (ttm) | 100.31 | Insider ownership | 0.50% |
+| Forward P/E | 18.55 | Short float | 5.46% |
 | PEG (trailing) | — | Avg volume | 26,774,917 |
 | P/S | 13.70 | Employees | 7,480 |
 | P/B | 7.39 | Analyst rec (1=buy..5=sell) | 1.4 |
@@ -131,14 +131,14 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
 |---|---|---|---|
-| 2026-12-02 | main | Jefferies | Buy → Buy |
-| 2026-12-02 | main | Raymond James | Strong Buy → Strong Buy |
-| 2026-12-02 | main | Morgan Stanley | Equal-Weight → Equal-Weight |
-| 2026-12-02 | main | Stifel | Buy → Buy |
-| 2026-12-02 | main | Piper Sandler | Overweight → Overweight |
-| 2026-12-02 | main | UBS | Buy → Buy |
-| 2026-12-02 | main | Wells Fargo | Overweight → Overweight |
-| 2026-12-02 | reit | RBC Capital | Outperform → Outperform |
+| 2026-11-09 | main | B. Riley Securities | Buy → Buy |
+| 2026-11-03 | main | B. Riley Securities | Buy → Buy |
+| 2026-11-03 | main | Wells Fargo | Overweight → Overweight |
+| 2026-11-03 | down | TD Cowen | Buy → Hold |
+| 2026-11-03 | main | RBC Capital | Outperform → Outperform |
+| 2026-11-03 | main | Susquehanna | Positive → Positive |
+| 2026-11-03 | main | Rosenblatt | Buy → Buy |
+| 2026-11-03 | main | Cantor Fitzgerald | Neutral → Neutral |
 
 ## 9. Conclusion
 MRVL: High momentum / mixed fundamentals / reasonable value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.

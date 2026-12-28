@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-28T13:28:08+00:00",
-  "as_of_local": "2026-12-28 13:28:08 UTC",
+  "as_of_utc": "2026-12-28T13:33:08+00:00",
+  "as_of_local": "2026-12-28 13:33:08 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "INTC"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -15,22 +13,22 @@
       "market_cap": 3403920043945.3125,
       "headlines": [
         {
+          "title": "Michael Burry Sees Broadcom Winning From a Weaker Nvidia",
+          "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-sees-broadcom-winning-131841413.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-12-28T13:18:41Z"
+        },
+        {
+          "title": "Jensen Huang Is Back, BofA Slashed 36%, and I\u2019m Still Buying Nvidia",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-back-bofa-slashed-131540223.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-28T13:15:40Z"
+        },
+        {
           "title": "Microsoft CEO Satya Nadella just delivered a warning on the AI spending frenzy",
           "url": "https://finance.yahoo.com/technology/article/microsoft-ceo-satya-nadella-just-delivered-a-warning-on-the-ai-spending-frenzy-131036392.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-28T13:10:36Z"
-        },
-        {
-          "title": "If You're Going to Buy Nvidia Stock Now, Here's How You Should Do It",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/youre-going-buy-nvidia-stock-130501062.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-28T13:05:01Z"
-        },
-        {
-          "title": "NVIDIA Fell Nearly 24% in 2026 While Its Revenue Nearly Doubled. Is It the Bargain of 2027?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-fell-nearly-24-2026-130414340.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-28T13:04:14Z"
         }
       ]
     },
@@ -43,6 +41,12 @@
       "market_cap": 1905840502948.3994,
       "headlines": [
         {
+          "title": "Michael Burry Sees Broadcom Winning From a Weaker Nvidia",
+          "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-sees-broadcom-winning-131841413.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-12-28T13:18:41Z"
+        },
+        {
           "title": "NVIDIA Fell Nearly 24% in 2026 While Its Revenue Nearly Doubled. Is It the Bargain of 2027?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-fell-nearly-24-2026-130414340.html",
           "publisher": "24/7 Wall St.",
@@ -53,12 +57,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-89-2026-38-buy-124738866.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-28T12:47:38Z"
-        },
-        {
-          "title": "Mizuho\u2019s Klein shares his top tech stock picks and avoids for 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/mizuho-jordan-klein-shares-top-122404632.html",
-          "publisher": "Investing.com",
-          "published": "2026-12-28T12:24:04Z"
         }
       ]
     },
@@ -143,6 +141,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/mizuho-jordan-klein-shares-top-122404632.html",
           "publisher": "Investing.com",
           "published": "2026-12-28T12:24:04Z"
+        }
+      ]
+    },
+    {
+      "symbol": "INTC",
+      "name": "Intel",
+      "price": 57.07,
+      "previous_close": 58.0,
+      "change_pct": -1.6,
+      "market_cap": 303327048377.9907,
+      "headlines": [
+        {
+          "title": "Uncle Sam's Intel roller coaster: +$52B, -$36B, with a China chip showdown up next \u2014 Chart of the Day",
+          "url": "https://finance.yahoo.com/markets/article/uncle-sams-intel-roller-coaster-52b--36b-with-a-china-chip-showdown-up-next--chart-of-the-day-132651408.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-28T13:26:51Z"
+        },
+        {
+          "title": "Micron Stock's Drop Hasn't Used Up Its Market Risk",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stocks-drop-hasnt-used-124148724.html",
+          "publisher": "Trefis",
+          "published": "2026-12-28T12:41:48Z"
+        },
+        {
+          "title": "Chip shares fall as strict new U.S. chip export curbs loom",
+          "url": "https://finance.yahoo.com/technology/articles/chip-shares-fall-strict-u-115939938.html",
+          "publisher": "Investing.com",
+          "published": "2026-12-28T11:59:39Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 48486.11,
-      "change_pct": -1.53
+      "price": 48653.43,
+      "change_pct": -1.19
     },
     {
       "label": "Gold",
-      "price": 3603.1,
-      "change_pct": -1.2
+      "price": 3599.1,
+      "change_pct": -1.31
     },
     {
       "label": "Nasdaq100",

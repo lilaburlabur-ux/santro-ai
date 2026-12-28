@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-28T23:51:10+00:00",
-  "as_of_local": "2026-12-28 23:51:10 UTC",
+  "as_of_utc": "2026-12-28T23:56:17+00:00",
+  "as_of_local": "2026-12-28 23:56:17 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "LSCC"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -285,34 +287,6 @@
       ]
     },
     {
-      "symbol": "LSCC",
-      "name": "Lattice Semiconductor",
-      "price": 180.11,
-      "previous_close": 185.4,
-      "change_pct": -2.85,
-      "market_cap": 25616269292.817673,
-      "headlines": [
-        {
-          "title": "4 Tech Stocks That More Than Doubled in 2026 to Add to Your Portfolio",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/4-tech-stocks-more-doubled-153400655.html",
-          "publisher": "Zacks",
-          "published": "2026-12-28T15:34:00Z"
-        },
-        {
-          "title": "Beat the Market the Zacks Way: LSCC, BR, ZIM in Focus",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/beat-market-zacks-way-lscc-130000664.html",
-          "publisher": "Zacks",
-          "published": "2026-12-28T13:00:00Z"
-        },
-        {
-          "title": "Is Lattice Semiconductor (LSCC) Expensive On AI Optimism And A 14% Overvalued View?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-lscc-expensive-ai-150732905.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-27T15:07:32Z"
-        }
-      ]
-    },
-    {
       "symbol": "AVAV",
       "name": "AeroVironment",
       "price": 130.62,
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 49087.43,
-      "change_pct": -0.3
+      "price": 48932.52,
+      "change_pct": -0.62
     },
     {
       "label": "Gold",
-      "price": 3621.7,
-      "change_pct": -0.69
+      "price": 3618.8,
+      "change_pct": -0.77
     },
     {
       "label": "Nasdaq100",

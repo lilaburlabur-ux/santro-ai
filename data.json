@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-28T13:22:58+00:00",
-  "as_of_local": "2026-12-28 13:22:58 UTC",
+  "as_of_utc": "2026-12-28T13:28:08+00:00",
+  "as_of_local": "2026-12-28 13:28:08 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "INTC"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -145,34 +147,6 @@
       ]
     },
     {
-      "symbol": "INTC",
-      "name": "Intel",
-      "price": 57.07,
-      "previous_close": 58.0,
-      "change_pct": -1.6,
-      "market_cap": 303327048377.9907,
-      "headlines": [
-        {
-          "title": "Micron Stock's Drop Hasn't Used Up Its Market Risk",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stocks-drop-hasnt-used-124148724.html",
-          "publisher": "Trefis",
-          "published": "2026-12-28T12:41:48Z"
-        },
-        {
-          "title": "Chip shares fall as strict new U.S. chip export curbs loom",
-          "url": "https://finance.yahoo.com/technology/articles/chip-shares-fall-strict-u-115939938.html",
-          "publisher": "Investing.com",
-          "published": "2026-12-28T11:59:39Z"
-        },
-        {
-          "title": "NVDA, INTC, MU Re-rating Coming? World Trade Securities Sees Chip Recovery In 2027 As Earnings, Backlog Signal Expansion Despite Stock Correction",
-          "url": "https://finance.yahoo.com/technology/articles/nvda-intc-mu-rating-coming-051036185.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-28T05:10:36Z"
-        }
-      ]
-    },
-    {
       "symbol": "ARM",
       "name": "Arm Holdings",
       "price": 184.79,
@@ -237,6 +211,12 @@
       "market_cap": 144434771504.6823,
       "headlines": [
         {
+          "title": "US Stock Market Today: S&P 500 Futures Slip As Higher Yields Temper Risk Appetite",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-130732748.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-28T13:07:32Z"
+        },
+        {
           "title": "Marvell Is Up 89% in 2026 and Has 38 Buy Ratings With No Sells. Is There Still Room to Run?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-89-2026-38-buy-124738866.html",
           "publisher": "24/7 Wall St.",
@@ -247,12 +227,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/not-apple-not-nvidia-could-163312562.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-27T16:33:12Z"
-        },
-        {
-          "title": "Jensen Huang: Nvidia Is Going to Be a \u201cFrontier AI Model Company.\u201d Its Reported Biggest Customer, SpaceX, Becomes a Rival",
-          "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-nvidia-going-frontier-155126937.html",
-          "publisher": "TIKR",
-          "published": "2026-12-27T15:51:26Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 48553.24,
-      "change_pct": -1.39
+      "price": 48486.11,
+      "change_pct": -1.53
     },
     {
       "label": "Gold",
-      "price": 3606.1,
-      "change_pct": -1.11
+      "price": 3603.1,
+      "change_pct": -1.2
     },
     {
       "label": "Nasdaq100",

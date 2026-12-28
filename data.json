@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-28T09:03:35+00:00",
-  "as_of_local": "2026-12-28 09:03:35 UTC",
+  "as_of_utc": "2026-12-28T09:08:52+00:00",
+  "as_of_local": "2026-12-28 09:08:52 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "ARM"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -14,6 +12,12 @@
       "change_pct": 0.72,
       "market_cap": 3403920043945.3125,
       "headlines": [
+        {
+          "title": "Broadcom Stock Is Headed for Another Winning Fourth Quarter. History Says What Tends to Happen After New Year's.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-stock-headed-another-winning-090101024.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-28T09:01:01Z"
+        },
         {
           "title": "Could SpaceX Reach a $4 Trillion Valuation in 2027? Here's What The Math Says",
           "url": "https://finance.yahoo.com/markets/stocks/articles/could-spacex-reach-4-trillion-085201149.html",
@@ -25,12 +29,6 @@
           "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-sink-trump-allow-024553679.html",
           "publisher": "AFP",
           "published": "2026-12-28T08:25:41Z"
-        },
-        {
-          "title": "Apple Beats Nvidia In AI\u2019s Biggest Year \u2014 Dan Niles Says AI Stocks Could Hit A \u2018Rough\u2019 Patch In Q1 2027 Before The Rebound",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/apple-beats-nvidia-ai-biggest-081142439.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-28T08:11:42Z"
         }
       ]
     },
@@ -43,6 +41,12 @@
       "market_cap": 1905840502948.3994,
       "headlines": [
         {
+          "title": "Broadcom Stock Is Headed for Another Winning Fourth Quarter. History Says What Tends to Happen After New Year's.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-stock-headed-another-winning-090101024.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-28T09:01:01Z"
+        },
+        {
           "title": "Stock Market News for Dec 28, 2026",
           "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-28-065500909.html",
           "publisher": "Zacks",
@@ -53,12 +57,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/usar-mp-uuuu-stocks-jump-050227086.html",
           "publisher": "Stocktwits",
           "published": "2026-12-28T05:02:27Z"
-        },
-        {
-          "title": "AI debt insurance surges to record level",
-          "url": "https://finance.yahoo.com/markets/options/articles/ai-debt-insurance-surges-record-170000759.html",
-          "publisher": "Financial Times",
-          "published": "2026-12-27T17:00:00Z"
         }
       ]
     },
@@ -171,6 +169,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/spcx-googl-amzn-meta-intc-021345081.html",
           "publisher": "Stocktwits",
           "published": "2026-12-28T02:13:45Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ARM",
+      "name": "Arm Holdings",
+      "price": 184.79,
+      "previous_close": 187.6,
+      "change_pct": -1.5,
+      "market_cap": 197725292816.1621,
+      "headlines": [
+        {
+          "title": "Linked to Nvidia\u2019s Top Job, Arm\u2019s CEO Is Now Up for a $273 Million Package",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/linked-nvidia-top-job-arm-155738652.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-26T15:57:38Z"
+        },
+        {
+          "title": "3 Semiconductor Stocks to Watch as US China Chip Export Rules Tighten",
+          "url": "https://finance.yahoo.com/technology/articles/3-semiconductor-stocks-watch-us-190855073.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-25T19:08:55Z"
+        },
+        {
+          "title": "Can Arm Holdings' Royalty Growth Usher in a New Era of Expansion?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-royalty-growth-usher-175700422.html",
+          "publisher": "Zacks",
+          "published": "2026-12-24T17:57:00Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 48200.78,
-      "change_pct": -2.1
+      "price": 48144.04,
+      "change_pct": -2.22
     },
     {
       "label": "Gold",
-      "price": 3616.1,
-      "change_pct": -0.84
+      "price": 3612.5,
+      "change_pct": -0.94
     },
     {
       "label": "Nasdaq100",

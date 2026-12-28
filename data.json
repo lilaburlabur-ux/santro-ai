@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-28T04:36:43+00:00",
-  "as_of_local": "2026-12-28 04:36:43 UTC",
+  "as_of_utc": "2026-12-28T04:51:48+00:00",
+  "as_of_local": "2026-12-28 04:51:48 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -13,22 +13,22 @@
       "market_cap": 3403920043945.3125,
       "headlines": [
         {
+          "title": "Singapore charges Megaspeed with financial crimes",
+          "url": "https://finance.yahoo.com/technology/ai/articles/singapore-charges-megaspeed-financial-crimes-042801553.html",
+          "publisher": "AFP",
+          "published": "2026-12-28T04:28:01Z"
+        },
+        {
+          "title": "Megaspeed Has Until February on Criminal Charges",
+          "url": "https://finance.yahoo.com/video/megaspeed-until-february-criminal-charges-041846150.html",
+          "publisher": "Bloomberg",
+          "published": "2026-12-28T04:18:46Z"
+        },
+        {
           "title": "Singapore charges Megaspeed over alleged handling of criminal proceeds",
           "url": "https://finance.yahoo.com/technology/ai/articles/singapore-charges-megaspeed-over-alleged-034202009.html",
           "publisher": "Investing.com",
           "published": "2026-12-28T03:42:02Z"
-        },
-        {
-          "title": "An Equal-Weight ETF Could Hedge Mega-Cap Risk When Investing in the S&P 500 Index (GSPC). Here's the Catch.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/equal-weight-etf-could-hedge-031402247.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-28T03:14:02Z"
-        },
-        {
-          "title": "Asian stocks sink as Trump to allow US chip bill to become law",
-          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-sink-trump-allow-024553679.html",
-          "publisher": "AFP",
-          "published": "2026-12-28T02:45:53Z"
         }
       ]
     },
@@ -418,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": -2.63,
-          "price": 1147000.0,
+          "change_pct": -3.1,
+          "price": 1141500.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": -1.25,
-          "price": 181400.0,
+          "change_pct": -1.52,
+          "price": 180900.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -3.39,
-          "price": 8547.0,
+          "change_pct": -3.2,
+          "price": 8564.0,
           "currency": "JPY"
         },
         {
@@ -472,8 +472,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": -0.19,
-          "price": 269.5,
+          "change_pct": -0.74,
+          "price": 268.0,
           "currency": "TWD"
         },
         {
@@ -481,8 +481,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": -0.61,
-          "price": 97.5,
+          "change_pct": -1.22,
+          "price": 96.9,
           "currency": "TWD"
         }
       ]
@@ -508,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": -2.63,
-        "price": 1147000.0,
+        "change_pct": -3.1,
+        "price": 1141500.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": -1.25,
-        "price": 181400.0,
+        "change_pct": -1.52,
+        "price": 180900.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -3.39,
-        "price": 8547.0,
+        "change_pct": -3.2,
+        "price": 8564.0,
         "currency": "JPY"
       },
       {
@@ -562,8 +562,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": -0.19,
-        "price": 269.5,
+        "change_pct": -0.74,
+        "price": 268.0,
         "currency": "TWD"
       },
       {
@@ -571,8 +571,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": -0.61,
-        "price": 97.5,
+        "change_pct": -1.22,
+        "price": 96.9,
         "currency": "TWD"
       }
     ]
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 48340.8,
-      "change_pct": -1.94
+      "price": 48295.13,
+      "change_pct": -2.03
     },
     {
       "label": "Gold",
-      "price": 3606.2,
-      "change_pct": -1.11
+      "price": 3623.5,
+      "change_pct": -0.64
     },
     {
       "label": "Nasdaq100",

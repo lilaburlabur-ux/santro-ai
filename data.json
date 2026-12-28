@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-28T10:09:42+00:00",
-  "as_of_local": "2026-12-28 10:09:42 UTC",
+  "as_of_utc": "2026-12-28T10:14:58+00:00",
+  "as_of_local": "2026-12-28 10:14:58 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "SYNA"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -43,6 +41,12 @@
       "market_cap": 1905840502948.3994,
       "headlines": [
         {
+          "title": "Anthropic Is \u201cthe Riskiest Superintelligence Company,\u201d per David Sacks. That\u2019s a Problem for Its Valuation",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-riskiest-superintelligence-company-per-095702308.html",
+          "publisher": "TIKR",
+          "published": "2026-12-28T09:57:02Z"
+        },
+        {
           "title": "Broadcom Stock Is Headed for Another Winning Fourth Quarter. History Says What Tends to Happen After New Year's.",
           "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-stock-headed-another-winning-090101024.html",
           "publisher": "Motley Fool",
@@ -53,12 +57,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-28-065500909.html",
           "publisher": "Zacks",
           "published": "2026-12-28T06:55:00Z"
-        },
-        {
-          "title": "USAR, MP, UUUU Stocks Jump Overnight After Trump\u2019s China Chip Move: Retail Traders Speculate Nvidia, Micron, Sandisk, Broadcom Could Back US Suppliers",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/usar-mp-uuuu-stocks-jump-050227086.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-28T05:02:27Z"
         }
       ]
     },
@@ -343,6 +341,34 @@
       ]
     },
     {
+      "symbol": "SYNA",
+      "name": "Synaptics",
+      "price": 117.28,
+      "previous_close": 117.35,
+      "change_pct": -0.06,
+      "market_cap": 4659360307.983276,
+      "headlines": [
+        {
+          "title": "onsemi Declines 46% in 6 Months: Buy, Sell or Hold the Stock?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/onsemi-declines-46-6-months-155700409.html",
+          "publisher": "Zacks",
+          "published": "2026-12-22T15:57:00Z"
+        },
+        {
+          "title": "ON Semiconductor Could Be Positioned for a Bigger Recovery Than Investors Expect",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/semiconductor-could-positioned-bigger-recovery-140431642.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-22T14:04:31Z"
+        },
+        {
+          "title": "onsemi Sees AI Data Center Revenue Doubling in 2027 as Industrial Demand Improves",
+          "url": "https://finance.yahoo.com/technology/ai/articles/onsemi-sees-ai-data-center-131314669.html",
+          "publisher": "MarketBeat",
+          "published": "2026-12-09T13:13:14Z"
+        }
+      ]
+    },
+    {
       "symbol": "CEVA",
       "name": "CEVA",
       "price": 25.35,
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 48261.84,
-      "change_pct": -1.98
+      "price": 48285.35,
+      "change_pct": -1.93
     },
     {
       "label": "Gold",
-      "price": 3617.0,
-      "change_pct": -0.81
+      "price": 3616.5,
+      "change_pct": -0.83
     },
     {
       "label": "Nasdaq100",

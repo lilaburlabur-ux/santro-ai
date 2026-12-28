@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-28T22:04:38+00:00",
-  "as_of_local": "2026-12-28 22:04:38 UTC",
+  "as_of_utc": "2026-12-28T22:09:41+00:00",
+  "as_of_local": "2026-12-28 22:09:41 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "ARM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -169,34 +171,6 @@
           "url": "https://finance.yahoo.com/markets/article/uncle-sams-intel-roller-coaster-52b--36b-with-a-china-chip-showdown-up-next--chart-of-the-day-132651408.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-28T13:26:51Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ARM",
-      "name": "Arm Holdings",
-      "price": 187.12,
-      "previous_close": 184.79,
-      "change_pct": 1.26,
-      "market_cap": 200218394775.39062,
-      "headlines": [
-        {
-          "title": "Nvidia\u2019s Jensen Huang backup plan has a $273 million problem",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-jensen-huang-backup-plan-201300322.html",
-          "publisher": "TheStreet",
-          "published": "2026-12-28T20:13:00Z"
-        },
-        {
-          "title": "Nvidia, AMD and Micron Stocks Leads Chip Sell-Off as U.S. Export Curbs Loom",
-          "url": "https://finance.yahoo.com/technology/articles/nvidia-amd-micron-stocks-leads-181511186.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-28T18:15:11Z"
-        },
-        {
-          "title": "Prediction: This Will Be the Top-Performing AI Semiconductor Stock in 2027",
-          "url": "https://finance.yahoo.com/technology/ai/articles/prediction-top-performing-ai-semiconductor-160502479.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-28T16:05:02Z"
         }
       ]
     },
@@ -585,13 +559,18 @@
     },
     {
       "label": "BTC",
-      "price": 48613.65,
-      "change_pct": -1.27
+      "price": 48650.24,
+      "change_pct": -1.19
     },
     {
       "label": "Gold",
-      "price": 3607.3,
-      "change_pct": -1.08
+      "price": 3607.9,
+      "change_pct": -1.06
+    },
+    {
+      "label": "Nasdaq100",
+      "price": 27924.63,
+      "change_pct": -0.28
     }
   ]
 }

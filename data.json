@@ -1,44 +1,18 @@
 {
-  "as_of_utc": "2026-12-29T16:14:34+00:00",
-  "as_of_local": "2026-12-29 16:14:34 UTC",
+  "as_of_utc": "2026-12-29T16:19:35+00:00",
+  "as_of_local": "2026-12-29 16:19:35 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "NVDA"
+  ],
   "stocks": [
-    {
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "price": 140.99,
-      "previous_close": 141.85,
-      "change_pct": -0.61,
-      "market_cap": 3383544067382.8125,
-      "headlines": [
-        {
-          "title": "Did Elon Musk just unlock a secret weapon for SpaceX in the AI arms race?",
-          "url": "https://finance.yahoo.com/video/did-elon-musk-just-unlock-a-secret-weapon-for-spacex-in-the-ai-arms-race-150534994.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-29T15:05:34Z"
-        },
-        {
-          "title": "Biggest stock winners of 2026, Cuba strikes not moving markets, CXMT removed from blacklist",
-          "url": "https://finance.yahoo.com/video/biggest-stock-winners-of-2026-cuba-strikes-not-moving-markets-cxmt-removed-from-blacklist-144055263.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-29T14:40:55Z"
-        },
-        {
-          "title": "Some of the wildest stuff tech CEOs said in 2026",
-          "url": "https://finance.yahoo.com/technology/article/some-of-the-wildest-stuff-tech-ceos-said-in-2026-130000229.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-29T13:00:00Z"
-        }
-      ]
-    },
     {
       "symbol": "AVGO",
       "name": "Broadcom",
-      "price": 403.32,
+      "price": 403.59,
       "previous_close": 404.12,
-      "change_pct": -0.2,
-      "market_cap": 1929377584601.7517,
+      "change_pct": -0.13,
+      "market_cap": 1931028062266.1016,
       "headlines": [
         {
           "title": "Why Marvell's UALink Retreat Is Not Bad News",
@@ -63,10 +37,10 @@
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor (TSMC)",
-      "price": 344.53,
+      "price": 344.89,
       "previous_close": 348.03,
-      "change_pct": -1.01,
-      "market_cap": 1786895534291.6763,
+      "change_pct": -0.9,
+      "market_cap": 1788758473352.3262,
       "headlines": [
         {
           "title": "Biggest stock winners of 2026, Cuba strikes not moving markets, CXMT removed from blacklist",
@@ -91,10 +65,10 @@
     {
       "symbol": "MU",
       "name": "Micron Technology",
-      "price": 728.28,
+      "price": 728.51,
       "previous_close": 746.26,
-      "change_pct": -2.41,
-      "market_cap": 823467395641.1716,
+      "change_pct": -2.38,
+      "market_cap": 823795260769.7163,
       "headlines": [
         {
           "title": "The biggest stock winners of 2026",
@@ -103,26 +77,26 @@
           "published": "2026-12-29T14:09:32Z"
         },
         {
+          "title": "Micron Made $47 Billion in Just 3 Months. So Why Are Investors Selling the Stock?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-made-47-billion-just-160124692.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-29T16:01:24Z"
+        },
+        {
           "title": "The Fed could become the biggest risk to the stock market in 2027",
           "url": "https://finance.yahoo.com/video/the-fed-could-become-the-biggest-risk-to-the-stock-market-in-2027-150555769.html",
           "publisher": "Yahoo Finance Video",
           "published": "2026-12-29T15:05:55Z"
-        },
-        {
-          "title": "Wall Street Sees 167% Upside for SanDisk Despite Chip Trade Risks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-sees-167-upside-145242092.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-29T14:52:42Z"
         }
       ]
     },
     {
       "symbol": "AMD",
       "name": "AMD",
-      "price": 479.57,
+      "price": 479.8,
       "previous_close": 484.13,
-      "change_pct": -0.94,
-      "market_cap": 793934975571.5371,
+      "change_pct": -0.89,
+      "market_cap": 794125291949.6824,
       "headlines": [
         {
           "title": "The biggest stock winners of 2026",
@@ -147,10 +121,10 @@
     {
       "symbol": "INTC",
       "name": "Intel",
-      "price": 57.47,
+      "price": 57.56,
       "previous_close": 58.44,
-      "change_pct": -1.66,
-      "market_cap": 305506197566.9861,
+      "change_pct": -1.5,
+      "market_cap": 305957967700.95825,
       "headlines": [
         {
           "title": "Alibaba Is Down 54% From Its January High. What Will It Take to Get Back to $180?",
@@ -175,10 +149,10 @@
     {
       "symbol": "ARM",
       "name": "Arm Holdings",
-      "price": 183.77,
+      "price": 183.54,
       "previous_close": 187.12,
-      "change_pct": -1.79,
-      "market_cap": 196634002532.95898,
+      "change_pct": -1.91,
+      "market_cap": 196494799346.92383,
       "headlines": [
         {
           "title": "OpenAI Reportedly Burned $13.5 Billion and \u201cThey Need the Money.\u201d Arm Is SoftBank\u2019s Collateral",
@@ -203,10 +177,10 @@
     {
       "symbol": "QCOM",
       "name": "Qualcomm",
-      "price": 162.9,
+      "price": 162.84,
       "previous_close": 164.41,
-      "change_pct": -0.92,
-      "market_cap": 174302993469.23828,
+      "change_pct": -0.95,
+      "market_cap": 174238796081.54297,
       "headlines": [
         {
           "title": "XPeng Rises 5% on Turing AI Chip Pact That Pushes \u201cBeyond Passenger Vehicles\u201d",
@@ -231,10 +205,10 @@
     {
       "symbol": "MRVL",
       "name": "Marvell Technology",
-      "price": 159.12,
+      "price": 159.16,
       "previous_close": 161.91,
-      "change_pct": -1.72,
-      "market_cap": 143103827952.4585,
+      "change_pct": -1.7,
+      "market_cap": 143139793465.95306,
       "headlines": [
         {
           "title": "Nvidia's Bigger Risk Is Your Holding Size, Not China",
@@ -259,10 +233,10 @@
     {
       "symbol": "NXPI",
       "name": "NXP Semiconductors",
-      "price": 269.22,
+      "price": 269.47,
       "previous_close": 271.95,
-      "change_pct": -1.0,
-      "market_cap": 67857705737.04187,
+      "change_pct": -0.91,
+      "market_cap": 67950964111.87439,
       "headlines": [
         {
           "title": "NXPI vs QCOM: value and growth compared",
@@ -287,10 +261,10 @@
     {
       "symbol": "LSCC",
       "name": "Lattice Semiconductor",
-      "price": 179.24,
+      "price": 179.19,
       "previous_close": 180.11,
-      "change_pct": -0.49,
-      "market_cap": 25491821813.192673,
+      "change_pct": -0.51,
+      "market_cap": 25485421917.52069,
       "headlines": [
         {
           "title": "The Zacks Analyst Blog Highlights Dell Technologies, Sandisk, Lattice Semiconductor and CrowdStrike",
@@ -315,10 +289,10 @@
     {
       "symbol": "AVAV",
       "name": "AeroVironment",
-      "price": 130.29,
+      "price": 130.12,
       "previous_close": 130.62,
-      "change_pct": -0.26,
-      "market_cap": 6620787449.963318,
+      "change_pct": -0.38,
+      "market_cap": 6617987421.353409,
       "headlines": [
         {
           "title": "\u2018Integrated Unmanned Systems Represent a Significant Growth Opportunity,\u2019 Says Ondas CEO Eric Brock. The Stock Just Rose 5% on a $15 Million Order but Is Still Down 47% This Year",
@@ -343,10 +317,10 @@
     {
       "symbol": "SYNA",
       "name": "Synaptics",
-      "price": 116.82,
+      "price": 116.79,
       "previous_close": 117.39,
-      "change_pct": -0.48,
-      "market_cap": 4641283760.458191,
+      "change_pct": -0.52,
+      "market_cap": 4639694886.550171,
       "headlines": [
         {
           "title": "onsemi Declines 46% in 6 Months: Buy, Sell or Hold the Stock?",
@@ -401,16 +375,16 @@
     {
       "symbol": "DRAM",
       "name": "Roundhill Memory ETF",
-      "price": 39.33,
-      "change_pct": -1.61,
+      "price": 39.35,
+      "change_pct": -1.55,
       "holdings": [
         {
           "symbol": "MU",
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": -2.41,
-          "price": 728.28,
+          "change_pct": -2.38,
+          "price": 728.51,
           "currency": "USD"
         },
         {
@@ -445,8 +419,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": -1.95,
-          "price": 85.99,
+          "change_pct": -1.9,
+          "price": 86.04,
           "currency": "USD"
         },
         {
@@ -454,8 +428,8 @@
           "name": "Seagate Technology Holdings",
           "short": "Seagate",
           "weight_pct": 4.09,
-          "change_pct": -0.37,
-          "price": 604.25,
+          "change_pct": -0.41,
+          "price": 604.02,
           "currency": "USD"
         },
         {
@@ -463,8 +437,8 @@
           "name": "Western Digital",
           "short": "Western",
           "weight_pct": 3.67,
-          "change_pct": -1.21,
-          "price": 354.15,
+          "change_pct": -1.22,
+          "price": 354.08,
           "currency": "USD"
         },
         {
@@ -491,16 +465,16 @@
   "etf": {
     "symbol": "DRAM",
     "name": "Roundhill Memory ETF",
-    "price": 39.33,
-    "change_pct": -1.61,
+    "price": 39.35,
+    "change_pct": -1.55,
     "holdings": [
       {
         "symbol": "MU",
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": -2.41,
-        "price": 728.28,
+        "change_pct": -2.38,
+        "price": 728.51,
         "currency": "USD"
       },
       {
@@ -535,8 +509,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": -1.95,
-        "price": 85.99,
+        "change_pct": -1.9,
+        "price": 86.04,
         "currency": "USD"
       },
       {
@@ -544,8 +518,8 @@
         "name": "Seagate Technology Holdings",
         "short": "Seagate",
         "weight_pct": 4.09,
-        "change_pct": -0.37,
-        "price": 604.25,
+        "change_pct": -0.41,
+        "price": 604.02,
         "currency": "USD"
       },
       {
@@ -553,8 +527,8 @@
         "name": "Western Digital",
         "short": "Western",
         "weight_pct": 3.67,
-        "change_pct": -1.21,
-        "price": 354.15,
+        "change_pct": -1.22,
+        "price": 354.08,
         "currency": "USD"
       },
       {
@@ -580,23 +554,23 @@
   "tape": [
     {
       "label": "SPX",
-      "price": 7395.21,
-      "change_pct": -0.32
+      "price": 7396.26,
+      "change_pct": -0.31
     },
     {
       "label": "BTC",
-      "price": 47963.67,
-      "change_pct": -2.05
+      "price": 48075.28,
+      "change_pct": -1.82
     },
     {
       "label": "Gold",
-      "price": 3575.1,
-      "change_pct": -0.78
+      "price": 3578.6,
+      "change_pct": -0.68
     },
     {
       "label": "Nasdaq100",
-      "price": 27858.84,
-      "change_pct": -0.24
+      "price": 27868.06,
+      "change_pct": -0.2
     }
   ]
 }

@@ -4,8 +4,8 @@ Signed file: `LSCC.research.29.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $181.07 (2026-12-29, ~15-min delayed) |
-| Market cap | $25.75B |
+| Current price | $180.67 (2026-12-29, ~15-min delayed) |
+| Market cap | $25.70B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | High technical momentum, mixed fundamentals, value: low (expensive), risk: high. |
@@ -15,10 +15,10 @@ Signed file: `LSCC.research.29.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | High | 1Y +137.69%; price +45.46% vs SMA200. |
-| Fresh setup quality | Moderate / wait | -4.74% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | High | 1Y +137.16%; price +45.14% vs SMA200. |
+| Fresh setup quality | Moderate / wait | -4.95% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Mixed | Profit margin 5.53%, revenue growth 118.30%. |
-| Value attractiveness | Low (expensive) | Forward P/E 41.24, EV/Sales 32.66. |
+| Value attractiveness | Low (expensive) | Forward P/E 41.15, EV/Sales 32.66. |
 | Risk level | High | Beta 1.81, ATR 5.8% of price, short float 15.50%. |
 
 **Bottom line:** High technical momentum, mixed fundamentals, value: low (expensive), risk: high.
@@ -44,22 +44,22 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $181.07; 52w high $190.08 (-4.74%); 52w low $73.58 (+146.09%) |
-| Trend | +45.46% vs SMA200, +42.14% vs SMA50, +13.47% vs SMA20 |
-| Momentum | RSI(14) 69.9 (neutral) |
-| Volatility | ATR(14) 10.44 (~5.8% of price); beta 1.81 |
-| Setup perspective | -4.74% from 52w high; no clean fresh pivot by default. |
+| Price vs 52-week range | Close $180.67; 52w high $190.08 (-4.95%); 52w low $73.58 (+145.54%) |
+| Trend | +45.14% vs SMA200, +41.84% vs SMA50, +13.23% vs SMA20 |
+| Momentum | RSI(14) 69.8 (neutral) |
+| Volatility | ATR(14) 10.47 (~5.8% of price); beta 1.81 |
+| Setup perspective | -4.95% from 52w high; no clean fresh pivot by default. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | -4.7% |
-| Month | +74.7% |
-| Quarter | +44.3% |
-| Half Y | +18.4% |
-| 1Y | +137.7% |
-| YTD | +130.2% |
+| Week | -5.0% |
+| Month | +74.4% |
+| Quarter | +44.0% |
+| Half Y | +18.1% |
+| 1Y | +137.2% |
+| YTD | +129.7% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 | Revenue (ttm) | $808.80M | Revenue growth 118.30% y/y |
 | Profitability | Gross 69.49%, operating 13.09%, net 5.53% | ROA 3.83%, ROE 4.21% |
 | Balance sheet | Cash $128.28M, debt $925.31M | Current ratio 1.92, debt/equity 65.29 |
-| Valuation | P/E 584.10, forward P/E 41.24, P/S 31.84, P/B 18.16 | EV/Sales 32.66, EV/EBITDA 166.67 |
+| Valuation | P/E 582.81, forward P/E 41.15, P/S 31.77, P/B 18.12 | EV/Sales 32.66, EV/EBITDA 166.67 |
 | Growth expectations | Earnings growth 297.80%, EPS q/q 301.10% | Analyst mean target $165.65 (13 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 | Thomas H Lee Partners LP | 4,713,306 | 3.31% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Valuation risk:** Forward P/E 41.24, EV/Sales 32.66. Multiple compression is the main downside if growth disappoints.
+- **Valuation risk:** Forward P/E 41.15, EV/Sales 32.66. Multiple compression is the main downside if growth disappoints.
 - **Volatility risk:** Beta 1.81, ATR 5.8% of price, short float 15.50%. Size positions accordingly.
 - **Short interest risk:** short float 15.50% can fuel squeezes both ways around news.
 - **Technical trap:** near 52-week highs — do not confuse an old breakout that already worked with a fresh entry.
@@ -113,26 +113,25 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $181.07 | EV/Sales | 32.66 |
-| Market cap | $25.75B | EV/EBITDA | 166.67 |
+| Price | $180.67 | EV/Sales | 32.66 |
+| Market cap | $25.70B | EV/EBITDA | 166.67 |
 | Beta | 1.81 | Gross margin | 69.49% |
-| RSI(14) | 69.9 | Operating margin | 13.09% |
-| ATR(14) | 10.44 | Profit margin | 5.53% |
-| SMA20 dist | +13.47% | ROA | 3.83% |
-| SMA50 dist | +42.14% | ROE | 4.21% |
-| SMA200 dist | +45.46% | Revenue (ttm) | $808.80M |
+| RSI(14) | 69.8 | Operating margin | 13.09% |
+| ATR(14) | 10.47 | Profit margin | 5.53% |
+| SMA20 dist | +13.23% | ROA | 3.83% |
+| SMA50 dist | +41.84% | ROE | 4.21% |
+| SMA200 dist | +45.14% | Revenue (ttm) | $808.80M |
 | 52W high | $190.08 | Revenue growth y/y | 118.30% |
 | 52W low | $73.58 | Inst. ownership | 108.77% |
-| P/E (ttm) | 584.10 | Insider ownership | 0.58% |
-| Forward P/E | 41.24 | Short float | 15.50% |
+| P/E (ttm) | 582.81 | Insider ownership | 0.58% |
+| Forward P/E | 41.15 | Short float | 15.50% |
 | PEG (trailing) | — | Avg volume | 3,401,135 |
-| P/S | 31.84 | Employees | 1,174 |
-| P/B | 18.16 | Analyst rec (1=buy..5=sell) | 1.4 |
+| P/S | 31.77 | Employees | 1,174 |
+| P/B | 18.12 | Analyst rec (1=buy..5=sell) | 1.4 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
 |---|---|---|---|
-| 2026-12-04 | main | Rosenblatt | Buy → Buy |
 | 2026-11-03 | main | Stifel | Buy → Buy |
 | 2026-11-03 | main | Rosenblatt | Buy → Buy |
 | 2026-10-19 | main | TD Cowen | Buy → Buy |
@@ -140,6 +139,7 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 | 2026-08-05 | main | RBC Capital | Outperform → Outperform |
 | 2026-08-05 | main | Keybanc | Overweight → Overweight |
 | 2026-08-05 | main | Needham | Buy → Buy |
+| 2026-08-05 | main | Jefferies | Buy → Buy |
 
 ## 9. Conclusion
 LSCC: High momentum / mixed fundamentals / low (expensive) value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.

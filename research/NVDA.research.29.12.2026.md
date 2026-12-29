@@ -4,7 +4,7 @@ Signed file: `NVDA.research.29.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $139.93 (2026-12-29, ~15-min delayed) |
+| Current price | $140.11 (2026-12-29, ~15-min delayed) |
 | Market cap | $3.36T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
@@ -15,10 +15,10 @@ Signed file: `NVDA.research.29.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-29.02%) with negative half-year (-29.87%). |
-| Fresh setup quality | Poor / broken | -41.42% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-28.94%) with negative half-year (-29.79%). |
+| Fresh setup quality | Poor / broken | -41.34% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 62.53%, revenue growth 103.20%. |
-| Value attractiveness | Reasonable | Forward P/E 8.41, EV/Sales 9.30. |
+| Value attractiveness | Reasonable | Forward P/E 8.42, EV/Sales 9.30. |
 | Risk level | High | Beta 2.32, ATR 5.7% of price, short float 1.60%. |
 
 **Bottom line:** Low technical momentum, strong fundamentals, value: reasonable, risk: high.
@@ -44,22 +44,22 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $139.93; 52w high $238.86 (-41.42%); 52w low $119.22 (+17.38%) |
-| Trend | -29.02% vs SMA200, -14.69% vs SMA50, +2.51% vs SMA20 |
-| Momentum | RSI(14) 46.1 (neutral) |
+| Price vs 52-week range | Close $140.11; 52w high $238.86 (-41.34%); 52w low $119.22 (+17.52%) |
+| Trend | -28.94% vs SMA200, -14.59% vs SMA50, +2.64% vs SMA20 |
+| Momentum | RSI(14) 46.2 (neutral) |
 | Volatility | ATR(14) 7.98 (~5.7% of price); beta 2.32 |
-| Setup perspective | -41.42% from 52w high — base needs to rebuild. |
+| Setup perspective | -41.34% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | -1.1% |
-| Month | -6.9% |
-| Quarter | -38.3% |
-| Half Y | -29.9% |
-| 1Y | -26.3% |
-| YTD | -25.6% |
+| Week | -0.9% |
+| Month | -6.7% |
+| Quarter | -38.2% |
+| Half Y | -29.8% |
+| 1Y | -26.2% |
+| YTD | -25.5% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 | Revenue (ttm) | $361.81B | Revenue growth 103.20% y/y |
 | Profitability | Gross 74.92%, operating 66.08%, net 62.53% | ROA 56.04%, ROE 117.36% |
 | Balance sheet | Cash $76.73B, debt $38.71B | Current ratio 4.08, debt/equity 14.52 |
-| Valuation | P/E 15.03, forward P/E 8.41, P/S 9.28, P/B 12.63 | EV/Sales 9.30, EV/EBITDA 13.84 |
+| Valuation | P/E 15.05, forward P/E 8.42, P/S 9.29, P/B 12.64 | EV/Sales 9.30, EV/EBITDA 13.84 |
 | Growth expectations | Earnings growth 107.70%, EPS q/q 104.60% | Analyst mean target $233.39 (59 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -111,33 +111,33 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $139.93 | EV/Sales | 9.30 |
+| Price | $140.11 | EV/Sales | 9.30 |
 | Market cap | $3.36T | EV/EBITDA | 13.84 |
 | Beta | 2.32 | Gross margin | 74.92% |
-| RSI(14) | 46.1 | Operating margin | 66.08% |
+| RSI(14) | 46.2 | Operating margin | 66.08% |
 | ATR(14) | 7.98 | Profit margin | 62.53% |
-| SMA20 dist | +2.51% | ROA | 56.04% |
-| SMA50 dist | -14.69% | ROE | 117.36% |
-| SMA200 dist | -29.02% | Revenue (ttm) | $361.81B |
+| SMA20 dist | +2.64% | ROA | 56.04% |
+| SMA50 dist | -14.59% | ROE | 117.36% |
+| SMA200 dist | -28.94% | Revenue (ttm) | $361.81B |
 | 52W high | $238.86 | Revenue growth y/y | 103.20% |
 | 52W low | $119.22 | Inst. ownership | 71.94% |
-| P/E (ttm) | 15.03 | Insider ownership | 4.05% |
-| Forward P/E | 8.41 | Short float | 1.60% |
+| P/E (ttm) | 15.05 | Insider ownership | 4.05% |
+| Forward P/E | 8.42 | Short float | 1.60% |
 | PEG (trailing) | — | Avg volume | 234,761,951 |
-| P/S | 9.28 | Employees | 42,000 |
-| P/B | 12.63 | Analyst rec (1=buy..5=sell) | 1.7 |
+| P/S | 9.29 | Employees | 42,000 |
+| P/B | 12.64 | Analyst rec (1=buy..5=sell) | 1.7 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
 |---|---|---|---|
-| 2026-12-09 | init | Canaccord Genuity | — → Buy |
-| 2026-12-08 | main | Argus Research | Buy → Buy |
-| 2026-12-07 | main | UBS | Buy → Buy |
-| 2026-12-07 | main | Citigroup | Buy → Buy |
-| 2026-12-07 | main | Baird | Neutral → Neutral |
-| 2026-11-24 | up | StoneX | Hold → Buy |
-| 2026-11-24 | main | Rosenblatt | Buy → Buy |
-| 2026-11-23 | reit | Needham | Buy → Buy |
+| 2026-11-12 | down | Melius Research | Buy → Hold |
+| 2026-11-12 | main | DA Davidson | Buy → Buy |
+| 2026-11-12 | down | Craig-Hallum | Buy → Hold |
+| 2026-11-12 | main | B of A Securities | Buy → Buy |
+| 2026-11-12 | main | BMO Capital | Outperform → Outperform |
+| 2026-11-12 | reit | Baird | Neutral → Neutral |
+| 2026-11-12 | main | Goldman Sachs | Buy → Buy |
+| 2026-11-12 | main | Citigroup | Buy → Buy |
 
 ## 9. Conclusion
 NVDA: Low momentum / strong fundamentals / reasonable value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.

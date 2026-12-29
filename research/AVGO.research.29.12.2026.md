@@ -4,8 +4,8 @@ Signed file: `AVGO.research.29.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $398.77 (2026-12-29, ~15-min delayed) |
-| Market cap | $1.91T |
+| Current price | $397.98 (2026-12-29, ~15-min delayed) |
+| Market cap | $1.90T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Moderate technical momentum, strong fundamentals, value: reasonable, risk: elevated. |
@@ -15,10 +15,10 @@ Signed file: `AVGO.research.29.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Moderate | 1Y +14.08%; price +8.13% vs SMA200. |
-| Fresh setup quality | Moderate / wait | -16.76% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | Moderate | 1Y +13.85%; price +7.92% vs SMA200. |
+| Fresh setup quality | Moderate / wait | -16.92% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Strong | Profit margin 42.68%, revenue growth 96.70%. |
-| Value attractiveness | Reasonable | Forward P/E 12.94, EV/Sales 18.42. |
+| Value attractiveness | Reasonable | Forward P/E 12.92, EV/Sales 18.42. |
 | Risk level | Elevated | Beta 1.50, ATR 4.1% of price, short float 1.36%. |
 
 **Bottom line:** Moderate technical momentum, strong fundamentals, value: reasonable, risk: elevated.
@@ -36,30 +36,30 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 
 | Headline | Source | Date |
 |---|---|---|
+| S&P 500, Nasdaq end lower as AI worries, rising yields stir caution | Reuters | 2026-12-29 |
+| Erste Upgrades Broadcom Stock to Buy as Contracted Revenue Reaches $186 Billion | GuruFocus.com | 2026-12-29 |
 | ‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk, Pushing Back on Talk of a SpaceX Discount. NVDA Stock Has Lost 25% This Year | 24/7 Wall St. | 2026-12-29 |
 | Michael Burry’s New Broadcom (AVGO) Bet Could Be Timely | TipRanks | 2026-12-29 |
-| Broadcom (AVGO), What Is Behind The Fresh Attention? | Simply Wall St. | 2026-12-29 |
-| $10,000 in Nvidia Stock vs. $10,000 in Broadcom: Which Could Be Worth More by 2030? | 24/7 Wall St. | 2026-12-29 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $398.77; 52w high $479.05 (-16.76%); 52w low $290.99 (+37.04%) |
-| Trend | +8.13% vs SMA200, +17.23% vs SMA50, +11.15% vs SMA20 |
-| Momentum | RSI(14) 65.1 (neutral) |
-| Volatility | ATR(14) 16.40 (~4.1% of price); beta 1.50 |
-| Setup perspective | -16.76% from 52w high; no clean fresh pivot by default. |
+| Price vs 52-week range | Close $397.98; 52w high $479.05 (-16.92%); 52w low $290.99 (+36.77%) |
+| Trend | +7.92% vs SMA200, +17.00% vs SMA50, +10.94% vs SMA20 |
+| Momentum | RSI(14) 64.7 (neutral) |
+| Volatility | ATR(14) 16.43 (~4.1% of price); beta 1.50 |
+| Setup perspective | -16.92% from 52w high; no clean fresh pivot by default. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | -0.3% |
-| Month | +27.9% |
-| Quarter | +12.5% |
-| Half Y | +6.0% |
-| 1Y | +14.1% |
-| YTD | +15.6% |
+| Week | -0.5% |
+| Month | +27.7% |
+| Quarter | +12.3% |
+| Half Y | +5.7% |
+| 1Y | +13.9% |
+| YTD | +15.3% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Revenue (ttm) | $106.53B | Revenue growth 96.70% y/y |
 | Profitability | Gross 74.15%, operating 51.74%, net 42.68% | ROA 18.41%, ROE 46.92% |
 | Balance sheet | Cash $29.61B, debt $58.38B | Current ratio 2.94, debt/equity 51.90 |
-| Valuation | P/E 42.83, forward P/E 12.94, P/S 17.91, P/B 16.96 | EV/Sales 18.42, EV/EBITDA 30.71 |
+| Valuation | P/E 42.75, forward P/E 12.92, P/S 17.87, P/B 16.93 | EV/Sales 18.42, EV/EBITDA 30.71 |
 | Growth expectations | Earnings growth 84.50%, EPS q/q 84.50% | Analyst mean target $502.07 (47 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -110,33 +110,33 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $398.77 | EV/Sales | 18.42 |
-| Market cap | $1.91T | EV/EBITDA | 30.71 |
+| Price | $397.98 | EV/Sales | 18.42 |
+| Market cap | $1.90T | EV/EBITDA | 30.71 |
 | Beta | 1.50 | Gross margin | 74.15% |
-| RSI(14) | 65.1 | Operating margin | 51.74% |
-| ATR(14) | 16.40 | Profit margin | 42.68% |
-| SMA20 dist | +11.15% | ROA | 18.41% |
-| SMA50 dist | +17.23% | ROE | 46.92% |
-| SMA200 dist | +8.13% | Revenue (ttm) | $106.53B |
+| RSI(14) | 64.7 | Operating margin | 51.74% |
+| ATR(14) | 16.43 | Profit margin | 42.68% |
+| SMA20 dist | +10.94% | ROA | 18.41% |
+| SMA50 dist | +17.00% | ROE | 46.92% |
+| SMA200 dist | +7.92% | Revenue (ttm) | $106.53B |
 | 52W high | $479.05 | Revenue growth y/y | 96.70% |
 | 52W low | $290.99 | Inst. ownership | 79.55% |
-| P/E (ttm) | 42.83 | Insider ownership | 1.95% |
-| Forward P/E | 12.94 | Short float | 1.36% |
+| P/E (ttm) | 42.75 | Insider ownership | 1.95% |
+| Forward P/E | 12.92 | Short float | 1.36% |
 | PEG (trailing) | — | Avg volume | 29,018,580 |
-| P/S | 17.91 | Employees | 31,000 |
-| P/B | 16.96 | Analyst rec (1=buy..5=sell) | 1.3 |
+| P/S | 17.87 | Employees | 31,000 |
+| P/B | 16.93 | Analyst rec (1=buy..5=sell) | 1.3 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
 |---|---|---|---|
-| 2026-12-02 | main | Mizuho | Outperform → Outperform |
-| 2026-11-13 | down | Rothschild & Co | Buy → Neutral |
 | 2026-10-27 | main | Rosenblatt | Buy → Buy |
 | 2026-10-27 | up | DA Davidson | Neutral → Buy |
 | 2026-10-22 | init | Tigress Financial | — → Buy |
 | 2026-09-10 | init | Piper Sandler | — → Overweight |
 | 2026-09-04 | main | Citigroup | Buy → Buy |
 | 2026-09-04 | main | DA Davidson | Neutral → Neutral |
+| 2026-09-03 | up | Macquarie | Neutral → Outperform |
+| 2026-09-03 | main | Raymond James | Outperform → Outperform |
 
 ## 9. Conclusion
 AVGO: Moderate momentum / strong fundamentals / reasonable value / elevated risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.

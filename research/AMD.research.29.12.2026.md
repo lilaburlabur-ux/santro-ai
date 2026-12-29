@@ -4,8 +4,8 @@ Signed file: `AMD.research.29.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $477.40 (2026-12-29, ~15-min delayed) |
-| Market cap | $790.13B |
+| Current price | $476.95 (2026-12-29, ~15-min delayed) |
+| Market cap | $789.38B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | High technical momentum, strong fundamentals, value: fair-to-demanding, risk: high. |
@@ -15,10 +15,10 @@ Signed file: `AMD.research.29.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | High | 1Y +122.06%; price +3.57% vs SMA200. |
-| Fresh setup quality | Poor / broken | -26.49% from 52w high — base needs to rebuild. |
+| Technical momentum | High | 1Y +121.85%; price +3.48% vs SMA200. |
+| Fresh setup quality | Poor / broken | -26.56% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 16.77%, revenue growth 44.70%. |
-| Value attractiveness | Fair-to-demanding | Forward P/E 27.06, EV/Sales 17.33. |
+| Value attractiveness | Fair-to-demanding | Forward P/E 27.02, EV/Sales 17.33. |
 | Risk level | High | Beta 2.57, ATR 6.5% of price, short float 2.51%. |
 
 **Bottom line:** High technical momentum, strong fundamentals, value: fair-to-demanding, risk: high.
@@ -37,29 +37,29 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 | Headline | Source | Date |
 |---|---|---|
 | The biggest stock winners of 2026 | Yahoo Finance Video | 2026-12-29 |
+| OpenAI's Warrant on AMD Stock Is Worth $77 Billion. What Does AMD Get? | GuruFocus.com | 2026-12-29 |
 | ‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk, Pushing Back on Talk of a SpaceX Discount. NVDA Stock Has Lost 25% This Year | 24/7 Wall St. | 2026-12-29 |
 | Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout | Stocktwits | 2026-12-29 |
-| 1 AI Stock to Buy in January Before Its Earnings Double | Motley Fool | 2026-12-29 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $477.40; 52w high $649.42 (-26.49%); 52w low $190.95 (+150.01%) |
-| Trend | +3.57% vs SMA200, -1.13% vs SMA50, +3.94% vs SMA20 |
-| Momentum | RSI(14) 51.2 (neutral) |
+| Price vs 52-week range | Close $476.95; 52w high $649.42 (-26.56%); 52w low $190.95 (+149.78%) |
+| Trend | +3.48% vs SMA200, -1.22% vs SMA50, +3.85% vs SMA20 |
+| Momentum | RSI(14) 51.1 (neutral) |
 | Volatility | ATR(14) 30.82 (~6.5% of price); beta 2.57 |
-| Setup perspective | -26.52% from 52w high — base needs to rebuild. |
+| Setup perspective | -26.56% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
 | Week | -5.5% |
-| Month | +12.4% |
+| Month | +12.3% |
 | Quarter | -21.5% |
 | Half Y | -17.9% |
-| 1Y | +122.0% |
-| YTD | +113.5% |
+| 1Y | +121.8% |
+| YTD | +113.4% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 | Revenue (ttm) | $45.44B | Revenue growth 44.70% y/y |
 | Profitability | Gross 56.00%, operating 17.82%, net 16.77% | ROA 5.90%, ROE 11.96% |
 | Balance sheet | Cash $15.78B, debt $9.21B | Current ratio 2.73, debt/equity 13.47 |
-| Valuation | P/E 102.01, forward P/E 27.06, P/S 17.39, P/B 11.45 | EV/Sales 17.33, EV/EBITDA 70.67 |
+| Valuation | P/E 101.91, forward P/E 27.02, P/S 17.37, P/B 11.44 | EV/Sales 17.33, EV/EBITDA 70.67 |
 | Growth expectations | Earnings growth 93.80%, EPS q/q 95.30% | Analyst mean target $643.33 (49 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 | Morgan Stanley | 24,001,499 | 1.45% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Valuation risk:** Forward P/E 27.06, EV/Sales 17.33. Multiple compression is the main downside if growth disappoints.
+- **Valuation risk:** Forward P/E 27.02, EV/Sales 17.33. Multiple compression is the main downside if growth disappoints.
 - **Volatility risk:** Beta 2.57, ATR 6.5% of price, short float 2.51%. Size positions accordingly.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
@@ -112,20 +112,20 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $477.40 | EV/Sales | 17.33 |
-| Market cap | $790.13B | EV/EBITDA | 70.67 |
+| Price | $476.95 | EV/Sales | 17.33 |
+| Market cap | $789.38B | EV/EBITDA | 70.67 |
 | Beta | 2.57 | Gross margin | 56.00% |
 | RSI(14) | 51.1 | Operating margin | 17.82% |
 | ATR(14) | 30.82 | Profit margin | 16.77% |
-| SMA20 dist | +3.94% | ROA | 5.90% |
-| SMA50 dist | -1.13% | ROE | 11.96% |
-| SMA200 dist | +3.57% | Revenue (ttm) | $45.44B |
+| SMA20 dist | +3.85% | ROA | 5.90% |
+| SMA50 dist | -1.22% | ROE | 11.96% |
+| SMA200 dist | +3.48% | Revenue (ttm) | $45.44B |
 | 52W high | $649.42 | Revenue growth y/y | 44.70% |
 | 52W low | $190.95 | Inst. ownership | 75.33% |
-| P/E (ttm) | 102.01 | Insider ownership | 0.44% |
-| Forward P/E | 27.06 | Short float | 2.51% |
+| P/E (ttm) | 101.91 | Insider ownership | 0.44% |
+| Forward P/E | 27.02 | Short float | 2.51% |
 | PEG (trailing) | — | Avg volume | 30,021,500 |
-| P/S | 17.38 | Employees | 31,000 |
+| P/S | 17.37 | Employees | 31,000 |
 | P/B | 11.44 | Analyst rec (1=buy..5=sell) | 1.4 |
 
 ## 8. Analyst Actions

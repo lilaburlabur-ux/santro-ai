@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-29T21:10:23+00:00",
-  "as_of_local": "2026-12-29 21:10:23 UTC",
+  "as_of_utc": "2026-12-29T21:16:20+00:00",
+  "as_of_local": "2026-12-29 21:16:20 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "TSM"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -43,6 +41,12 @@
       "market_cap": 1903926941626.2734,
       "headlines": [
         {
+          "title": "S&P 500, Nasdaq end lower as AI worries, rising yields stir caution",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-set-muted-open-133414180.html",
+          "publisher": "Reuters",
+          "published": "2026-12-29T21:00:44Z"
+        },
+        {
           "title": "Erste Upgrades Broadcom Stock to Buy as Contracted Revenue Reaches $186 Billion",
           "url": "https://finance.yahoo.com/markets/stocks/articles/erste-upgrades-broadcom-stock-buy-205336179.html",
           "publisher": "GuruFocus.com",
@@ -53,12 +57,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-rigorous-consistent-pricing-says-195544074.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-29T19:55:44Z"
+        }
+      ]
+    },
+    {
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor (TSMC)",
+      "price": 342.59,
+      "previous_close": 348.03,
+      "change_pct": -1.56,
+      "market_cap": 1776833764021.0286,
+      "headlines": [
+        {
+          "title": "TSMC Stock: Reported 10% Price Hike Comes With Factories 97% Full",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stock-reported-10-price-204732401.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-12-29T20:47:32Z"
         },
         {
-          "title": "Michael Burry\u2019s New Broadcom (AVGO) Bet Could Be Timely",
-          "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-broadcom-avgo-bet-194725387.html",
-          "publisher": "TipRanks",
-          "published": "2026-12-29T19:47:25Z"
+          "title": "Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/google-amd-reportedly-gain-ground-193857481.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-29T19:38:57Z"
+        },
+        {
+          "title": "Nvidia Is Down 25% in 2026 While AMD Is Up 122%: Which Is the Better Buy?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-down-25-2026-while-183523658.html",
+          "publisher": "TIKR",
+          "published": "2026-12-29T18:35:23Z"
         }
       ]
     },
@@ -83,10 +109,10 @@
           "published": "2026-12-29T14:09:32Z"
         },
         {
-          "title": "TrendForce Sees Memory Price Gains Slowing to 3%-8%. Micron Stock Falls",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/trendforce-sees-memory-price-gains-203942757.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-29T20:39:42Z"
+          "title": "The Pentagon Just Took Micron's Biggest Chinese Rival off Its Military List. Here's What Worries Me More About Micron Stock.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/pentagon-just-took-microns-biggest-210301705.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-29T21:03:01Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 48017.66,
-      "change_pct": -1.93
+      "price": 47978.18,
+      "change_pct": -2.02
     },
     {
       "label": "Gold",
-      "price": 3554.9,
-      "change_pct": -1.34
+      "price": 3553.6,
+      "change_pct": -1.37
     },
     {
       "label": "Nasdaq100",

@@ -38,8 +38,8 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 |---|---|---|
 | New Year's investing resolutions, OpenAI revenue problems, and Disney's healthcare cuts | Yahoo Finance Video | 2026-12-29 |
 | What should your New Year's investing resolutions be? | Yahoo Finance Video | 2026-12-29 |
-| Cracker Barrel stock survived a logo fight, then ran circles around Nvidia in 2026 | Yahoo Finance | 2026-12-29 |
 | Did Elon Musk just unlock a secret weapon for SpaceX in the AI arms race? | Yahoo Finance Video | 2026-12-29 |
+| Biggest stock winners of 2026, Cuba strikes not moving markets, CXMT removed from blacklist | Yahoo Finance Video | 2026-12-29 |
 
 ## 3. Technical Analysis
 | Technical item | Read |

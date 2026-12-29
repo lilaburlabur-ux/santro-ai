@@ -38,8 +38,8 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 |---|---|---|
 | Stock market today: Dow, S&P 500, Nasdaq decline as Micron leads chip stocks lower, Treasury yields rise | Yahoo Finance | 2026-12-29 |
 | The biggest stock winners of 2026 | Yahoo Finance Video | 2026-12-29 |
+| CXMT’s five-year market impact on Samsung, SK Hynix and Micron | Investing.com | 2026-12-29 |
 | The Pentagon Just Took Micron's Biggest Chinese Rival off Its Military List. Here's What Worries Me More About Micron Stock. | Motley Fool | 2026-12-29 |
-| S&P 500, Nasdaq end lower as AI worries, rising yields stir caution | Reuters | 2026-12-29 |
 
 ## 3. Technical Analysis
 | Technical item | Read |

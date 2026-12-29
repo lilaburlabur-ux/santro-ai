@@ -37,9 +37,9 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 | Headline | Source | Date |
 |---|---|---|
 | The biggest stock winners of 2026 | Yahoo Finance Video | 2026-12-29 |
+| Google’s reported hack raises risk in the AI race | Yahoo Finance Video | 2026-12-29 |
 | OpenAI's Warrant on AMD Stock Is Worth $77 Billion. What Does AMD Get? | GuruFocus.com | 2026-12-29 |
 | ‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk, Pushing Back on Talk of a SpaceX Discount. NVDA Stock Has Lost 25% This Year | 24/7 Wall St. | 2026-12-29 |
-| Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout | Stocktwits | 2026-12-29 |
 
 ## 3. Technical Analysis
 | Technical item | Read |

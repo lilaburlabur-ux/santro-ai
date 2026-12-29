@@ -4,8 +4,8 @@ Signed file: `LSCC.research.29.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $180.11 (2026-12-29, ~15-min delayed) |
-| Market cap | $25.62B |
+| Current price | $180.56 (2026-12-29, ~15-min delayed) |
+| Market cap | $25.68B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | High technical momentum, mixed fundamentals, value: low (expensive), risk: high. |
@@ -15,11 +15,11 @@ Signed file: `LSCC.research.29.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | High | 1Y +135.22%; price +45.25% vs SMA200. |
-| Fresh setup quality | Moderate / wait | -5.25% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | High | 1Y +137.02%; price +45.05% vs SMA200. |
+| Fresh setup quality | Moderate / wait | -5.01% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Mixed | Profit margin 5.53%, revenue growth 118.30%. |
-| Value attractiveness | Low (expensive) | Forward P/E 41.02, EV/Sales 32.66. |
-| Risk level | High | Beta 1.81, ATR 6.0% of price, short float 15.50%. |
+| Value attractiveness | Low (expensive) | Forward P/E 41.13, EV/Sales 32.66. |
+| Risk level | High | Beta 1.81, ATR 5.8% of price, short float 15.50%. |
 
 **Bottom line:** High technical momentum, mixed fundamentals, value: low (expensive), risk: high.
 
@@ -36,30 +36,30 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 
 | Headline | Source | Date |
 |---|---|---|
+| SK hynix Expands AI Ambitions With New U.S.-Based Venture | Zacks | 2026-12-29 |
+| The Zacks Analyst Blog Highlights Dell Technologies, Sandisk, Lattice Semiconductor and CrowdStrike | Zacks | 2026-12-29 |
 | 4 Tech Stocks That More Than Doubled in 2026 to Add to Your Portfolio | Zacks | 2026-12-28 |
 | Beat the Market the Zacks Way: LSCC, BR, ZIM in Focus | Zacks | 2026-12-28 |
-| Is Lattice Semiconductor (LSCC) Expensive On AI Optimism And A 14% Overvalued View? | Simply Wall St. | 2026-12-27 |
-| Lattice Semiconductor (LSCC) Stock Looks Fully Priced As AI Security Hopes Build | Simply Wall St. | 2026-12-27 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $180.11; 52w high $190.08 (-5.25%); 52w low $73.58 (+144.78%) |
-| Trend | +45.25% vs SMA200, +43.13% vs SMA50, +15.27% vs SMA20 |
-| Momentum | RSI(14) 69.5 (neutral) |
-| Volatility | ATR(14) 10.82 (~6.0% of price); beta 1.81 |
-| Setup perspective | -5.25% from 52w high; no clean fresh pivot by default. |
+| Price vs 52-week range | Close $180.56; 52w high $190.08 (-5.01%); 52w low $73.58 (+145.39%) |
+| Trend | +45.05% vs SMA200, +41.75% vs SMA50, +13.17% vs SMA20 |
+| Momentum | RSI(14) 69.7 (neutral) |
+| Volatility | ATR(14) 10.43 (~5.8% of price); beta 1.81 |
+| Setup perspective | -5.01% from 52w high; no clean fresh pivot by default. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | -2.7% |
-| Month | +83.4% |
-| Quarter | +45.2% |
-| Half Y | +22.7% |
-| 1Y | +135.2% |
-| YTD | +129.0% |
+| Week | -5.0% |
+| Month | +74.3% |
+| Quarter | +43.9% |
+| Half Y | +18.0% |
+| 1Y | +137.0% |
+| YTD | +129.6% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,13 +68,13 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 | Revenue (ttm) | $808.80M | Revenue growth 118.30% y/y |
 | Profitability | Gross 69.49%, operating 13.09%, net 5.53% | ROA 3.83%, ROE 4.21% |
 | Balance sheet | Cash $128.28M, debt $925.31M | Current ratio 1.92, debt/equity 65.29 |
-| Valuation | P/E 581.00, forward P/E 41.02, P/S 31.67, P/B 18.06 | EV/Sales 32.66, EV/EBITDA 166.67 |
+| Valuation | P/E 582.45, forward P/E 41.13, P/S 31.75, P/B 18.11 | EV/Sales 32.66, EV/EBITDA 166.67 |
 | Growth expectations | Earnings growth 297.80%, EPS q/q 301.10% | Analyst mean target $165.65 (13 analysts) |
 
 ## 5. Institutional Investors and Ownership
 | Metric | Value |
 |---|---|
-| Institutional ownership | 108.78% |
+| Institutional ownership | 108.77% |
 | Insider ownership | 0.58% |
 | Short float | 15.50% |
 | Short ratio (days to cover) | 2.8 |
@@ -95,8 +95,8 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 | Thomas H Lee Partners LP | 4,713,306 | 3.31% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Valuation risk:** Forward P/E 41.02, EV/Sales 32.66. Multiple compression is the main downside if growth disappoints.
-- **Volatility risk:** Beta 1.81, ATR 6.0% of price, short float 15.50%. Size positions accordingly.
+- **Valuation risk:** Forward P/E 41.13, EV/Sales 32.66. Multiple compression is the main downside if growth disappoints.
+- **Volatility risk:** Beta 1.81, ATR 5.8% of price, short float 15.50%. Size positions accordingly.
 - **Short interest risk:** short float 15.50% can fuel squeezes both ways around news.
 - **Technical trap:** near 52-week highs — do not confuse an old breakout that already worked with a fresh entry.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
@@ -113,26 +113,25 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $180.11 | EV/Sales | 32.66 |
-| Market cap | $25.62B | EV/EBITDA | 166.67 |
+| Price | $180.56 | EV/Sales | 32.66 |
+| Market cap | $25.68B | EV/EBITDA | 166.67 |
 | Beta | 1.81 | Gross margin | 69.49% |
-| RSI(14) | 69.5 | Operating margin | 13.09% |
-| ATR(14) | 10.82 | Profit margin | 5.53% |
-| SMA20 dist | +15.27% | ROA | 3.83% |
-| SMA50 dist | +43.13% | ROE | 4.21% |
-| SMA200 dist | +45.25% | Revenue (ttm) | $808.80M |
+| RSI(14) | 69.7 | Operating margin | 13.09% |
+| ATR(14) | 10.43 | Profit margin | 5.53% |
+| SMA20 dist | +13.17% | ROA | 3.83% |
+| SMA50 dist | +41.75% | ROE | 4.21% |
+| SMA200 dist | +45.05% | Revenue (ttm) | $808.80M |
 | 52W high | $190.08 | Revenue growth y/y | 118.30% |
-| 52W low | $73.58 | Inst. ownership | 108.78% |
-| P/E (ttm) | 581.00 | Insider ownership | 0.58% |
-| Forward P/E | 41.02 | Short float | 15.50% |
-| PEG (trailing) | — | Avg volume | 3,353,250 |
-| P/S | 31.67 | Employees | 1,174 |
-| P/B | 18.06 | Analyst rec (1=buy..5=sell) | 1.4 |
+| 52W low | $73.58 | Inst. ownership | 108.77% |
+| P/E (ttm) | 582.45 | Insider ownership | 0.58% |
+| Forward P/E | 41.13 | Short float | 15.50% |
+| PEG (trailing) | — | Avg volume | 3,401,135 |
+| P/S | 31.75 | Employees | 1,174 |
+| P/B | 18.11 | Analyst rec (1=buy..5=sell) | 1.4 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
 |---|---|---|---|
-| 2026-12-04 | main | Rosenblatt | Buy → Buy |
 | 2026-11-03 | main | Stifel | Buy → Buy |
 | 2026-11-03 | main | Rosenblatt | Buy → Buy |
 | 2026-10-19 | main | TD Cowen | Buy → Buy |
@@ -140,6 +139,7 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 | 2026-08-05 | main | RBC Capital | Outperform → Outperform |
 | 2026-08-05 | main | Keybanc | Overweight → Overweight |
 | 2026-08-05 | main | Needham | Buy → Buy |
+| 2026-08-05 | main | Jefferies | Buy → Buy |
 
 ## 9. Conclusion
 LSCC: High momentum / mixed fundamentals / low (expensive) value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.

@@ -4,8 +4,8 @@ Signed file: `MRVL.research.29.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $161.91 (2026-12-29, ~15-min delayed) |
-| Market cap | $145.60B |
+| Current price | $159.62 (2026-12-29, ~15-min delayed) |
+| Market cap | $143.54B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | High technical momentum, mixed fundamentals, value: reasonable, risk: high. |
@@ -15,11 +15,11 @@ Signed file: `MRVL.research.29.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | High | 1Y +87.52%; price -17.88% vs SMA200. |
-| Fresh setup quality | Poor / broken | -48.81% from 52w high — base needs to rebuild. |
+| Technical momentum | High | 1Y +85.19%; price -19.18% vs SMA200. |
+| Fresh setup quality | Poor / broken | -49.53% from 52w high — base needs to rebuild. |
 | Fundamental quality | Mixed | Profit margin 13.59%, revenue growth 52.10%. |
-| Value attractiveness | Reasonable | Forward P/E 18.68, EV/Sales 13.63. |
-| Risk level | High | Beta 2.40, ATR 7.0% of price, short float 5.46%. |
+| Value attractiveness | Reasonable | Forward P/E 18.45, EV/Sales 13.63. |
+| Risk level | High | Beta 2.40, ATR 6.7% of price, short float 5.46%. |
 
 **Bottom line:** High technical momentum, mixed fundamentals, value: reasonable, risk: high.
 
@@ -36,30 +36,30 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 
 | Headline | Source | Date |
 |---|---|---|
-| Nvidia, AMD and Micron Stocks Leads Chip Sell-Off as U.S. Export Curbs Loom | GuruFocus.com | 2026-12-28 |
-| One Small-Cap Stock That Could Outperform the S&P 500 Through 2030 | 24/7 Wall St. | 2026-12-28 |
-| Prediction: This Will Be the Top-Performing AI Semiconductor Stock in 2027 | Motley Fool | 2026-12-28 |
-| Marvell Falls 1% as Trump Lets Chip Export Bill That “Can Cause Lots of Problems” Become Law | TIKR | 2026-12-28 |
+| Michael Burry’s New Broadcom (AVGO) Bet Could Be Timely | TipRanks | 2026-12-29 |
+| Nvidia Is Down 25% in 2026 While AMD Is Up 122%: Which Is the Better Buy? | TIKR | 2026-12-29 |
+| Broadcom CEO Hock Tan Sold $17 Million of Stock Last Week. The Shares Have Surged 29% in a Month. Should Investors Worry? | 24/7 Wall St. | 2026-12-29 |
+| Nvidia's Bigger Risk Is Your Holding Size, Not China | Trefis | 2026-12-29 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $161.91; 52w high $316.28 (-48.81%); 52w low $73.66 (+119.81%) |
-| Trend | -17.88% vs SMA200, -4.86% vs SMA50, +3.18% vs SMA20 |
-| Momentum | RSI(14) 50.3 (neutral) |
-| Volatility | ATR(14) 11.27 (~7.0% of price); beta 2.40 |
-| Setup perspective | -48.81% from 52w high — base needs to rebuild. |
+| Price vs 52-week range | Close $159.62; 52w high $316.28 (-49.53%); 52w low $73.66 (+116.70%) |
+| Trend | -19.18% vs SMA200, -5.45% vs SMA50, +1.24% vs SMA20 |
+| Momentum | RSI(14) 48.9 (neutral) |
+| Volatility | ATR(14) 10.68 (~6.7% of price); beta 2.40 |
+| Setup perspective | -49.53% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | -7.6% |
-| Month | +23.7% |
-| Quarter | -35.7% |
-| Half Y | -41.7% |
-| 1Y | +87.5% |
-| YTD | +81.4% |
+| Week | -8.7% |
+| Month | +13.6% |
+| Quarter | -39.4% |
+| Half Y | -46.4% |
+| 1Y | +85.2% |
+| YTD | +78.9% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,13 +68,13 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 | Revenue (ttm) | $10.53B | Revenue growth 52.10% y/y |
 | Profitability | Gross 52.53%, operating 18.00%, net 13.59% | ROA 4.73%, ROE 8.64% |
 | Balance sheet | Cash $3.92B, debt $5.30B | Current ratio 3.02, debt/equity 27.78 |
-| Valuation | P/E 101.19, forward P/E 18.68, P/S 13.83, P/B 7.46 | EV/Sales 13.63, EV/EBITDA 45.52 |
+| Valuation | P/E 99.76, forward P/E 18.45, P/S 13.63, P/B 7.35 | EV/Sales 13.63, EV/EBITDA 45.52 |
 | Growth expectations | Earnings growth -65.90%, EPS q/q -63.50% | Analyst mean target $254.86 (38 analysts) |
 
 ## 5. Institutional Investors and Ownership
 | Metric | Value |
 |---|---|
-| Institutional ownership | 80.78% |
+| Institutional ownership | 80.79% |
 | Insider ownership | 0.50% |
 | Short float | 5.46% |
 | Short ratio (days to cover) | 1.4 |
@@ -95,7 +95,7 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 | Van Eck Associates Corporation | 13,574,478 | 1.55% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 2.40, ATR 7.0% of price, short float 5.46%. Size positions accordingly.
+- **Volatility risk:** Beta 2.40, ATR 6.7% of price, short float 5.46%. Size positions accordingly.
 - **Short interest risk:** short float 5.46% can fuel squeezes both ways around news.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
@@ -112,33 +112,33 @@ Marvell Technology, Inc., together with its subsidiaries, provides data infrastr
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $161.91 | EV/Sales | 13.63 |
-| Market cap | $145.60B | EV/EBITDA | 45.52 |
+| Price | $159.62 | EV/Sales | 13.63 |
+| Market cap | $143.54B | EV/EBITDA | 45.52 |
 | Beta | 2.40 | Gross margin | 52.53% |
-| RSI(14) | 50.3 | Operating margin | 18.00% |
-| ATR(14) | 11.27 | Profit margin | 13.59% |
-| SMA20 dist | +3.18% | ROA | 4.73% |
-| SMA50 dist | -4.86% | ROE | 8.64% |
-| SMA200 dist | -17.88% | Revenue (ttm) | $10.53B |
+| RSI(14) | 48.9 | Operating margin | 18.00% |
+| ATR(14) | 10.68 | Profit margin | 13.59% |
+| SMA20 dist | +1.24% | ROA | 4.73% |
+| SMA50 dist | -5.45% | ROE | 8.64% |
+| SMA200 dist | -19.18% | Revenue (ttm) | $10.53B |
 | 52W high | $316.28 | Revenue growth y/y | 52.10% |
-| 52W low | $73.66 | Inst. ownership | 80.78% |
-| P/E (ttm) | 101.19 | Insider ownership | 0.50% |
-| Forward P/E | 18.68 | Short float | 5.46% |
-| PEG (trailing) | — | Avg volume | 26,774,917 |
-| P/S | 13.83 | Employees | 7,480 |
-| P/B | 7.46 | Analyst rec (1=buy..5=sell) | 1.4 |
+| 52W low | $73.66 | Inst. ownership | 80.79% |
+| P/E (ttm) | 99.76 | Insider ownership | 0.50% |
+| Forward P/E | 18.45 | Short float | 5.46% |
+| PEG (trailing) | — | Avg volume | 26,668,180 |
+| P/S | 13.63 | Employees | 7,480 |
+| P/B | 7.35 | Analyst rec (1=buy..5=sell) | — |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
 |---|---|---|---|
-| 2026-12-02 | main | Jefferies | Buy → Buy |
-| 2026-12-02 | main | Raymond James | Strong Buy → Strong Buy |
-| 2026-12-02 | main | Morgan Stanley | Equal-Weight → Equal-Weight |
-| 2026-12-02 | main | Stifel | Buy → Buy |
-| 2026-12-02 | main | Piper Sandler | Overweight → Overweight |
-| 2026-12-02 | main | UBS | Buy → Buy |
-| 2026-12-02 | main | Wells Fargo | Overweight → Overweight |
-| 2026-12-02 | reit | RBC Capital | Outperform → Outperform |
+| 2026-11-09 | main | B. Riley Securities | Buy → Buy |
+| 2026-11-03 | main | B. Riley Securities | Buy → Buy |
+| 2026-11-03 | main | Wells Fargo | Overweight → Overweight |
+| 2026-11-03 | down | TD Cowen | Buy → Hold |
+| 2026-11-03 | main | RBC Capital | Outperform → Outperform |
+| 2026-11-03 | main | Susquehanna | Positive → Positive |
+| 2026-11-03 | main | Rosenblatt | Buy → Buy |
+| 2026-11-03 | main | Cantor Fitzgerald | Neutral → Neutral |
 
 ## 9. Conclusion
 MRVL: High momentum / mixed fundamentals / reasonable value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.

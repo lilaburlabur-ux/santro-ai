@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-29T10:28:46+00:00",
-  "as_of_local": "2026-12-29 10:28:46 UTC",
+  "as_of_utc": "2026-12-29T10:34:10+00:00",
+  "as_of_local": "2026-12-29 10:34:10 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "CEVA"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -49,16 +47,16 @@
           "published": "2026-12-29T10:13:02Z"
         },
         {
+          "title": "Stock Market News for Dec 29, 2026",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-29-092800861.html",
+          "publisher": "Zacks",
+          "published": "2026-12-29T09:28:00Z"
+        },
+        {
           "title": "Elon Musk Just Gave Nvidia and SpaceX Investors Great News for 2027",
           "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-just-gave-nvidia-082002993.html",
           "publisher": "Motley Fool",
           "published": "2026-12-29T08:20:02Z"
-        },
-        {
-          "title": "Trump\u2019s Power To Move Wall Street Is Fading, Says Analyst \u2014 Flags Bigger Threats To Markets In 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/trump-power-move-wall-street-063013569.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-29T06:30:13Z"
         }
       ]
     },
@@ -133,16 +131,16 @@
           "published": "2026-12-29T09:50:02Z"
         },
         {
+          "title": "Stock Market News for Dec 29, 2026",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-29-092800861.html",
+          "publisher": "Zacks",
+          "published": "2026-12-29T09:28:00Z"
+        },
+        {
           "title": "Trump\u2019s Power To Move Wall Street Is Fading, Says Analyst \u2014 Flags Bigger Threats To Markets In 2027",
           "url": "https://finance.yahoo.com/markets/stocks/articles/trump-power-move-wall-street-063013569.html",
           "publisher": "Stocktwits",
           "published": "2026-12-29T06:30:13Z"
-        },
-        {
-          "title": "Semis Should Drive \u201c50% of the Earnings Growth\u201d for the S&P 500 in 2027. One Nvidia Miss Moves the Index",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/semis-drive-50-earnings-growth-062651648.html",
-          "publisher": "TIKR",
-          "published": "2026-12-29T06:26:51Z"
         }
       ]
     },
@@ -369,6 +367,34 @@
           "published": "2026-12-09T13:13:14Z"
         }
       ]
+    },
+    {
+      "symbol": "CEVA",
+      "name": "CEVA",
+      "price": 24.81,
+      "previous_close": 25.35,
+      "change_pct": -2.13,
+      "market_cap": 707761652.704792,
+      "headlines": [
+        {
+          "title": "Cadence (CDNS) Stock Down 14%: Overreaction After Chip Bill?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cadence-cdns-stock-down-14-131236998.html",
+          "publisher": "Trefis",
+          "published": "2026-12-23T13:12:36Z"
+        },
+        {
+          "title": "CEVA: 3 Key Takeaways for Long-Term Investors",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ceva-3-key-takeaways-long-223124392.html",
+          "publisher": "Motley Fool",
+          "published": "2026-11-29T22:31:24Z"
+        },
+        {
+          "title": "Why Is CEVA (CEVA) Stock Down Today? AI Chip Selloff Drags Shares",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-ceva-ceva-stock-down-204653822.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-11-24T20:46:53Z"
+        }
+      ]
     }
   ],
   "etfs": [
@@ -428,8 +454,8 @@
           "name": "Seagate Technology Holdings",
           "short": "Seagate",
           "weight_pct": 4.09,
-          "change_pct": 0.91,
-          "price": 606.51,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -518,8 +544,8 @@
         "name": "Seagate Technology Holdings",
         "short": "Seagate",
         "weight_pct": 4.09,
-        "change_pct": 0.91,
-        "price": 606.51,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 48513.89,
-      "change_pct": -0.92
+      "price": 48477.29,
+      "change_pct": -1.0
     },
     {
       "label": "Gold",
-      "price": 3619.6,
-      "change_pct": 0.46
+      "price": 3618.4,
+      "change_pct": 0.42
     },
     {
       "label": "Nasdaq100",

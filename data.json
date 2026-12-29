@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-29T00:11:50+00:00",
-  "as_of_local": "2026-12-29 00:11:50 UTC",
+  "as_of_utc": "2026-12-29T00:16:49+00:00",
+  "as_of_local": "2026-12-29 00:16:49 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AVAV"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -313,34 +315,6 @@
       ]
     },
     {
-      "symbol": "AVAV",
-      "name": "AeroVironment",
-      "price": 130.62,
-      "previous_close": 135.39,
-      "change_pct": -3.53,
-      "market_cap": 6637552727.884903,
-      "headlines": [
-        {
-          "title": "Ondas Is Up 18% in a Week but Still Down 49% This Year After Winning a Counter-Drone Contract. Can ONDS Hit $6 by 2027?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ondas-18-week-still-down-195214531.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-28T19:52:14Z"
-        },
-        {
-          "title": "Defense stocks little changed after US strikes Havana",
-          "url": "https://finance.yahoo.com/markets/stocks/article/defense-stocks-little-changed-after-us-strikes-havana-175020293.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-28T17:50:20Z"
-        },
-        {
-          "title": "Wall Street Analysts Think AeroVironment (AVAV) Could Surge 54.89%: Read This Before Placing a Bet",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-think-aerovironment-135501129.html",
-          "publisher": "Zacks",
-          "published": "2026-12-28T13:55:01Z"
-        }
-      ]
-    },
-    {
       "symbol": "SYNA",
       "name": "Synaptics",
       "price": 117.39,
@@ -436,7 +410,7 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -3.24,
+          "change_pct": 0.0,
           "price": 8560.0,
           "currency": "JPY"
         },
@@ -526,7 +500,7 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -3.24,
+        "change_pct": 0.0,
         "price": 8560.0,
         "currency": "JPY"
       },
@@ -585,12 +559,12 @@
     },
     {
       "label": "BTC",
-      "price": 48884.91,
-      "change_pct": -0.72
+      "price": 48933.73,
+      "change_pct": -0.62
     },
     {
       "label": "Gold",
-      "price": 3618.7,
+      "price": 3618.8,
       "change_pct": -0.77
     },
     {

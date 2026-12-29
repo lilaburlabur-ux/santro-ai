@@ -1,7 +1,7 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-29T22:57:39+00:00",
+  "as_of": "2026-12-29T23:12:59+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
@@ -22,22 +22,6 @@
    "source_url": "https://finance.yahoo.com/markets/stocks/articles/why-okta-stock-rallied-tuesday-194210379.html",
    "published": "2026-12-29T19:42:10+00:00",
    "sector": "Cybersecurity"
-  },
-  {
-   "rank": 2,
-   "ticker": "MU",
-   "company": "Micron Technology Inc",
-   "move_pct": -5.04,
-   "price": 708.67,
-   "volume": 28452799,
-   "volume_vs_avg": "~0.8x",
-   "heat_score": 36,
-   "direction": "down",
-   "why": "Mizuho Picks Bloom Energy Over Nvidia and Micron as Its Top Stock for 2027",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/mizuho-picks-bloom-energy-over-213900251.html",
-   "published": "2026-12-29T21:39:00+00:00",
-   "sector": "AI Chips & Compute"
   }
  ]
 }

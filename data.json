@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-29T02:08:11+00:00",
-  "as_of_local": "2026-12-29 02:08:11 UTC",
+  "as_of_utc": "2026-12-29T02:23:10+00:00",
+  "as_of_local": "2026-12-29 02:23:10 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "LSCC"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -109,10 +111,10 @@
           "published": "2026-12-28T16:05:09Z"
         },
         {
-          "title": "Micron Stock Price Forecast \u2014 What Financial Analysts Expect in 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-price-forecast-financial-222944784.html",
-          "publisher": "TipRanks",
-          "published": "2026-12-28T22:29:44Z"
+          "title": "Little known AI memory stock with Micron in its corner surges 17%",
+          "url": "https://finance.yahoo.com/technology/ai/articles/little-known-ai-memory-stock-020300429.html",
+          "publisher": "TheStreet",
+          "published": "2026-12-29T02:03:00Z"
         }
       ]
     },
@@ -285,34 +287,6 @@
       ]
     },
     {
-      "symbol": "LSCC",
-      "name": "Lattice Semiconductor",
-      "price": 185.4,
-      "previous_close": 183.9,
-      "change_pct": 0.82,
-      "market_cap": 25616269206.010002,
-      "headlines": [
-        {
-          "title": "4 Tech Stocks That More Than Doubled in 2026 to Add to Your Portfolio",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/4-tech-stocks-more-doubled-153400655.html",
-          "publisher": "Zacks",
-          "published": "2026-12-28T15:34:00Z"
-        },
-        {
-          "title": "Beat the Market the Zacks Way: LSCC, BR, ZIM in Focus",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/beat-market-zacks-way-lscc-130000664.html",
-          "publisher": "Zacks",
-          "published": "2026-12-28T13:00:00Z"
-        },
-        {
-          "title": "Is Lattice Semiconductor (LSCC) Expensive On AI Optimism And A 14% Overvalued View?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-lscc-expensive-ai-150732905.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-27T15:07:32Z"
-        }
-      ]
-    },
-    {
       "symbol": "AVAV",
       "name": "AeroVironment",
       "price": 135.39,
@@ -418,8 +392,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 2.73,
-          "price": 1165000.0,
+          "change_pct": 2.82,
+          "price": 1166000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +401,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 1.12,
-          "price": 180700.0,
+          "change_pct": 0.9,
+          "price": 180300.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +410,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 0.7,
-          "price": 8620.0,
+          "change_pct": 0.58,
+          "price": 8610.0,
           "currency": "JPY"
         },
         {
@@ -472,8 +446,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": 5.37,
-          "price": 284.5,
+          "change_pct": 5.56,
+          "price": 285.0,
           "currency": "TWD"
         },
         {
@@ -508,8 +482,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 2.73,
-        "price": 1165000.0,
+        "change_pct": 2.82,
+        "price": 1166000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +491,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 1.12,
-        "price": 180700.0,
+        "change_pct": 0.9,
+        "price": 180300.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +500,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 0.7,
-        "price": 8620.0,
+        "change_pct": 0.58,
+        "price": 8610.0,
         "currency": "JPY"
       },
       {
@@ -562,8 +536,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": 5.37,
-        "price": 284.5,
+        "change_pct": 5.56,
+        "price": 285.0,
         "currency": "TWD"
       },
       {
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 48747.4,
-      "change_pct": -0.99
+      "price": 48743.78,
+      "change_pct": -1.0
     },
     {
       "label": "Gold",
-      "price": 3619.4,
-      "change_pct": -0.75
+      "price": 3609.4,
+      "change_pct": -1.02
     },
     {
       "label": "Nasdaq100",

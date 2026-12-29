@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-29T14:17:40+00:00",
-  "as_of_local": "2026-12-29 14:17:40 UTC",
+  "as_of_utc": "2026-12-29T14:22:42+00:00",
+  "as_of_local": "2026-12-29 14:22:42 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "QCOM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -197,34 +199,6 @@
           "url": "https://finance.yahoo.com/technology/articles/nvidia-amd-micron-stocks-leads-181511186.html",
           "publisher": "GuruFocus.com",
           "published": "2026-12-28T18:15:11Z"
-        }
-      ]
-    },
-    {
-      "symbol": "QCOM",
-      "name": "Qualcomm",
-      "price": 164.41,
-      "previous_close": 164.86,
-      "change_pct": -0.27,
-      "market_cap": 175918703918.45703,
-      "headlines": [
-        {
-          "title": "QUALCOMM Incorporated (QCOM) is Attracting Investor Attention: Here is What You Should Know",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-incorporated-qcom-attracting-investor-130006813.html",
-          "publisher": "Zacks",
-          "published": "2026-12-29T13:00:06Z"
-        },
-        {
-          "title": "Apple Stock At $344: What If China Hits Back?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-344-china-hits-125039131.html",
-          "publisher": "Trefis",
-          "published": "2026-12-29T12:50:39Z"
-        },
-        {
-          "title": "NXPI vs QCOM: value and growth compared",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nxpi-vs-qcom-value-growth-191321912.html",
-          "publisher": "Investing.com",
-          "published": "2026-12-28T19:13:21Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 48218.14,
-      "change_pct": -1.53
+      "price": 48193.34,
+      "change_pct": -1.58
     },
     {
       "label": "Gold",
-      "price": 3601.4,
-      "change_pct": -0.05
+      "price": 3601.6,
+      "change_pct": -0.04
     },
     {
       "label": "Nasdaq100",

@@ -1,11 +1,37 @@
 {
-  "as_of_utc": "2026-12-29T10:44:25+00:00",
-  "as_of_local": "2026-12-29 10:44:25 UTC",
+  "as_of_utc": "2026-12-29T10:49:18+00:00",
+  "as_of_local": "2026-12-29 10:49:18 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "NVDA"
-  ],
+  "errors": [],
   "stocks": [
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "price": 141.85,
+      "previous_close": 141.83,
+      "change_pct": 0.01,
+      "market_cap": 3404400146484.375,
+      "headlines": [
+        {
+          "title": "US Chip Controls Are at a Crossroads. Is Washington Ready for What's Next?",
+          "url": "https://finance.yahoo.com/video/us-chip-controls-are-at-a-crossroads-is-washington-ready-for-whats-next-225034759.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-28T22:50:34Z"
+        },
+        {
+          "title": "Nvidia, TSMC flat as Taiwan 'just became a riskier bet' for the AI boom",
+          "url": "https://finance.yahoo.com/video/nvidia-tsmc-flat-as-taiwan-just-became-a-riskier-bet-for-the-ai-boom-211619804.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-28T21:16:19Z"
+        },
+        {
+          "title": "Semiconductor stocks just had their wildest year since the dot-com bust",
+          "url": "https://finance.yahoo.com/markets/stocks/article/semiconductor-stocks-just-had-their-wildest-year-since-the-dot-com-bust-204555033.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-28T20:45:55Z"
+        }
+      ]
+    },
     {
       "symbol": "AVGO",
       "name": "Broadcom",
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 48322.35,
-      "change_pct": -1.31
+      "price": 48231.01,
+      "change_pct": -1.5
     },
     {
       "label": "Gold",
-      "price": 3604.5,
-      "change_pct": 0.04
+      "price": 3599.7,
+      "change_pct": -0.09
     },
     {
       "label": "Nasdaq100",

@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-29T04:29:07+00:00",
-  "as_of_local": "2026-12-29 04:29:07 UTC",
+  "as_of_utc": "2026-12-29T04:44:11+00:00",
+  "as_of_local": "2026-12-29 04:44:11 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -125,6 +125,12 @@
       "market_cap": 801266903937.8649,
       "headlines": [
         {
+          "title": "What Does Advanced Micro Devices (AMD) Need To Prove In Enterprise AI?",
+          "url": "https://finance.yahoo.com/technology/ai/articles/does-advanced-micro-devices-amd-042122299.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-29T04:21:22Z"
+        },
+        {
           "title": "TSMC Reportedly Eyes Up To 10% Hike In Advanced Chip Prices, Surcharge For Extra HPC Orders",
           "url": "https://finance.yahoo.com/technology/articles/tsmc-reportedly-eyes-10-hike-035220874.html",
           "publisher": "Stocktwits",
@@ -135,12 +141,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/money-openai-reported-q4-miss-205020182.html",
           "publisher": "TIKR",
           "published": "2026-12-28T20:50:20Z"
-        },
-        {
-          "title": "AMD's $17 Billion Forecast Meets New Chip Export Rules on January 1",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/amds-17-billion-forecast-meets-203751369.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-28T20:37:51Z"
         }
       ]
     },
@@ -418,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 2.38,
-          "price": 1161000.0,
+          "change_pct": 1.94,
+          "price": 1156000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 0.87,
-          "price": 180250.0,
+          "change_pct": 0.56,
+          "price": 179700.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 1.02,
-          "price": 8647.0,
+          "change_pct": 1.21,
+          "price": 8664.0,
           "currency": "JPY"
         },
         {
@@ -481,8 +481,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": 5.18,
-          "price": 101.5,
+          "change_pct": 4.66,
+          "price": 101.0,
           "currency": "TWD"
         }
       ]
@@ -508,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 2.38,
-        "price": 1161000.0,
+        "change_pct": 1.94,
+        "price": 1156000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 0.87,
-        "price": 180250.0,
+        "change_pct": 0.56,
+        "price": 179700.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 1.02,
-        "price": 8647.0,
+        "change_pct": 1.21,
+        "price": 8664.0,
         "currency": "JPY"
       },
       {
@@ -571,8 +571,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": 5.18,
-        "price": 101.5,
+        "change_pct": 4.66,
+        "price": 101.0,
         "currency": "TWD"
       }
     ]
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 49166.51,
+      "price": 49169.88,
       "change_pct": -0.14
     },
     {
       "label": "Gold",
-      "price": 3624.4,
-      "change_pct": -0.61
+      "price": 3623.5,
+      "change_pct": -0.64
     },
     {
       "label": "Nasdaq100",

@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-29T23:37:48+00:00",
-  "as_of_local": "2026-12-29 23:37:48 UTC",
+  "as_of_utc": "2026-12-29T23:42:54+00:00",
+  "as_of_local": "2026-12-29 23:42:54 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "ARM"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -171,6 +169,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/mizuho-picks-bloom-energy-over-213900251.html",
           "publisher": "GuruFocus.com",
           "published": "2026-12-29T21:39:00Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ARM",
+      "name": "Arm Holdings",
+      "price": 179.79,
+      "previous_close": 187.12,
+      "change_pct": -3.92,
+      "market_cap": 192375292816.1621,
+      "headlines": [
+        {
+          "title": "ARM vs. Western Digital: Steady Revenue Expansion Against Hyper-Growth Sales",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/arm-vs-western-digital-steady-185521827.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-29T18:55:21Z"
+        },
+        {
+          "title": "Arm Holdings Is Down 59% From Its June High. What Will It Take to Get Back to $450?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-down-59-june-185028745.html",
+          "publisher": "TIKR",
+          "published": "2026-12-29T18:50:28Z"
+        },
+        {
+          "title": "Arm Holdings vs. Ingram Micro: Which Tech Stock Offers Greater Upside?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-vs-ingram-micro-173900440.html",
+          "publisher": "Zacks",
+          "published": "2026-12-29T17:39:00Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 48065.8,
-      "change_pct": -1.84
+      "price": 48018.01,
+      "change_pct": -1.93
     },
     {
       "label": "Gold",
-      "price": 3557.0,
-      "change_pct": -1.28
+      "price": 3554.5,
+      "change_pct": -1.35
     },
     {
       "label": "Nasdaq100",

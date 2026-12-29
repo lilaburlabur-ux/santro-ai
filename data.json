@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-29T21:40:58+00:00",
-  "as_of_local": "2026-12-29 21:40:58 UTC",
+  "as_of_utc": "2026-12-29T21:46:03+00:00",
+  "as_of_local": "2026-12-29 21:46:03 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "TSM"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -59,6 +57,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-rigorous-consistent-pricing-says-195544074.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-29T19:55:44Z"
+        }
+      ]
+    },
+    {
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor (TSMC)",
+      "price": 342.59,
+      "previous_close": 348.03,
+      "change_pct": -1.56,
+      "market_cap": 1776833764021.0286,
+      "headlines": [
+        {
+          "title": "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters",
+          "url": "https://finance.yahoo.com/technology/articles/nvidia-faces-rising-chip-competition-213003484.html",
+          "publisher": "Investing.com",
+          "published": "2026-12-29T21:30:03Z"
+        },
+        {
+          "title": "TSMC Stock: Reported 10% Price Hike Comes With Factories 97% Full",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stock-reported-10-price-204732401.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-12-29T20:47:32Z"
+        },
+        {
+          "title": "Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/google-amd-reportedly-gain-ground-193857481.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-29T19:38:57Z"
         }
       ]
     },
@@ -211,6 +237,12 @@
       "market_cap": 143544470672.5415,
       "headlines": [
         {
+          "title": "The S&P 500 Curse? 2026\u2019s New Members Are Down 6% on Average",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-curse-2026-members-213232405.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-29T21:32:32Z"
+        },
+        {
           "title": "Michael Burry\u2019s New Broadcom (AVGO) Bet Could Be Timely",
           "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-broadcom-avgo-bet-194725387.html",
           "publisher": "TipRanks",
@@ -221,12 +253,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-down-25-2026-while-183523658.html",
           "publisher": "TIKR",
           "published": "2026-12-29T18:35:23Z"
-        },
-        {
-          "title": "Broadcom CEO Hock Tan Sold $17 Million of Stock Last Week. The Shares Have Surged 29% in a Month. Should Investors Worry?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-ceo-hock-tan-sold-170231710.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-29T17:02:31Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 47980.86,
-      "change_pct": -2.01
+      "price": 47970.07,
+      "change_pct": -2.03
     },
     {
       "label": "Gold",
-      "price": 3555.0,
-      "change_pct": -1.33
+      "price": 3555.5,
+      "change_pct": -1.32
     },
     {
       "label": "Nasdaq100",

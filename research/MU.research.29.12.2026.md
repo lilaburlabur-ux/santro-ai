@@ -38,8 +38,8 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 |---|---|---|
 | Chip stocks are booming, but are they predictable? | Yahoo Finance Video | 2026-12-28 |
 | Micron, SK Hynix slide as US removes major Chinese chipmaker from military companies list | Yahoo Finance | 2026-12-28 |
-| Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China’s Biggest DRAM Supplier From Military Blacklist | Stocktwits | 2026-12-29 |
-| Little known AI memory stock with Micron in its corner surges 17% | TheStreet | 2026-12-29 |
+| Micron Technology (MU) Gets Big Customer Funding Locked In For Memory Supply | Simply Wall St. | 2026-12-29 |
+| Why Nvidia and Micron stocks hold the S&P 500’s 2027 fate | TheStreet | 2026-12-29 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
@@ -130,14 +130,14 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
 |---|---|---|---|
+| 2026-12-09 | main | RBC Capital | Outperform → Outperform |
+| 2026-12-08 | main | Stifel | Buy → Buy |
+| 2026-12-07 | main | Mizuho | Outperform → Outperform |
+| 2026-12-07 | down | Bernstein | Outperform → Market Perform |
+| 2026-12-03 | up | Goldman Sachs | Neutral → Buy |
+| 2026-11-18 | reit | RBC Capital | Outperform → Outperform |
 | 2026-10-22 | main | Rosenblatt | Buy → Buy |
 | 2026-10-22 | reit | Needham | Buy → Buy |
-| 2026-10-13 | main | Rosenblatt | Buy → Buy |
-| 2026-10-07 | main | DA Davidson | Buy → Buy |
-| 2026-10-01 | main | Mizuho | Outperform → Outperform |
-| 2026-10-01 | reit | Morgan Stanley | Overweight → Overweight |
-| 2026-10-01 | reit | TD Cowen | Buy → Buy |
-| 2026-10-01 | reit | RBC Capital | Outperform → Outperform |
 
 ## 9. Conclusion
 MU: High momentum / strong fundamentals / reasonable value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.

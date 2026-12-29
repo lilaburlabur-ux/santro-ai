@@ -69,7 +69,7 @@ Synaptics Incorporated develops, markets, and sells semiconductor products world
 | Profitability | Gross 45.98%, operating -2.90%, net -40.70% | ROA -0.94%, ROE -42.09% |
 | Balance sheet | Cash $367.70M, debt $877.00M | Current ratio 1.15, debt/equity 95.54 |
 | Valuation | P/E —, forward P/E 18.54, P/S 3.89, P/B 5.08 | EV/Sales 4.32, EV/EBITDA 51.73 |
-| Growth expectations | Earnings growth —, EPS q/q — | Analyst mean target $130.12 (8 analysts) |
+| Growth expectations | Earnings growth —, EPS q/q — | Analyst mean target $124.33 (6 analysts) |
 
 ## 5. Institutional Investors and Ownership
 | Metric | Value |
@@ -126,7 +126,7 @@ Synaptics Incorporated develops, markets, and sells semiconductor products world
 | Forward P/E | 18.54 | Short float | 16.93% |
 | PEG (trailing) | — | Avg volume | 1,355,575 |
 | P/S | 3.89 | Employees | 1,700 |
-| P/B | 5.08 | Analyst rec (1=buy..5=sell) | — |
+| P/B | 5.08 | Analyst rec (1=buy..5=sell) | 3.0 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

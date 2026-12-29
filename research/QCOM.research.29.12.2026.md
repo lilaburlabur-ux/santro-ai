@@ -18,7 +18,7 @@ Signed file: `QCOM.research.29.12.2026`
 | Technical momentum | Low | Below SMA200 (-4.24%) with negative half-year (-11.92%). |
 | Fresh setup quality | Poor / broken | -33.54% from 52w high — base needs to rebuild. |
 | Fundamental quality | Mixed | Profit margin 31.61%, revenue growth -8.40%. |
-| Value attractiveness | Reasonable | Forward P/E 13.54, EV/Sales 4.27. |
+| Value attractiveness | Reasonable | Forward P/E 13.47, EV/Sales 4.27. |
 | Risk level | Elevated | Beta 1.73, ATR 4.4% of price, short float 4.22%. |
 
 **Bottom line:** Low technical momentum, mixed fundamentals, value: reasonable, risk: elevated.
@@ -68,7 +68,7 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 | Revenue (ttm) | $43.12B | Revenue growth -8.40% y/y |
 | Profitability | Gross 53.10%, operating 20.85%, net 31.61% | ROA 10.13%, ROE 52.81% |
 | Balance sheet | Cash $7.68B, debt $15.99B | Current ratio 1.86, debt/equity 52.60 |
-| Valuation | P/E 12.95, forward P/E 13.54, P/S 4.08, P/B 5.80 | EV/Sales 4.27, EV/EBITDA 17.35 |
+| Valuation | P/E 12.95, forward P/E 13.47, P/S 4.08, P/B 5.80 | EV/Sales 4.27, EV/EBITDA 17.35 |
 | Growth expectations | Earnings growth —, EPS q/q — | Analyst mean target $188.86 (29 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -122,7 +122,7 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 | 52W high | $247.37 | Revenue growth y/y | -8.40% |
 | 52W low | $122.27 | Inst. ownership | 82.22% |
 | P/E (ttm) | 12.95 | Insider ownership | 0.14% |
-| Forward P/E | 13.54 | Short float | 4.22% |
+| Forward P/E | 13.47 | Short float | 4.22% |
 | PEG (trailing) | — | Avg volume | 11,952,837 |
 | P/S | 4.08 | Employees | 57,000 |
 | P/B | 5.80 | Analyst rec (1=buy..5=sell) | 2.6 |
@@ -130,6 +130,7 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
 |---|---|---|---|
+| 2026-11-18 | main | Baird | Outperform → Outperform |
 | 2026-11-09 | down | Freedom Broker | Buy → Hold |
 | 2026-11-06 | main | UBS | Neutral → Neutral |
 | 2026-11-05 | main | JP Morgan | Neutral → Neutral |
@@ -137,7 +138,6 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 | 2026-11-05 | main | Rosenblatt | Buy → Buy |
 | 2026-11-05 | main | Barclays | Underweight → Underweight |
 | 2026-11-05 | main | Evercore ISI Group | In-Line → In-Line |
-| 2026-11-05 | main | Susquehanna | Neutral → Neutral |
 
 ## 9. Conclusion
 QCOM: Low momentum / mixed fundamentals / reasonable value / elevated risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.

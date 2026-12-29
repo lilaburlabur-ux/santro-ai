@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-29T00:06:35+00:00",
-  "as_of_local": "2026-12-29 00:06:35 UTC",
+  "as_of_utc": "2026-12-29T00:11:50+00:00",
+  "as_of_local": "2026-12-29 00:11:50 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AVGO"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -31,6 +29,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/article/semiconductor-stocks-just-had-their-wildest-year-since-the-dot-com-bust-204555033.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-28T20:45:55Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "price": 404.12,
+      "previous_close": 398.38,
+      "change_pct": 1.44,
+      "market_cap": 1933300480209.1006,
+      "headlines": [
+        {
+          "title": "Chip stocks fall as Trump lets AI chip export limits on China become law",
+          "url": "https://finance.yahoo.com/markets/stocks/article/chip-stocks-fall-as-trump-lets-ai-chip-export-limits-on-china-become-law-152101656.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-28T15:21:01Z"
+        },
+        {
+          "title": "SITM Stock's Dip Pays Only If The Cash Follows",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/sitm-stocks-dip-pays-only-225317761.html",
+          "publisher": "Trefis",
+          "published": "2026-12-28T22:53:17Z"
+        },
+        {
+          "title": "What Does Broadcom (AVGO) Joining AI Infrastructure Talks Mean As Debt Risk Rises?",
+          "url": "https://finance.yahoo.com/technology/ai/articles/does-broadcom-avgo-joining-ai-200740597.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-28T20:07:40Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 49024.86,
-      "change_pct": -0.43
+      "price": 48884.91,
+      "change_pct": -0.72
     },
     {
       "label": "Gold",
-      "price": 3615.6,
-      "change_pct": -0.85
+      "price": 3618.7,
+      "change_pct": -0.77
     },
     {
       "label": "Nasdaq100",

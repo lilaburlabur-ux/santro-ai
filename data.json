@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-29T09:07:39+00:00",
-  "as_of_local": "2026-12-29 09:07:39 UTC",
+  "as_of_utc": "2026-12-29T09:12:52+00:00",
+  "as_of_local": "2026-12-29 09:12:52 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "SYNA"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -99,12 +97,6 @@
       "market_cap": 843762668057.3135,
       "headlines": [
         {
-          "title": "Chip stocks are booming, but are they predictable?",
-          "url": "https://finance.yahoo.com/video/chip-stocks-are-booming-but-are-they-predictable-170820886.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-28T17:08:20Z"
-        },
-        {
           "title": "This Memory Underdog Has Crushed MU, WDC, DRAM In 2026 \u2014 Wall Street Sees Another 140% Upside",
           "url": "https://finance.yahoo.com/markets/stocks/articles/memory-underdog-crushed-mu-wdc-061706670.html",
           "publisher": "Stocktwits",
@@ -115,6 +107,12 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/beth-kindig-sees-google-rivaling-052916323.html",
           "publisher": "Stocktwits",
           "published": "2026-12-29T05:29:16Z"
+        },
+        {
+          "title": "CXMT shares rise after U.S. removes it from Chinese military blacklist",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cxmt-shares-rise-u-removes-050425543.html",
+          "publisher": "Investing.com",
+          "published": "2026-12-29T05:04:25Z"
         }
       ]
     },
@@ -155,12 +153,6 @@
       "market_cap": 310608592700.95825,
       "headlines": [
         {
-          "title": "Chip stocks are booming, but are they predictable?",
-          "url": "https://finance.yahoo.com/video/chip-stocks-are-booming-but-are-they-predictable-170820886.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-28T17:08:20Z"
-        },
-        {
           "title": "The Trump Effect: 5 Things The President Said In 2026 That Moved Markets",
           "url": "https://finance.yahoo.com/markets/stocks/articles/trump-effect-5-things-president-043420862.html",
           "publisher": "Stocktwits",
@@ -171,6 +163,12 @@
           "url": "https://finance.yahoo.com/technology/articles/tsmc-reportedly-eyes-10-hike-035220874.html",
           "publisher": "Stocktwits",
           "published": "2026-12-29T03:52:20Z"
+        },
+        {
+          "title": "Semiconductor stocks just had their wildest year since the dot-com bust",
+          "url": "https://finance.yahoo.com/markets/stocks/article/semiconductor-stocks-just-had-their-wildest-year-since-the-dot-com-bust-204555033.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-28T20:45:55Z"
         }
       ]
     },
@@ -339,6 +337,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-think-aerovironment-135501129.html",
           "publisher": "Zacks",
           "published": "2026-12-28T13:55:01Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SYNA",
+      "name": "Synaptics",
+      "price": 117.39,
+      "previous_close": 117.28,
+      "change_pct": 0.09,
+      "market_cap": 4663730468.991638,
+      "headlines": [
+        {
+          "title": "onsemi Declines 46% in 6 Months: Buy, Sell or Hold the Stock?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/onsemi-declines-46-6-months-155700409.html",
+          "publisher": "Zacks",
+          "published": "2026-12-22T15:57:00Z"
+        },
+        {
+          "title": "ON Semiconductor Could Be Positioned for a Bigger Recovery Than Investors Expect",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/semiconductor-could-positioned-bigger-recovery-140431642.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-22T14:04:31Z"
+        },
+        {
+          "title": "onsemi Sees AI Data Center Revenue Doubling in 2027 as Industrial Demand Improves",
+          "url": "https://finance.yahoo.com/technology/ai/articles/onsemi-sees-ai-data-center-131314669.html",
+          "publisher": "MarketBeat",
+          "published": "2026-12-09T13:13:14Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 48716.46,
-      "change_pct": -0.51
+      "price": 48749.4,
+      "change_pct": -0.44
     },
     {
       "label": "Gold",
-      "price": 3627.7,
-      "change_pct": 0.68
+      "price": 3630.4,
+      "change_pct": 0.76
     },
     {
       "label": "Nasdaq100",

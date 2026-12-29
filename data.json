@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-29T10:54:20+00:00",
-  "as_of_local": "2026-12-29 10:54:20 UTC",
+  "as_of_utc": "2026-12-29T10:59:26+00:00",
+  "as_of_local": "2026-12-29 10:59:26 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "TSM"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -59,6 +57,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-just-gave-nvidia-082002993.html",
           "publisher": "Motley Fool",
           "published": "2026-12-29T08:20:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor (TSMC)",
+      "price": 348.03,
+      "previous_close": 348.11,
+      "change_pct": -0.02,
+      "market_cap": 1805048189770.6763,
+      "headlines": [
+        {
+          "title": "Nvidia, TSMC flat as Taiwan 'just became a riskier bet' for the AI boom",
+          "url": "https://finance.yahoo.com/video/nvidia-tsmc-flat-as-taiwan-just-became-a-riskier-bet-for-the-ai-boom-211619804.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-28T21:16:19Z"
+        },
+        {
+          "title": "Semis Should Drive \u201c50% of the Earnings Growth\u201d for the S&P 500 in 2027. One Nvidia Miss Moves the Index",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/semis-drive-50-earnings-growth-062651648.html",
+          "publisher": "TIKR",
+          "published": "2026-12-29T06:26:51Z"
+        },
+        {
+          "title": "Asia stocks rebound as investors shrug off U.S. strikes on Cuba, chip curbs",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-rebound-investors-shrug-040339896.html",
+          "publisher": "Investing.com",
+          "published": "2026-12-29T04:03:39Z"
         }
       ]
     },
@@ -558,14 +584,9 @@
       "change_pct": -0.16
     },
     {
-      "label": "BTC",
-      "price": 48214.4,
-      "change_pct": -1.53
-    },
-    {
       "label": "Gold",
-      "price": 3603.5,
-      "change_pct": 0.01
+      "price": 3606.5,
+      "change_pct": 0.09
     },
     {
       "label": "Nasdaq100",

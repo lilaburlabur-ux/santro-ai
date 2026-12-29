@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-29T12:40:56+00:00",
-  "as_of_local": "2026-12-29 12:40:56 UTC",
+  "as_of_utc": "2026-12-29T12:46:02+00:00",
+  "as_of_local": "2026-12-29 12:46:02 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -13,6 +13,12 @@
       "market_cap": 3404400146484.375,
       "headlines": [
         {
+          "title": "Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips",
+          "url": "https://finance.yahoo.com/markets/stocks/article/elon-musk-says-spacex-pays-same-price-as-everyone-else-for-nvidia-chips-123658320.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-29T12:36:58Z"
+        },
+        {
           "title": "US Chip Controls Are at a Crossroads. Is Washington Ready for What's Next?",
           "url": "https://finance.yahoo.com/video/us-chip-controls-are-at-a-crossroads-is-washington-ready-for-whats-next-225034759.html",
           "publisher": "Yahoo Finance Video",
@@ -23,12 +29,6 @@
           "url": "https://finance.yahoo.com/video/nvidia-tsmc-flat-as-taiwan-just-became-a-riskier-bet-for-the-ai-boom-211619804.html",
           "publisher": "Yahoo Finance Video",
           "published": "2026-12-28T21:16:19Z"
-        },
-        {
-          "title": "Semiconductor stocks just had their wildest year since the dot-com bust",
-          "url": "https://finance.yahoo.com/markets/stocks/article/semiconductor-stocks-just-had-their-wildest-year-since-the-dot-com-bust-204555033.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-28T20:45:55Z"
         }
       ]
     },
@@ -81,10 +81,10 @@
           "published": "2026-12-29T12:28:54Z"
         },
         {
-          "title": "Here\u2019s Who Pays If the World\u2019s Biggest Chipmaker Hikes Prices 10% in 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/pays-world-biggest-chipmaker-hikes-122540920.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-29T12:25:40Z"
+          "title": "5 Numbers Show How the AI Chip Boom Took Over Taiwan",
+          "url": "https://finance.yahoo.com/technology/ai/articles/5-numbers-show-ai-chip-122754189.html",
+          "publisher": "BeInCrypto",
+          "published": "2026-12-29T12:27:54Z"
         }
       ]
     },
@@ -131,16 +131,16 @@
           "published": "2026-12-29T12:25:40Z"
         },
         {
+          "title": "Selling $500,000 Of Nvidia: Is Waiting Until January Worth $2,700?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/selling-500-000-nvidia-waiting-122526023.html",
+          "publisher": "Trefis",
+          "published": "2026-12-29T12:25:26Z"
+        },
+        {
           "title": "Trump's Chip Decision Exposes a Bigger Risk Than Nvidia",
           "url": "https://finance.yahoo.com/technology/articles/trumps-chip-decision-exposes-bigger-120830091.html",
           "publisher": "GuruFocus.com",
           "published": "2026-12-29T12:08:30Z"
-        },
-        {
-          "title": "$100,000 In Nasdaq Fund QQQ: $50,000 Of It Copies Your S&P 500 Fund",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/100-000-nasdaq-fund-qqq-120056530.html",
-          "publisher": "Trefis",
-          "published": "2026-12-29T12:00:56Z"
         }
       ]
     },
@@ -579,14 +579,19 @@
   },
   "tape": [
     {
+      "label": "SPX",
+      "price": 7418.97,
+      "change_pct": -0.16
+    },
+    {
       "label": "BTC",
-      "price": 48299.22,
-      "change_pct": -1.36
+      "price": 48278.78,
+      "change_pct": -1.4
     },
     {
       "label": "Gold",
-      "price": 3603.0,
-      "change_pct": -0.0
+      "price": 3602.4,
+      "change_pct": -0.02
     },
     {
       "label": "Nasdaq100",

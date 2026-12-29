@@ -44,8 +44,8 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $139.90; 52w high $238.86 (-41.43%); 52w low $119.22 (+17.35%) |
-| Trend | -29.04% vs SMA200, -14.71% vs SMA50, +2.49% vs SMA20 |
+| Price vs 52-week range | Close $139.90; 52w high $238.86 (-41.43%); 52w low $119.22 (+17.34%) |
+| Trend | -29.04% vs SMA200, -14.72% vs SMA50, +2.49% vs SMA20 |
 | Momentum | RSI(14) 46.1 (neutral) |
 | Volatility | ATR(14) 7.98 (~5.7% of price); beta 2.32 |
 | Setup perspective | -41.43% from 52w high — base needs to rebuild. |
@@ -117,7 +117,7 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 | RSI(14) | 46.1 | Operating margin | 66.08% |
 | ATR(14) | 7.98 | Profit margin | 62.53% |
 | SMA20 dist | +2.49% | ROA | 56.04% |
-| SMA50 dist | -14.71% | ROE | 117.36% |
+| SMA50 dist | -14.72% | ROE | 117.36% |
 | SMA200 dist | -29.04% | Revenue (ttm) | $361.81B |
 | 52W high | $238.86 | Revenue growth y/y | 103.20% |
 | 52W low | $119.22 | Inst. ownership | 71.94% |

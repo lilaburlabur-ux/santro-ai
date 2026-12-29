@@ -4,7 +4,7 @@ Signed file: `TSM.research.29.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $343.27 (2026-12-29, ~15-min delayed) |
+| Current price | $343.18 (2026-12-29, ~15-min delayed) |
 | Market cap | $1.78T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
@@ -15,8 +15,8 @@ Signed file: `TSM.research.29.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-14.15%) with negative half-year (-27.70%). |
-| Fresh setup quality | Poor / broken | -29.12% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-14.18%) with negative half-year (-27.72%). |
+| Fresh setup quality | Poor / broken | -29.14% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 51.12%, revenue growth 50.90%. |
 | Value attractiveness | Reasonable | Forward P/E 14.65, EV/Sales 2.33. |
 | Risk level | Elevated | Beta 1.24, ATR 4.1% of price, short float 0.67%. |
@@ -44,19 +44,19 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $343.27; 52w high $484.29 (-29.12%); 52w low $296.32 (+15.84%) |
-| Trend | -14.15% vs SMA200, -7.78% vs SMA50, -0.95% vs SMA20 |
+| Price vs 52-week range | Close $343.18; 52w high $484.29 (-29.14%); 52w low $296.32 (+15.81%) |
+| Trend | -14.18% vs SMA200, -7.81% vs SMA50, -0.97% vs SMA20 |
 | Momentum | RSI(14) 45.6 (neutral) |
 | Volatility | ATR(14) 14.15 (~4.1% of price); beta 1.24 |
-| Setup perspective | -29.12% from 52w high — base needs to rebuild. |
+| Setup perspective | -29.14% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | -4.1% |
-| Month | -2.5% |
-| Quarter | -24.6% |
+| Week | -4.2% |
+| Month | -2.6% |
+| Quarter | -24.7% |
 | Half Y | -27.7% |
 | 1Y | +14.6% |
 | YTD | +8.6% |
@@ -68,7 +68,7 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 | Revenue (ttm) | $4.94T | Revenue growth 50.90% y/y |
 | Profitability | Gross 65.85%, operating 57.96%, net 51.12% | ROA 20.58%, ROE 41.86% |
 | Balance sheet | Cash $4.02T, debt $1.07T | Current ratio 2.58, debt/equity 15.19 |
-| Valuation | P/E 22.25, forward P/E 14.65, P/S 0.36, P/B 65.94 | EV/Sales 2.33, EV/EBITDA 3.21 |
+| Valuation | P/E 22.24, forward P/E 14.65, P/S 0.36, P/B 65.92 | EV/Sales 2.33, EV/EBITDA 3.21 |
 | Growth expectations | Earnings growth 68.70%, EPS q/q 68.70% | Analyst mean target $592.09 (20 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -111,21 +111,21 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $343.27 | EV/Sales | 2.33 |
+| Price | $343.18 | EV/Sales | 2.33 |
 | Market cap | $1.78T | EV/EBITDA | 3.21 |
 | Beta | 1.24 | Gross margin | 65.85% |
 | RSI(14) | 45.6 | Operating margin | 57.96% |
 | ATR(14) | 14.15 | Profit margin | 51.12% |
-| SMA20 dist | -0.95% | ROA | 20.58% |
-| SMA50 dist | -7.78% | ROE | 41.86% |
-| SMA200 dist | -14.15% | Revenue (ttm) | $4.94T |
+| SMA20 dist | -0.97% | ROA | 20.58% |
+| SMA50 dist | -7.81% | ROE | 41.86% |
+| SMA200 dist | -14.18% | Revenue (ttm) | $4.94T |
 | 52W high | $484.29 | Revenue growth y/y | 50.90% |
 | 52W low | $296.32 | Inst. ownership | 15.43% |
-| P/E (ttm) | 22.25 | Insider ownership | 0.02% |
+| P/E (ttm) | 22.24 | Insider ownership | 0.02% |
 | Forward P/E | 14.65 | Short float | 0.67% |
 | PEG (trailing) | — | Avg volume | 14,294,129 |
 | P/S | 0.36 | Employees | 76,907 |
-| P/B | 65.94 | Analyst rec (1=buy..5=sell) | 1.4 |
+| P/B | 65.92 | Analyst rec (1=buy..5=sell) | 1.4 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

@@ -4,8 +4,8 @@ Signed file: `INTC.research.29.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $57.58 (2026-12-29, ~15-min delayed) |
-| Market cap | $306.06B |
+| Current price | $57.60 (2026-12-29, ~15-min delayed) |
+| Market cap | $306.12B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, weak fundamentals, value: fair-to-demanding, risk: high. |
@@ -15,7 +15,7 @@ Signed file: `INTC.research.29.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-35.25%) with negative half-year (-58.76%). |
+| Technical momentum | Low | Below SMA200 (-35.24%) with negative half-year (-58.75%). |
 | Fresh setup quality | Poor / broken | -59.14% from 52w high — base needs to rebuild. |
 | Fundamental quality | Weak | Negative profit margin (-20.09%). |
 | Value attractiveness | Fair-to-demanding | Forward P/E 32.10, EV/Sales 5.40. |
@@ -44,8 +44,8 @@ Intel Corporation designs, develops, manufactures, markets, sells, and services 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $57.58; 52w high $140.94 (-59.14%); 52w low $36.68 (+56.99%) |
-| Trend | -35.25% vs SMA200, -9.32% vs SMA50, +0.81% vs SMA20 |
+| Price vs 52-week range | Close $57.60; 52w high $140.94 (-59.14%); 52w low $36.68 (+57.02%) |
+| Trend | -35.24% vs SMA200, -9.30% vs SMA50, +0.82% vs SMA20 |
 | Momentum | RSI(14) 47.4 (neutral) |
 | Volatility | ATR(14) 3.52 (~6.1% of price); beta 2.44 |
 | Setup perspective | -59.14% from 52w high — base needs to rebuild. |
@@ -59,7 +59,7 @@ Intel Corporation designs, develops, manufactures, markets, sells, and services 
 | Quarter | -50.3% |
 | Half Y | -58.8% |
 | 1Y | +59.1% |
-| YTD | +46.2% |
+| YTD | +46.3% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -113,14 +113,14 @@ Intel Corporation designs, develops, manufactures, markets, sells, and services 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $57.58 | EV/Sales | 5.40 |
-| Market cap | $306.06B | EV/EBITDA | 16.90 |
+| Price | $57.60 | EV/Sales | 5.40 |
+| Market cap | $306.12B | EV/EBITDA | 16.90 |
 | Beta | 2.44 | Gross margin | 40.15% |
 | RSI(14) | 47.4 | Operating margin | 10.32% |
 | ATR(14) | 3.52 | Profit margin | -20.09% |
-| SMA20 dist | +0.81% | ROA | 1.78% |
-| SMA50 dist | -9.32% | ROE | -9.62% |
-| SMA200 dist | -35.25% | Revenue (ttm) | $59.89B |
+| SMA20 dist | +0.82% | ROA | 1.78% |
+| SMA50 dist | -9.30% | ROE | -9.62% |
+| SMA200 dist | -35.24% | Revenue (ttm) | $59.89B |
 | 52W high | $140.94 | Revenue growth y/y | 20.90% |
 | 52W low | $36.68 | Inst. ownership | 69.11% |
 | P/E (ttm) | — | Insider ownership | 12.91% |

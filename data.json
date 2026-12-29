@@ -1,37 +1,11 @@
 {
-  "as_of_utc": "2026-12-29T00:47:01+00:00",
-  "as_of_local": "2026-12-29 00:47:01 UTC",
+  "as_of_utc": "2026-12-29T00:53:12+00:00",
+  "as_of_local": "2026-12-29 00:53:12 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "NVDA"
+  ],
   "stocks": [
-    {
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "price": 141.85,
-      "previous_close": 141.83,
-      "change_pct": 0.01,
-      "market_cap": 3404400146484.375,
-      "headlines": [
-        {
-          "title": "US Chip Controls Are at a Crossroads. Is Washington Ready for What's Next?",
-          "url": "https://finance.yahoo.com/video/us-chip-controls-are-at-a-crossroads-is-washington-ready-for-whats-next-225034759.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-28T22:50:34Z"
-        },
-        {
-          "title": "Nvidia, TSMC flat as Taiwan 'just became a riskier bet' for the AI boom",
-          "url": "https://finance.yahoo.com/video/nvidia-tsmc-flat-as-taiwan-just-became-a-riskier-bet-for-the-ai-boom-211619804.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-28T21:16:19Z"
-        },
-        {
-          "title": "Semiconductor stocks just had their wildest year since the dot-com bust",
-          "url": "https://finance.yahoo.com/markets/stocks/article/semiconductor-stocks-just-had-their-wildest-year-since-the-dot-com-bust-204555033.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-28T20:45:55Z"
-        }
-      ]
-    },
     {
       "symbol": "AVGO",
       "name": "Broadcom",
@@ -418,8 +392,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 2.82,
-          "price": 1166000.0,
+          "change_pct": 3.7,
+          "price": 1176000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +401,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 0.5,
-          "price": 179600.0,
+          "change_pct": 1.34,
+          "price": 181100.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +410,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 2.14,
-          "price": 8743.0,
+          "change_pct": 1.73,
+          "price": 8708.0,
           "currency": "JPY"
         },
         {
@@ -508,8 +482,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 2.82,
-        "price": 1166000.0,
+        "change_pct": 3.7,
+        "price": 1176000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +491,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 0.5,
-        "price": 179600.0,
+        "change_pct": 1.34,
+        "price": 181100.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +500,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 2.14,
-        "price": 8743.0,
+        "change_pct": 1.73,
+        "price": 8708.0,
         "currency": "JPY"
       },
       {
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 48953.3,
-      "change_pct": -0.58
+      "price": 48927.82,
+      "change_pct": -0.63
     },
     {
       "label": "Gold",
-      "price": 3614.0,
-      "change_pct": -0.9
+      "price": 3615.5,
+      "change_pct": -0.86
     },
     {
       "label": "Nasdaq100",

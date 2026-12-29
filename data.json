@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-29T10:23:55+00:00",
-  "as_of_local": "2026-12-29 10:23:55 UTC",
+  "as_of_utc": "2026-12-29T10:28:46+00:00",
+  "as_of_local": "2026-12-29 10:28:46 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "CEVA"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -75,16 +77,16 @@
           "published": "2026-12-28T21:16:19Z"
         },
         {
+          "title": "Semis Should Drive \u201c50% of the Earnings Growth\u201d for the S&P 500 in 2027. One Nvidia Miss Moves the Index",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/semis-drive-50-earnings-growth-062651648.html",
+          "publisher": "TIKR",
+          "published": "2026-12-29T06:26:51Z"
+        },
+        {
           "title": "Asia stocks rebound as investors shrug off U.S. strikes on Cuba, chip curbs",
           "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-rebound-investors-shrug-040339896.html",
           "publisher": "Investing.com",
           "published": "2026-12-29T04:03:39Z"
-        },
-        {
-          "title": "TSMC Reportedly Eyes Up To 10% Hike In Advanced Chip Prices, Surcharge For Extra HPC Orders",
-          "url": "https://finance.yahoo.com/technology/articles/tsmc-reportedly-eyes-10-hike-035220874.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-29T03:52:20Z"
         }
       ]
     },
@@ -109,10 +111,10 @@
           "published": "2026-12-29T09:16:02Z"
         },
         {
-          "title": "This Memory Underdog Has Crushed MU, WDC, DRAM In 2026 \u2014 Wall Street Sees Another 140% Upside",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/memory-underdog-crushed-mu-wdc-061706670.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-29T06:17:06Z"
+          "title": "Semis Should Drive \u201c50% of the Earnings Growth\u201d for the S&P 500 in 2027. One Nvidia Miss Moves the Index",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/semis-drive-50-earnings-growth-062651648.html",
+          "publisher": "TIKR",
+          "published": "2026-12-29T06:26:51Z"
         }
       ]
     },
@@ -137,10 +139,10 @@
           "published": "2026-12-29T06:30:13Z"
         },
         {
-          "title": "What Does Advanced Micro Devices (AMD) Need To Prove In Enterprise AI?",
-          "url": "https://finance.yahoo.com/technology/ai/articles/does-advanced-micro-devices-amd-042122299.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-29T04:21:22Z"
+          "title": "Semis Should Drive \u201c50% of the Earnings Growth\u201d for the S&P 500 in 2027. One Nvidia Miss Moves the Index",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/semis-drive-50-earnings-growth-062651648.html",
+          "publisher": "TIKR",
+          "published": "2026-12-29T06:26:51Z"
         }
       ]
     },
@@ -367,34 +369,6 @@
           "published": "2026-12-09T13:13:14Z"
         }
       ]
-    },
-    {
-      "symbol": "CEVA",
-      "name": "CEVA",
-      "price": 24.81,
-      "previous_close": 25.35,
-      "change_pct": -2.13,
-      "market_cap": 707761652.704792,
-      "headlines": [
-        {
-          "title": "Cadence (CDNS) Stock Down 14%: Overreaction After Chip Bill?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cadence-cdns-stock-down-14-131236998.html",
-          "publisher": "Trefis",
-          "published": "2026-12-23T13:12:36Z"
-        },
-        {
-          "title": "CEVA: 3 Key Takeaways for Long-Term Investors",
-          "url": "https://finance.yahoo.com/technology/ai/articles/ceva-3-key-takeaways-long-223124392.html",
-          "publisher": "Motley Fool",
-          "published": "2026-11-29T22:31:24Z"
-        },
-        {
-          "title": "Why Is CEVA (CEVA) Stock Down Today? AI Chip Selloff Drags Shares",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/why-ceva-ceva-stock-down-204653822.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-11-24T20:46:53Z"
-        }
-      ]
     }
   ],
   "etfs": [
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 48555.62,
-      "change_pct": -0.84
+      "price": 48513.89,
+      "change_pct": -0.92
     },
     {
       "label": "Gold",
-      "price": 3620.4,
-      "change_pct": 0.48
+      "price": 3619.6,
+      "change_pct": 0.46
     },
     {
       "label": "Nasdaq100",

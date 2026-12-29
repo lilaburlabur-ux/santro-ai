@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-29T22:06:43+00:00",
-  "as_of_local": "2026-12-29 22:06:43 UTC",
+  "as_of_utc": "2026-12-29T22:11:38+00:00",
+  "as_of_local": "2026-12-29 22:11:38 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "INTC"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -141,34 +143,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/mizuho-picks-bloom-energy-over-213900251.html",
           "publisher": "GuruFocus.com",
           "published": "2026-12-29T21:39:00Z"
-        }
-      ]
-    },
-    {
-      "symbol": "INTC",
-      "name": "Intel",
-      "price": 57.5,
-      "previous_close": 58.44,
-      "change_pct": -1.61,
-      "market_cap": 305612500000.0,
-      "headlines": [
-        {
-          "title": "Why Intel could be 'the most important American company' if China moves on Taiwan",
-          "url": "https://finance.yahoo.com/video/why-intel-could-be-the-most-important-american-company-if-china-moves-on-taiwan-175846701.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-29T17:58:46Z"
-        },
-        {
-          "title": "Mizuho Picks Bloom Energy Over Nvidia and Micron as Its Top Stock for 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/mizuho-picks-bloom-energy-over-213900251.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-29T21:39:00Z"
-        },
-        {
-          "title": "Alibaba Is Down 54% From Its January High. What Will It Take to Get Back to $180?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/alibaba-down-54-january-high-152449447.html",
-          "publisher": "TIKR",
-          "published": "2026-12-29T15:24:49Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 48018.86,
-      "change_pct": -1.93
+      "price": 48084.73,
+      "change_pct": -1.8
     },
     {
       "label": "Gold",
-      "price": 3556.9,
-      "change_pct": -1.28
+      "price": 3556.2,
+      "change_pct": -1.3
     },
     {
       "label": "Nasdaq100",

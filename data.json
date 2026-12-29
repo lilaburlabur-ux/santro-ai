@@ -1,9 +1,9 @@
 {
-  "as_of_utc": "2026-12-29T12:30:54+00:00",
-  "as_of_local": "2026-12-29 12:30:54 UTC",
+  "as_of_utc": "2026-12-29T12:35:58+00:00",
+  "as_of_local": "2026-12-29 12:35:58 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [
-    "MU"
+    "MRVL"
   ],
   "stocks": [
     {
@@ -77,16 +77,44 @@
           "published": "2026-12-28T21:16:19Z"
         },
         {
+          "title": "Taiwan Warns Trump That America's AI Ambitions Need Its Chips",
+          "url": "https://finance.yahoo.com/technology/ai/articles/taiwan-warns-trump-americas-ai-122854612.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-12-29T12:28:54Z"
+        },
+        {
           "title": "TSMC and Micron Are Building \u201cHundred Billion Dollar Plus Factories\u201d in the US, Investor Says. Is Micron\u2019s Glut Coming?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-micron-building-hundred-billion-110654264.html",
           "publisher": "TIKR",
           "published": "2026-12-29T11:06:54Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "price": 746.26,
+      "previous_close": 760.04,
+      "change_pct": -1.81,
+      "market_cap": 843762668057.3135,
+      "headlines": [
+        {
+          "title": "Micron Stock Has Rallied 136% in 2026. Is There Another Big Year Ahead in 2027?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-rallied-136-2026-121723729.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-29T12:17:23Z"
         },
         {
-          "title": "Semis Should Drive \u201c50% of the Earnings Growth\u201d for the S&P 500 in 2027. One Nvidia Miss Moves the Index",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/semis-drive-50-earnings-growth-062651648.html",
-          "publisher": "TIKR",
-          "published": "2026-12-29T06:26:51Z"
+          "title": "Micron Stock Is Down 39% Since June. Are Cheap Chinese Chips A Reason To Sell?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-down-39-since-120541829.html",
+          "publisher": "Trefis",
+          "published": "2026-12-29T12:05:41Z"
+        },
+        {
+          "title": "$100,000 In Nasdaq Fund QQQ: $50,000 Of It Copies Your S&P 500 Fund",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/100-000-nasdaq-fund-qqq-120056530.html",
+          "publisher": "Trefis",
+          "published": "2026-12-29T12:00:56Z"
         }
       ]
     },
@@ -199,34 +227,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-owners-worry-more-phones-140013862.html",
           "publisher": "Trefis",
           "published": "2026-12-28T14:00:13Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MRVL",
-      "name": "Marvell Technology",
-      "price": 161.91,
-      "previous_close": 160.61,
-      "change_pct": 0.81,
-      "market_cap": 145603849663.09387,
-      "headlines": [
-        {
-          "title": "Why Marvell Technology (MRVL) Is Back In The Spotlight",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/why-marvell-technology-mrvl-back-100508632.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-29T10:05:08Z"
-        },
-        {
-          "title": "Trump\u2019s Power To Move Wall Street Is Fading, Says Analyst \u2014 Flags Bigger Threats To Markets In 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/trump-power-move-wall-street-063013569.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-29T06:30:13Z"
-        },
-        {
-          "title": "Nvidia, AMD and Micron Stocks Leads Chip Sell-Off as U.S. Export Curbs Loom",
-          "url": "https://finance.yahoo.com/technology/articles/nvidia-amd-micron-stocks-leads-181511186.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-28T18:15:11Z"
         }
       ]
     },
@@ -383,8 +383,8 @@
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": -1.81,
+          "price": 746.26,
           "currency": "USD"
         },
         {
@@ -473,8 +473,8 @@
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": -1.81,
+        "price": 746.26,
         "currency": "USD"
       },
       {
@@ -559,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 48334.35,
-      "change_pct": -1.29
+      "price": 48320.11,
+      "change_pct": -1.32
     },
     {
       "label": "Gold",
-      "price": 3602.8,
-      "change_pct": -0.01
+      "price": 3603.4,
+      "change_pct": 0.01
     },
     {
       "label": "Nasdaq100",

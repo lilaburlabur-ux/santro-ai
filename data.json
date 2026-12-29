@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-29T11:40:12+00:00",
-  "as_of_local": "2026-12-29 11:40:12 UTC",
+  "as_of_utc": "2026-12-29T11:45:07+00:00",
+  "as_of_local": "2026-12-29 11:45:07 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -125,6 +125,12 @@
       "market_cap": 801266903937.8649,
       "headlines": [
         {
+          "title": "Funding Thinking Machines and SSI Is \u201cThrowing Money at Hope and Prayers,\u201d per Jason Lemkin. Anthropic Holders Own the Exception",
+          "url": "https://finance.yahoo.com/technology/ai/articles/funding-thinking-machines-ssi-throwing-111017590.html",
+          "publisher": "TIKR",
+          "published": "2026-12-29T11:10:17Z"
+        },
+        {
           "title": "Nvidia's Moat Is Under Assault. But No Matter Who Wins AI, These 3 Cash-Cow Semiconductor Stocks Are Poised to Benefit",
           "url": "https://finance.yahoo.com/technology/ai/articles/nvidias-moat-under-assault-no-095002247.html",
           "publisher": "Motley Fool",
@@ -135,12 +141,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-29-092800861.html",
           "publisher": "Zacks",
           "published": "2026-12-29T09:28:00Z"
-        },
-        {
-          "title": "Trump\u2019s Power To Move Wall Street Is Fading, Says Analyst \u2014 Flags Bigger Threats To Markets In 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/trump-power-move-wall-street-063013569.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-29T06:30:13Z"
         }
       ]
     },
@@ -579,14 +579,19 @@
   },
   "tape": [
     {
+      "label": "SPX",
+      "price": 7418.97,
+      "change_pct": -0.16
+    },
+    {
       "label": "BTC",
-      "price": 48284.24,
-      "change_pct": -1.39
+      "price": 48385.49,
+      "change_pct": -1.18
     },
     {
       "label": "Gold",
-      "price": 3605.0,
-      "change_pct": 0.05
+      "price": 3605.6,
+      "change_pct": 0.07
     },
     {
       "label": "Nasdaq100",

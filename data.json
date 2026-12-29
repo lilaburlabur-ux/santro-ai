@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-29T23:27:41+00:00",
-  "as_of_local": "2026-12-29 23:27:41 UTC",
+  "as_of_utc": "2026-12-29T23:32:44+00:00",
+  "as_of_local": "2026-12-29 23:32:44 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AVAV"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -265,6 +267,12 @@
       "market_cap": 67837544882.50244,
       "headlines": [
         {
+          "title": "NXP Semiconductors (NXPI) Registers a Bigger Fall Than the Market: Important Facts to Note",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nxp-semiconductors-nxpi-registers-bigger-221504504.html",
+          "publisher": "Zacks",
+          "published": "2026-12-29T22:15:04Z"
+        },
+        {
           "title": "NXPI vs QCOM: value and growth compared",
           "url": "https://finance.yahoo.com/markets/stocks/articles/nxpi-vs-qcom-value-growth-191321912.html",
           "publisher": "Investing.com",
@@ -275,12 +283,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/sell-texas-instruments-stock-now-150503490.html",
           "publisher": "Trefis",
           "published": "2026-12-28T15:05:03Z"
-        },
-        {
-          "title": "Chipmaker NXP landed Austin\u2019s biggest office lease of 2026",
-          "url": "https://finance.yahoo.com/real-estate/articles/chipmaker-nxp-landed-austin-biggest-140000815.html",
-          "publisher": "The Real Deal",
-          "published": "2026-12-24T14:00:00Z"
         }
       ]
     },
@@ -309,34 +311,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/4-tech-stocks-more-doubled-153400655.html",
           "publisher": "Zacks",
           "published": "2026-12-28T15:34:00Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AVAV",
-      "name": "AeroVironment",
-      "price": 128.23,
-      "previous_close": 130.62,
-      "change_pct": -1.83,
-      "market_cap": 6516352043.353409,
-      "headlines": [
-        {
-          "title": "\u201cJust a Timing Piece\u201d: Axon Is Down 35% From Its High. What Will It Take to Get Back to $660?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/just-timing-piece-axon-down-165137501.html",
-          "publisher": "TIKR",
-          "published": "2026-12-29T16:51:37Z"
-        },
-        {
-          "title": "\u2018Integrated Unmanned Systems Represent a Significant Growth Opportunity,\u2019 Says Ondas CEO Eric Brock. The Stock Just Rose 5% on a $15 Million Order but Is Still Down 47% This Year",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/integrated-unmanned-systems-represent-significant-155733839.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-29T15:57:33Z"
-        },
-        {
-          "title": "AeroVironment Is Down Sharply From Its January High. What Will It Take to Reach $400?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/aerovironment-down-sharply-january-high-150045276.html",
-          "publisher": "TIKR",
-          "published": "2026-12-29T15:00:45Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 48078.04,
+      "price": 48079.8,
       "change_pct": -1.81
     },
     {
       "label": "Gold",
-      "price": 3554.6,
-      "change_pct": -1.35
+      "price": 3556.8,
+      "change_pct": -1.29
     },
     {
       "label": "Nasdaq100",

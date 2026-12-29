@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-29T06:42:58+00:00",
-  "as_of_local": "2026-12-29 06:42:58 UTC",
+  "as_of_utc": "2026-12-29T06:45:31+00:00",
+  "as_of_local": "2026-12-29 06:45:31 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "ARM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -47,16 +49,16 @@
           "published": "2026-12-28T15:21:01Z"
         },
         {
+          "title": "Trump\u2019s Power To Move Wall Street Is Fading, Says Analyst \u2014 Flags Bigger Threats To Markets In 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/trump-power-move-wall-street-063013569.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-29T06:30:13Z"
+        },
+        {
           "title": "Is Synopsys (SNPS) A Bargain On Ansys Integration Hopes?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/synopsys-snps-bargain-ansys-integration-030806885.html",
           "publisher": "Simply Wall St.",
           "published": "2026-12-29T03:08:06Z"
-        },
-        {
-          "title": "SITM Stock's Dip Pays Only If The Cash Follows",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/sitm-stocks-dip-pays-only-225317761.html",
-          "publisher": "Trefis",
-          "published": "2026-12-28T22:53:17Z"
         }
       ]
     },
@@ -169,34 +171,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/trump-effect-5-things-president-043420862.html",
           "publisher": "Stocktwits",
           "published": "2026-12-29T04:34:20Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ARM",
-      "name": "Arm Holdings",
-      "price": 187.12,
-      "previous_close": 184.79,
-      "change_pct": 1.26,
-      "market_cap": 200218394775.39062,
-      "headlines": [
-        {
-          "title": "Nvidia\u2019s Jensen Huang backup plan has a $273 million problem",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-jensen-huang-backup-plan-201300322.html",
-          "publisher": "TheStreet",
-          "published": "2026-12-28T20:13:00Z"
-        },
-        {
-          "title": "Nvidia, AMD and Micron Stocks Leads Chip Sell-Off as U.S. Export Curbs Loom",
-          "url": "https://finance.yahoo.com/technology/articles/nvidia-amd-micron-stocks-leads-181511186.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-28T18:15:11Z"
-        },
-        {
-          "title": "Prediction: This Will Be the Top-Performing AI Semiconductor Stock in 2027",
-          "url": "https://finance.yahoo.com/technology/ai/articles/prediction-top-performing-ai-semiconductor-160502479.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-28T16:05:02Z"
         }
       ]
     },
@@ -436,8 +410,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 2.43,
-          "price": 8768.0,
+          "change_pct": 1.92,
+          "price": 8724.0,
           "currency": "JPY"
         },
         {
@@ -526,8 +500,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 2.43,
-        "price": 8768.0,
+        "change_pct": 1.92,
+        "price": 8724.0,
         "currency": "JPY"
       },
       {
@@ -585,12 +559,12 @@
     },
     {
       "label": "BTC",
-      "price": 48952.56,
-      "change_pct": -0.58
+      "price": 48927.24,
+      "change_pct": -0.63
     },
     {
       "label": "Gold",
-      "price": 3631.0,
+      "price": 3630.8,
       "change_pct": 0.77
     },
     {

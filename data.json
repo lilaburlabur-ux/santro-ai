@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-29T12:26:02+00:00",
-  "as_of_local": "2026-12-29 12:26:02 UTC",
+  "as_of_utc": "2026-12-29T12:30:54+00:00",
+  "as_of_local": "2026-12-29 12:30:54 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "MU"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -85,34 +87,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/semis-drive-50-earnings-growth-062651648.html",
           "publisher": "TIKR",
           "published": "2026-12-29T06:26:51Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "price": 746.26,
-      "previous_close": 760.04,
-      "change_pct": -1.81,
-      "market_cap": 843762668057.3135,
-      "headlines": [
-        {
-          "title": "Micron Stock Is Down 39% Since June. Are Cheap Chinese Chips A Reason To Sell?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-down-39-since-120541829.html",
-          "publisher": "Trefis",
-          "published": "2026-12-29T12:05:41Z"
-        },
-        {
-          "title": "$100,000 In Nasdaq Fund QQQ: $50,000 Of It Copies Your S&P 500 Fund",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/100-000-nasdaq-fund-qqq-120056530.html",
-          "publisher": "Trefis",
-          "published": "2026-12-29T12:00:56Z"
-        },
-        {
-          "title": "AI Data Centers Could Push Sandisk Stock Higher",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ai-data-centers-could-push-113523992.html",
-          "publisher": "Trefis",
-          "published": "2026-12-29T11:35:23Z"
         }
       ]
     },
@@ -409,8 +383,8 @@
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": -1.81,
-          "price": 746.26,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -427,8 +401,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 1.34,
+          "price": 181100.0,
           "currency": "KRW"
         },
         {
@@ -499,8 +473,8 @@
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": -1.81,
-        "price": 746.26,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -517,8 +491,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 1.34,
+        "price": 181100.0,
         "currency": "KRW"
       },
       {
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 48303.21,
-      "change_pct": -1.35
+      "price": 48334.35,
+      "change_pct": -1.29
     },
     {
       "label": "Gold",
-      "price": 3601.4,
-      "change_pct": -0.05
+      "price": 3602.8,
+      "change_pct": -0.01
     },
     {
       "label": "Nasdaq100",

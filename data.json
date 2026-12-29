@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-29T12:15:39+00:00",
-  "as_of_local": "2026-12-29 12:15:39 UTC",
+  "as_of_utc": "2026-12-29T12:20:43+00:00",
+  "as_of_local": "2026-12-29 12:20:43 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -579,14 +579,19 @@
   },
   "tape": [
     {
+      "label": "SPX",
+      "price": 7418.97,
+      "change_pct": -0.16
+    },
+    {
       "label": "BTC",
-      "price": 48268.57,
-      "change_pct": -1.42
+      "price": 48291.48,
+      "change_pct": -1.38
     },
     {
       "label": "Gold",
-      "price": 3603.8,
-      "change_pct": 0.02
+      "price": 3604.5,
+      "change_pct": 0.04
     },
     {
       "label": "Nasdaq100",

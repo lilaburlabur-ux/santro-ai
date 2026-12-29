@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-29T21:36:00+00:00",
-  "as_of_local": "2026-12-29 21:36:00 UTC",
+  "as_of_utc": "2026-12-29T21:40:58+00:00",
+  "as_of_local": "2026-12-29 21:40:58 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "TSM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -61,34 +63,6 @@
       ]
     },
     {
-      "symbol": "TSM",
-      "name": "Taiwan Semiconductor (TSMC)",
-      "price": 342.59,
-      "previous_close": 348.03,
-      "change_pct": -1.56,
-      "market_cap": 1776833764021.0286,
-      "headlines": [
-        {
-          "title": "TSMC Stock: Reported 10% Price Hike Comes With Factories 97% Full",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stock-reported-10-price-204732401.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-29T20:47:32Z"
-        },
-        {
-          "title": "Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/google-amd-reportedly-gain-ground-193857481.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-29T19:38:57Z"
-        },
-        {
-          "title": "Nvidia Is Down 25% in 2026 While AMD Is Up 122%: Which Is the Better Buy?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-down-25-2026-while-183523658.html",
-          "publisher": "TIKR",
-          "published": "2026-12-29T18:35:23Z"
-        }
-      ]
-    },
-    {
       "symbol": "MU",
       "name": "Micron Technology",
       "price": 712.35,
@@ -131,16 +105,16 @@
           "published": "2026-12-29T14:09:32Z"
         },
         {
+          "title": "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters",
+          "url": "https://finance.yahoo.com/technology/articles/nvidia-faces-rising-chip-competition-213003484.html",
+          "publisher": "Investing.com",
+          "published": "2026-12-29T21:30:03Z"
+        },
+        {
           "title": "Google\u2019s reported hack raises risk in the AI race",
           "url": "https://finance.yahoo.com/video/googles-reported-hack-raises-risk-in-the-ai-race-211749766.html",
           "publisher": "Yahoo Finance Video",
           "published": "2026-12-29T21:12:47Z"
-        },
-        {
-          "title": "OpenAI's Warrant on AMD Stock Is Worth $77 Billion. What Does AMD Get?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/openais-warrant-amd-stock-worth-205533263.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-29T20:55:33Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 47912.87,
-      "change_pct": -2.15
+      "price": 47980.86,
+      "change_pct": -2.01
     },
     {
       "label": "Gold",
-      "price": 3553.0,
-      "change_pct": -1.39
+      "price": 3555.0,
+      "change_pct": -1.33
     },
     {
       "label": "Nasdaq100",

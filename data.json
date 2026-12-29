@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-29T05:34:37+00:00",
-  "as_of_local": "2026-12-29 05:34:37 UTC",
+  "as_of_utc": "2026-12-29T05:40:00+00:00",
+  "as_of_local": "2026-12-29 05:40:00 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AVGO"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -29,34 +31,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/article/semiconductor-stocks-just-had-their-wildest-year-since-the-dot-com-bust-204555033.html",
           "publisher": "Yahoo Finance",
           "published": "2026-12-28T20:45:55Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AVGO",
-      "name": "Broadcom",
-      "price": 404.12,
-      "previous_close": 398.38,
-      "change_pct": 1.44,
-      "market_cap": 1933300480209.1006,
-      "headlines": [
-        {
-          "title": "Chip stocks fall as Trump lets AI chip export limits on China become law",
-          "url": "https://finance.yahoo.com/markets/stocks/article/chip-stocks-fall-as-trump-lets-ai-chip-export-limits-on-china-become-law-152101656.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-28T15:21:01Z"
-        },
-        {
-          "title": "Is Synopsys (SNPS) A Bargain On Ansys Integration Hopes?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/synopsys-snps-bargain-ansys-integration-030806885.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-29T03:08:06Z"
-        },
-        {
-          "title": "SITM Stock's Dip Pays Only If The Cash Follows",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/sitm-stocks-dip-pays-only-225317761.html",
-          "publisher": "Trefis",
-          "published": "2026-12-28T22:53:17Z"
         }
       ]
     },
@@ -109,10 +83,10 @@
           "published": "2026-12-28T16:05:09Z"
         },
         {
-          "title": "CXMT shares rise after U.S. removes it from Chinese military blacklist",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cxmt-shares-rise-u-removes-050425543.html",
-          "publisher": "Investing.com",
-          "published": "2026-12-29T05:04:25Z"
+          "title": "Beth Kindig Sees Google Rivaling Nvidia In 2027 AI Chip Race \u2014 But Sees A Bigger Threat Putting Micron In Focus",
+          "url": "https://finance.yahoo.com/technology/ai/articles/beth-kindig-sees-google-rivaling-052916323.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-29T05:29:16Z"
         }
       ]
     },
@@ -418,8 +392,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 2.29,
-          "price": 1160000.0,
+          "change_pct": 2.38,
+          "price": 1161000.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +410,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 2.1,
-          "price": 8740.0,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "JPY"
         },
         {
@@ -472,8 +446,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": 5.56,
-          "price": 285.0,
+          "change_pct": 5.37,
+          "price": 284.5,
           "currency": "TWD"
         },
         {
@@ -481,8 +455,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": 4.15,
-          "price": 100.5,
+          "change_pct": 4.66,
+          "price": 101.0,
           "currency": "TWD"
         }
       ]
@@ -508,8 +482,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 2.29,
-        "price": 1160000.0,
+        "change_pct": 2.38,
+        "price": 1161000.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +500,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 2.1,
-        "price": 8740.0,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "JPY"
       },
       {
@@ -562,8 +536,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": 5.56,
-        "price": 285.0,
+        "change_pct": 5.37,
+        "price": 284.5,
         "currency": "TWD"
       },
       {
@@ -571,8 +545,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": 4.15,
-        "price": 100.5,
+        "change_pct": 4.66,
+        "price": 101.0,
         "currency": "TWD"
       }
     ]
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 49169.49,
-      "change_pct": -0.14
+      "price": 49192.73,
+      "change_pct": -0.09
     },
     {
       "label": "Gold",
-      "price": 3616.0,
-      "change_pct": 0.36
+      "price": 3617.8,
+      "change_pct": 0.41
     },
     {
       "label": "Nasdaq100",

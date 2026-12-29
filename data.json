@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-29T08:57:05+00:00",
-  "as_of_local": "2026-12-29 08:57:05 UTC",
+  "as_of_utc": "2026-12-29T09:02:35+00:00",
+  "as_of_local": "2026-12-29 09:02:35 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "SYNA"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -159,16 +161,16 @@
           "published": "2026-12-28T17:08:20Z"
         },
         {
-          "title": "Why Nvidia, Intel, and crypto stocks are sliding as chip standoff 'gets ugly'",
-          "url": "https://finance.yahoo.com/video/why-nvidia-intel-and-crypto-stocks-are-sliding-as-chip-standoff-gets-ugly-165821284.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-28T16:58:21Z"
-        },
-        {
           "title": "The Trump Effect: 5 Things The President Said In 2026 That Moved Markets",
           "url": "https://finance.yahoo.com/markets/stocks/articles/trump-effect-5-things-president-043420862.html",
           "publisher": "Stocktwits",
           "published": "2026-12-29T04:34:20Z"
+        },
+        {
+          "title": "TSMC Reportedly Eyes Up To 10% Hike In Advanced Chip Prices, Surcharge For Extra HPC Orders",
+          "url": "https://finance.yahoo.com/technology/articles/tsmc-reportedly-eyes-10-hike-035220874.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-29T03:52:20Z"
         }
       ]
     },
@@ -337,34 +339,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-think-aerovironment-135501129.html",
           "publisher": "Zacks",
           "published": "2026-12-28T13:55:01Z"
-        }
-      ]
-    },
-    {
-      "symbol": "SYNA",
-      "name": "Synaptics",
-      "price": 117.39,
-      "previous_close": 117.28,
-      "change_pct": 0.09,
-      "market_cap": 4663730468.991638,
-      "headlines": [
-        {
-          "title": "onsemi Declines 46% in 6 Months: Buy, Sell or Hold the Stock?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/onsemi-declines-46-6-months-155700409.html",
-          "publisher": "Zacks",
-          "published": "2026-12-22T15:57:00Z"
-        },
-        {
-          "title": "ON Semiconductor Could Be Positioned for a Bigger Recovery Than Investors Expect",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/semiconductor-could-positioned-bigger-recovery-140431642.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-22T14:04:31Z"
-        },
-        {
-          "title": "onsemi Sees AI Data Center Revenue Doubling in 2027 as Industrial Demand Improves",
-          "url": "https://finance.yahoo.com/technology/ai/articles/onsemi-sees-ai-data-center-131314669.html",
-          "publisher": "MarketBeat",
-          "published": "2026-12-09T13:13:14Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 48591.41,
-      "change_pct": -0.76
+      "price": 48659.49,
+      "change_pct": -0.62
     },
     {
       "label": "Gold",
-      "price": 3633.3,
-      "change_pct": 0.84
+      "price": 3631.5,
+      "change_pct": 0.79
     },
     {
       "label": "Nasdaq100",

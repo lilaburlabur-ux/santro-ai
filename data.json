@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-29T13:57:04+00:00",
-  "as_of_local": "2026-12-29 13:57:04 UTC",
+  "as_of_utc": "2026-12-29T14:02:13+00:00",
+  "as_of_local": "2026-12-29 14:02:13 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -293,6 +293,12 @@
       "market_cap": 25616269292.817673,
       "headlines": [
         {
+          "title": "The Zacks Analyst Blog Highlights Dell Technologies, Sandisk, Lattice Semiconductor and CrowdStrike",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-dell-124800726.html",
+          "publisher": "Zacks",
+          "published": "2026-12-29T12:48:00Z"
+        },
+        {
           "title": "4 Tech Stocks That More Than Doubled in 2026 to Add to Your Portfolio",
           "url": "https://finance.yahoo.com/markets/stocks/articles/4-tech-stocks-more-doubled-153400655.html",
           "publisher": "Zacks",
@@ -303,12 +309,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/beat-market-zacks-way-lscc-130000664.html",
           "publisher": "Zacks",
           "published": "2026-12-28T13:00:00Z"
-        },
-        {
-          "title": "Is Lattice Semiconductor (LSCC) Expensive On AI Optimism And A 14% Overvalued View?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-lscc-expensive-ai-150732905.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-27T15:07:32Z"
         }
       ]
     },
@@ -585,13 +585,18 @@
     },
     {
       "label": "BTC",
-      "price": 48244.74,
-      "change_pct": -1.47
+      "price": 48159.45,
+      "change_pct": -1.65
     },
     {
       "label": "Gold",
-      "price": 3605.9,
-      "change_pct": 0.08
+      "price": 3603.7,
+      "change_pct": 0.02
+    },
+    {
+      "label": "Nasdaq100",
+      "price": 27924.63,
+      "change_pct": -0.28
     }
   ]
 }

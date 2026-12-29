@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-29T13:01:17+00:00",
-  "as_of_local": "2026-12-29 13:01:17 UTC",
+  "as_of_utc": "2026-12-29T13:06:17+00:00",
+  "as_of_local": "2026-12-29 13:06:17 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AMD"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -14,6 +12,12 @@
       "change_pct": 0.01,
       "market_cap": 3404400146484.375,
       "headlines": [
+        {
+          "title": "Some of the wildest stuff tech CEOs said in 2026",
+          "url": "https://finance.yahoo.com/technology/article/some-of-the-wildest-stuff-tech-ceos-said-in-2026-130000229.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-29T13:00:00Z"
+        },
         {
           "title": "Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips",
           "url": "https://finance.yahoo.com/markets/stocks/article/elon-musk-says-spacex-pays-same-price-as-everyone-else-for-nvidia-chips-123658320.html",
@@ -25,12 +29,6 @@
           "url": "https://finance.yahoo.com/video/us-chip-controls-are-at-a-crossroads-is-washington-ready-for-whats-next-225034759.html",
           "publisher": "Yahoo Finance Video",
           "published": "2026-12-28T22:50:34Z"
-        },
-        {
-          "title": "Nvidia, TSMC flat as Taiwan 'just became a riskier bet' for the AI boom",
-          "url": "https://finance.yahoo.com/video/nvidia-tsmc-flat-as-taiwan-just-became-a-riskier-bet-for-the-ai-boom-211619804.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-28T21:16:19Z"
         }
       ]
     },
@@ -119,6 +117,34 @@
       ]
     },
     {
+      "symbol": "AMD",
+      "name": "AMD",
+      "price": 484.13,
+      "previous_close": 481.1,
+      "change_pct": 0.63,
+      "market_cap": 801266903937.8649,
+      "headlines": [
+        {
+          "title": "What Next For Cerebras Stock After The Drop?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/next-cerebras-stock-drop-124517047.html",
+          "publisher": "Trefis",
+          "published": "2026-12-29T12:45:17Z"
+        },
+        {
+          "title": "Here\u2019s Who Pays If the World\u2019s Biggest Chipmaker Hikes Prices 10% in 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/pays-world-biggest-chipmaker-hikes-122540920.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-29T12:25:40Z"
+        },
+        {
+          "title": "Selling $500,000 Of Nvidia: Is Waiting Until January Worth $2,700?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/selling-500-000-nvidia-waiting-122526023.html",
+          "publisher": "Trefis",
+          "published": "2026-12-29T12:25:26Z"
+        }
+      ]
+    },
+    {
       "symbol": "INTC",
       "name": "Intel",
       "price": 58.44,
@@ -126,6 +152,12 @@
       "change_pct": 2.4,
       "market_cap": 310608592700.95825,
       "headlines": [
+        {
+          "title": "What Next For Cerebras Stock After The Drop?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/next-cerebras-stock-drop-124517047.html",
+          "publisher": "Trefis",
+          "published": "2026-12-29T12:45:17Z"
+        },
         {
           "title": "A $37 Billion Fund Bought These 3 Stocks Last Quarter",
           "url": "https://finance.yahoo.com/markets/stocks/articles/37-billion-fund-bought-3-081059908.html",
@@ -137,12 +169,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/trump-effect-5-things-president-043420862.html",
           "publisher": "Stocktwits",
           "published": "2026-12-29T04:34:20Z"
-        },
-        {
-          "title": "TSMC Reportedly Eyes Up To 10% Hike In Advanced Chip Prices, Surcharge For Extra HPC Orders",
-          "url": "https://finance.yahoo.com/technology/articles/tsmc-reportedly-eyes-10-hike-035220874.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-29T03:52:20Z"
         }
       ]
     },
@@ -183,6 +209,12 @@
       "market_cap": 175918703918.45703,
       "headlines": [
         {
+          "title": "Apple Stock At $344: What If China Hits Back?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-344-china-hits-125039131.html",
+          "publisher": "Trefis",
+          "published": "2026-12-29T12:50:39Z"
+        },
+        {
           "title": "NXPI vs QCOM: value and growth compared",
           "url": "https://finance.yahoo.com/markets/stocks/articles/nxpi-vs-qcom-value-growth-191321912.html",
           "publisher": "Investing.com",
@@ -193,12 +225,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/ceo-reversal-could-nvidia-stock-154005431.html",
           "publisher": "Trefis",
           "published": "2026-12-28T15:40:05Z"
-        },
-        {
-          "title": "Qualcomm Owners Should Worry More About Phones Than Apple",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-owners-worry-more-phones-140013862.html",
-          "publisher": "Trefis",
-          "published": "2026-12-28T14:00:13Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 48235.57,
-      "change_pct": -1.49
+      "price": 48263.44,
+      "change_pct": -1.43
     },
     {
       "label": "Gold",
-      "price": 3602.2,
-      "change_pct": -0.02
+      "price": 3601.3,
+      "change_pct": -0.05
     },
     {
       "label": "Nasdaq100",

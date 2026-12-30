@@ -4,7 +4,7 @@ Signed file: `SYNA.research.30.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $116.68 (2026-12-30, ~15-min delayed) |
+| Current price | $116.74 (2026-12-30, ~15-min delayed) |
 | Market cap | $4.64B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
@@ -15,8 +15,8 @@ Signed file: `SYNA.research.30.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Moderate | 1Y +55.51%; price +6.34% vs SMA200. |
-| Fresh setup quality | Moderate / wait | -20.93% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | Moderate | 1Y +55.58%; price +6.39% vs SMA200. |
+| Fresh setup quality | Moderate / wait | -20.90% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Weak | Negative profit margin (-40.70%). |
 | Value attractiveness | Reasonable | Forward P/E 18.43, EV/Sales 4.30. |
 | Risk level | High | Beta 2.00, ATR 0.7% of price, short float 16.93%. |
@@ -44,21 +44,21 @@ Synaptics Incorporated develops, markets, and sells semiconductor products world
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $116.68; 52w high $147.57 (-20.93%); 52w low $65.08 (+79.29%) |
-| Trend | +6.34% vs SMA200, -0.32% vs SMA50, +0.03% vs SMA20 |
-| Momentum | RSI(14) 49.1 (neutral) |
+| Price vs 52-week range | Close $116.74; 52w high $147.57 (-20.90%); 52w low $65.08 (+79.37%) |
+| Trend | +6.39% vs SMA200, -0.27% vs SMA50, +0.07% vs SMA20 |
+| Momentum | RSI(14) 49.6 (neutral) |
 | Volatility | ATR(14) 0.82 (~0.7% of price); beta 2.00 |
-| Setup perspective | -20.93% from 52w high; no clean fresh pivot by default. |
+| Setup perspective | -20.90% from 52w high; no clean fresh pivot by default. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | -0.8% |
+| Week | -0.7% |
 | Month | +0.3% |
 | Quarter | +15.1% |
 | Half Y | -7.9% |
-| 1Y | +55.5% |
+| 1Y | +55.6% |
 | YTD | +54.1% |
 
 ## 4. Fundamental Analysis
@@ -112,14 +112,14 @@ Synaptics Incorporated develops, markets, and sells semiconductor products world
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $116.68 | EV/Sales | 4.30 |
+| Price | $116.74 | EV/Sales | 4.30 |
 | Market cap | $4.64B | EV/EBITDA | 51.53 |
 | Beta | 2.00 | Gross margin | 45.98% |
-| RSI(14) | 49.1 | Operating margin | -2.90% |
+| RSI(14) | 49.6 | Operating margin | -2.90% |
 | ATR(14) | 0.82 | Profit margin | -40.70% |
-| SMA20 dist | +0.03% | ROA | -0.94% |
-| SMA50 dist | -0.32% | ROE | -42.09% |
-| SMA200 dist | +6.34% | Revenue (ttm) | $1.20B |
+| SMA20 dist | +0.07% | ROA | -0.94% |
+| SMA50 dist | -0.27% | ROE | -42.09% |
+| SMA200 dist | +6.39% | Revenue (ttm) | $1.20B |
 | 52W high | $147.57 | Revenue growth y/y | 0.50% |
 | 52W low | $65.08 | Inst. ownership | 101.02% |
 | P/E (ttm) | — | Insider ownership | 1.03% |

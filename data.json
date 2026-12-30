@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-30T09:18:45+00:00",
-  "as_of_local": "2026-12-30 09:18:45 UTC",
+  "as_of_utc": "2026-12-30T09:24:04+00:00",
+  "as_of_local": "2026-12-30 09:24:04 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "INTC"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -143,6 +141,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/amd-vs-nvidia-heres-deciding-232502625.html",
           "publisher": "Motley Fool",
           "published": "2026-12-29T23:25:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "INTC",
+      "name": "Intel",
+      "price": 57.5,
+      "previous_close": 58.44,
+      "change_pct": -1.61,
+      "market_cap": 305612500000.0,
+      "headlines": [
+        {
+          "title": "Why Intel could be 'the most important American company' if China moves on Taiwan",
+          "url": "https://finance.yahoo.com/video/why-intel-could-be-the-most-important-american-company-if-china-moves-on-taiwan-175846701.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-29T17:58:46Z"
+        },
+        {
+          "title": "NVDA, INTC, MU Face Emboldened China In 2027 \u2014 Huawei Touts Record $150B Sales This Year, More Investment",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-intc-mu-face-emboldened-082637308.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-30T08:26:37Z"
+        },
+        {
+          "title": "Intel (INTC) Is Central To US Chip Supply Security",
+          "url": "https://finance.yahoo.com/technology/articles/intel-intc-central-us-chip-061139983.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-30T06:11:39Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 48591.65,
+      "price": 48592.15,
       "change_pct": 1.16
     },
     {
       "label": "Gold",
-      "price": 3566.3,
-      "change_pct": 0.06
+      "price": 3565.2,
+      "change_pct": 0.03
     },
     {
       "label": "Nasdaq100",

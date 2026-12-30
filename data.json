@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-30T13:58:26+00:00",
-  "as_of_local": "2026-12-30 13:58:26 UTC",
+  "as_of_utc": "2026-12-30T14:03:23+00:00",
+  "as_of_local": "2026-12-30 14:03:23 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "TSM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -57,34 +59,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/why-broadcom-bankrolling-oracle-chip-131101928.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-30T13:11:01Z"
-        }
-      ]
-    },
-    {
-      "symbol": "TSM",
-      "name": "Taiwan Semiconductor (TSMC)",
-      "price": 342.59,
-      "previous_close": 348.03,
-      "change_pct": -1.56,
-      "market_cap": 1776833764021.0286,
-      "headlines": [
-        {
-          "title": "Down Nearly 30% From Its High, This Is My Favorite Way to Invest in the AI Chip Boom in 2027.",
-          "url": "https://finance.yahoo.com/technology/ai/articles/down-nearly-30-high-favorite-132402593.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-30T13:24:02Z"
-        },
-        {
-          "title": "TSMC Could Spend $85 Billion in 2027, and Chip Equipment Stocks Are Crashing Anyway",
-          "url": "https://finance.yahoo.com/technology/articles/tsmc-could-spend-85-billion-132232516.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-30T13:22:32Z"
-        },
-        {
-          "title": "Everyone Is Investing in NVIDIA. Washington Just Put Another AI Giant\u2019s \u20ac3.3 Billion Service Business in the Spotlight",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/everyone-investing-nvidia-washington-just-130353520.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-30T13:03:53Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 48723.98,
-      "change_pct": 1.44
+      "price": 48752.74,
+      "change_pct": 1.5
     },
     {
       "label": "Gold",
-      "price": 3542.8,
-      "change_pct": -0.6
+      "price": 3546.5,
+      "change_pct": -0.5
     },
     {
       "label": "Nasdaq100",

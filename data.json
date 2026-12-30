@@ -1,11 +1,37 @@
 {
-  "as_of_utc": "2026-12-30T13:27:35+00:00",
-  "as_of_local": "2026-12-30 13:27:35 UTC",
+  "as_of_utc": "2026-12-30T13:32:35+00:00",
+  "as_of_local": "2026-12-30 13:32:35 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "NVDA"
-  ],
+  "errors": [],
   "stocks": [
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "price": 140.11,
+      "previous_close": 141.85,
+      "change_pct": -1.23,
+      "market_cap": 3362640014648.4375,
+      "headlines": [
+        {
+          "title": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report",
+          "url": "https://finance.yahoo.com/technology/article/broadcom-not-nvidia-is-financing-oracles-157-billion-ai-chip-deal-report-125958447.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-30T12:59:58Z"
+        },
+        {
+          "title": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
+          "url": "https://finance.yahoo.com/video/googles-gemini-breach-can-ai-labs-protect-their-most-valuable-asset-221431581.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-29T22:14:31Z"
+        },
+        {
+          "title": "Nvidia Could Double Even After Growth Slows, Demmert Says",
+          "url": "https://finance.yahoo.com/video/nvidia-could-double-even-growth-132500059.html",
+          "publisher": " TheStreet",
+          "published": "2026-12-30T13:25:00Z"
+        }
+      ]
+    },
     {
       "symbol": "AVGO",
       "name": "Broadcom",
@@ -183,6 +209,12 @@
       "market_cap": 174495601959.22852,
       "headlines": [
         {
+          "title": "Your Qualcomm Stock Is Cheaper, Not Safer",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-stock-cheaper-not-safer-131035121.html",
+          "publisher": "Trefis",
+          "published": "2026-12-30T13:10:35Z"
+        },
+        {
           "title": "Qualcomm Stock Has a $5 Billion AI Goal to Offset Weaker Phones",
           "url": "https://finance.yahoo.com/technology/ai/articles/qualcomm-stock-5-billion-ai-112444700.html",
           "publisher": "GuruFocus.com",
@@ -193,12 +225,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/dear-qualcomm-stock-fans-mark-193145425.html",
           "publisher": "Barchart",
           "published": "2026-12-29T19:31:45Z"
-        },
-        {
-          "title": "Qualcomm Looks Cheap at 13x, Until You Strip Out the Tax Benefit",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-looks-cheap-13x-until-192235922.html",
-          "publisher": "Trefis",
-          "published": "2026-12-29T19:22:35Z"
         }
       ]
     },
@@ -559,8 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 48525.37,
-      "change_pct": 1.02
+      "price": 48588.81,
+      "change_pct": 1.16
+    },
+    {
+      "label": "Gold",
+      "price": 3534.3,
+      "change_pct": -0.84
     },
     {
       "label": "Nasdaq100",

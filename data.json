@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-30T04:50:41+00:00",
-  "as_of_local": "2026-12-30 04:50:41 UTC",
+  "as_of_utc": "2026-12-30T05:05:44+00:00",
+  "as_of_local": "2026-12-30 05:05:44 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "CEVA"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -369,6 +367,34 @@
           "published": "2026-12-09T13:13:14Z"
         }
       ]
+    },
+    {
+      "symbol": "CEVA",
+      "name": "CEVA",
+      "price": 24.39,
+      "previous_close": 24.81,
+      "change_pct": -1.69,
+      "market_cap": 695780195.4483337,
+      "headlines": [
+        {
+          "title": "Cadence (CDNS) Stock Down 14%: Overreaction After Chip Bill?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cadence-cdns-stock-down-14-131236998.html",
+          "publisher": "Trefis",
+          "published": "2026-12-23T13:12:36Z"
+        },
+        {
+          "title": "CEVA: 3 Key Takeaways for Long-Term Investors",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ceva-3-key-takeaways-long-223124392.html",
+          "publisher": "Motley Fool",
+          "published": "2026-11-29T22:31:24Z"
+        },
+        {
+          "title": "Why Is CEVA (CEVA) Stock Down Today? AI Chip Selloff Drags Shares",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-ceva-ceva-stock-down-204653822.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-11-24T20:46:53Z"
+        }
+      ]
     }
   ],
   "etfs": [
@@ -401,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": -3.09,
-          "price": 175500.0,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "KRW"
         },
         {
@@ -410,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 2.04,
-          "price": 8902.0,
+          "change_pct": 1.81,
+          "price": 8882.0,
           "currency": "JPY"
         },
         {
@@ -446,8 +472,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": -2.61,
-          "price": 280.0,
+          "change_pct": -2.96,
+          "price": 279.0,
           "currency": "TWD"
         },
         {
@@ -455,8 +481,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": -0.99,
-          "price": 100.5,
+          "change_pct": -1.48,
+          "price": 100.0,
           "currency": "TWD"
         }
       ]
@@ -491,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": -3.09,
-        "price": 175500.0,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "KRW"
       },
       {
@@ -500,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 2.04,
-        "price": 8902.0,
+        "change_pct": 1.81,
+        "price": 8882.0,
         "currency": "JPY"
       },
       {
@@ -536,8 +562,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": -2.61,
-        "price": 280.0,
+        "change_pct": -2.96,
+        "price": 279.0,
         "currency": "TWD"
       },
       {
@@ -545,8 +571,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": -0.99,
-        "price": 100.5,
+        "change_pct": -1.48,
+        "price": 100.0,
         "currency": "TWD"
       }
     ]
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 47859.94,
-      "change_pct": -2.26
+      "price": 48059.44,
+      "change_pct": -1.85
     },
     {
       "label": "Gold",
-      "price": 3559.1,
-      "change_pct": -1.22
+      "price": 3564.2,
+      "change_pct": -1.08
     },
     {
       "label": "Nasdaq100",

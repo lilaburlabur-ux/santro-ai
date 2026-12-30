@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-30T08:07:47+00:00",
-  "as_of_local": "2026-12-30 08:07:47 UTC",
+  "as_of_utc": "2026-12-30T08:12:47+00:00",
+  "as_of_local": "2026-12-30 08:12:47 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "MRVL"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -229,34 +231,6 @@
       ]
     },
     {
-      "symbol": "MRVL",
-      "name": "Marvell Technology",
-      "price": 159.62,
-      "previous_close": 161.91,
-      "change_pct": -1.41,
-      "market_cap": 143544470672.5415,
-      "headlines": [
-        {
-          "title": "The S&P 500 Curse? 2026\u2019s New Members Are Down 6% on Average",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-curse-2026-members-213232405.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-29T21:32:32Z"
-        },
-        {
-          "title": "Michael Burry\u2019s New Broadcom (AVGO) Bet Could Be Timely",
-          "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-broadcom-avgo-bet-194725387.html",
-          "publisher": "TipRanks",
-          "published": "2026-12-29T19:47:25Z"
-        },
-        {
-          "title": "Nvidia Is Down 25% in 2026 While AMD Is Up 122%: Which Is the Better Buy?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-down-25-2026-while-183523658.html",
-          "publisher": "TIKR",
-          "published": "2026-12-29T18:35:23Z"
-        }
-      ]
-    },
-    {
       "symbol": "NXPI",
       "name": "NXP Semiconductors",
       "price": 269.14,
@@ -472,8 +446,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": -1.39,
+          "price": 283.5,
           "currency": "TWD"
         },
         {
@@ -562,8 +536,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": -1.39,
+        "price": 283.5,
         "currency": "TWD"
       },
       {
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 48564.33,
-      "change_pct": 1.11
+      "price": 48555.83,
+      "change_pct": 1.09
     },
     {
       "label": "Gold",
-      "price": 3571.9,
-      "change_pct": 0.22
+      "price": 3576.1,
+      "change_pct": 0.33
     },
     {
       "label": "Nasdaq100",

@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-30T09:08:41+00:00",
-  "as_of_local": "2026-12-30 09:08:41 UTC",
+  "as_of_utc": "2026-12-30T09:13:45+00:00",
+  "as_of_local": "2026-12-30 09:13:45 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "TSM"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -59,6 +57,34 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/oracle-seeks-borrow-16-bln-033612825.html",
           "publisher": "Investing.com",
           "published": "2026-12-30T03:36:12Z"
+        }
+      ]
+    },
+    {
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor (TSMC)",
+      "price": 342.59,
+      "previous_close": 348.03,
+      "change_pct": -1.56,
+      "market_cap": 1776833764021.0286,
+      "headlines": [
+        {
+          "title": "China Says US Chip Curbs Could Hurt Taiwan\u2019s Chip Supply Chain \u2014 TSM, NVDA Gain Overnight In Relief Pump",
+          "url": "https://finance.yahoo.com/technology/articles/china-says-us-chip-curbs-074139990.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-30T07:41:39Z"
+        },
+        {
+          "title": "Trump: \u201cAlmost All Chips Are Made in China (Taiwan!).\u201d Here\u2019s the Downside Scenario for TSMC and Nvidia",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/trump-almost-chips-made-china-214840152.html",
+          "publisher": "TIKR",
+          "published": "2026-12-29T21:48:40Z"
+        },
+        {
+          "title": "Here's Why TSMC (TSM) Fell More Than Broader Market",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-tsmc-tsm-fell-214503942.html",
+          "publisher": "Zacks",
+          "published": "2026-12-29T21:45:03Z"
         }
       ]
     },
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 48761.67,
-      "change_pct": 1.52
+      "price": 48695.73,
+      "change_pct": 1.38
     },
     {
       "label": "Gold",
-      "price": 3564.2,
-      "change_pct": 0.0
+      "price": 3567.0,
+      "change_pct": 0.08
     },
     {
       "label": "Nasdaq100",

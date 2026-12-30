@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-30T01:28:45+00:00",
-  "as_of_local": "2026-12-30 01:28:45 UTC",
+  "as_of_utc": "2026-12-30T01:43:41+00:00",
+  "as_of_local": "2026-12-30 01:43:41 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -209,6 +209,12 @@
       "market_cap": 174495600000.0,
       "headlines": [
         {
+          "title": "Dear Qualcomm Stock Fans, Mark Your Calendars for January 1",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/dear-qualcomm-stock-fans-mark-193145425.html",
+          "publisher": "Barchart",
+          "published": "2026-12-29T19:31:45Z"
+        },
+        {
           "title": "Qualcomm Looks Cheap at 13x, Until You Strip Out the Tax Benefit",
           "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-looks-cheap-13x-until-192235922.html",
           "publisher": "Trefis",
@@ -219,12 +225,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-down-59-june-185028745.html",
           "publisher": "TIKR",
           "published": "2026-12-29T18:50:28Z"
-        },
-        {
-          "title": "XPeng Rises 5% on Turing AI Chip Pact That Pushes \u201cBeyond Passenger Vehicles\u201d",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/xpeng-rises-5-turing-ai-151147096.html",
-          "publisher": "TIKR",
-          "published": "2026-12-29T15:11:47Z"
         }
       ]
     },
@@ -418,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": -3.54,
-          "price": 1116000.0,
+          "change_pct": -3.8,
+          "price": 1113000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": -2.65,
-          "price": 176300.0,
+          "change_pct": -3.04,
+          "price": 175600.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 0.01,
-          "price": 8725.0,
+          "change_pct": -0.57,
+          "price": 8674.0,
           "currency": "JPY"
         },
         {
@@ -481,8 +481,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": -3.15,
-          "price": 98.3,
+          "change_pct": -3.65,
+          "price": 97.8,
           "currency": "TWD"
         }
       ]
@@ -508,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": -3.54,
-        "price": 1116000.0,
+        "change_pct": -3.8,
+        "price": 1113000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": -2.65,
-        "price": 176300.0,
+        "change_pct": -3.04,
+        "price": 175600.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 0.01,
-        "price": 8725.0,
+        "change_pct": -0.57,
+        "price": 8674.0,
         "currency": "JPY"
       },
       {
@@ -571,8 +571,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": -3.15,
-        "price": 98.3,
+        "change_pct": -3.65,
+        "price": 97.8,
         "currency": "TWD"
       }
     ]
@@ -585,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 48127.61,
-      "change_pct": -1.71
+      "price": 48278.34,
+      "change_pct": -1.4
     },
     {
       "label": "Gold",
-      "price": 3550.9,
-      "change_pct": -1.45
+      "price": 3558.4,
+      "change_pct": -1.24
     },
     {
       "label": "Nasdaq100",

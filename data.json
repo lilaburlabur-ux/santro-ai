@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-30T12:46:54+00:00",
-  "as_of_local": "2026-12-30 12:46:54 UTC",
+  "as_of_utc": "2026-12-30T12:51:53+00:00",
+  "as_of_local": "2026-12-30 12:51:53 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -19,16 +19,16 @@
           "published": "2026-12-29T22:14:31Z"
         },
         {
+          "title": "$10,000 Invested in Tesla the Day SpaceX Went Public Is Worth This Much Today",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/10-000-invested-tesla-day-124802226.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-30T12:48:02Z"
+        },
+        {
           "title": "How Far Could Broadcom Stock Fall Next Year?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/far-could-broadcom-stock-fall-124009411.html",
           "publisher": "Trefis",
           "published": "2026-12-30T12:40:09Z"
-        },
-        {
-          "title": "1 Glorious Growth Stock Down 33% to Buy Hand Over Fist in January",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/1-glorious-growth-stock-down-122502540.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-30T12:25:02Z"
         }
       ]
     },
@@ -579,14 +579,19 @@
   },
   "tape": [
     {
+      "label": "SPX",
+      "price": 7393.4,
+      "change_pct": -0.34
+    },
+    {
       "label": "BTC",
-      "price": 48669.33,
-      "change_pct": 1.32
+      "price": 48636.17,
+      "change_pct": 1.26
     },
     {
       "label": "Gold",
-      "price": 3540.3,
-      "change_pct": -0.67
+      "price": 3540.7,
+      "change_pct": -0.66
     },
     {
       "label": "Nasdaq100",

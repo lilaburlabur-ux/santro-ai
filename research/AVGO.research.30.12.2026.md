@@ -38,8 +38,8 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 |---|---|---|
 | Broadcom reportedly lending Oracle $15.7B to buy OpenAI chips | Yahoo Finance Video | 2026-12-30 |
 | Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report | Yahoo Finance | 2026-12-30 |
+| The AI race is becoming a custom chip race | Yahoo Finance Video | 2026-12-30 |
 | Sector Update: Tech Stocks Fall Late Afternoon | MT Newswires | 2026-12-30 |
-| Not Nvidia. Not AMD. This Is the AI Computing Stock I'm Eyeing in 2027. | Motley Fool | 2026-12-30 |
 
 ## 3. Technical Analysis
 | Technical item | Read |

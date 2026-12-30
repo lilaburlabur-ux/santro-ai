@@ -36,10 +36,10 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 
 | Headline | Source | Date |
 |---|---|---|
+| Super Micro's Backlog Waits on Customer Build-Outs | Trefis | 2026-12-30 |
 | Not Nvidia. Not AMD. This Is the AI Computing Stock I'm Eyeing in 2027. | Motley Fool | 2026-12-30 |
 | Nvidia’s AI Chip Dominance Faces a 2027 Inference Test | 24/7 Wall St. | 2026-12-30 |
 | AMD Stock Has Beaten Nvidia Stock This Year. Can It Crush Its Rival Once Again in 2027? | Motley Fool | 2026-12-30 |
-| The China Bill “Stops Almost Any Export of Any Advanced Microchip.” Nvidia Holders Should Model China at Zero | TIKR | 2026-12-30 |
 
 ## 3. Technical Analysis
 | Technical item | Read |

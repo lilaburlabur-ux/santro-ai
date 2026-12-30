@@ -4,8 +4,8 @@ Signed file: `NVDA.research.30.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $136.18 (2026-12-30, ~15-min delayed) |
-| Market cap | $3.27T |
+| Current price | $136.67 (2026-12-30, ~15-min delayed) |
+| Market cap | $3.28T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Low technical momentum, strong fundamentals, value: reasonable, risk: high. |
@@ -15,10 +15,10 @@ Signed file: `NVDA.research.30.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-30.85%) with negative half-year (-30.89%). |
-| Fresh setup quality | Poor / broken | -42.99% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-30.60%) with negative half-year (-30.64%). |
+| Fresh setup quality | Poor / broken | -42.78% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 62.53%, revenue growth 103.20%. |
-| Value attractiveness | Reasonable | Forward P/E 8.18, EV/Sales 9.19. |
+| Value attractiveness | Reasonable | Forward P/E 8.21, EV/Sales 9.19. |
 | Risk level | High | Beta 2.32, ATR 5.7% of price, short float 1.60%. |
 
 **Bottom line:** Low technical momentum, strong fundamentals, value: reasonable, risk: high.
@@ -39,27 +39,27 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 | In a record year for inflows, who were 2026's biggest ETF winners? | Yahoo Finance Video | 2026-12-30 |
 | Broadcom reportedly lending Oracle $15.7B to buy OpenAI chips | Yahoo Finance Video | 2026-12-30 |
 | Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report | Yahoo Finance | 2026-12-30 |
-| Orrön Energy Secures a Slice of Germany’s Power Bottleneck | Moby | 2026-12-30 |
+| Stocks drop as AI uncertainty mounts | Reuters | 2026-12-30 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $136.18; 52w high $238.86 (-42.99%); 52w low $119.22 (+14.23%) |
-| Trend | -30.85% vs SMA200, -16.16% vs SMA50, +0.50% vs SMA20 |
-| Momentum | RSI(14) 43.5 (neutral) |
+| Price vs 52-week range | Close $136.67; 52w high $238.86 (-42.78%); 52w low $119.22 (+14.64%) |
+| Trend | -30.60% vs SMA200, -15.86% vs SMA50, +0.84% vs SMA20 |
+| Momentum | RSI(14) 43.8 (neutral) |
 | Volatility | ATR(14) 7.78 (~5.7% of price); beta 2.32 |
-| Setup perspective | -42.99% from 52w high — base needs to rebuild. |
+| Setup perspective | -42.78% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +0.9% |
-| Month | -10.6% |
-| Quarter | -40.3% |
-| Half Y | -30.9% |
-| 1Y | -27.4% |
-| YTD | -27.6% |
+| Week | +1.3% |
+| Month | -10.3% |
+| Quarter | -40.1% |
+| Half Y | -30.6% |
+| 1Y | -27.1% |
+| YTD | -27.3% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 | Revenue (ttm) | $361.81B | Revenue growth 103.20% y/y |
 | Profitability | Gross 74.92%, operating 66.08%, net 62.53% | ROA 56.04%, ROE 117.36% |
 | Balance sheet | Cash $76.73B, debt $38.71B | Current ratio 4.08, debt/equity 14.52 |
-| Valuation | P/E 14.63, forward P/E 8.18, P/S 9.03, P/B 12.29 | EV/Sales 9.19, EV/EBITDA 13.67 |
+| Valuation | P/E 14.68, forward P/E 8.21, P/S 9.07, P/B 12.33 | EV/Sales 9.19, EV/EBITDA 13.67 |
 | Growth expectations | Earnings growth 107.70%, EPS q/q 104.60% | Analyst mean target $231.90 (59 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -111,33 +111,33 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $136.18 | EV/Sales | 9.19 |
-| Market cap | $3.27T | EV/EBITDA | 13.67 |
+| Price | $136.67 | EV/Sales | 9.19 |
+| Market cap | $3.28T | EV/EBITDA | 13.67 |
 | Beta | 2.32 | Gross margin | 74.92% |
-| RSI(14) | 43.5 | Operating margin | 66.08% |
+| RSI(14) | 43.8 | Operating margin | 66.08% |
 | ATR(14) | 7.78 | Profit margin | 62.53% |
-| SMA20 dist | +0.50% | ROA | 56.04% |
-| SMA50 dist | -16.16% | ROE | 117.36% |
-| SMA200 dist | -30.85% | Revenue (ttm) | $361.81B |
+| SMA20 dist | +0.84% | ROA | 56.04% |
+| SMA50 dist | -15.86% | ROE | 117.36% |
+| SMA200 dist | -30.60% | Revenue (ttm) | $361.81B |
 | 52W high | $238.86 | Revenue growth y/y | 103.20% |
 | 52W low | $119.22 | Inst. ownership | 71.94% |
-| P/E (ttm) | 14.63 | Insider ownership | 4.05% |
-| Forward P/E | 8.18 | Short float | 1.60% |
+| P/E (ttm) | 14.68 | Insider ownership | 4.05% |
+| Forward P/E | 8.21 | Short float | 1.60% |
 | PEG (trailing) | — | Avg volume | 235,003,253 |
-| P/S | 9.03 | Employees | 42,000 |
-| P/B | 12.29 | Analyst rec (1=buy..5=sell) | 1.7 |
+| P/S | 9.07 | Employees | 42,000 |
+| P/B | 12.33 | Analyst rec (1=buy..5=sell) | 1.7 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
 |---|---|---|---|
-| 2026-12-09 | init | Canaccord Genuity | — → Buy |
-| 2026-12-08 | main | Argus Research | Buy → Buy |
-| 2026-12-07 | main | UBS | Buy → Buy |
-| 2026-12-07 | main | Citigroup | Buy → Buy |
-| 2026-12-07 | main | Baird | Neutral → Neutral |
-| 2026-11-24 | up | StoneX | Hold → Buy |
-| 2026-11-24 | main | Rosenblatt | Buy → Buy |
-| 2026-11-23 | reit | Needham | Buy → Buy |
+| 2026-11-12 | down | Melius Research | Buy → Hold |
+| 2026-11-12 | main | DA Davidson | Buy → Buy |
+| 2026-11-12 | down | Craig-Hallum | Buy → Hold |
+| 2026-11-12 | main | B of A Securities | Buy → Buy |
+| 2026-11-12 | main | BMO Capital | Outperform → Outperform |
+| 2026-11-12 | reit | Baird | Neutral → Neutral |
+| 2026-11-12 | main | Goldman Sachs | Buy → Buy |
+| 2026-11-12 | main | Citigroup | Buy → Buy |
 
 ## 9. Conclusion
 NVDA: Low momentum / strong fundamentals / reasonable value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.

@@ -1,11 +1,37 @@
 {
-  "as_of_utc": "2026-12-30T00:27:50+00:00",
-  "as_of_local": "2026-12-30 00:27:50 UTC",
+  "as_of_utc": "2026-12-30T00:32:56+00:00",
+  "as_of_local": "2026-12-30 00:32:56 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "NVDA"
-  ],
+  "errors": [],
   "stocks": [
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "price": 140.11,
+      "previous_close": 141.85,
+      "change_pct": -1.23,
+      "market_cap": 3362640014648.4375,
+      "headlines": [
+        {
+          "title": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
+          "url": "https://finance.yahoo.com/video/googles-gemini-breach-can-ai-labs-protect-their-most-valuable-asset-221431581.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-29T22:14:31Z"
+        },
+        {
+          "title": "New Year's investing resolutions, OpenAI revenue problems, and Disney's healthcare cuts",
+          "url": "https://finance.yahoo.com/video/new-years-investing-resolutions-openai-revenue-problems-and-disneys-healthcare-cuts-184446786.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-29T18:44:46Z"
+        },
+        {
+          "title": "What should your New Year's investing resolutions be?",
+          "url": "https://finance.yahoo.com/video/what-should-your-new-years-investing-resolutions-be-182923186.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-29T18:29:23Z"
+        }
+      ]
+    },
     {
       "symbol": "AVGO",
       "name": "Broadcom",
@@ -83,10 +109,10 @@
           "published": "2026-12-29T14:09:32Z"
         },
         {
-          "title": "Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-29-234008795.html",
+          "title": "Prediction: A $1,000 Investment in Sandisk and Micron Will Be Worth This Much by the End of 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-1-000-investment-sandisk-002002346.html",
           "publisher": "Motley Fool",
-          "published": "2026-12-29T23:40:08Z"
+          "published": "2026-12-30T00:20:02Z"
         }
       ]
     },
@@ -392,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": -3.89,
-          "price": 1112000.0,
+          "change_pct": -3.8,
+          "price": 1113000.0,
           "currency": "KRW"
         },
         {
@@ -482,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": -3.89,
-        "price": 1112000.0,
+        "change_pct": -3.8,
+        "price": 1113000.0,
         "currency": "KRW"
       },
       {
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 48062.35,
-      "change_pct": -1.84
+      "price": 48034.87,
+      "change_pct": -1.9
     },
     {
       "label": "Gold",
-      "price": 3554.1,
-      "change_pct": -1.36
+      "price": 3554.8,
+      "change_pct": -1.34
     },
     {
       "label": "Nasdaq100",

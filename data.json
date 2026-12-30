@@ -1,37 +1,11 @@
 {
-  "as_of_utc": "2026-12-30T11:35:54+00:00",
-  "as_of_local": "2026-12-30 11:35:54 UTC",
+  "as_of_utc": "2026-12-30T11:40:59+00:00",
+  "as_of_local": "2026-12-30 11:40:59 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "NVDA"
+  ],
   "stocks": [
-    {
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "price": 140.11,
-      "previous_close": 141.85,
-      "change_pct": -1.23,
-      "market_cap": 3362640014648.4375,
-      "headlines": [
-        {
-          "title": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
-          "url": "https://finance.yahoo.com/video/googles-gemini-breach-can-ai-labs-protect-their-most-valuable-asset-221431581.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-29T22:14:31Z"
-        },
-        {
-          "title": "Prediction: Sandisk Stock Has Bottomed Out, and Now Is the Time to Buy",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-sandisk-stock-bottomed-now-112402383.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-30T11:24:02Z"
-        },
-        {
-          "title": "3 Unstoppable Consumer Stocks to Hold Through 2030",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/3-unstoppable-consumer-stocks-hold-112402603.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-30T11:24:02Z"
-        }
-      ]
-    },
     {
       "symbol": "AVGO",
       "name": "Broadcom",
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 48880.13,
-      "change_pct": 1.76
+      "price": 48848.91,
+      "change_pct": 1.7
     },
     {
       "label": "Gold",
-      "price": 3552.0,
-      "change_pct": -0.34
+      "price": 3551.2,
+      "change_pct": -0.36
     },
     {
       "label": "Nasdaq100",

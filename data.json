@@ -1,39 +1,11 @@
 {
-  "as_of_utc": "2026-12-30T08:12:47+00:00",
-  "as_of_local": "2026-12-30 08:12:47 UTC",
+  "as_of_utc": "2026-12-30T08:18:01+00:00",
+  "as_of_local": "2026-12-30 08:18:01 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [
-    "MRVL"
+    "NVDA"
   ],
   "stocks": [
-    {
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "price": 140.11,
-      "previous_close": 141.85,
-      "change_pct": -1.23,
-      "market_cap": 3362640014648.4375,
-      "headlines": [
-        {
-          "title": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
-          "url": "https://finance.yahoo.com/video/googles-gemini-breach-can-ai-labs-protect-their-most-valuable-asset-221431581.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-29T22:14:31Z"
-        },
-        {
-          "title": "New Year's investing resolutions, OpenAI revenue problems, and Disney's healthcare cuts",
-          "url": "https://finance.yahoo.com/video/new-years-investing-resolutions-openai-revenue-problems-and-disneys-healthcare-cuts-184446786.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-29T18:44:46Z"
-        },
-        {
-          "title": "What should your New Year's investing resolutions be?",
-          "url": "https://finance.yahoo.com/video/what-should-your-new-years-investing-resolutions-be-182923186.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-29T18:29:23Z"
-        }
-      ]
-    },
     {
       "symbol": "AVGO",
       "name": "Broadcom",
@@ -227,6 +199,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-down-59-june-185028745.html",
           "publisher": "TIKR",
           "published": "2026-12-29T18:50:28Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MRVL",
+      "name": "Marvell Technology",
+      "price": 159.62,
+      "previous_close": 161.91,
+      "change_pct": -1.41,
+      "market_cap": 143544470672.5415,
+      "headlines": [
+        {
+          "title": "The S&P 500 Curse? 2026\u2019s New Members Are Down 6% on Average",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-curse-2026-members-213232405.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-29T21:32:32Z"
+        },
+        {
+          "title": "Michael Burry\u2019s New Broadcom (AVGO) Bet Could Be Timely",
+          "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-broadcom-avgo-bet-194725387.html",
+          "publisher": "TipRanks",
+          "published": "2026-12-29T19:47:25Z"
+        },
+        {
+          "title": "Nvidia Is Down 25% in 2026 While AMD Is Up 122%: Which Is the Better Buy?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-down-25-2026-while-183523658.html",
+          "publisher": "TIKR",
+          "published": "2026-12-29T18:35:23Z"
         }
       ]
     },
@@ -559,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 48555.83,
-      "change_pct": 1.09
+      "price": 48571.73,
+      "change_pct": 1.12
     },
     {
       "label": "Gold",
-      "price": 3576.1,
-      "change_pct": 0.33
+      "price": 3574.1,
+      "change_pct": 0.28
     },
     {
       "label": "Nasdaq100",

@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-30T09:13:45+00:00",
-  "as_of_local": "2026-12-30 09:13:45 UTC",
+  "as_of_utc": "2026-12-30T09:18:45+00:00",
+  "as_of_local": "2026-12-30 09:18:45 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "INTC"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -69,6 +71,12 @@
       "market_cap": 1776833764021.0286,
       "headlines": [
         {
+          "title": "Market Chatter: Taiwan Semiconductor Manufacturing Plans 25% Boost in 2027 Capital Outlays",
+          "url": "https://finance.yahoo.com/technology/articles/market-chatter-taiwan-semiconductor-manufacturing-090847850.html",
+          "publisher": "MT Newswires",
+          "published": "2026-12-30T09:08:47Z"
+        },
+        {
           "title": "China Says US Chip Curbs Could Hurt Taiwan\u2019s Chip Supply Chain \u2014 TSM, NVDA Gain Overnight In Relief Pump",
           "url": "https://finance.yahoo.com/technology/articles/china-says-us-chip-curbs-074139990.html",
           "publisher": "Stocktwits",
@@ -79,12 +87,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/trump-almost-chips-made-china-214840152.html",
           "publisher": "TIKR",
           "published": "2026-12-29T21:48:40Z"
-        },
-        {
-          "title": "Here's Why TSMC (TSM) Fell More Than Broader Market",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-tsmc-tsm-fell-214503942.html",
-          "publisher": "Zacks",
-          "published": "2026-12-29T21:45:03Z"
         }
       ]
     },
@@ -141,34 +143,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/amd-vs-nvidia-heres-deciding-232502625.html",
           "publisher": "Motley Fool",
           "published": "2026-12-29T23:25:02Z"
-        }
-      ]
-    },
-    {
-      "symbol": "INTC",
-      "name": "Intel",
-      "price": 57.5,
-      "previous_close": 58.44,
-      "change_pct": -1.61,
-      "market_cap": 305612500000.0,
-      "headlines": [
-        {
-          "title": "Why Intel could be 'the most important American company' if China moves on Taiwan",
-          "url": "https://finance.yahoo.com/video/why-intel-could-be-the-most-important-american-company-if-china-moves-on-taiwan-175846701.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-29T17:58:46Z"
-        },
-        {
-          "title": "NVDA, INTC, MU Face Emboldened China In 2027 \u2014 Huawei Touts Record $150B Sales This Year, More Investment",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-intc-mu-face-emboldened-082637308.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-30T08:26:37Z"
-        },
-        {
-          "title": "Intel (INTC) Is Central To US Chip Supply Security",
-          "url": "https://finance.yahoo.com/technology/articles/intel-intc-central-us-chip-061139983.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-30T06:11:39Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 48695.73,
-      "change_pct": 1.38
+      "price": 48591.65,
+      "change_pct": 1.16
     },
     {
       "label": "Gold",
-      "price": 3567.0,
-      "change_pct": 0.08
+      "price": 3566.3,
+      "change_pct": 0.06
     },
     {
       "label": "Nasdaq100",

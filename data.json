@@ -1,37 +1,11 @@
 {
-  "as_of_utc": "2026-12-30T13:22:32+00:00",
-  "as_of_local": "2026-12-30 13:22:32 UTC",
+  "as_of_utc": "2026-12-30T13:27:35+00:00",
+  "as_of_local": "2026-12-30 13:27:35 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "NVDA"
+  ],
   "stocks": [
-    {
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "price": 140.11,
-      "previous_close": 141.85,
-      "change_pct": -1.23,
-      "market_cap": 3362640014648.4375,
-      "headlines": [
-        {
-          "title": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report",
-          "url": "https://finance.yahoo.com/technology/article/broadcom-not-nvidia-is-financing-oracles-157-billion-ai-chip-deal-report-125958447.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-30T12:59:58Z"
-        },
-        {
-          "title": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
-          "url": "https://finance.yahoo.com/video/googles-gemini-breach-can-ai-labs-protect-their-most-valuable-asset-221431581.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-29T22:14:31Z"
-        },
-        {
-          "title": "EXCLUSIVE: Michael Burry Says the AI Bubble Has Burst, but This Cloud CEO Says Demand Is \u2018Insatiable\u2019",
-          "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-michael-burry-says-ai-130737636.html",
-          "publisher": "Benzinga Prediction Markets",
-          "published": "2026-12-30T13:07:37Z"
-        }
-      ]
-    },
     {
       "symbol": "AVGO",
       "name": "Broadcom",
@@ -97,22 +71,22 @@
       "market_cap": 805422115784.7163,
       "headlines": [
         {
+          "title": "Got $10,000 to Invest? Here's 1 Artificial Intelligence (AI) Chip Stock to Buy Hand Over Fist in 2027.",
+          "url": "https://finance.yahoo.com/technology/ai/articles/got-10-000-invest-heres-131501019.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-30T13:15:01Z"
+        },
+        {
+          "title": "US Stock Market Today: S&P 500 Futures Edge Up As Traders Parse Fed Minutes",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-130941062.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-30T13:09:41Z"
+        },
+        {
           "title": "3 Stocks With the Biggest Upside to Wall Street\u2019s Price Targets",
           "url": "https://finance.yahoo.com/markets/stocks/articles/3-stocks-biggest-upside-wall-130452473.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-30T13:04:52Z"
-        },
-        {
-          "title": "Micron\u2019s Best Trade of 2026 Might Be Its Patent Settlement With Netlist",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-best-trade-2026-might-124315733.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-30T12:43:15Z"
-        },
-        {
-          "title": "1 Glorious Growth Stock Down 33% to Buy Hand Over Fist in January",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/1-glorious-growth-stock-down-122502540.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-30T12:25:02Z"
         }
       ]
     },
@@ -585,13 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 48529.51,
-      "change_pct": 1.03
-    },
-    {
-      "label": "Gold",
-      "price": 3537.1,
-      "change_pct": -0.76
+      "price": 48525.37,
+      "change_pct": 1.02
     },
     {
       "label": "Nasdaq100",

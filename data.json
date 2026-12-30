@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-30T21:49:23+00:00",
-  "as_of_local": "2026-12-30 21:49:23 UTC",
+  "as_of_utc": "2026-12-30T21:54:00+00:00",
+  "as_of_local": "2026-12-30 21:54:00 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "LSCC"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -53,10 +55,10 @@
           "published": "2026-12-30T12:59:58Z"
         },
         {
-          "title": "The AI race is becoming a custom chip race",
-          "url": "https://finance.yahoo.com/video/the-ai-race-is-becoming-a-custom-chip-race-211552261.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-30T21:15:52Z"
+          "title": "Why Broadcom\u2019s $15.7B AI Loan Deserves a Closer Look",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-broadcom-15-7b-ai-213300729.html",
+          "publisher": "Trefis",
+          "published": "2026-12-30T21:33:00Z"
         }
       ]
     },
@@ -281,34 +283,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/sell-texas-instruments-stock-now-150503490.html",
           "publisher": "Trefis",
           "published": "2026-12-28T15:05:03Z"
-        }
-      ]
-    },
-    {
-      "symbol": "LSCC",
-      "name": "Lattice Semiconductor",
-      "price": 179.83,
-      "previous_close": 180.67,
-      "change_pct": -0.46,
-      "market_cap": 25576446272.95302,
-      "headlines": [
-        {
-          "title": "Chip stocks face further 10% to 15% downside as BofA warns of slowing AI spending",
-          "url": "https://finance.yahoo.com/technology/articles/chip-stocks-face-further-10-161000673.html",
-          "publisher": "Proactive",
-          "published": "2026-12-30T16:10:00Z"
-        },
-        {
-          "title": "Qualcomm Is Down 6% in 2026 While Lattice Semiconductor Is Up 135%: Which Is the Better Buy?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-down-6-2026-while-145616165.html",
-          "publisher": "TIKR",
-          "published": "2026-12-30T14:56:16Z"
-        },
-        {
-          "title": "SK hynix Expands AI Ambitions With New U.S.-Based Venture",
-          "url": "https://finance.yahoo.com/technology/ai/articles/sk-hynix-expands-ai-ambitions-160100120.html",
-          "publisher": "Zacks",
-          "published": "2026-12-29T16:01:00Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 48958.66,
-      "change_pct": 1.93
+      "price": 48861.59,
+      "change_pct": 1.72
     },
     {
       "label": "Nasdaq100",

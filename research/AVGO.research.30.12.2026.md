@@ -122,7 +122,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | 52W low | $290.99 | Inst. ownership | 79.55% |
 | P/E (ttm) | 42.75 | Insider ownership | 1.95% |
 | Forward P/E | 12.92 | Short float | 1.36% |
-| PEG (trailing) | — | Avg volume | 29,018,580 |
+| PEG (trailing) | — | Avg volume | 29,019,535 |
 | P/S | 17.87 | Employees | 31,000 |
 | P/B | 16.93 | Analyst rec (1=buy..5=sell) | 1.3 |
 

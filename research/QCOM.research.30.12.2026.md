@@ -36,10 +36,10 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 
 | Headline | Source | Date |
 |---|---|---|
+| Dear Qualcomm Stock Fans, Mark Your Calendars for January 1 | Barchart | 2026-12-29 |
 | Qualcomm Looks Cheap at 13x, Until You Strip Out the Tax Benefit | Trefis | 2026-12-29 |
 | Arm Holdings Is Down 59% From Its June High. What Will It Take to Get Back to $450? | TIKR | 2026-12-29 |
 | XPeng Rises 5% on Turing AI Chip Pact That Pushes “Beyond Passenger Vehicles” | TIKR | 2026-12-29 |
-| QUALCOMM Incorporated (QCOM) is Attracting Investor Attention: Here is What You Should Know | Zacks | 2026-12-29 |
 
 ## 3. Technical Analysis
 | Technical item | Read |

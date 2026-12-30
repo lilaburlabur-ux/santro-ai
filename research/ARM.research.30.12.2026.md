@@ -124,7 +124,7 @@ Arm Holdings plc researches, develops, licenses, and markets central processing 
 | 52W low | $104.55 | Inst. ownership | 95.83% |
 | P/E (ttm) | 206.66 | Insider ownership | 0.08% |
 | Forward P/E | 58.10 | Short float | 15.39% |
-| PEG (trailing) | — | Avg volume | 5,530,866 |
+| PEG (trailing) | — | Avg volume | 5,531,072 |
 | P/S | 35.21 | Employees | 9,584 |
 | P/B | 21.17 | Analyst rec (1=buy..5=sell) | 1.9 |
 

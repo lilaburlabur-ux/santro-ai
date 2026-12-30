@@ -124,7 +124,7 @@ Intel Corporation designs, develops, manufactures, markets, sells, and services 
 | 52W low | $36.68 | Inst. ownership | 69.11% |
 | P/E (ttm) | — | Insider ownership | 12.91% |
 | Forward P/E | 32.05 | Short float | 3.52% |
-| PEG (trailing) | — | Avg volume | 115,797,827 |
+| PEG (trailing) | — | Avg volume | 115,801,959 |
 | P/S | 5.10 | Employees | 81,100 |
 | P/B | 2.66 | Analyst rec (1=buy..5=sell) | 2.5 |
 

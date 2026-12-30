@@ -18,7 +18,7 @@ Signed file: `NXPI.research.30.12.2026`
 | Technical momentum | Moderate | 1Y +nan%; price +nan% vs SMA200. |
 | Fresh setup quality | Moderate / wait | +nan% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Strong | Profit margin 23.39%, revenue growth 19.30%. |
-| Value attractiveness | Reasonable | Forward P/E 14.66, EV/Sales 5.45. |
+| Value attractiveness | Reasonable | Forward P/E 14.68, EV/Sales 5.45. |
 | Risk level | Elevated | Beta 1.84, ATR nan% of price, short float 3.25%. |
 
 **Bottom line:** Moderate technical momentum, strong fundamentals, value: reasonable, risk: elevated.
@@ -68,7 +68,7 @@ NXP Semiconductors N.V. provides semiconductor products in the United States, Ge
 | Revenue (ttm) | $13.80B | Revenue growth 19.30% y/y |
 | Profitability | Gross 56.46%, operating 33.84%, net 23.39% | ROA 10.82%, ROE 28.67% |
 | Balance sheet | Cash $3.94B, debt $10.98B | Current ratio 2.12, debt/equity 88.07 |
-| Valuation | P/E 21.18, forward P/E 14.66, P/S 4.92, P/B 5.61 | EV/Sales 5.45, EV/EBITDA 13.97 |
+| Valuation | P/E 21.18, forward P/E 14.68, P/S 4.92, P/B 5.61 | EV/Sales 5.45, EV/EBITDA 13.97 |
 | Growth expectations | Earnings growth 40.30%, EPS q/q 40.10% | Analyst mean target $301.21 (29 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -121,7 +121,7 @@ NXP Semiconductors N.V. provides semiconductor products in the United States, Ge
 | 52W high | $328.75 | Revenue growth y/y | 19.30% |
 | 52W low | $185.18 | Inst. ownership | 101.13% |
 | P/E (ttm) | 21.18 | Insider ownership | 0.39% |
-| Forward P/E | 14.66 | Short float | 3.25% |
+| Forward P/E | 14.68 | Short float | 3.25% |
 | PEG (trailing) | — | Avg volume | 4,721,393 |
 | P/S | 4.92 | Employees | 32,169 |
 | P/B | 5.61 | Analyst rec (1=buy..5=sell) | 1.9 |

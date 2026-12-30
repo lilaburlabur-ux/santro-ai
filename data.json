@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-30T03:09:43+00:00",
-  "as_of_local": "2026-12-30 03:09:43 UTC",
+  "as_of_utc": "2026-12-30T03:24:37+00:00",
+  "as_of_local": "2026-12-30 03:24:37 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AVAV"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -109,10 +111,10 @@
           "published": "2026-12-29T14:09:32Z"
         },
         {
-          "title": "Micron Technology (MU) Keeps Declining. Here\u2019s What\u2019s Happening",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-technology-mu-keeps-declining-023837921.html",
-          "publisher": "Insider Monkey",
-          "published": "2026-12-30T02:38:37Z"
+          "title": "Micron (MU) Stock Sees Fair Value Cut As Analysts Weigh AI Demand And Margin Risks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-mu-stock-sees-fair-030826183.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-30T03:08:26Z"
         }
       ]
     },
@@ -313,34 +315,6 @@
       ]
     },
     {
-      "symbol": "AVAV",
-      "name": "AeroVironment",
-      "price": 128.23,
-      "previous_close": 130.62,
-      "change_pct": -1.83,
-      "market_cap": 6516352043.353409,
-      "headlines": [
-        {
-          "title": "\u201cJust a Timing Piece\u201d: Axon Is Down 35% From Its High. What Will It Take to Get Back to $660?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/just-timing-piece-axon-down-165137501.html",
-          "publisher": "TIKR",
-          "published": "2026-12-29T16:51:37Z"
-        },
-        {
-          "title": "\u2018Integrated Unmanned Systems Represent a Significant Growth Opportunity,\u2019 Says Ondas CEO Eric Brock. The Stock Just Rose 5% on a $15 Million Order but Is Still Down 47% This Year",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/integrated-unmanned-systems-represent-significant-155733839.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-29T15:57:33Z"
-        },
-        {
-          "title": "AeroVironment Is Down Sharply From Its January High. What Will It Take to Reach $400?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/aerovironment-down-sharply-january-high-150045276.html",
-          "publisher": "TIKR",
-          "published": "2026-12-29T15:00:45Z"
-        }
-      ]
-    },
-    {
       "symbol": "SYNA",
       "name": "Synaptics",
       "price": 116.88,
@@ -418,8 +392,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": -3.63,
-          "price": 1115000.0,
+          "change_pct": -3.67,
+          "price": 1114500.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +401,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": -3.04,
-          "price": 175600.0,
+          "change_pct": -2.98,
+          "price": 175700.0,
           "currency": "KRW"
         },
         {
@@ -472,8 +446,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": -2.26,
-          "price": 281.0,
+          "change_pct": -2.43,
+          "price": 280.5,
           "currency": "TWD"
         },
         {
@@ -508,8 +482,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": -3.63,
-        "price": 1115000.0,
+        "change_pct": -3.67,
+        "price": 1114500.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +491,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": -3.04,
-        "price": 175600.0,
+        "change_pct": -2.98,
+        "price": 175700.0,
         "currency": "KRW"
       },
       {
@@ -562,8 +536,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": -2.26,
-        "price": 281.0,
+        "change_pct": -2.43,
+        "price": 280.5,
         "currency": "TWD"
       },
       {
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 48204.9,
-      "change_pct": -1.55
+      "price": 48196.08,
+      "change_pct": -1.57
     },
     {
       "label": "Gold",
-      "price": 3563.0,
-      "change_pct": -1.11
+      "price": 3562.5,
+      "change_pct": -1.13
     },
     {
       "label": "Nasdaq100",

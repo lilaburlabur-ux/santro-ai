@@ -1,11 +1,37 @@
 {
-  "as_of_utc": "2026-12-30T11:40:59+00:00",
-  "as_of_local": "2026-12-30 11:40:59 UTC",
+  "as_of_utc": "2026-12-30T11:46:12+00:00",
+  "as_of_local": "2026-12-30 11:46:12 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "NVDA"
-  ],
+  "errors": [],
   "stocks": [
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "price": 140.11,
+      "previous_close": 141.85,
+      "change_pct": -1.23,
+      "market_cap": 3362640014648.4375,
+      "headlines": [
+        {
+          "title": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
+          "url": "https://finance.yahoo.com/video/googles-gemini-breach-can-ai-labs-protect-their-most-valuable-asset-221431581.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-29T22:14:31Z"
+        },
+        {
+          "title": "4 Financial Stocks to Buy That Haven't Had a Losing Year Since 2022",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/4-financial-stocks-buy-havent-112402823.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-30T11:24:02Z"
+        },
+        {
+          "title": "If You Have $100 a Month to Invest, Here's the No. 1 ETF I'd Start With",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/100-month-invest-heres-no-112402459.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-30T11:24:02Z"
+        }
+      ]
+    },
     {
       "symbol": "AVGO",
       "name": "Broadcom",
@@ -559,13 +585,13 @@
     },
     {
       "label": "BTC",
-      "price": 48848.91,
-      "change_pct": 1.7
+      "price": 48816.01,
+      "change_pct": 1.63
     },
     {
       "label": "Gold",
-      "price": 3551.2,
-      "change_pct": -0.36
+      "price": 3551.0,
+      "change_pct": -0.37
     },
     {
       "label": "Nasdaq100",

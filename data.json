@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-30T23:30:49+00:00",
-  "as_of_local": "2026-12-30 23:30:49 UTC",
+  "as_of_utc": "2026-12-30T23:35:45+00:00",
+  "as_of_local": "2026-12-30 23:35:45 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -69,6 +69,12 @@
       "market_cap": 1770558176016.2952,
       "headlines": [
         {
+          "title": "Google's Quiet AI Chip Surge Puts Nvidia Stock on Alert",
+          "url": "https://finance.yahoo.com/technology/ai/articles/googles-quiet-ai-chip-surge-231016023.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-12-30T23:10:16Z"
+        },
+        {
           "title": "3 Great Companies on My Watch List for 2027, and the Stock Price I'd Want for Each",
           "url": "https://finance.yahoo.com/markets/stocks/articles/3-great-companies-watch-list-224401127.html",
           "publisher": "Motley Fool",
@@ -79,12 +85,6 @@
           "url": "https://finance.yahoo.com/video/hydra-host-co-founder-thinks-220500391.html",
           "publisher": "Yahoo Finance Video",
           "published": "2026-12-30T22:05:00Z"
-        },
-        {
-          "title": "Cathie Wood's ARK Raises TSMC Stake 29% While Halving Nvidia",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-woods-ark-raises-tsmc-215902193.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-30T21:59:02Z"
         }
       ]
     },
@@ -436,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 4.09,
+          "price": 9081.0,
           "currency": "JPY"
         },
         {
@@ -526,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 4.09,
+        "price": 9081.0,
         "currency": "JPY"
       },
       {
@@ -585,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 49759.72,
-      "change_pct": 3.59
+      "price": 49724.13,
+      "change_pct": 3.52
     },
     {
       "label": "Nasdaq100",

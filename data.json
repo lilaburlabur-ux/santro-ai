@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-30T23:21:02+00:00",
-  "as_of_local": "2026-12-30 23:21:02 UTC",
+  "as_of_utc": "2026-12-30T23:25:47+00:00",
+  "as_of_local": "2026-12-30 23:25:47 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AVAV"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -313,34 +315,6 @@
       ]
     },
     {
-      "symbol": "AVAV",
-      "name": "AeroVironment",
-      "price": 128.67,
-      "previous_close": 128.23,
-      "change_pct": 0.34,
-      "market_cap": 6538711950.580032,
-      "headlines": [
-        {
-          "title": "Ondas Is Down 67% From Its January High. What Will It Take to Get Back to $15?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ondas-down-67-january-high-135459218.html",
-          "publisher": "TIKR",
-          "published": "2026-12-30T13:54:59Z"
-        },
-        {
-          "title": "Ondas' Land Systems Division: The Next Major Growth Engine in 2027?",
-          "url": "https://finance.yahoo.com/technology/articles/ondas-land-systems-division-next-135400741.html",
-          "publisher": "Zacks",
-          "published": "2026-12-30T13:54:00Z"
-        },
-        {
-          "title": "\u201cJust a Timing Piece\u201d: Axon Is Down 35% From Its High. What Will It Take to Get Back to $660?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/just-timing-piece-axon-down-165137501.html",
-          "publisher": "TIKR",
-          "published": "2026-12-29T16:51:37Z"
-        }
-      ]
-    },
-    {
       "symbol": "SYNA",
       "name": "Synaptics",
       "price": 116.61,
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 49765.71,
-      "change_pct": 3.61
+      "price": 49712.53,
+      "change_pct": 3.5
     },
     {
       "label": "Nasdaq100",

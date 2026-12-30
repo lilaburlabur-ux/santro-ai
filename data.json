@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-30T11:25:47+00:00",
-  "as_of_local": "2026-12-30 11:25:47 UTC",
+  "as_of_utc": "2026-12-30T11:30:50+00:00",
+  "as_of_local": "2026-12-30 11:30:50 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AVGO"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -29,34 +31,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-anthropic-face-threats-2027-103054310.html",
           "publisher": "Stocktwits",
           "published": "2026-12-30T10:30:54Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AVGO",
-      "name": "Broadcom",
-      "price": 397.98,
-      "previous_close": 404.12,
-      "change_pct": -1.52,
-      "market_cap": 1903926941626.2734,
-      "headlines": [
-        {
-          "title": "Oracle secures $16bn Broadcom loan for OpenAI chips",
-          "url": "https://finance.yahoo.com/news/oracle-secures-16bn-broadcom-loan-105844653.html",
-          "publisher": "Verdict",
-          "published": "2026-12-30T10:58:44Z"
-        },
-        {
-          "title": "Fed minutes, AI financing and cyberattacks - what\u2019s moving markets",
-          "url": "https://finance.yahoo.com/markets/articles/fed-minutes-ai-financing-cyberattacks-093439242.html",
-          "publisher": "Investing.com",
-          "published": "2026-12-30T09:34:39Z"
-        },
-        {
-          "title": "5 Stocks I Like More Than Nvidia for 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-more-nvidia-2027-052002206.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-30T05:20:02Z"
         }
       ]
     },
@@ -377,6 +351,12 @@
       "market_cap": 695780195.4483337,
       "headlines": [
         {
+          "title": "Custom AI Chip Stocks To Watch As Oracle Backs OpenAI Hardware Buildout",
+          "url": "https://finance.yahoo.com/technology/ai/articles/custom-ai-chip-stocks-watch-110906118.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-30T11:09:06Z"
+        },
+        {
           "title": "Cadence (CDNS) Stock Down 14%: Overreaction After Chip Bill?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/cadence-cdns-stock-down-14-131236998.html",
           "publisher": "Trefis",
@@ -387,12 +367,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/ceva-3-key-takeaways-long-223124392.html",
           "publisher": "Motley Fool",
           "published": "2026-11-29T22:31:24Z"
-        },
-        {
-          "title": "Why Is CEVA (CEVA) Stock Down Today? AI Chip Selloff Drags Shares",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/why-ceva-ceva-stock-down-204653822.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-11-24T20:46:53Z"
         }
       ]
     }
@@ -585,13 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 48898.42,
-      "change_pct": 1.8
-    },
-    {
-      "label": "Gold",
-      "price": 3553.5,
-      "change_pct": -0.3
+      "price": 48885.65,
+      "change_pct": 1.77
     },
     {
       "label": "Nasdaq100",

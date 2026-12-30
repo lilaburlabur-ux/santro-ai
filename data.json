@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-30T00:42:58+00:00",
-  "as_of_local": "2026-12-30 00:42:58 UTC",
+  "as_of_utc": "2026-12-30T00:48:03+00:00",
+  "as_of_local": "2026-12-30 00:48:03 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -41,6 +41,12 @@
       "market_cap": 1903926941626.2734,
       "headlines": [
         {
+          "title": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-muted-wall-003500305.html",
+          "publisher": "Investing.com",
+          "published": "2026-12-30T00:35:00Z"
+        },
+        {
           "title": "3 of My Favorite AI Stocks for 2027",
           "url": "https://finance.yahoo.com/markets/stocks/articles/3-favorite-ai-stocks-2027-215002353.html",
           "publisher": "Motley Fool",
@@ -51,12 +57,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-warns-netflix-could-214337605.html",
           "publisher": "GuruFocus.com",
           "published": "2026-12-29T21:43:37Z"
-        },
-        {
-          "title": "Apollo Sees US AI Computing Power More Than Quintupling by 2028",
-          "url": "https://finance.yahoo.com/technology/ai/articles/apollo-sees-us-ai-computing-214047932.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-29T21:40:47Z"
         }
       ]
     },
@@ -418,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": -3.46,
+          "price": 1117000.0,
           "currency": "KRW"
         },
         {
@@ -427,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": -3.04,
-          "price": 175600.0,
+          "change_pct": -2.76,
+          "price": 176100.0,
           "currency": "KRW"
         },
         {
@@ -436,8 +436,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": -2.15,
-          "price": 8536.0,
+          "change_pct": -1.88,
+          "price": 8560.0,
           "currency": "JPY"
         },
         {
@@ -508,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": -3.46,
+        "price": 1117000.0,
         "currency": "KRW"
       },
       {
@@ -517,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": -3.04,
-        "price": 175600.0,
+        "change_pct": -2.76,
+        "price": 176100.0,
         "currency": "KRW"
       },
       {
@@ -526,8 +526,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": -2.15,
-        "price": 8536.0,
+        "change_pct": -1.88,
+        "price": 8560.0,
         "currency": "JPY"
       },
       {
@@ -585,12 +585,12 @@
     },
     {
       "label": "BTC",
-      "price": 48128.87,
-      "change_pct": -1.71
+      "price": 48094.02,
+      "change_pct": -1.78
     },
     {
       "label": "Gold",
-      "price": 3556.5,
+      "price": 3556.6,
       "change_pct": -1.29
     },
     {

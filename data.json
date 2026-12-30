@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-30T21:54:00+00:00",
-  "as_of_local": "2026-12-30 21:54:00 UTC",
+  "as_of_utc": "2026-12-30T21:59:08+00:00",
+  "as_of_local": "2026-12-30 21:59:08 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "LSCC"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -287,6 +285,34 @@
       ]
     },
     {
+      "symbol": "LSCC",
+      "name": "Lattice Semiconductor",
+      "price": 179.83,
+      "previous_close": 180.67,
+      "change_pct": -0.46,
+      "market_cap": 25576446272.95302,
+      "headlines": [
+        {
+          "title": "Chip stocks face further 10% to 15% downside as BofA warns of slowing AI spending",
+          "url": "https://finance.yahoo.com/technology/articles/chip-stocks-face-further-10-161000673.html",
+          "publisher": "Proactive",
+          "published": "2026-12-30T16:10:00Z"
+        },
+        {
+          "title": "Qualcomm Is Down 6% in 2026 While Lattice Semiconductor Is Up 135%: Which Is the Better Buy?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-down-6-2026-while-145616165.html",
+          "publisher": "TIKR",
+          "published": "2026-12-30T14:56:16Z"
+        },
+        {
+          "title": "SK hynix Expands AI Ambitions With New U.S.-Based Venture",
+          "url": "https://finance.yahoo.com/technology/ai/articles/sk-hynix-expands-ai-ambitions-160100120.html",
+          "publisher": "Zacks",
+          "published": "2026-12-29T16:01:00Z"
+        }
+      ]
+    },
+    {
       "symbol": "AVAV",
       "name": "AeroVironment",
       "price": 128.67,
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 48861.59,
-      "change_pct": 1.72
+      "price": 48775.22,
+      "change_pct": 1.55
     },
     {
       "label": "Nasdaq100",

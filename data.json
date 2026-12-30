@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-30T09:03:34+00:00",
-  "as_of_local": "2026-12-30 09:03:34 UTC",
+  "as_of_utc": "2026-12-30T09:08:41+00:00",
+  "as_of_local": "2026-12-30 09:08:41 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "TSM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -57,34 +59,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/oracle-seeks-borrow-16-bln-033612825.html",
           "publisher": "Investing.com",
           "published": "2026-12-30T03:36:12Z"
-        }
-      ]
-    },
-    {
-      "symbol": "TSM",
-      "name": "Taiwan Semiconductor (TSMC)",
-      "price": 342.59,
-      "previous_close": 348.03,
-      "change_pct": -1.56,
-      "market_cap": 1776833764021.0286,
-      "headlines": [
-        {
-          "title": "China Says US Chip Curbs Could Hurt Taiwan\u2019s Chip Supply Chain \u2014 TSM, NVDA Gain Overnight In Relief Pump",
-          "url": "https://finance.yahoo.com/technology/articles/china-says-us-chip-curbs-074139990.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-30T07:41:39Z"
-        },
-        {
-          "title": "Trump: \u201cAlmost All Chips Are Made in China (Taiwan!).\u201d Here\u2019s the Downside Scenario for TSMC and Nvidia",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/trump-almost-chips-made-china-214840152.html",
-          "publisher": "TIKR",
-          "published": "2026-12-29T21:48:40Z"
-        },
-        {
-          "title": "Here's Why TSMC (TSM) Fell More Than Broader Market",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-tsmc-tsm-fell-214503942.html",
-          "publisher": "Zacks",
-          "published": "2026-12-29T21:45:03Z"
         }
       ]
     },
@@ -237,6 +211,12 @@
       "market_cap": 143544470672.5415,
       "headlines": [
         {
+          "title": "Zacks.com featured highlights include Triumph Financial, Avnet, MKS and Marvell",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-triumph-075000500.html",
+          "publisher": "Zacks",
+          "published": "2026-12-30T07:50:00Z"
+        },
+        {
           "title": "The S&P 500 Curse? 2026\u2019s New Members Are Down 6% on Average",
           "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-curse-2026-members-213232405.html",
           "publisher": "24/7 Wall St.",
@@ -247,12 +227,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-broadcom-avgo-bet-194725387.html",
           "publisher": "TipRanks",
           "published": "2026-12-29T19:47:25Z"
-        },
-        {
-          "title": "Nvidia Is Down 25% in 2026 While AMD Is Up 122%: Which Is the Better Buy?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-down-25-2026-while-183523658.html",
-          "publisher": "TIKR",
-          "published": "2026-12-29T18:35:23Z"
         }
       ]
     },
@@ -585,13 +559,13 @@
     },
     {
       "label": "BTC",
-      "price": 48827.8,
-      "change_pct": 1.65
+      "price": 48761.67,
+      "change_pct": 1.52
     },
     {
       "label": "Gold",
-      "price": 3566.7,
-      "change_pct": 0.07
+      "price": 3564.2,
+      "change_pct": 0.0
     },
     {
       "label": "Nasdaq100",

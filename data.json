@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-31T06:01:26+00:00",
-  "as_of_local": "2026-12-31 06:01:26 UTC",
+  "as_of_utc": "2026-12-31T06:06:25+00:00",
+  "as_of_local": "2026-12-31 06:06:25 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "INTC"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -143,6 +141,34 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/why-ai-hardware-wins-loses-020300830.html",
           "publisher": "TheStreet",
           "published": "2026-12-31T02:03:00Z"
+        }
+      ]
+    },
+    {
+      "symbol": "INTC",
+      "name": "Intel",
+      "price": 56.57,
+      "previous_close": 57.5,
+      "change_pct": -1.62,
+      "market_cap": 300669548377.9907,
+      "headlines": [
+        {
+          "title": "AMD Could Steal The Spotlight From Nvidia And Intel In 2027, Says SemiAnalysis \u2014 Sees AI\u2019s \u2018Most Underappreciated\u2019 Trade Taking Off",
+          "url": "https://finance.yahoo.com/technology/ai/articles/amd-could-steal-spotlight-nvidia-044331662.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-31T04:43:31Z"
+        },
+        {
+          "title": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation \u2014  ANT, UBER, INTC, NVDA, SPCX In Focus",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-drop-third-235120943.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-30T23:51:20Z"
+        },
+        {
+          "title": "Intel Eyes New CPU Bet as It Looks to Strengthen Data Center Business",
+          "url": "https://finance.yahoo.com/technology/articles/intel-eyes-cpu-bet-looks-221945583.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-12-30T22:19:45Z"
         }
       ]
     },
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 51340.21,
-      "change_pct": 6.89
+      "price": 51280.39,
+      "change_pct": 6.76
     },
     {
       "label": "Nasdaq100",

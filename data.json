@@ -1,11 +1,37 @@
 {
-  "as_of_utc": "2026-12-31T22:38:34+00:00",
-  "as_of_local": "2026-12-31 22:38:34 UTC",
+  "as_of_utc": "2026-12-31T22:43:50+00:00",
+  "as_of_local": "2026-12-31 22:43:50 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "NVDA"
-  ],
+  "errors": [],
   "stocks": [
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "price": 134.85,
+      "previous_close": 136.67,
+      "change_pct": -1.33,
+      "market_cap": 3236400146484.375,
+      "headlines": [
+        {
+          "title": "Growth stocks got punched in the mouth in 2026. Don't count them out.",
+          "url": "https://finance.yahoo.com/markets/article/growth-stocks-got-punched-in-the-mouth-in-2026-dont-count-them-out-131902149.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-31T13:19:02Z"
+        },
+        {
+          "title": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-lost-the-stock-market-crown-history-says-that-usually-ends-in-a-rebound-chart-of-the-day-110000278.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-31T11:00:00Z"
+        },
+        {
+          "title": "3 Tech Giants to Buy in January and Hold for 20 Years",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/3-tech-giants-buy-january-223602196.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-31T22:36:02Z"
+        }
+      ]
+    },
     {
       "symbol": "AVGO",
       "name": "Broadcom",
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 49509.53,
-      "change_pct": -0.86
+      "price": 49571.78,
+      "change_pct": -0.73
     },
     {
       "label": "Nasdaq100",

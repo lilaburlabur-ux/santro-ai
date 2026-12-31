@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-31T22:12:58+00:00",
-  "as_of_local": "2026-12-31 22:12:58 UTC",
+  "as_of_utc": "2026-12-31T22:18:02+00:00",
+  "as_of_local": "2026-12-31 22:18:02 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -97,6 +97,12 @@
       "market_cap": 771872923198.6351,
       "headlines": [
         {
+          "title": "Bad Timing for Meta: Its AI Chief Says AI Will Beat Humans \u201cat Building Businesses\u201d Before Zuckerberg Testifies",
+          "url": "https://finance.yahoo.com/technology/ai/articles/bad-timing-meta-ai-chief-212027146.html",
+          "publisher": "TIKR",
+          "published": "2026-12-31T21:20:27Z"
+        },
+        {
           "title": "Is Advanced Micro Devices (AMD) Undervalued After AI Demand Surged?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-undervalued-210747090.html",
           "publisher": "Simply Wall St.",
@@ -107,12 +113,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/amd-vs-intel-1-d-204402089.html",
           "publisher": "Motley Fool",
           "published": "2026-12-31T20:44:02Z"
-        },
-        {
-          "title": "OpenAI\u2019s Own Chips Just Got $15.7 Billion of Broadcom Financing. AMD Has a Big Problem",
-          "url": "https://finance.yahoo.com/technology/ai/articles/openai-own-chips-just-got-203715016.html",
-          "publisher": "TIKR",
-          "published": "2026-12-31T20:37:15Z"
         }
       ]
     },
@@ -427,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": -2.76,
+          "price": 176100.0,
           "currency": "KRW"
         },
         {
@@ -517,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": -2.76,
+        "price": 176100.0,
         "currency": "KRW"
       },
       {
@@ -585,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 49538.17,
-      "change_pct": -0.8
+      "price": 49534.34,
+      "change_pct": -0.81
     },
     {
       "label": "Nasdaq100",

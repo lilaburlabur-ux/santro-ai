@@ -4,7 +4,7 @@ Signed file: `SYNA.research.31.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $nan (2026-12-31, ~15-min delayed) |
+| Current price | $116.58 (2026-12-31, ~15-min delayed) |
 | Market cap | $4.63B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
@@ -15,11 +15,11 @@ Signed file: `SYNA.research.31.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Moderate | 1Y +nan%; price +nan% vs SMA200. |
-| Fresh setup quality | Moderate / wait | +nan% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | Moderate | 1Y +55.42%; price +6.05% vs SMA200. |
+| Fresh setup quality | Moderate / wait | -21.00% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Weak | Negative profit margin (-40.70%). |
 | Value attractiveness | Reasonable | Forward P/E 18.41, EV/Sales 4.29. |
-| Risk level | High | Beta 2.00, ATR nan% of price, short float 16.93%. |
+| Risk level | High | Beta 2.00, ATR 0.7% of price, short float 16.93%. |
 
 **Bottom line:** Moderate technical momentum, weak fundamentals, value: reasonable, risk: high.
 
@@ -36,30 +36,30 @@ Synaptics Incorporated develops, markets, and sells semiconductor products world
 
 | Headline | Source | Date |
 |---|---|---|
+| ON Semiconductor’s 25% Downturn Over 6 Months: Why One Analyst is Predicting 85% Returns in The Next 12 Months | 24/7 Wall St. | 2026-12-31 |
 | onsemi Declines 46% in 6 Months: Buy, Sell or Hold the Stock? | Zacks | 2026-12-22 |
 | ON Semiconductor Could Be Positioned for a Bigger Recovery Than Investors Expect | 24/7 Wall St. | 2026-12-22 |
 | onsemi Sees AI Data Center Revenue Doubling in 2027 as Industrial Demand Improves | MarketBeat | 2026-12-09 |
-| This Overlooked Technology Stock Could Deliver Surprising Growth Through 2030 | 24/7 Wall St. | 2026-12-03 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $nan; 52w high $147.57 (+nan%); 52w low $65.08 (+nan%) |
-| Trend | +nan% vs SMA200, +nan% vs SMA50, +nan% vs SMA20 |
-| Momentum | RSI(14) 50.9 (neutral) |
-| Volatility | ATR(14) 0.86 (~nan% of price); beta 2.00 |
-| Setup perspective | +nan% from 52w high; no clean fresh pivot by default. |
+| Price vs 52-week range | Close $116.58; 52w high $147.57 (-21.00%); 52w low $65.08 (+79.13%) |
+| Trend | +6.05% vs SMA200, -0.38% vs SMA50, -0.06% vs SMA20 |
+| Momentum | RSI(14) 48.3 (neutral) |
+| Volatility | ATR(14) 0.79 (~0.7% of price); beta 2.00 |
+| Setup perspective | -21.00% from 52w high; no clean fresh pivot by default. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +nan% |
-| Month | +nan% |
-| Quarter | +nan% |
-| Half Y | +nan% |
-| 1Y | +nan% |
-| YTD | +nan% |
+| Week | -0.7% |
+| Month | -0.2% |
+| Quarter | +9.8% |
+| Half Y | -2.5% |
+| 1Y | +55.4% |
+| YTD | +53.9% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -74,7 +74,7 @@ Synaptics Incorporated develops, markets, and sells semiconductor products world
 ## 5. Institutional Investors and Ownership
 | Metric | Value |
 |---|---|
-| Institutional ownership | 101.02% |
+| Institutional ownership | 101.01% |
 | Insider ownership | 1.03% |
 | Short float | 16.93% |
 | Short ratio (days to cover) | 2.8 |
@@ -95,7 +95,7 @@ Synaptics Incorporated develops, markets, and sells semiconductor products world
 | Goldman Sachs Group Inc | 887,365 | 2.23% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 2.00, ATR nan% of price, short float 16.93%. Size positions accordingly.
+- **Volatility risk:** Beta 2.00, ATR 0.7% of price, short float 16.93%. Size positions accordingly.
 - **Short interest risk:** short float 16.93% can fuel squeezes both ways around news.
 - **Profitability risk:** trailing margins are negative; not yet a proven compounding earnings story.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
@@ -112,19 +112,19 @@ Synaptics Incorporated develops, markets, and sells semiconductor products world
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $nan | EV/Sales | 4.29 |
+| Price | $116.58 | EV/Sales | 4.29 |
 | Market cap | $4.63B | EV/EBITDA | 51.42 |
 | Beta | 2.00 | Gross margin | 45.98% |
-| RSI(14) | 50.9 | Operating margin | -2.90% |
-| ATR(14) | 0.86 | Profit margin | -40.70% |
-| SMA20 dist | +nan% | ROA | -0.94% |
-| SMA50 dist | +nan% | ROE | -42.09% |
-| SMA200 dist | +nan% | Revenue (ttm) | $1.20B |
+| RSI(14) | 48.3 | Operating margin | -2.90% |
+| ATR(14) | 0.79 | Profit margin | -40.70% |
+| SMA20 dist | -0.06% | ROA | -0.94% |
+| SMA50 dist | -0.38% | ROE | -42.09% |
+| SMA200 dist | +6.05% | Revenue (ttm) | $1.20B |
 | 52W high | $147.57 | Revenue growth y/y | 0.50% |
-| 52W low | $65.08 | Inst. ownership | 101.02% |
+| 52W low | $65.08 | Inst. ownership | 101.01% |
 | P/E (ttm) | — | Insider ownership | 1.03% |
 | Forward P/E | 18.41 | Short float | 16.93% |
-| PEG (trailing) | — | Avg volume | 1,353,820 |
+| PEG (trailing) | — | Avg volume | 1,341,931 |
 | P/S | 3.86 | Employees | 1,700 |
 | P/B | 5.04 | Analyst rec (1=buy..5=sell) | 3.0 |
 

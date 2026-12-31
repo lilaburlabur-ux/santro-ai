@@ -4,8 +4,8 @@ Signed file: `AVGO.research.31.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $nan (2026-12-31, ~15-min delayed) |
-| Market cap | $1.88T |
+| Current price | $388.45 (2026-12-31, ~15-min delayed) |
+| Market cap | $1.86T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | Moderate technical momentum, strong fundamentals, value: reasonable, risk: elevated. |
@@ -15,11 +15,11 @@ Signed file: `AVGO.research.31.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Moderate | 1Y +nan%; price +nan% vs SMA200. |
-| Fresh setup quality | Moderate / wait | +nan% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | Moderate | 1Y +11.85%; price +5.14% vs SMA200. |
+| Fresh setup quality | Moderate / wait | -18.91% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Strong | Profit margin 42.68%, revenue growth 96.70%. |
-| Value attractiveness | Reasonable | Forward P/E 12.78, EV/Sales 17.95. |
-| Risk level | Elevated | Beta 1.50, ATR nan% of price, short float 1.36%. |
+| Value attractiveness | Reasonable | Forward P/E 12.61, EV/Sales 17.95. |
+| Risk level | Elevated | Beta 1.50, ATR 4.0% of price, short float 1.36%. |
 
 **Bottom line:** Moderate technical momentum, strong fundamentals, value: reasonable, risk: elevated.
 
@@ -36,30 +36,30 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 
 | Headline | Source | Date |
 |---|---|---|
-| Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead | Yahoo Finance Video | 2026-12-30 |
-| OpenAI's chip bet could change its IPO story | Yahoo Finance Video | 2026-12-30 |
-| Broadcom reportedly lending Oracle $15.7B to buy OpenAI chips | Yahoo Finance Video | 2026-12-30 |
-| Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report | Yahoo Finance | 2026-12-30 |
+| Arista Is Up 74% in 2026 at Record Highs: Take Profits, or Buy More? | TIKR | 2026-12-31 |
+| In 2028, Anthropic “Will Be Broadcom’s Largest Customer,” per Gil Luria. Broadcom’s Growth Now Rides on Two AI Labs | TIKR | 2026-12-31 |
+| Broadcom’s Reported $15.7B Oracle Deal Locks Out Nvidia—Buy the Custom Silicon Breakout | 24/7 Wall St. | 2026-12-31 |
+| OpenAI Is Getting Its Own Chips. CoreWeave Holds Up to $22.4 Billion of Its Contracts | TIKR | 2026-12-31 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $nan; 52w high $479.05 (+nan%); 52w low $290.99 (+nan%) |
-| Trend | +nan% vs SMA200, +nan% vs SMA50, +nan% vs SMA20 |
-| Momentum | RSI(14) 64.7 (neutral) |
-| Volatility | ATR(14) 16.44 (~nan% of price); beta 1.50 |
-| Setup perspective | +nan% from 52w high; no clean fresh pivot by default. |
+| Price vs 52-week range | Close $388.45; 52w high $479.05 (-18.91%); 52w low $290.99 (+33.49%) |
+| Trend | +5.14% vs SMA200, +13.43% vs SMA50, +6.78% vs SMA20 |
+| Momentum | RSI(14) 60.0 (neutral) |
+| Volatility | ATR(14) 15.53 (~4.0% of price); beta 1.50 |
+| Setup perspective | -18.91% from 52w high; no clean fresh pivot by default. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +nan% |
-| Month | +nan% |
-| Quarter | +nan% |
-| Half Y | +nan% |
-| 1Y | +nan% |
-| YTD | +nan% |
+| Week | -2.8% |
+| Month | +13.8% |
+| Quarter | +13.2% |
+| Half Y | +8.2% |
+| 1Y | +11.8% |
+| YTD | +12.6% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Revenue (ttm) | $106.53B | Revenue growth 96.70% y/y |
 | Profitability | Gross 74.15%, operating 51.74%, net 42.68% | ROA 18.41%, ROE 46.92% |
 | Balance sheet | Cash $29.61B, debt $58.38B | Current ratio 2.94, debt/equity 51.90 |
-| Valuation | P/E 42.29, forward P/E 12.78, P/S 17.68, P/B 16.74 | EV/Sales 17.95, EV/EBITDA 29.93 |
+| Valuation | P/E 41.72, forward P/E 12.61, P/S 17.44, P/B 16.52 | EV/Sales 17.95, EV/EBITDA 29.93 |
 | Growth expectations | Earnings growth 84.50%, EPS q/q 84.50% | Analyst mean target $502.07 (47 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Capital International Investors | 82,221,573 | 1.72% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 1.50, ATR nan% of price, short float 1.36%. Size positions accordingly.
+- **Volatility risk:** Beta 1.50, ATR 4.0% of price, short float 1.36%. Size positions accordingly.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
 ### Setup checklist for your journal
@@ -110,21 +110,21 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $nan | EV/Sales | 17.95 |
-| Market cap | $1.88T | EV/EBITDA | 29.93 |
+| Price | $388.45 | EV/Sales | 17.95 |
+| Market cap | $1.86T | EV/EBITDA | 29.93 |
 | Beta | 1.50 | Gross margin | 74.15% |
-| RSI(14) | 64.7 | Operating margin | 51.74% |
-| ATR(14) | 16.44 | Profit margin | 42.68% |
-| SMA20 dist | +nan% | ROA | 18.41% |
-| SMA50 dist | +nan% | ROE | 46.92% |
-| SMA200 dist | +nan% | Revenue (ttm) | $106.53B |
+| RSI(14) | 60.0 | Operating margin | 51.74% |
+| ATR(14) | 15.53 | Profit margin | 42.68% |
+| SMA20 dist | +6.78% | ROA | 18.41% |
+| SMA50 dist | +13.43% | ROE | 46.92% |
+| SMA200 dist | +5.14% | Revenue (ttm) | $106.53B |
 | 52W high | $479.05 | Revenue growth y/y | 96.70% |
 | 52W low | $290.99 | Inst. ownership | 79.55% |
-| P/E (ttm) | 42.29 | Insider ownership | 1.95% |
-| Forward P/E | 12.78 | Short float | 1.36% |
-| PEG (trailing) | — | Avg volume | 28,914,979 |
-| P/S | 17.68 | Employees | 31,000 |
-| P/B | 16.74 | Analyst rec (1=buy..5=sell) | 1.3 |
+| P/E (ttm) | 41.72 | Insider ownership | 1.95% |
+| Forward P/E | 12.61 | Short float | 1.36% |
+| PEG (trailing) | — | Avg volume | 28,716,271 |
+| P/S | 17.44 | Employees | 31,000 |
+| P/B | 16.52 | Analyst rec (1=buy..5=sell) | 1.3 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |

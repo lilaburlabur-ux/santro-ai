@@ -4,24 +4,24 @@ Signed file: `AVAV.research.31.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $nan (2026-12-31, ~15-min delayed) |
-| Market cap | $6.54B |
+| Current price | $125.47 (2026-12-31, ~15-min delayed) |
+| Market cap | $6.38B |
 | Sector / Industry | Industrials / Aerospace & Defense |
 | Main theme | Aerospace & Defense — see catalysts below |
-| Current stance | Moderate technical momentum, weak fundamentals, value: fair-to-demanding, risk: high. |
+| Current stance | Low technical momentum, weak fundamentals, value: fair-to-demanding, risk: high. |
 
 > Research journal, not financial advice. For education and decision journaling only — not a recommendation to buy, hold, or sell. Public Yahoo Finance data retrieved 2026-12-31.
 
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Moderate | 1Y +nan%; price +nan% vs SMA200. |
-| Fresh setup quality | Moderate / wait | +nan% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | Low | Below SMA200 (-18.81%) with negative half-year (-34.27%). |
+| Fresh setup quality | Poor / broken | -68.06% from 52w high — base needs to rebuild. |
 | Fundamental quality | Weak | Negative profit margin (-8.31%). |
-| Value attractiveness | Fair-to-demanding | Forward P/E 27.80, EV/Sales 3.30. |
-| Risk level | High | Beta 1.46, ATR nan% of price, short float 15.17%. |
+| Value attractiveness | Fair-to-demanding | Forward P/E 27.11, EV/Sales 3.30. |
+| Risk level | High | Beta 1.46, ATR 6.3% of price, short float 15.17%. |
 
-**Bottom line:** Moderate technical momentum, weak fundamentals, value: fair-to-demanding, risk: high.
+**Bottom line:** Low technical momentum, weak fundamentals, value: fair-to-demanding, risk: high.
 
 **Key questions before any trade (standard):**
 - Is the stock forming a new tight base, or is it simply extended after news-driven gaps?
@@ -36,30 +36,30 @@ AeroVironment, Inc., a defense technology provider, designs, develops, produces,
 
 | Headline | Source | Date |
 |---|---|---|
+| Joby Aviation and Ondas Are Down 65%+ From Their Highs: Which Is the Better Buy? | TIKR | 2026-12-31 |
+| Here's How Much a $1000 Investment in AeroVironment Made 10 Years Ago Would Be Worth Today | Zacks | 2026-12-31 |
+| Kratos Is Down 59% in 2026 While GE Aerospace Is Up 15%: Which Is the Better Buy? | TIKR | 2026-12-31 |
 | Ondas Is Down 67% From Its January High. What Will It Take to Get Back to $15? | TIKR | 2026-12-30 |
-| Ondas' Land Systems Division: The Next Major Growth Engine in 2027? | Zacks | 2026-12-30 |
-| “Just a Timing Piece”: Axon Is Down 35% From Its High. What Will It Take to Get Back to $660? | TIKR | 2026-12-29 |
-| ‘Integrated Unmanned Systems Represent a Significant Growth Opportunity,’ Says Ondas CEO Eric Brock. The Stock Just Rose 5% on a $15 Million Order but Is Still Down 47% This Year | 24/7 Wall St. | 2026-12-29 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $nan; 52w high $392.86 (+nan%); 52w low $86.79 (+nan%) |
-| Trend | +nan% vs SMA200, +nan% vs SMA50, +nan% vs SMA20 |
-| Momentum | RSI(14) 52.7 (neutral) |
-| Volatility | ATR(14) 8.22 (~nan% of price); beta 1.46 |
-| Setup perspective | +nan% from 52w high; no clean fresh pivot by default. |
+| Price vs 52-week range | Close $125.47; 52w high $392.86 (-68.06%); 52w low $86.79 (+44.57%) |
+| Trend | -18.81% vs SMA200, +6.13% vs SMA50, -1.73% vs SMA20 |
+| Momentum | RSI(14) 50.3 (neutral) |
+| Volatility | ATR(14) 7.90 (~6.3% of price); beta 1.46 |
+| Setup perspective | -68.06% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +nan% |
-| Month | +nan% |
-| Quarter | +nan% |
-| Half Y | +nan% |
-| 1Y | +nan% |
-| YTD | +nan% |
+| Week | -8.7% |
+| Month | +21.9% |
+| Quarter | -10.6% |
+| Half Y | -34.3% |
+| 1Y | -48.6% |
+| YTD | -51.0% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ AeroVironment, Inc., a defense technology provider, designs, develops, produces,
 | Revenue (ttm) | $2.08B | Revenue growth 16.30% y/y |
 | Profitability | Gross 27.71%, operating 0.12%, net -8.31% | ROA 0.03%, ROE -3.91% |
 | Balance sheet | Cash $499.40M, debt $854.25M | Current ratio 3.94, debt/equity 19.33 |
-| Valuation | P/E —, forward P/E 27.80, P/S 3.14, P/B 1.47 | EV/Sales 3.30, EV/EBITDA 29.88 |
+| Valuation | P/E —, forward P/E 27.11, P/S 3.07, P/B 1.44 | EV/Sales 3.30, EV/EBITDA 29.88 |
 | Growth expectations | Earnings growth —, EPS q/q — | Analyst mean target $199.20 (23 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,10 +95,11 @@ AeroVironment, Inc., a defense technology provider, designs, develops, produces,
 | Alyeska Investment Group, L.p. | 639,382 | 1.26% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Valuation risk:** Forward P/E 27.80, EV/Sales 3.30. Multiple compression is the main downside if growth disappoints.
-- **Volatility risk:** Beta 1.46, ATR nan% of price, short float 15.17%. Size positions accordingly.
+- **Valuation risk:** Forward P/E 27.11, EV/Sales 3.30. Multiple compression is the main downside if growth disappoints.
+- **Volatility risk:** Beta 1.46, ATR 6.3% of price, short float 15.17%. Size positions accordingly.
 - **Short interest risk:** short float 15.17% can fuel squeezes both ways around news.
 - **Profitability risk:** trailing margins are negative; not yet a proven compounding earnings story.
+- **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** defense/aerospace names live and die on government budgets, appropriations timing, and program/contract awards — revenue is policy-driven and lumpy.
 
 ### Setup checklist for your journal
@@ -113,21 +114,21 @@ AeroVironment, Inc., a defense technology provider, designs, develops, produces,
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $nan | EV/Sales | 3.30 |
-| Market cap | $6.54B | EV/EBITDA | 29.88 |
+| Price | $125.47 | EV/Sales | 3.30 |
+| Market cap | $6.38B | EV/EBITDA | 29.88 |
 | Beta | 1.46 | Gross margin | 27.71% |
-| RSI(14) | 52.7 | Operating margin | 0.12% |
-| ATR(14) | 8.22 | Profit margin | -8.31% |
-| SMA20 dist | +nan% | ROA | 0.03% |
-| SMA50 dist | +nan% | ROE | -3.91% |
-| SMA200 dist | +nan% | Revenue (ttm) | $2.08B |
+| RSI(14) | 50.3 | Operating margin | 0.12% |
+| ATR(14) | 7.90 | Profit margin | -8.31% |
+| SMA20 dist | -1.73% | ROA | 0.03% |
+| SMA50 dist | +6.13% | ROE | -3.91% |
+| SMA200 dist | -18.81% | Revenue (ttm) | $2.08B |
 | 52W high | $392.86 | Revenue growth y/y | 16.30% |
 | 52W low | $86.79 | Inst. ownership | 91.45% |
 | P/E (ttm) | — | Insider ownership | 0.90% |
-| Forward P/E | 27.80 | Short float | 15.17% |
-| PEG (trailing) | — | Avg volume | 1,514,951 |
-| P/S | 3.14 | Employees | 3,991 |
-| P/B | 1.47 | Analyst rec (1=buy..5=sell) | 1.7 |
+| Forward P/E | 27.11 | Short float | 15.17% |
+| PEG (trailing) | — | Avg volume | 1,505,360 |
+| P/S | 3.07 | Employees | 3,991 |
+| P/B | 1.44 | Analyst rec (1=buy..5=sell) | 1.7 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
@@ -142,7 +143,7 @@ AeroVironment, Inc., a defense technology provider, designs, develops, produces,
 | 2026-11-24 | init | Mizuho | — → Outperform |
 
 ## 9. Conclusion
-AVAV: Moderate momentum / weak fundamentals / fair-to-demanding value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
+AVAV: Low momentum / weak fundamentals / fair-to-demanding value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
 
 ## Sources
 | Source | URL | Used for |

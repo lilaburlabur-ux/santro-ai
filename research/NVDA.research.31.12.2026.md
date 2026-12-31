@@ -4,24 +4,24 @@ Signed file: `NVDA.research.31.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $nan (2026-12-31, ~15-min delayed) |
-| Market cap | $3.28T |
+| Current price | $134.93 (2026-12-31, ~15-min delayed) |
+| Market cap | $3.24T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
-| Current stance | Moderate technical momentum, strong fundamentals, value: reasonable, risk: high. |
+| Current stance | Low technical momentum, strong fundamentals, value: reasonable, risk: high. |
 
 > Research journal, not financial advice. For education and decision journaling only — not a recommendation to buy, hold, or sell. Public Yahoo Finance data retrieved 2026-12-31.
 
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Moderate | 1Y +nan%; price +nan% vs SMA200. |
-| Fresh setup quality | Moderate / wait | +nan% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | Low | Below SMA200 (-31.40%) with negative half-year (-30.56%). |
+| Fresh setup quality | Poor / broken | -43.51% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 62.53%, revenue growth 103.20%. |
-| Value attractiveness | Reasonable | Forward P/E 8.21, EV/Sales 8.96. |
-| Risk level | High | Beta 2.32, ATR nan% of price, short float 1.60%. |
+| Value attractiveness | Reasonable | Forward P/E 8.11, EV/Sales 8.96. |
+| Risk level | High | Beta 2.32, ATR 5.5% of price, short float 1.60%. |
 
-**Bottom line:** Moderate technical momentum, strong fundamentals, value: reasonable, risk: high.
+**Bottom line:** Low technical momentum, strong fundamentals, value: reasonable, risk: high.
 
 **Key questions before any trade (standard):**
 - Is the stock forming a new tight base, or is it simply extended after news-driven gaps?
@@ -36,30 +36,30 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 
 | Headline | Source | Date |
 |---|---|---|
-| Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead | Yahoo Finance Video | 2026-12-30 |
-| OpenAI's chip bet could change its IPO story | Yahoo Finance Video | 2026-12-30 |
-| In a record year for inflows, who were 2026's biggest ETF winners? | Yahoo Finance Video | 2026-12-30 |
-| Broadcom reportedly lending Oracle $15.7B to buy OpenAI chips | Yahoo Finance Video | 2026-12-30 |
+| Growth stocks got punched in the mouth in 2026. Don't count them out. | Yahoo Finance | 2026-12-31 |
+| Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day | Yahoo Finance | 2026-12-31 |
+| Millions of Kids Just Got 2 Free Shares of SpaceX. Here's What Parents Should Do Next. | Motley Fool | 2026-12-31 |
+| In 2026, geopolitics took a front seat for investors | Yahoo Finance | 2026-12-31 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $nan; 52w high $238.86 (+nan%); 52w low $119.22 (+nan%) |
-| Trend | +nan% vs SMA200, +nan% vs SMA50, +nan% vs SMA20 |
-| Momentum | RSI(14) 46.2 (neutral) |
-| Volatility | ATR(14) 7.98 (~nan% of price); beta 2.32 |
-| Setup perspective | +nan% from 52w high; no clean fresh pivot by default. |
+| Price vs 52-week range | Close $134.93; 52w high $238.86 (-43.51%); 52w low $119.22 (+13.18%) |
+| Trend | -31.40% vs SMA200, -16.10% vs SMA50, +0.18% vs SMA20 |
+| Momentum | RSI(14) 42.6 (neutral) |
+| Volatility | ATR(14) 7.42 (~5.5% of price); beta 2.32 |
+| Setup perspective | -43.51% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +nan% |
-| Month | +nan% |
-| Quarter | +nan% |
-| Half Y | +nan% |
-| 1Y | +nan% |
-| YTD | +nan% |
+| Week | -4.2% |
+| Month | -13.7% |
+| Quarter | -41.5% |
+| Half Y | -30.6% |
+| 1Y | -27.8% |
+| YTD | -28.3% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,13 +68,13 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 | Revenue (ttm) | $361.81B | Revenue growth 103.20% y/y |
 | Profitability | Gross 74.92%, operating 66.08%, net 62.53% | ROA 56.04%, ROE 117.36% |
 | Balance sheet | Cash $76.73B, debt $38.71B | Current ratio 4.08, debt/equity 14.52 |
-| Valuation | P/E 14.68, forward P/E 8.21, P/S 9.07, P/B 12.33 | EV/Sales 8.96, EV/EBITDA 13.33 |
+| Valuation | P/E 14.49, forward P/E 8.11, P/S 8.95, P/B 12.18 | EV/Sales 8.96, EV/EBITDA 13.33 |
 | Growth expectations | Earnings growth 107.70%, EPS q/q 104.60% | Analyst mean target $231.90 (59 analysts) |
 
 ## 5. Institutional Investors and Ownership
 | Metric | Value |
 |---|---|
-| Institutional ownership | 71.94% |
+| Institutional ownership | 71.93% |
 | Insider ownership | 4.05% |
 | Short float | 1.60% |
 | Short ratio (days to cover) | 1.1 |
@@ -95,7 +95,8 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 | NORGES BANK | 325,951,734 | 1.36% | 2026-06-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 2.32, ATR nan% of price, short float 1.60%. Size positions accordingly.
+- **Volatility risk:** Beta 2.32, ATR 5.5% of price, short float 1.60%. Size positions accordingly.
+- **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
 ### Setup checklist for your journal
@@ -110,21 +111,21 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $nan | EV/Sales | 8.96 |
-| Market cap | $3.28T | EV/EBITDA | 13.33 |
+| Price | $134.93 | EV/Sales | 8.96 |
+| Market cap | $3.24T | EV/EBITDA | 13.33 |
 | Beta | 2.32 | Gross margin | 74.92% |
-| RSI(14) | 46.2 | Operating margin | 66.08% |
-| ATR(14) | 7.98 | Profit margin | 62.53% |
-| SMA20 dist | +nan% | ROA | 56.04% |
-| SMA50 dist | +nan% | ROE | 117.36% |
-| SMA200 dist | +nan% | Revenue (ttm) | $361.81B |
+| RSI(14) | 42.6 | Operating margin | 66.08% |
+| ATR(14) | 7.42 | Profit margin | 62.53% |
+| SMA20 dist | +0.18% | ROA | 56.04% |
+| SMA50 dist | -16.10% | ROE | 117.36% |
+| SMA200 dist | -31.40% | Revenue (ttm) | $361.81B |
 | 52W high | $238.86 | Revenue growth y/y | 103.20% |
-| 52W low | $119.22 | Inst. ownership | 71.94% |
-| P/E (ttm) | 14.68 | Insider ownership | 4.05% |
-| Forward P/E | 8.21 | Short float | 1.60% |
-| PEG (trailing) | — | Avg volume | 235,013,980 |
-| P/S | 9.07 | Employees | 42,000 |
-| P/B | 12.33 | Analyst rec (1=buy..5=sell) | 1.7 |
+| 52W low | $119.22 | Inst. ownership | 71.93% |
+| P/E (ttm) | 14.49 | Insider ownership | 4.05% |
+| Forward P/E | 8.11 | Short float | 1.60% |
+| PEG (trailing) | — | Avg volume | 233,776,552 |
+| P/S | 8.95 | Employees | 42,000 |
+| P/B | 12.18 | Analyst rec (1=buy..5=sell) | 1.7 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
@@ -139,7 +140,7 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 | 2026-11-23 | reit | Needham | Buy → Buy |
 
 ## 9. Conclusion
-NVDA: Moderate momentum / strong fundamentals / reasonable value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
+NVDA: Low momentum / strong fundamentals / reasonable value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
 
 ## Sources
 | Source | URL | Used for |

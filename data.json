@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-31T23:14:24+00:00",
-  "as_of_local": "2026-12-31 23:14:24 UTC",
+  "as_of_utc": "2026-12-31T23:19:27+00:00",
+  "as_of_local": "2026-12-31 23:19:27 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "INTC"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -141,34 +143,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-15-billion-asml-165853857.html",
           "publisher": "TIKR",
           "published": "2026-12-31T16:58:53Z"
-        }
-      ]
-    },
-    {
-      "symbol": "INTC",
-      "name": "Intel",
-      "price": 55.52,
-      "previous_close": 56.57,
-      "change_pct": -1.86,
-      "market_cap": 295088802433.0139,
-      "headlines": [
-        {
-          "title": "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-31-223921054.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-31T22:39:21Z"
-        },
-        {
-          "title": "Intel (INTC) Stock Could Be Cheap Even With China Cash Flow Risk",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-stock-could-cheap-220550086.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-31T22:05:50Z"
-        },
-        {
-          "title": "Why Credo Technology Group Holding (CRDO) Is Getting Attention Today",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/why-credo-technology-group-holding-210835166.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-31T21:08:35Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 49227.17,
-      "change_pct": -1.42
+      "price": 49311.78,
+      "change_pct": -1.25
     },
     {
       "label": "Nasdaq100",

@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-31T07:11:55+00:00",
-  "as_of_local": "2026-12-31 07:11:55 UTC",
+  "as_of_utc": "2026-12-31T07:26:53+00:00",
+  "as_of_local": "2026-12-31 07:26:53 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "TSM"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -59,6 +57,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/vaneck-reveals-6-stocks-watch-050000400.html",
           "publisher": "BeInCrypto",
           "published": "2026-12-31T05:00:00Z"
+        }
+      ]
+    },
+    {
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor (TSMC)",
+      "price": 341.38,
+      "previous_close": 342.59,
+      "change_pct": -0.35,
+      "market_cap": 1770558176016.2952,
+      "headlines": [
+        {
+          "title": "Google's Quiet AI Chip Surge Puts Nvidia Stock on Alert",
+          "url": "https://finance.yahoo.com/technology/ai/articles/googles-quiet-ai-chip-surge-231016023.html",
+          "publisher": "GuruFocus.com",
+          "published": "2026-12-30T23:10:16Z"
+        },
+        {
+          "title": "3 Great Companies on My Watch List for 2027, and the Stock Price I'd Want for Each",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/3-great-companies-watch-list-224401127.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-30T22:44:01Z"
+        },
+        {
+          "title": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead",
+          "url": "https://finance.yahoo.com/video/hydra-host-co-founder-thinks-220500391.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-30T22:05:00Z"
         }
       ]
     },
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 50869.28,
-      "change_pct": 5.9
+      "price": 50958.1,
+      "change_pct": 2.04
     },
     {
       "label": "Nasdaq100",

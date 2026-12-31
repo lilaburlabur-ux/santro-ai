@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-31T21:06:54+00:00",
-  "as_of_local": "2026-12-31 21:06:54 UTC",
+  "as_of_utc": "2026-12-31T21:11:58+00:00",
+  "as_of_local": "2026-12-31 21:11:58 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AMD"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -87,6 +85,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/lam-research-3-2026-asml-140952499.html",
           "publisher": "TIKR",
           "published": "2026-12-31T14:09:52Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AMD",
+      "name": "AMD",
+      "price": 466.37,
+      "previous_close": 473.05,
+      "change_pct": -1.41,
+      "market_cap": 771872923198.6351,
+      "headlines": [
+        {
+          "title": "AMD vs. Intel: Here\u2019s the 1 I\u2019d Buy Heading Into 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/amd-vs-intel-1-d-204402089.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-31T20:44:02Z"
+        },
+        {
+          "title": "OpenAI\u2019s Own Chips Just Got $15.7 Billion of Broadcom Financing. AMD Has a Big Problem",
+          "url": "https://finance.yahoo.com/technology/ai/articles/openai-own-chips-just-got-203715016.html",
+          "publisher": "TIKR",
+          "published": "2026-12-31T20:37:15Z"
+        },
+        {
+          "title": "SK Hynix Orders Another $7 Billion of ASML Machines, $15 Billion This Year. Micron\u2019s Tight-Supply Story Just Got Harder",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-orders-another-7-185123111.html",
+          "publisher": "TIKR",
+          "published": "2026-12-31T18:51:23Z"
         }
       ]
     },
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 49200.81,
-      "change_pct": -1.48
+      "price": 49142.51,
+      "change_pct": -1.59
     },
     {
       "label": "Nasdaq100",

@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-31T00:21:39+00:00",
-  "as_of_local": "2026-12-31 00:21:39 UTC",
+  "as_of_utc": "2026-12-31T00:26:41+00:00",
+  "as_of_local": "2026-12-31 00:26:41 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AMD"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -115,6 +113,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/trendforce-sees-dram-prices-rising-220836412.html",
           "publisher": "GuruFocus.com",
           "published": "2026-12-30T22:08:36Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AMD",
+      "name": "AMD",
+      "price": 473.05,
+      "previous_close": 476.95,
+      "change_pct": -0.82,
+      "market_cap": 782928749104.2129,
+      "headlines": [
+        {
+          "title": "OpenAI Reportedly Weighs \u2018Full Vertical Integration\u2019 As AI Reshapes Silicon and Data Centers",
+          "url": "https://finance.yahoo.com/technology/ai/articles/openai-reportedly-weighs-full-vertical-230928350.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-30T23:09:28Z"
+        },
+        {
+          "title": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead",
+          "url": "https://finance.yahoo.com/video/hydra-host-co-founder-thinks-220500391.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-30T22:05:00Z"
+        },
+        {
+          "title": "OpenAI's chip bet could change its IPO story",
+          "url": "https://finance.yahoo.com/video/openais-chip-bet-could-change-its-ipo-story-220355143.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-30T22:03:55Z"
         }
       ]
     },
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 50140.79,
-      "change_pct": 4.39
+      "price": 50725.42,
+      "change_pct": 5.61
     },
     {
       "label": "Nasdaq100",

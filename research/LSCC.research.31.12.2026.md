@@ -4,8 +4,8 @@ Signed file: `LSCC.research.31.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $175.27 (2026-12-31, ~15-min delayed) |
-| Market cap | $24.93B |
+| Current price | $175.84 (2026-12-31, ~15-min delayed) |
+| Market cap | $25.01B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
 | Current stance | High technical momentum, mixed fundamentals, value: low (expensive), risk: high. |
@@ -15,10 +15,10 @@ Signed file: `LSCC.research.31.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | High | 1Y +135.01%; price +39.83% vs SMA200. |
-| Fresh setup quality | Moderate / wait | -7.79% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | High | 1Y +135.77%; price +40.28% vs SMA200. |
+| Fresh setup quality | Moderate / wait | -7.49% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Mixed | Profit margin 5.53%, revenue growth 118.30%. |
-| Value attractiveness | Low (expensive) | Forward P/E 39.92, EV/Sales 32.61. |
+| Value attractiveness | Low (expensive) | Forward P/E 40.05, EV/Sales 32.61. |
 | Risk level | High | Beta 1.81, ATR 5.8% of price, short float 15.50%. |
 
 **Bottom line:** High technical momentum, mixed fundamentals, value: low (expensive), risk: high.
@@ -44,22 +44,22 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $175.27; 52w high $190.08 (-7.79%); 52w low $73.58 (+138.20%) |
-| Trend | +39.83% vs SMA200, +34.66% vs SMA50, +6.14% vs SMA20 |
-| Momentum | RSI(14) 64.2 (neutral) |
+| Price vs 52-week range | Close $175.84; 52w high $190.08 (-7.49%); 52w low $73.58 (+138.98%) |
+| Trend | +40.28% vs SMA200, +35.09% vs SMA50, +6.47% vs SMA20 |
+| Momentum | RSI(14) 64.7 (neutral) |
 | Volatility | ATR(14) 10.15 (~5.8% of price); beta 1.81 |
-| Setup perspective | -7.79% from 52w high; no clean fresh pivot by default. |
+| Setup perspective | -7.49% from 52w high; no clean fresh pivot by default. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | -4.7% |
-| Month | +43.9% |
-| Quarter | +36.0% |
-| Half Y | +28.4% |
-| 1Y | +135.0% |
-| YTD | +122.8% |
+| Week | -4.4% |
+| Month | +44.4% |
+| Quarter | +36.5% |
+| Half Y | +28.8% |
+| 1Y | +135.8% |
+| YTD | +123.6% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 | Revenue (ttm) | $808.80M | Revenue growth 118.30% y/y |
 | Profitability | Gross 69.49%, operating 13.09%, net 5.53% | ROA 3.83%, ROE 4.21% |
 | Balance sheet | Cash $128.28M, debt $925.31M | Current ratio 1.92, debt/equity 65.29 |
-| Valuation | P/E 565.39, forward P/E 39.92, P/S 30.82, P/B 17.58 | EV/Sales 32.61, EV/EBITDA 166.42 |
+| Valuation | P/E 567.23, forward P/E 40.05, P/S 30.92, P/B 17.63 | EV/Sales 32.61, EV/EBITDA 166.42 |
 | Growth expectations | Earnings growth 297.80%, EPS q/q 301.10% | Analyst mean target $165.65 (13 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 | Thomas H Lee Partners LP | 4,713,306 | 3.31% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Valuation risk:** Forward P/E 39.92, EV/Sales 32.61. Multiple compression is the main downside if growth disappoints.
+- **Valuation risk:** Forward P/E 40.05, EV/Sales 32.61. Multiple compression is the main downside if growth disappoints.
 - **Volatility risk:** Beta 1.81, ATR 5.8% of price, short float 15.50%. Size positions accordingly.
 - **Short interest risk:** short float 15.50% can fuel squeezes both ways around news.
 - **Technical trap:** near 52-week highs — do not confuse an old breakout that already worked with a fresh entry.
@@ -113,25 +113,26 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $175.27 | EV/Sales | 32.61 |
-| Market cap | $24.93B | EV/EBITDA | 166.42 |
+| Price | $175.84 | EV/Sales | 32.61 |
+| Market cap | $25.01B | EV/EBITDA | 166.42 |
 | Beta | 1.81 | Gross margin | 69.49% |
-| RSI(14) | 64.2 | Operating margin | 13.09% |
+| RSI(14) | 64.7 | Operating margin | 13.09% |
 | ATR(14) | 10.15 | Profit margin | 5.53% |
-| SMA20 dist | +6.14% | ROA | 3.83% |
-| SMA50 dist | +34.66% | ROE | 4.21% |
-| SMA200 dist | +39.83% | Revenue (ttm) | $808.80M |
+| SMA20 dist | +6.47% | ROA | 3.83% |
+| SMA50 dist | +35.09% | ROE | 4.21% |
+| SMA200 dist | +40.28% | Revenue (ttm) | $808.80M |
 | 52W high | $190.08 | Revenue growth y/y | 118.30% |
 | 52W low | $73.58 | Inst. ownership | 108.89% |
-| P/E (ttm) | 565.39 | Insider ownership | 0.58% |
-| Forward P/E | 39.92 | Short float | 15.50% |
+| P/E (ttm) | 567.23 | Insider ownership | 0.58% |
+| Forward P/E | 40.05 | Short float | 15.50% |
 | PEG (trailing) | — | Avg volume | 3,443,822 |
-| P/S | 30.82 | Employees | 1,174 |
-| P/B | 17.58 | Analyst rec (1=buy..5=sell) | 1.4 |
+| P/S | 30.92 | Employees | 1,174 |
+| P/B | 17.63 | Analyst rec (1=buy..5=sell) | 1.4 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
 |---|---|---|---|
+| 2026-12-04 | main | Rosenblatt | Buy → Buy |
 | 2026-11-03 | main | Stifel | Buy → Buy |
 | 2026-11-03 | main | Rosenblatt | Buy → Buy |
 | 2026-10-19 | main | TD Cowen | Buy → Buy |
@@ -139,7 +140,6 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 | 2026-08-05 | main | RBC Capital | Outperform → Outperform |
 | 2026-08-05 | main | Keybanc | Overweight → Overweight |
 | 2026-08-05 | main | Needham | Buy → Buy |
-| 2026-08-05 | main | Jefferies | Buy → Buy |
 
 ## 9. Conclusion
 LSCC: High momentum / mixed fundamentals / low (expensive) value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.

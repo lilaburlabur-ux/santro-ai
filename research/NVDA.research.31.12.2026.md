@@ -4,7 +4,7 @@ Signed file: `NVDA.research.31.12.2026`
 
 | Field | Value |
 |---|---|
-| Current price | $135.02 (2026-12-31, ~15-min delayed) |
+| Current price | $134.85 (2026-12-31, ~15-min delayed) |
 | Market cap | $3.24T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
@@ -15,10 +15,10 @@ Signed file: `NVDA.research.31.12.2026`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Low | Below SMA200 (-31.36%) with negative half-year (-30.51%). |
-| Fresh setup quality | Poor / broken | -43.47% from 52w high — base needs to rebuild. |
+| Technical momentum | Low | Below SMA200 (-31.44%) with negative half-year (-30.60%). |
+| Fresh setup quality | Poor / broken | -43.54% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 62.53%, revenue growth 103.20%. |
-| Value attractiveness | Reasonable | Forward P/E 8.11, EV/Sales 8.96. |
+| Value attractiveness | Reasonable | Forward P/E 8.10, EV/Sales 8.96. |
 | Risk level | High | Beta 2.32, ATR 5.5% of price, short float 1.60%. |
 
 **Bottom line:** Low technical momentum, strong fundamentals, value: reasonable, risk: high.
@@ -38,28 +38,28 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 |---|---|---|
 | Growth stocks got punched in the mouth in 2026. Don't count them out. | Yahoo Finance | 2026-12-31 |
 | Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day | Yahoo Finance | 2026-12-31 |
-| My Top 3 Dividend Stocks to Buy for 2027 and Hold Forever | Motley Fool | 2026-12-31 |
-| Rocket Lab's Biggest Business Isn't Rockets | Motley Fool | 2026-12-31 |
+| Prediction: A $10,000 Investment in Nvidia on the First Trading Day of 2027 Will Be Worth This Much by Year's End | Motley Fool | 2026-12-31 |
+| Beyond Nvidia and Anthropic: 6 stocks to keep on your radar in 2027 | Investing.com | 2026-12-31 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $135.02; 52w high $238.86 (-43.47%); 52w low $119.22 (+13.25%) |
-| Trend | -31.36% vs SMA200, -16.04% vs SMA50, +0.25% vs SMA20 |
-| Momentum | RSI(14) 42.7 (neutral) |
+| Price vs 52-week range | Close $134.85; 52w high $238.86 (-43.54%); 52w low $119.22 (+13.11%) |
+| Trend | -31.44% vs SMA200, -16.15% vs SMA50, +0.13% vs SMA20 |
+| Momentum | RSI(14) 42.6 (neutral) |
 | Volatility | ATR(14) 7.42 (~5.5% of price); beta 2.32 |
-| Setup perspective | -43.47% from 52w high — base needs to rebuild. |
+| Setup perspective | -43.54% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | -4.1% |
-| Month | -13.7% |
-| Quarter | -41.4% |
-| Half Y | -30.5% |
-| 1Y | -27.7% |
-| YTD | -28.2% |
+| Week | -4.2% |
+| Month | -13.8% |
+| Quarter | -41.5% |
+| Half Y | -30.6% |
+| 1Y | -27.8% |
+| YTD | -28.3% |
 
 ## 4. Fundamental Analysis
 | Factor | Observation | Implication / extra |
@@ -68,7 +68,7 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 | Revenue (ttm) | $361.81B | Revenue growth 103.20% y/y |
 | Profitability | Gross 74.92%, operating 66.08%, net 62.53% | ROA 56.04%, ROE 117.36% |
 | Balance sheet | Cash $76.73B, debt $38.71B | Current ratio 4.08, debt/equity 14.52 |
-| Valuation | P/E 14.50, forward P/E 8.11, P/S 8.96, P/B 12.18 | EV/Sales 8.96, EV/EBITDA 13.33 |
+| Valuation | P/E 14.48, forward P/E 8.10, P/S 8.95, P/B 12.17 | EV/Sales 8.96, EV/EBITDA 13.33 |
 | Growth expectations | Earnings growth 107.70%, EPS q/q 104.60% | Analyst mean target $231.90 (59 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -111,33 +111,33 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $135.02 | EV/Sales | 8.96 |
+| Price | $134.85 | EV/Sales | 8.96 |
 | Market cap | $3.24T | EV/EBITDA | 13.33 |
 | Beta | 2.32 | Gross margin | 74.92% |
-| RSI(14) | 42.7 | Operating margin | 66.08% |
+| RSI(14) | 42.6 | Operating margin | 66.08% |
 | ATR(14) | 7.42 | Profit margin | 62.53% |
-| SMA20 dist | +0.25% | ROA | 56.04% |
-| SMA50 dist | -16.04% | ROE | 117.36% |
-| SMA200 dist | -31.36% | Revenue (ttm) | $361.81B |
+| SMA20 dist | +0.13% | ROA | 56.04% |
+| SMA50 dist | -16.15% | ROE | 117.36% |
+| SMA200 dist | -31.44% | Revenue (ttm) | $361.81B |
 | 52W high | $238.86 | Revenue growth y/y | 103.20% |
 | 52W low | $119.22 | Inst. ownership | 71.93% |
-| P/E (ttm) | 14.50 | Insider ownership | 4.05% |
-| Forward P/E | 8.11 | Short float | 1.60% |
+| P/E (ttm) | 14.48 | Insider ownership | 4.05% |
+| Forward P/E | 8.10 | Short float | 1.60% |
 | PEG (trailing) | — | Avg volume | 233,776,552 |
-| P/S | 8.96 | Employees | 42,000 |
-| P/B | 12.18 | Analyst rec (1=buy..5=sell) | 1.7 |
+| P/S | 8.95 | Employees | 42,000 |
+| P/B | 12.17 | Analyst rec (1=buy..5=sell) | 1.7 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
 |---|---|---|---|
-| 2026-11-12 | down | Melius Research | Buy → Hold |
-| 2026-11-12 | main | DA Davidson | Buy → Buy |
-| 2026-11-12 | down | Craig-Hallum | Buy → Hold |
-| 2026-11-12 | main | B of A Securities | Buy → Buy |
-| 2026-11-12 | main | BMO Capital | Outperform → Outperform |
-| 2026-11-12 | reit | Baird | Neutral → Neutral |
-| 2026-11-12 | main | Goldman Sachs | Buy → Buy |
-| 2026-11-12 | main | Citigroup | Buy → Buy |
+| 2026-12-09 | init | Canaccord Genuity | — → Buy |
+| 2026-12-08 | main | Argus Research | Buy → Buy |
+| 2026-12-07 | main | UBS | Buy → Buy |
+| 2026-12-07 | main | Citigroup | Buy → Buy |
+| 2026-12-07 | main | Baird | Neutral → Neutral |
+| 2026-11-24 | up | StoneX | Hold → Buy |
+| 2026-11-24 | main | Rosenblatt | Buy → Buy |
+| 2026-11-23 | reit | Needham | Buy → Buy |
 
 ## 9. Conclusion
 NVDA: Low momentum / strong fundamentals / reasonable value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.

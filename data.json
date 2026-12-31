@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-31T12:53:25+00:00",
-  "as_of_local": "2026-12-31 12:53:25 UTC",
+  "as_of_utc": "2026-12-31T12:58:32+00:00",
+  "as_of_local": "2026-12-31 12:58:32 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "QCOM"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -199,6 +197,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/arm-vs-western-digital-steady-185521827.html",
           "publisher": "Motley Fool",
           "published": "2026-12-29T18:55:21Z"
+        }
+      ]
+    },
+    {
+      "symbol": "QCOM",
+      "name": "Qualcomm",
+      "price": 160.38,
+      "previous_close": 163.08,
+      "change_pct": -1.66,
+      "market_cap": 171606605224.60938,
+      "headlines": [
+        {
+          "title": "Is AMD Worth 12 Times Hewlett Packard Enterprise?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/amd-worth-12-times-hewlett-121526280.html",
+          "publisher": "Trefis",
+          "published": "2026-12-31T12:15:26Z"
+        },
+        {
+          "title": "Qualcomm Fell 13% in 3 Months: Two Wall Street Analysts Expect Roughly 80% Gains From Here",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-fell-13-3-months-120744488.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-31T12:07:44Z"
+        },
+        {
+          "title": "Should You Buy Qualcomm Stock For Its Cash Yield?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/buy-qualcomm-stock-cash-yield-120015269.html",
+          "publisher": "Trefis",
+          "published": "2026-12-31T12:00:15Z"
         }
       ]
     },
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 50906.74,
-      "change_pct": 1.94
+      "price": 50920.76,
+      "change_pct": 1.97
     },
     {
       "label": "Nasdaq100",

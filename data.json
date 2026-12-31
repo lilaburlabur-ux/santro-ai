@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-31T23:19:27+00:00",
-  "as_of_local": "2026-12-31 23:19:27 UTC",
+  "as_of_utc": "2026-12-31T23:24:29+00:00",
+  "as_of_local": "2026-12-31 23:24:29 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "INTC"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -127,22 +125,50 @@
       "market_cap": 768879404456.9404,
       "headlines": [
         {
+          "title": "Unless US Buyers Replace China, Memory Could \u201cEnd Up in a Down Cycle,\u201d per Matt Bryson. Micron Isn\u2019t Immune",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/unless-us-buyers-replace-china-223628302.html",
+          "publisher": "TIKR",
+          "published": "2026-12-31T22:36:28Z"
+        },
+        {
+          "title": "Dow Slides 441 Points in Final Session of 2026: Stock Market Today",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/dow-slides-441-points-final-210915575.html",
+          "publisher": "Kiplinger",
+          "published": "2026-12-31T21:09:15Z"
+        },
+        {
           "title": "SK Hynix Orders Another $7 Billion of ASML Machines, $15 Billion This Year. Micron\u2019s Tight-Supply Story Just Got Harder",
           "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-orders-another-7-185123111.html",
           "publisher": "TIKR",
           "published": "2026-12-31T18:51:23Z"
-        },
+        }
+      ]
+    },
+    {
+      "symbol": "INTC",
+      "name": "Intel",
+      "price": 55.52,
+      "previous_close": 56.57,
+      "change_pct": -1.86,
+      "market_cap": 295088802433.0139,
+      "headlines": [
         {
-          "title": "Micron's Next Growth Opportunity May Have Nothing to Do With Data Centers",
-          "url": "https://finance.yahoo.com/technology/articles/microns-next-growth-opportunity-may-183201200.html",
+          "title": "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-31-223921054.html",
           "publisher": "Motley Fool",
-          "published": "2026-12-31T18:32:01Z"
+          "published": "2026-12-31T22:39:21Z"
         },
         {
-          "title": "SK hynix\u2019s $15 Billion of ASML Orders This Year Says Korea Isn\u2019t Planning for a Memory Peak",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-15-billion-asml-165853857.html",
-          "publisher": "TIKR",
-          "published": "2026-12-31T16:58:53Z"
+          "title": "Intel (INTC) Stock Could Be Cheap Even With China Cash Flow Risk",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-stock-could-cheap-220550086.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-31T22:05:50Z"
+        },
+        {
+          "title": "Why Credo Technology Group Holding (CRDO) Is Getting Attention Today",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-credo-technology-group-holding-210835166.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-31T21:08:35Z"
         }
       ]
     },
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 49311.78,
-      "change_pct": -1.25
+      "price": 49231.11,
+      "change_pct": -1.42
     },
     {
       "label": "Nasdaq100",

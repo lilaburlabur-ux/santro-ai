@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-31T11:37:03+00:00",
-  "as_of_local": "2026-12-31 11:37:03 UTC",
+  "as_of_utc": "2026-12-31T11:42:03+00:00",
+  "as_of_local": "2026-12-31 11:42:03 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -97,6 +97,12 @@
       "market_cap": 789445954040.0596,
       "headlines": [
         {
+          "title": "New Memory Price Forecasts Signal Strong Demand for Micron but Raises Questions About Its Stock Performance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/memory-price-forecasts-signal-strong-113002064.html",
+          "publisher": "International Business Times",
+          "published": "2026-12-31T11:30:02Z"
+        },
+        {
           "title": "Micron Faces Fresh China Threat as Stock Suffers Longest Losing Streak Since 2015",
           "url": "https://finance.yahoo.com/markets/stocks/articles/micron-faces-fresh-china-threat-105652818.html",
           "publisher": "GuruFocus.com",
@@ -107,12 +113,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-sees-74-upside-102202640.html",
           "publisher": "Motley Fool",
           "published": "2026-12-31T10:22:02Z"
-        },
-        {
-          "title": "Nvidia's Business Strength, Trump Support And Mounting Probes \u2014 Wall Street's 2027 Price Targets Show A 167% Chasm",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidias-business-strength-trump-support-083115826.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-31T08:31:15Z"
         }
       ]
     },
@@ -153,6 +153,12 @@
       "market_cap": 300669548377.9907,
       "headlines": [
         {
+          "title": "Nvidia Stock Fell 27%. Is It Time To Sell?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-fell-27-time-112337691.html",
+          "publisher": "Trefis",
+          "published": "2026-12-31T11:23:37Z"
+        },
+        {
           "title": "AMD Could Steal The Spotlight From Nvidia And Intel In 2027, Says SemiAnalysis \u2014 Sees AI\u2019s \u2018Most Underappreciated\u2019 Trade Taking Off",
           "url": "https://finance.yahoo.com/technology/ai/articles/amd-could-steal-spotlight-nvidia-044331662.html",
           "publisher": "Stocktwits",
@@ -163,12 +169,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-drop-third-235120943.html",
           "publisher": "Stocktwits",
           "published": "2026-12-30T23:51:20Z"
-        },
-        {
-          "title": "Intel Eyes New CPU Bet as It Looks to Strengthen Data Center Business",
-          "url": "https://finance.yahoo.com/technology/articles/intel-eyes-cpu-bet-looks-221945583.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-30T22:19:45Z"
         }
       ]
     },
@@ -454,8 +454,8 @@
           "name": "Seagate Technology Holdings",
           "short": "Seagate",
           "weight_pct": 4.09,
-          "change_pct": 0.63,
-          "price": 606.58,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -544,8 +544,8 @@
         "name": "Seagate Technology Holdings",
         "short": "Seagate",
         "weight_pct": 4.09,
-        "change_pct": 0.63,
-        "price": 606.58,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -585,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 51055.69,
-      "change_pct": 2.24
+      "price": 51032.71,
+      "change_pct": 2.19
     },
     {
       "label": "Nasdaq100",

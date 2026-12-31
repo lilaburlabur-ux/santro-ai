@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-31T09:55:18+00:00",
-  "as_of_local": "2026-12-31 09:55:18 UTC",
+  "as_of_utc": "2026-12-31T10:00:25+00:00",
+  "as_of_local": "2026-12-31 10:00:25 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "MU"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -25,8 +27,8 @@
           "published": "2026-12-30T22:03:55Z"
         },
         {
-          "title": "What Is One of the Best Dividend Stocks to Buy With $5,000 Right Now?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/one-best-dividend-stocks-buy-092601386.html",
+          "title": "Where Will Nvidia Stock Be in 2028?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/where-nvidia-stock-2028-092601505.html",
           "publisher": "Motley Fool",
           "published": "2026-12-31T09:26:01Z"
         }
@@ -85,34 +87,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/3-great-companies-watch-list-224401127.html",
           "publisher": "Motley Fool",
           "published": "2026-12-30T22:44:01Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "price": 698.22,
-      "previous_close": 712.35,
-      "change_pct": -1.98,
-      "market_cap": 789445954040.0596,
-      "headlines": [
-        {
-          "title": "Nvidia's Business Strength, Trump Support And Mounting Probes \u2014 Wall Street's 2027 Price Targets Show A 167% Chasm",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidias-business-strength-trump-support-083115826.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-31T08:31:15Z"
-        },
-        {
-          "title": "MU, SKHY, SNDK In Focus As TrendForce Says Soaring Memory Costs Dent Gadget Sales \u2014 Flags January 2027 Demand Risks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/mu-skhy-sndk-focus-trendforce-033932992.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-31T03:39:32Z"
-        },
-        {
-          "title": "Micron Stock And Other AI Chip Names Outside China Investors Should Watch",
-          "url": "https://finance.yahoo.com/technology/ai/articles/micron-stock-other-ai-chip-031328676.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-31T03:13:28Z"
         }
       ]
     },
@@ -409,8 +383,8 @@
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": -1.98,
-          "price": 698.22,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "USD"
         },
         {
@@ -499,8 +473,8 @@
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": -1.98,
-        "price": 698.22,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "USD"
       },
       {
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 50857.19,
-      "change_pct": 1.84
+      "price": 50819.96,
+      "change_pct": 1.77
     },
     {
       "label": "Nasdaq100",

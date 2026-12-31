@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-31T08:53:08+00:00",
-  "as_of_local": "2026-12-31 08:53:08 UTC",
+  "as_of_utc": "2026-12-31T08:58:08+00:00",
+  "as_of_local": "2026-12-31 08:58:08 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "MU"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -87,6 +85,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/3-great-companies-watch-list-224401127.html",
           "publisher": "Motley Fool",
           "published": "2026-12-30T22:44:01Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "price": 698.22,
+      "previous_close": 712.35,
+      "change_pct": -1.98,
+      "market_cap": 789445954040.0596,
+      "headlines": [
+        {
+          "title": "Apple's memory costs are surging \u2014 why that's a warning for Micron and Samsung",
+          "url": "https://finance.yahoo.com/markets/article/apples-memory-costs-are-surging--why-thats-a-warning-for-micron-and-samsung-174907768.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-30T17:49:07Z"
+        },
+        {
+          "title": "Nvidia's Business Strength, Trump Support And Mounting Probes \u2014 Wall Street's 2027 Price Targets Show A 167% Chasm",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidias-business-strength-trump-support-083115826.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-31T08:31:15Z"
+        },
+        {
+          "title": "MU, SKHY, SNDK In Focus As TrendForce Says Soaring Memory Costs Dent Gadget Sales \u2014 Flags January 2027 Demand Risks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/mu-skhy-sndk-focus-trendforce-033932992.html",
+          "publisher": "Stocktwits",
+          "published": "2026-12-31T03:39:32Z"
         }
       ]
     },
@@ -383,8 +409,8 @@
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": -1.98,
+          "price": 698.22,
           "currency": "USD"
         },
         {
@@ -473,8 +499,8 @@
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": -1.98,
+        "price": 698.22,
         "currency": "USD"
       },
       {
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 51001.27,
-      "change_pct": 2.13
+      "price": 50955.0,
+      "change_pct": 2.04
     },
     {
       "label": "Nasdaq100",

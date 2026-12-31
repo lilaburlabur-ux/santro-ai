@@ -1,9 +1,9 @@
 {
-  "as_of_utc": "2026-12-31T00:42:06+00:00",
-  "as_of_local": "2026-12-31 00:42:06 UTC",
+  "as_of_utc": "2026-12-31T00:47:11+00:00",
+  "as_of_local": "2026-12-31 00:47:11 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [
-    "AVGO"
+    "CEVA"
   ],
   "stocks": [
     {
@@ -31,6 +31,34 @@
           "url": "https://finance.yahoo.com/video/in-a-record-year-for-inflows-who-were-2026s-biggest-etf-winners-142053913.html",
           "publisher": "Yahoo Finance Video",
           "published": "2026-12-30T14:20:53Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "price": 393.69,
+      "previous_close": 397.98,
+      "change_pct": -1.08,
+      "market_cap": 1883403642407.6997,
+      "headlines": [
+        {
+          "title": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead",
+          "url": "https://finance.yahoo.com/video/hydra-host-co-founder-thinks-220500391.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-30T22:05:00Z"
+        },
+        {
+          "title": "OpenAI's chip bet could change its IPO story",
+          "url": "https://finance.yahoo.com/video/openais-chip-bet-could-change-its-ipo-story-220355143.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-30T22:03:55Z"
+        },
+        {
+          "title": "Broadcom reportedly lending Oracle $15.7B to buy OpenAI chips",
+          "url": "https://finance.yahoo.com/video/broadcom-reportedly-lending-oracle-157b-to-buy-openai-chips-141846467.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2026-12-30T14:18:46Z"
         }
       ]
     },
@@ -341,34 +369,6 @@
           "published": "2026-12-09T13:13:14Z"
         }
       ]
-    },
-    {
-      "symbol": "CEVA",
-      "name": "CEVA",
-      "price": 24.08,
-      "previous_close": 24.39,
-      "change_pct": -1.27,
-      "market_cap": 686936755.7435417,
-      "headlines": [
-        {
-          "title": "Custom AI Chip Stocks To Watch As Oracle Backs OpenAI Hardware Buildout",
-          "url": "https://finance.yahoo.com/technology/ai/articles/custom-ai-chip-stocks-watch-110906118.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-30T11:09:06Z"
-        },
-        {
-          "title": "Cadence (CDNS) Stock Down 14%: Overreaction After Chip Bill?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cadence-cdns-stock-down-14-131236998.html",
-          "publisher": "Trefis",
-          "published": "2026-12-23T13:12:36Z"
-        },
-        {
-          "title": "CEVA: 3 Key Takeaways for Long-Term Investors",
-          "url": "https://finance.yahoo.com/technology/ai/articles/ceva-3-key-takeaways-long-223124392.html",
-          "publisher": "Motley Fool",
-          "published": "2026-11-29T22:31:24Z"
-        }
-      ]
     }
   ],
   "etfs": [
@@ -559,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 50837.27,
-      "change_pct": 5.84
+      "price": 50783.27,
+      "change_pct": 5.73
     },
     {
       "label": "Nasdaq100",

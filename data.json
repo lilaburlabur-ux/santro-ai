@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-31T00:37:03+00:00",
-  "as_of_local": "2026-12-31 00:37:03 UTC",
+  "as_of_utc": "2026-12-31T00:42:06+00:00",
+  "as_of_local": "2026-12-31 00:42:06 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AVGO"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -29,34 +31,6 @@
           "url": "https://finance.yahoo.com/video/in-a-record-year-for-inflows-who-were-2026s-biggest-etf-winners-142053913.html",
           "publisher": "Yahoo Finance Video",
           "published": "2026-12-30T14:20:53Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AVGO",
-      "name": "Broadcom",
-      "price": 393.69,
-      "previous_close": 397.98,
-      "change_pct": -1.08,
-      "market_cap": 1883403642407.6997,
-      "headlines": [
-        {
-          "title": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead",
-          "url": "https://finance.yahoo.com/video/hydra-host-co-founder-thinks-220500391.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-30T22:05:00Z"
-        },
-        {
-          "title": "OpenAI's chip bet could change its IPO story",
-          "url": "https://finance.yahoo.com/video/openais-chip-bet-could-change-its-ipo-story-220355143.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-30T22:03:55Z"
-        },
-        {
-          "title": "Broadcom reportedly lending Oracle $15.7B to buy OpenAI chips",
-          "url": "https://finance.yahoo.com/video/broadcom-reportedly-lending-oracle-157b-to-buy-openai-chips-141846467.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-30T14:18:46Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 50896.53,
-      "change_pct": 5.96
+      "price": 50837.27,
+      "change_pct": 5.84
     },
     {
       "label": "Nasdaq100",

@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-31T05:46:10+00:00",
-  "as_of_local": "2026-12-31 05:46:10 UTC",
+  "as_of_utc": "2026-12-31T06:01:26+00:00",
+  "as_of_local": "2026-12-31 06:01:26 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "INTC"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -141,34 +143,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/why-ai-hardware-wins-loses-020300830.html",
           "publisher": "TheStreet",
           "published": "2026-12-31T02:03:00Z"
-        }
-      ]
-    },
-    {
-      "symbol": "INTC",
-      "name": "Intel",
-      "price": 56.57,
-      "previous_close": 57.5,
-      "change_pct": -1.62,
-      "market_cap": 300669548377.9907,
-      "headlines": [
-        {
-          "title": "AMD Could Steal The Spotlight From Nvidia And Intel In 2027, Says SemiAnalysis \u2014 Sees AI\u2019s \u2018Most Underappreciated\u2019 Trade Taking Off",
-          "url": "https://finance.yahoo.com/technology/ai/articles/amd-could-steal-spotlight-nvidia-044331662.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-31T04:43:31Z"
-        },
-        {
-          "title": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation \u2014  ANT, UBER, INTC, NVDA, SPCX In Focus",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-drop-third-235120943.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-30T23:51:20Z"
-        },
-        {
-          "title": "Intel Eyes New CPU Bet as It Looks to Strengthen Data Center Business",
-          "url": "https://finance.yahoo.com/technology/articles/intel-eyes-cpu-bet-looks-221945583.html",
-          "publisher": "GuruFocus.com",
-          "published": "2026-12-30T22:19:45Z"
         }
       ]
     },
@@ -436,8 +410,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 4.09,
+          "price": 9081.0,
           "currency": "JPY"
         },
         {
@@ -472,8 +446,8 @@
           "name": "Nanya Technology",
           "short": "Nanya",
           "weight_pct": 3.13,
-          "change_pct": -2.82,
-          "price": 275.5,
+          "change_pct": -3.88,
+          "price": 272.5,
           "currency": "TWD"
         },
         {
@@ -481,8 +455,8 @@
           "name": "Winbond Electronics",
           "short": "Winbond",
           "weight_pct": 1.82,
-          "change_pct": -2.56,
-          "price": 98.9,
+          "change_pct": -3.45,
+          "price": 98.0,
           "currency": "TWD"
         }
       ]
@@ -526,8 +500,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 4.09,
+        "price": 9081.0,
         "currency": "JPY"
       },
       {
@@ -562,8 +536,8 @@
         "name": "Nanya Technology",
         "short": "Nanya",
         "weight_pct": 3.13,
-        "change_pct": -2.82,
-        "price": 275.5,
+        "change_pct": -3.88,
+        "price": 272.5,
         "currency": "TWD"
       },
       {
@@ -571,8 +545,8 @@
         "name": "Winbond Electronics",
         "short": "Winbond",
         "weight_pct": 1.82,
-        "change_pct": -2.56,
-        "price": 98.9,
+        "change_pct": -3.45,
+        "price": 98.0,
         "currency": "TWD"
       }
     ]
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 51158.88,
-      "change_pct": 6.51
+      "price": 51340.21,
+      "change_pct": 6.89
     },
     {
       "label": "Nasdaq100",

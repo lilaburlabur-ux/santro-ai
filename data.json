@@ -1,37 +1,11 @@
 {
-  "as_of_utc": "2026-12-31T22:33:28+00:00",
-  "as_of_local": "2026-12-31 22:33:28 UTC",
+  "as_of_utc": "2026-12-31T22:38:34+00:00",
+  "as_of_local": "2026-12-31 22:38:34 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "NVDA"
+  ],
   "stocks": [
-    {
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "price": 134.85,
-      "previous_close": 136.67,
-      "change_pct": -1.33,
-      "market_cap": 3236400146484.375,
-      "headlines": [
-        {
-          "title": "Growth stocks got punched in the mouth in 2026. Don't count them out.",
-          "url": "https://finance.yahoo.com/markets/article/growth-stocks-got-punched-in-the-mouth-in-2026-dont-count-them-out-131902149.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-31T13:19:02Z"
-        },
-        {
-          "title": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day",
-          "url": "https://finance.yahoo.com/markets/article/nvidia-lost-the-stock-market-crown-history-says-that-usually-ends-in-a-rebound-chart-of-the-day-110000278.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-31T11:00:00Z"
-        },
-        {
-          "title": "GOP aide: House Democrats' AI agenda will be 'very aggressive'",
-          "url": "https://finance.yahoo.com/video/gop-aide-house-democrats-ai-agenda-will-be-very-aggressive-220258519.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-31T22:02:58Z"
-        }
-      ]
-    },
     {
       "symbol": "AVGO",
       "name": "Broadcom",
@@ -436,8 +410,8 @@
           "name": "Kioxia Holdings",
           "short": "Kioxia",
           "weight_pct": 7.7,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": 4.09,
+          "price": 9081.0,
           "currency": "JPY"
         },
         {
@@ -526,8 +500,8 @@
         "name": "Kioxia Holdings",
         "short": "Kioxia",
         "weight_pct": 7.7,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": 4.09,
+        "price": 9081.0,
         "currency": "JPY"
       },
       {
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 49524.34,
-      "change_pct": -0.83
+      "price": 49509.53,
+      "change_pct": -0.86
     },
     {
       "label": "Nasdaq100",

@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-31T10:56:48+00:00",
-  "as_of_local": "2026-12-31 10:56:48 UTC",
+  "as_of_utc": "2026-12-31T11:01:31+00:00",
+  "as_of_local": "2026-12-31 11:01:31 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -13,6 +13,12 @@
       "market_cap": 3280079956054.6875,
       "headlines": [
         {
+          "title": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-lost-the-stock-market-crown-history-says-that-usually-ends-in-a-rebound-chart-of-the-day-110000278.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-31T11:00:00Z"
+        },
+        {
           "title": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead",
           "url": "https://finance.yahoo.com/video/hydra-host-co-founder-thinks-220500391.html",
           "publisher": "Yahoo Finance Video",
@@ -23,12 +29,6 @@
           "url": "https://finance.yahoo.com/video/openais-chip-bet-could-change-its-ipo-story-220355143.html",
           "publisher": "Yahoo Finance Video",
           "published": "2026-12-30T22:03:55Z"
-        },
-        {
-          "title": "I Asked AI to Pick 7 Stocks for 2027. Surprisingly, the Results Weren\u2019t Half Bad",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/asked-ai-pick-7-stocks-103102332.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-31T10:31:02Z"
         }
       ]
     },
@@ -579,9 +579,14 @@
   },
   "tape": [
     {
+      "label": "SPX",
+      "price": 7331.44,
+      "change_pct": -0.84
+    },
+    {
       "label": "BTC",
-      "price": 50838.77,
-      "change_pct": 1.8
+      "price": 50813.52,
+      "change_pct": 1.75
     },
     {
       "label": "Nasdaq100",

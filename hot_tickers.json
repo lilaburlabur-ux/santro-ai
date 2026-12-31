@@ -1,27 +1,10 @@
 {
  "meta": {
   "section": "hot_tickers",
-  "as_of": "2026-12-31T23:19:37+00:00",
+  "as_of": "2026-12-31T23:35:10+00:00",
   "refresh_cycle": "15m quantitative; editorial enrichment each 4h takeaways cycle",
   "heat_criteria": "Any 2 of: |day move| > 5%; volume > 3x 30d avg; news catalyst within 4h. Rank by heat_score. Losers qualify \u2014 hot means attention, not direction. Never padded.",
   "disclaimer": "For informational purposes only. Not investment advice."
  },
- "hot_tickers": [
-  {
-   "rank": 1,
-   "ticker": "YOU",
-   "company": "Clear Secure, Inc.",
-   "move_pct": -6.3,
-   "price": 54.57,
-   "volume": 3411046,
-   "volume_vs_avg": "~2x",
-   "heat_score": 46,
-   "direction": "down",
-   "why": "Why Clear Secure (YOU) Dipped More Than Broader Market Today",
-   "catalyst_type": "momentum_narrative",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/why-clear-secure-dipped-more-215005087.html",
-   "published": "2026-12-31T21:50:05+00:00",
-   "sector": "Cybersecurity"
-  }
- ]
+ "hot_tickers": []
 }

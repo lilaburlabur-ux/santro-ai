@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-31T11:52:56+00:00",
-  "as_of_local": "2026-12-31 11:52:56 UTC",
+  "as_of_utc": "2026-12-31T11:57:45+00:00",
+  "as_of_local": "2026-12-31 11:57:45 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -69,6 +69,12 @@
       "market_cap": 1770558176016.2952,
       "headlines": [
         {
+          "title": "China\u2019s Yttrium Could \u201cGrind Much of the Semiconductor Supply Chain Down to a Halt.\u201d Lam Research and TSMC Are Exposed",
+          "url": "https://finance.yahoo.com/technology/articles/china-yttrium-could-grind-much-080337331.html",
+          "publisher": "TIKR",
+          "published": "2026-12-31T08:03:37Z"
+        },
+        {
           "title": "The Zacks Analyst Blog Highlights Sanmina, Taiwan, Adobe and Applied Materials",
           "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-sanmina-064500557.html",
           "publisher": "Zacks",
@@ -79,12 +85,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/googles-quiet-ai-chip-surge-231016023.html",
           "publisher": "GuruFocus.com",
           "published": "2026-12-30T23:10:16Z"
-        },
-        {
-          "title": "3 Great Companies on My Watch List for 2027, and the Stock Price I'd Want for Each",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/3-great-companies-watch-list-224401127.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-30T22:44:01Z"
         }
       ]
     },
@@ -237,6 +237,12 @@
       "market_cap": 142051661726.50543,
       "headlines": [
         {
+          "title": "Marvell Is Down 52% From Its June High. What Will It Take to Get Back to $320?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-down-52-june-high-110311404.html",
+          "publisher": "TIKR",
+          "published": "2026-12-31T11:03:11Z"
+        },
+        {
           "title": "A \u201cShortage of DSP Chips\u201d Is Credo\u2019s Opening Against Marvell\u2019s Estimated 60% to 70% Share",
           "url": "https://finance.yahoo.com/markets/stocks/articles/shortage-dsp-chips-credo-opening-213638552.html",
           "publisher": "TIKR",
@@ -247,12 +253,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-ai-chip-dominance-faces-201532121.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-30T20:15:32Z"
-        },
-        {
-          "title": "Michael Burry Swapped His NVIDIA Calls for Broadcom Last Week. Broadcom Has Climbed 26% in a Month, While NVIDIA Is Falling 3% Today",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-swapped-nvidia-calls-195632474.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-30T19:56:32Z"
         }
       ]
     },
@@ -445,8 +445,8 @@
           "name": "Sandisk",
           "short": "Sandisk",
           "weight_pct": 5.05,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": -1.12,
+          "price": 85.55,
           "currency": "USD"
         },
         {
@@ -535,8 +535,8 @@
         "name": "Sandisk",
         "short": "Sandisk",
         "weight_pct": 5.05,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": -1.12,
+        "price": 85.55,
         "currency": "USD"
       },
       {
@@ -585,13 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 51010.78,
-      "change_pct": 2.15
-    },
-    {
-      "label": "Nasdaq100",
-      "price": 27555.18,
-      "change_pct": -0.72
+      "price": 50997.06,
+      "change_pct": 2.12
     }
   ]
 }

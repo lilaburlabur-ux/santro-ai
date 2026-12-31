@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2026-12-31T21:27:09+00:00",
-  "as_of_local": "2026-12-31 21:27:09 UTC",
+  "as_of_utc": "2026-12-31T21:32:10+00:00",
+  "as_of_local": "2026-12-31 21:32:10 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "INTC"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -71,6 +69,12 @@
       "market_cap": 1758681108542.0286,
       "headlines": [
         {
+          "title": "Broadcom (AVGO) Customers Face Up To Two Year Waits For AI Chips",
+          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-customers-face-two-210756010.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-31T21:07:56Z"
+        },
+        {
           "title": "Montaka Exited Taiwan Semiconductor Manufacturing Company Limited (TSM) Following Strong Gain",
           "url": "https://finance.yahoo.com/markets/stocks/articles/montaka-exited-taiwan-semiconductor-manufacturing-162231937.html",
           "publisher": "Insider Monkey",
@@ -81,12 +85,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-marvell-t-keep-demand-154506116.html",
           "publisher": "Benzinga Prediction Markets",
           "published": "2026-12-31T15:45:06Z"
-        },
-        {
-          "title": "Lam Research Is Up 3% in 2026 and ASML 41%: Which Is the Better Buy?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/lam-research-3-2026-asml-140952499.html",
-          "publisher": "TIKR",
-          "published": "2026-12-31T14:09:52Z"
         }
       ]
     },
@@ -143,6 +141,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-15-billion-asml-165853857.html",
           "publisher": "TIKR",
           "published": "2026-12-31T16:58:53Z"
+        }
+      ]
+    },
+    {
+      "symbol": "INTC",
+      "name": "Intel",
+      "price": 55.52,
+      "previous_close": 56.57,
+      "change_pct": -1.86,
+      "market_cap": 295088802433.0139,
+      "headlines": [
+        {
+          "title": "Why Credo Technology Group Holding (CRDO) Is Getting Attention Today",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-credo-technology-group-holding-210835166.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-31T21:08:35Z"
+        },
+        {
+          "title": "AMD vs. Intel: Here\u2019s the 1 I\u2019d Buy Heading Into 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/amd-vs-intel-1-d-204402089.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-31T20:44:02Z"
+        },
+        {
+          "title": "Top Analyst Reports for Chevron, Palo Alto Networks & Intel",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-chevron-palo-191500271.html",
+          "publisher": "Zacks",
+          "published": "2026-12-31T19:15:00Z"
         }
       ]
     },
@@ -211,6 +237,12 @@
       "market_cap": 139875370803.49457,
       "headlines": [
         {
+          "title": "Broadcom (AVGO) Customers Face Up To Two Year Waits For AI Chips",
+          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-customers-face-two-210756010.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-31T21:07:56Z"
+        },
+        {
           "title": "This Technology Stock Could Be Approaching a Major Turning Point",
           "url": "https://finance.yahoo.com/markets/stocks/articles/technology-stock-could-approaching-major-183302536.html",
           "publisher": "24/7 Wall St.",
@@ -221,12 +253,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-tiny-ai-infrastructure-stock-173347174.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-31T17:33:47Z"
-        },
-        {
-          "title": "Broadcom, Marvell Can\u2019t Keep Up With Demand for Key AI Chips, Leaving Some Buyers Waiting Up to 2 Years",
-          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-marvell-t-keep-demand-154506116.html",
-          "publisher": "Benzinga Prediction Markets",
-          "published": "2026-12-31T15:45:06Z"
         }
       ]
     },
@@ -375,8 +401,8 @@
     {
       "symbol": "DRAM",
       "name": "Roundhill Memory ETF",
-      "price": 37.32,
-      "change_pct": -0.98,
+      "price": null,
+      "change_pct": 0.0,
       "holdings": [
         {
           "symbol": "MU",
@@ -465,8 +491,8 @@
   "etf": {
     "symbol": "DRAM",
     "name": "Roundhill Memory ETF",
-    "price": 37.32,
-    "change_pct": -0.98,
+    "price": null,
+    "change_pct": 0.0,
     "holdings": [
       {
         "symbol": "MU",
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 49380.41,
-      "change_pct": -1.12
+      "price": 49372.26,
+      "change_pct": -1.13
     },
     {
       "label": "Nasdaq100",

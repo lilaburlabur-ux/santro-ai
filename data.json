@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-31T13:18:45+00:00",
-  "as_of_local": "2026-12-31 13:18:45 UTC",
+  "as_of_utc": "2026-12-31T13:23:47+00:00",
+  "as_of_local": "2026-12-31 13:23:47 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "CEVA"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -12,6 +14,12 @@
       "change_pct": -2.46,
       "market_cap": 3280079956054.6875,
       "headlines": [
+        {
+          "title": "Growth stocks got punched in the mouth in 2026. Don't count them out.",
+          "url": "https://finance.yahoo.com/markets/article/growth-stocks-got-punched-in-the-mouth-in-2026-dont-count-them-out-131902149.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-31T13:19:02Z"
+        },
         {
           "title": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day",
           "url": "https://finance.yahoo.com/markets/article/nvidia-lost-the-stock-market-crown-history-says-that-usually-ends-in-a-rebound-chart-of-the-day-110000278.html",
@@ -23,12 +31,6 @@
           "url": "https://finance.yahoo.com/video/hydra-host-co-founder-thinks-220500391.html",
           "publisher": "Yahoo Finance Video",
           "published": "2026-12-30T22:05:00Z"
-        },
-        {
-          "title": "OpenAI's chip bet could change its IPO story",
-          "url": "https://finance.yahoo.com/video/openais-chip-bet-could-change-its-ipo-story-220355143.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-30T22:03:55Z"
         }
       ]
     },
@@ -249,10 +251,10 @@
           "published": "2026-12-31T11:03:11Z"
         },
         {
-          "title": "A \u201cShortage of DSP Chips\u201d Is Credo\u2019s Opening Against Marvell\u2019s Estimated 60% to 70% Share",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/shortage-dsp-chips-credo-opening-213638552.html",
-          "publisher": "TIKR",
-          "published": "2026-12-30T21:36:38Z"
+          "title": "US markets point to more losses with the S&P 500 on track for its longest losing streak since 2011",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/tokyo-other-asian-markets-closed-021045077.html",
+          "publisher": "Associated Press",
+          "published": "2026-12-31T02:10:45Z"
         }
       ]
     },
@@ -365,34 +367,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/semiconductor-could-positioned-bigger-recovery-140431642.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-22T14:04:31Z"
-        }
-      ]
-    },
-    {
-      "symbol": "CEVA",
-      "name": "CEVA",
-      "price": 24.08,
-      "previous_close": 24.39,
-      "change_pct": -1.27,
-      "market_cap": 686936755.7435417,
-      "headlines": [
-        {
-          "title": "Custom AI Chip Stocks To Watch As Oracle Backs OpenAI Hardware Buildout",
-          "url": "https://finance.yahoo.com/technology/ai/articles/custom-ai-chip-stocks-watch-110906118.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-30T11:09:06Z"
-        },
-        {
-          "title": "Cadence (CDNS) Stock Down 14%: Overreaction After Chip Bill?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cadence-cdns-stock-down-14-131236998.html",
-          "publisher": "Trefis",
-          "published": "2026-12-23T13:12:36Z"
-        },
-        {
-          "title": "CEVA: 3 Key Takeaways for Long-Term Investors",
-          "url": "https://finance.yahoo.com/technology/ai/articles/ceva-3-key-takeaways-long-223124392.html",
-          "publisher": "Motley Fool",
-          "published": "2026-11-29T22:31:24Z"
         }
       ]
     }
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 50900.82,
-      "change_pct": 1.93
+      "price": 50861.65,
+      "change_pct": 1.85
     },
     {
       "label": "Nasdaq100",

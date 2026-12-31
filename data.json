@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-31T09:15:00+00:00",
-  "as_of_local": "2026-12-31 09:15:00 UTC",
+  "as_of_utc": "2026-12-31T09:20:09+00:00",
+  "as_of_local": "2026-12-31 09:20:09 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "MRVL"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -225,34 +227,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/arm-56-2026-slipped-week-160304436.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-30T16:03:04Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MRVL",
-      "name": "Marvell Technology",
-      "price": 157.96,
-      "previous_close": 159.62,
-      "change_pct": -1.04,
-      "market_cap": 142051661726.50543,
-      "headlines": [
-        {
-          "title": "A \u201cShortage of DSP Chips\u201d Is Credo\u2019s Opening Against Marvell\u2019s Estimated 60% to 70% Share",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/shortage-dsp-chips-credo-opening-213638552.html",
-          "publisher": "TIKR",
-          "published": "2026-12-30T21:36:38Z"
-        },
-        {
-          "title": "Nvidia\u2019s AI Chip Dominance Faces a 2027 Inference Test",
-          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-ai-chip-dominance-faces-201532121.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-30T20:15:32Z"
-        },
-        {
-          "title": "Michael Burry Swapped His NVIDIA Calls for Broadcom Last Week. Broadcom Has Climbed 26% in a Month, While NVIDIA Is Falling 3% Today",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-swapped-nvidia-calls-195632474.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-30T19:56:32Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 51031.48,
-      "change_pct": 2.19
+      "price": 50830.16,
+      "change_pct": 1.79
     },
     {
       "label": "Nasdaq100",

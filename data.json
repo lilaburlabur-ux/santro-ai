@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2026-12-31T12:48:26+00:00",
-  "as_of_local": "2026-12-31 12:48:26 UTC",
+  "as_of_utc": "2026-12-31T12:53:25+00:00",
+  "as_of_local": "2026-12-31 12:53:25 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "QCOM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -201,34 +203,6 @@
       ]
     },
     {
-      "symbol": "QCOM",
-      "name": "Qualcomm",
-      "price": 160.38,
-      "previous_close": 163.08,
-      "change_pct": -1.66,
-      "market_cap": 171606605224.60938,
-      "headlines": [
-        {
-          "title": "Is AMD Worth 12 Times Hewlett Packard Enterprise?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/amd-worth-12-times-hewlett-121526280.html",
-          "publisher": "Trefis",
-          "published": "2026-12-31T12:15:26Z"
-        },
-        {
-          "title": "Qualcomm Fell 13% in 3 Months: Two Wall Street Analysts Expect Roughly 80% Gains From Here",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-fell-13-3-months-120744488.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-31T12:07:44Z"
-        },
-        {
-          "title": "Should You Buy Qualcomm Stock For Its Cash Yield?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/buy-qualcomm-stock-cash-yield-120015269.html",
-          "publisher": "Trefis",
-          "published": "2026-12-31T12:00:15Z"
-        }
-      ]
-    },
-    {
       "symbol": "MRVL",
       "name": "Marvell Technology",
       "price": 157.96,
@@ -321,6 +295,12 @@
       "market_cap": 6538711950.580032,
       "headlines": [
         {
+          "title": "Kratos Is Down 59% in 2026 While GE Aerospace Is Up 15%: Which Is the Better Buy?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/kratos-down-59-2026-while-014023945.html",
+          "publisher": "TIKR",
+          "published": "2026-12-31T01:40:23Z"
+        },
+        {
           "title": "Ondas Is Down 67% From Its January High. What Will It Take to Get Back to $15?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/ondas-down-67-january-high-135459218.html",
           "publisher": "TIKR",
@@ -331,12 +311,6 @@
           "url": "https://finance.yahoo.com/technology/articles/ondas-land-systems-division-next-135400741.html",
           "publisher": "Zacks",
           "published": "2026-12-30T13:54:00Z"
-        },
-        {
-          "title": "\u201cJust a Timing Piece\u201d: Axon Is Down 35% From Its High. What Will It Take to Get Back to $660?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/just-timing-piece-axon-down-165137501.html",
-          "publisher": "TIKR",
-          "published": "2026-12-29T16:51:37Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 50985.56,
-      "change_pct": 2.1
+      "price": 50906.74,
+      "change_pct": 1.94
     },
     {
       "label": "Nasdaq100",

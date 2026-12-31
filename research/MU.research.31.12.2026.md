@@ -122,7 +122,7 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 | 52W low | $285.15 | Inst. ownership | 79.93% |
 | P/E (ttm) | 6.30 | Insider ownership | 0.27% |
 | Forward P/E | 3.36 | Short float | 2.32% |
-| PEG (trailing) | — | Avg volume | 33,737,840 |
+| PEG (trailing) | — | Avg volume | 33,740,514 |
 | P/S | 4.31 | Employees | 61,000 |
 | P/B | 4.30 | Analyst rec (1=buy..5=sell) | 1.4 |
 

@@ -123,7 +123,7 @@ Advanced Micro Devices, Inc. operates as a semiconductor company internationally
 | 52W low | $190.95 | Inst. ownership | 75.32% |
 | P/E (ttm) | 101.08 | Insider ownership | 0.44% |
 | Forward P/E | 26.82 | Short float | 2.51% |
-| PEG (trailing) | — | Avg volume | 29,928,075 |
+| PEG (trailing) | — | Avg volume | 29,928,520 |
 | P/S | 17.23 | Employees | 31,000 |
 | P/B | 11.34 | Analyst rec (1=buy..5=sell) | 1.4 |
 

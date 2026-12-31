@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-31T21:17:03+00:00",
-  "as_of_local": "2026-12-31 21:17:03 UTC",
+  "as_of_utc": "2026-12-31T21:22:32+00:00",
+  "as_of_local": "2026-12-31 21:22:32 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -25,10 +25,10 @@
           "published": "2026-12-31T11:00:00Z"
         },
         {
-          "title": "Prediction: A $10,000 Investment in Nvidia on the First Trading Day of 2027 Will Be Worth This Much by Year's End",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-10-000-investment-nvidia-204402038.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-31T20:44:02Z"
+          "title": "Opinion: \u201cThe Next Bailout\u201d Will Be for Altman, Huang and Nadella, per Scott Galloway. Nvidia and Microsoft Holders Should Worry",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-next-bailout-altman-huang-210714559.html",
+          "publisher": "TIKR",
+          "published": "2026-12-31T21:07:14Z"
         }
       ]
     },
@@ -579,9 +579,14 @@
   },
   "tape": [
     {
+      "label": "SPX",
+      "price": 7265.61,
+      "change_pct": -0.9
+    },
+    {
       "label": "BTC",
-      "price": 49192.05,
-      "change_pct": -1.49
+      "price": 49348.92,
+      "change_pct": -1.18
     },
     {
       "label": "Nasdaq100",

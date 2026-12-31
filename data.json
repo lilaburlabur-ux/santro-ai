@@ -1,37 +1,11 @@
 {
-  "as_of_utc": "2026-12-31T08:58:08+00:00",
-  "as_of_local": "2026-12-31 08:58:08 UTC",
+  "as_of_utc": "2026-12-31T09:03:16+00:00",
+  "as_of_local": "2026-12-31 09:03:16 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "NVDA"
+  ],
   "stocks": [
-    {
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "price": 136.67,
-      "previous_close": 140.11,
-      "change_pct": -2.46,
-      "market_cap": 3280079956054.6875,
-      "headlines": [
-        {
-          "title": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead",
-          "url": "https://finance.yahoo.com/video/hydra-host-co-founder-thinks-220500391.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-30T22:05:00Z"
-        },
-        {
-          "title": "OpenAI's chip bet could change its IPO story",
-          "url": "https://finance.yahoo.com/video/openais-chip-bet-could-change-its-ipo-story-220355143.html",
-          "publisher": "Yahoo Finance Video",
-          "published": "2026-12-30T22:03:55Z"
-        },
-        {
-          "title": "Nvidia's Business Strength, Trump Support And Mounting Probes \u2014 Wall Street's 2027 Price Targets Show A 167% Chasm",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidias-business-strength-trump-support-083115826.html",
-          "publisher": "Stocktwits",
-          "published": "2026-12-31T08:31:15Z"
-        }
-      ]
-    },
     {
       "symbol": "AVGO",
       "name": "Broadcom",
@@ -585,7 +559,7 @@
     },
     {
       "label": "BTC",
-      "price": 50955.0,
+      "price": 50955.43,
       "change_pct": 2.04
     },
     {

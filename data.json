@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2027-01-01T12:09:52+00:00",
-  "as_of_local": "2027-01-01 12:09:52 UTC",
+  "as_of_utc": "2027-01-01T12:14:56+00:00",
+  "as_of_local": "2027-01-01 12:14:56 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "QCOM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -12,6 +14,12 @@
       "change_pct": -1.33,
       "market_cap": 3236400146484.375,
       "headlines": [
+        {
+          "title": "8 bold AI predictions for 2027",
+          "url": "https://finance.yahoo.com/video/8-bold-ai-predictions-2027-120000017.html",
+          "publisher": "Yahoo Finance Video",
+          "published": "2027-01-01T12:00:00Z"
+        },
         {
           "title": "Latest News In AI Chips - Geopolitical Factors Impact AI Chip Stocks",
           "url": "https://finance.yahoo.com/technology/ai/articles/latest-news-ai-chips-geopolitical-113718696.html",
@@ -23,12 +31,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/investing-357-per-month-1-113501658.html",
           "publisher": "Motley Fool",
           "published": "2027-01-01T11:35:01Z"
-        },
-        {
-          "title": "These 10 Stocks Were 2026\u2019s Biggest Home Runs. History Says Their 2027 Could Be Scary",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/10-stocks-were-2026-biggest-113302754.html",
-          "publisher": "Motley Fool",
-          "published": "2027-01-01T11:33:02Z"
         }
       ]
     },
@@ -197,34 +199,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/arm-vs-western-digital-steady-185521827.html",
           "publisher": "Motley Fool",
           "published": "2026-12-29T18:55:21Z"
-        }
-      ]
-    },
-    {
-      "symbol": "QCOM",
-      "name": "Qualcomm",
-      "price": 158.28,
-      "previous_close": 160.38,
-      "change_pct": -1.31,
-      "market_cap": 169359598693.84766,
-      "headlines": [
-        {
-          "title": "Apple Will Reportedly Pay Samsung About 30% More for Phone DRAM. So Much for Cheap Chinese Memory Rescuing Apple",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/apple-reportedly-pay-samsung-30-170721040.html",
-          "publisher": "TIKR",
-          "published": "2026-12-31T17:07:21Z"
-        },
-        {
-          "title": "The Stock Nobody Expected Just Delivered Wall Street's Biggest 2026 Rally",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-nobody-expected-just-delivered-161027455.html",
-          "publisher": "BeInCrypto",
-          "published": "2026-12-31T16:10:27Z"
-        },
-        {
-          "title": "Inflation-Protected Treasuries Now Yield More Than IBM and Qualcomm Before Inflation Is Even Factored In",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/inflation-protected-treasuries-now-yield-154735679.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-31T15:47:35Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 49448.18,
-      "change_pct": 0.25
+      "price": 49418.84,
+      "change_pct": 0.19
     },
     {
       "label": "Nasdaq100",

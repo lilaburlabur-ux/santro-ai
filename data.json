@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2027-01-01T14:00:20+00:00",
-  "as_of_local": "2027-01-01 14:00:20 UTC",
+  "as_of_utc": "2027-01-01T14:05:24+00:00",
+  "as_of_local": "2027-01-01 14:05:24 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "MU"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -115,6 +113,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/amd-2027-bull-case-starts-124912180.html",
           "publisher": "24/7 Wall St.",
           "published": "2027-01-01T12:49:12Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "price": 680.03,
+      "previous_close": 698.22,
+      "change_pct": -2.61,
+      "market_cap": 768879404456.9404,
+      "headlines": [
+        {
+          "title": "$100,000 In Micron Became $811,000. Hold A Third Year?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/100-000-micron-became-811-133145338.html",
+          "publisher": "Trefis",
+          "published": "2027-01-01T13:31:45Z"
+        },
+        {
+          "title": "AMD Is Now Bigger Than Micron, Which Earns 17 Times as Much",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/amd-now-bigger-micron-earns-132821432.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2027-01-01T13:28:21Z"
+        },
+        {
+          "title": "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-tesla-anthropic-and-crypto-taught-me-5-investing-lessons-for-the-new-year-130000861.html",
+          "publisher": "Yahoo Finance",
+          "published": "2027-01-01T13:00:00Z"
         }
       ]
     },
@@ -383,8 +409,8 @@
           "name": "Micron Technology Inc",
           "short": "Micron",
           "weight_pct": 27.63,
-          "change_pct": 0.0,
-          "price": null,
+          "change_pct": -2.61,
+          "price": 680.03,
           "currency": "USD"
         },
         {
@@ -473,8 +499,8 @@
         "name": "Micron Technology Inc",
         "short": "Micron",
         "weight_pct": 27.63,
-        "change_pct": 0.0,
-        "price": null,
+        "change_pct": -2.61,
+        "price": 680.03,
         "currency": "USD"
       },
       {
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 49475.63,
-      "change_pct": 0.31
+      "price": 49442.22,
+      "change_pct": 0.24
     },
     {
       "label": "Nasdaq100",

@@ -18,7 +18,7 @@ Signed file: `ARM.research.01.01.2027`
 | Technical momentum | Low | Below SMA200 (-28.84%) with negative half-year (-45.58%). |
 | Fresh setup quality | Poor / broken | -60.96% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 17.13%, revenue growth 27.10%. |
-| Value attractiveness | Low (expensive) | Forward P/E 55.47, EV/Sales 33.02. |
+| Value attractiveness | Low (expensive) | Forward P/E 55.44, EV/Sales 33.02. |
 | Risk level | High | Beta 3.98, ATR 6.5% of price, short float 15.39%. |
 
 **Bottom line:** Low technical momentum, strong fundamentals, value: low (expensive), risk: high.
@@ -68,7 +68,7 @@ Arm Holdings plc researches, develops, licenses, and markets central processing 
 | Revenue (ttm) | $5.46B | Revenue growth 27.10% y/y |
 | Profitability | Gross 97.44%, operating 17.02%, net 17.13% | ROA 5.50%, ROE 11.35% |
 | Balance sheet | Cash $3.62B, debt $500.00M | Current ratio 6.35, debt/equity 5.50 |
-| Valuation | P/E 197.20, forward P/E 55.47, P/S 33.60, P/B 20.20 | EV/Sales 33.02, EV/EBITDA 160.01 |
+| Valuation | P/E 197.20, forward P/E 55.44, P/S 33.60, P/B 20.20 | EV/Sales 33.02, EV/EBITDA 160.01 |
 | Growth expectations | Earnings growth -45.50%, EPS q/q -45.40% | Analyst mean target $264.90 (40 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -95,7 +95,7 @@ Arm Holdings plc researches, develops, licenses, and markets central processing 
 | Capital International Investors | 2,048,256 | 0.19% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Valuation risk:** Forward P/E 55.47, EV/Sales 33.02. Multiple compression is the main downside if growth disappoints.
+- **Valuation risk:** Forward P/E 55.44, EV/Sales 33.02. Multiple compression is the main downside if growth disappoints.
 - **Volatility risk:** Beta 3.98, ATR 6.5% of price, short float 15.39%. Size positions accordingly.
 - **Short interest risk:** short float 15.39% can fuel squeezes both ways around news.
 - **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
@@ -124,7 +124,7 @@ Arm Holdings plc researches, develops, licenses, and markets central processing 
 | 52W high | $439.46 | Revenue growth y/y | 27.10% |
 | 52W low | $104.55 | Inst. ownership | 95.83% |
 | P/E (ttm) | 197.20 | Insider ownership | 0.08% |
-| Forward P/E | 55.47 | Short float | 15.39% |
+| Forward P/E | 55.44 | Short float | 15.39% |
 | PEG (trailing) | — | Avg volume | 5,467,620 |
 | P/S | 33.60 | Employees | 9,584 |
 | P/B | 20.20 | Analyst rec (1=buy..5=sell) | 1.9 |

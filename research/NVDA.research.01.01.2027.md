@@ -39,7 +39,7 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 | Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year | Yahoo Finance | 2027-01-01 |
 | 2 Quantum Computing Stocks That Could Help Make You a Fortune | Motley Fool | 2027-01-01 |
 | The Worst-Performing "Magnificent Seven" Stock of 2026 Could Be the List's Best in  2027 | Motley Fool | 2027-01-01 |
-| How to Invest in Rare Earths in 2027: 3 Stocks to Know | Motley Fool | 2027-01-01 |
+| Uranium Fell From $136 a Pound to $18 After Its Last Boom. Here's What Happened to Cameco Shareholders. | Motley Fool | 2027-01-01 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
@@ -130,14 +130,14 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
 |---|---|---|---|
-| 2026-11-12 | down | Melius Research | Buy → Hold |
-| 2026-11-12 | main | DA Davidson | Buy → Buy |
-| 2026-11-12 | down | Craig-Hallum | Buy → Hold |
-| 2026-11-12 | main | B of A Securities | Buy → Buy |
-| 2026-11-12 | main | BMO Capital | Outperform → Outperform |
-| 2026-11-12 | reit | Baird | Neutral → Neutral |
-| 2026-11-12 | main | Goldman Sachs | Buy → Buy |
-| 2026-11-12 | main | Citigroup | Buy → Buy |
+| 2026-12-09 | init | Canaccord Genuity | — → Buy |
+| 2026-12-08 | main | Argus Research | Buy → Buy |
+| 2026-12-07 | main | UBS | Buy → Buy |
+| 2026-12-07 | main | Citigroup | Buy → Buy |
+| 2026-12-07 | main | Baird | Neutral → Neutral |
+| 2026-11-24 | up | StoneX | Hold → Buy |
+| 2026-11-24 | main | Rosenblatt | Buy → Buy |
+| 2026-11-23 | reit | Needham | Buy → Buy |
 
 ## 9. Conclusion
 NVDA: Low momentum / strong fundamentals / reasonable value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.

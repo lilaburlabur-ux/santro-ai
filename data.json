@@ -1,11 +1,37 @@
 {
-  "as_of_utc": "2027-01-01T00:15:18+00:00",
-  "as_of_local": "2027-01-01 00:15:18 UTC",
+  "as_of_utc": "2027-01-01T00:20:22+00:00",
+  "as_of_local": "2027-01-01 00:20:22 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "NVDA"
-  ],
+  "errors": [],
   "stocks": [
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "price": 134.85,
+      "previous_close": 136.67,
+      "change_pct": -1.33,
+      "market_cap": 3236400146484.375,
+      "headlines": [
+        {
+          "title": "Growth stocks got punched in the mouth in 2026. Don't count them out.",
+          "url": "https://finance.yahoo.com/markets/article/growth-stocks-got-punched-in-the-mouth-in-2026-dont-count-them-out-131902149.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-31T13:19:02Z"
+        },
+        {
+          "title": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-lost-the-stock-market-crown-history-says-that-usually-ends-in-a-rebound-chart-of-the-day-110000278.html",
+          "publisher": "Yahoo Finance",
+          "published": "2026-12-31T11:00:00Z"
+        },
+        {
+          "title": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
+          "url": "https://finance.yahoo.com/technology/ai/articles/spacex-reportedly-nvidias-biggest-customer-000501629.html",
+          "publisher": "Motley Fool",
+          "published": "2027-01-01T00:05:01Z"
+        }
+      ]
+    },
     {
       "symbol": "AVGO",
       "name": "Broadcom",
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 49368.66,
-      "change_pct": -1.14
+      "price": 49402.69,
+      "change_pct": -1.07
     },
     {
       "label": "Nasdaq100",

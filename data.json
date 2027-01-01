@@ -1,9 +1,9 @@
 {
-  "as_of_utc": "2027-01-01T09:37:56+00:00",
-  "as_of_local": "2027-01-01 09:37:56 UTC",
+  "as_of_utc": "2027-01-01T09:42:43+00:00",
+  "as_of_local": "2027-01-01 09:42:43 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [
-    "ARM"
+    "TSM"
   ],
   "stocks": [
     {
@@ -59,34 +59,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-reportedly-agrees-lend-oracle-212025271.html",
           "publisher": "TIKR",
           "published": "2026-12-31T21:20:25Z"
-        }
-      ]
-    },
-    {
-      "symbol": "TSM",
-      "name": "Taiwan Semiconductor (TSMC)",
-      "price": 339.09,
-      "previous_close": 341.38,
-      "change_pct": -0.67,
-      "market_cap": 1758681108542.0286,
-      "headlines": [
-        {
-          "title": "Broadcom (AVGO) Customers Face Up To Two Year Waits For AI Chips",
-          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-customers-face-two-210756010.html",
-          "publisher": "Simply Wall St.",
-          "published": "2026-12-31T21:07:56Z"
-        },
-        {
-          "title": "Montaka Exited Taiwan Semiconductor Manufacturing Company Limited (TSM) Following Strong Gain",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/montaka-exited-taiwan-semiconductor-manufacturing-162231937.html",
-          "publisher": "Insider Monkey",
-          "published": "2026-12-31T16:22:31Z"
-        },
-        {
-          "title": "Broadcom, Marvell Can\u2019t Keep Up With Demand for Key AI Chips, Leaving Some Buyers Waiting Up to 2 Years",
-          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-marvell-t-keep-demand-154506116.html",
-          "publisher": "Benzinga Prediction Markets",
-          "published": "2026-12-31T15:45:06Z"
         }
       ]
     },
@@ -171,6 +143,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-stock-could-cheap-220550086.html",
           "publisher": "Simply Wall St.",
           "published": "2026-12-31T22:05:50Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ARM",
+      "name": "Arm Holdings",
+      "price": 171.56,
+      "previous_close": 175.4,
+      "change_pct": -2.19,
+      "market_cap": 183569197387.6953,
+      "headlines": [
+        {
+          "title": "Navitas Semiconductor Is Down 18% in 2026 While Arm Is Up 56%: Which Is the Better Buy?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/navitas-semiconductor-down-18-2026-190741246.html",
+          "publisher": "TIKR",
+          "published": "2026-12-30T19:07:41Z"
+        },
+        {
+          "title": "Arm Is Up 56% in 2026 but Slipped This Week. Our Model Sees 42% More Upside",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/arm-56-2026-slipped-week-160304436.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-30T16:03:04Z"
+        },
+        {
+          "title": "ARM vs. Western Digital: Steady Revenue Expansion Against Hyper-Growth Sales",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/arm-vs-western-digital-steady-185521827.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-29T18:55:21Z"
         }
       ]
     },
@@ -559,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 49470.63,
-      "change_pct": 0.3
+      "price": 49452.06,
+      "change_pct": 0.26
     },
     {
       "label": "Nasdaq100",

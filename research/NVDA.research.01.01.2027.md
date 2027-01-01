@@ -39,7 +39,7 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 | Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year | Yahoo Finance | 2027-01-01 |
 | 2 Quantum Computing Stocks That Could Help Make You a Fortune | Motley Fool | 2027-01-01 |
 | The Worst-Performing "Magnificent Seven" Stock of 2026 Could Be the List's Best in  2027 | Motley Fool | 2027-01-01 |
-| How to Invest in Rare Earths in 2027: 3 Stocks to Know | Motley Fool | 2027-01-01 |
+| Uranium Fell From $136 a Pound to $18 After Its Last Boom. Here's What Happened to Cameco Shareholders. | Motley Fool | 2027-01-01 |
 
 ## 3. Technical Analysis
 | Technical item | Read |

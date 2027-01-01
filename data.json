@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2027-01-01T15:16:36+00:00",
-  "as_of_local": "2027-01-01 15:16:36 UTC",
+  "as_of_utc": "2027-01-01T15:21:42+00:00",
+  "as_of_local": "2027-01-01 15:21:42 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "NXPI"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -255,6 +253,34 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-customers-face-two-210756010.html",
           "publisher": "Simply Wall St.",
           "published": "2026-12-31T21:07:56Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NXPI",
+      "name": "NXP Semiconductors",
+      "price": 261.78,
+      "previous_close": 266.3,
+      "change_pct": -1.7,
+      "market_cap": 65982430890.95813,
+      "headlines": [
+        {
+          "title": "Can ADI Sustain Free Cash Flow Growth Despite Rising Capex?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/adi-sustain-free-cash-flow-124000027.html",
+          "publisher": "Zacks",
+          "published": "2026-12-31T12:40:00Z"
+        },
+        {
+          "title": "ON Semiconductor\u2019s 25% Downturn Over 6 Months: Why One Analyst is Predicting 85% Returns in The Next 12 Months",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/semiconductor-25-downturn-over-6-121719506.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-31T12:17:19Z"
+        },
+        {
+          "title": "NXP Semiconductors (NXPI) Registers a Bigger Fall Than the Market: Important Facts to Note",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nxp-semiconductors-nxpi-registers-bigger-221504504.html",
+          "publisher": "Zacks",
+          "published": "2026-12-29T22:15:04Z"
         }
       ]
     },
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 48999.78,
-      "change_pct": -0.66
+      "price": 49055.97,
+      "change_pct": -0.54
     },
     {
       "label": "Nasdaq100",

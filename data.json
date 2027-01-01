@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2027-01-01T21:55:13+00:00",
-  "as_of_local": "2027-01-01 21:55:13 UTC",
+  "as_of_utc": "2027-01-01T22:00:18+00:00",
+  "as_of_local": "2027-01-01 22:00:18 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "CEVA"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -369,6 +367,34 @@
           "published": "2026-12-22T15:57:00Z"
         }
       ]
+    },
+    {
+      "symbol": "CEVA",
+      "name": "CEVA",
+      "price": 23.51,
+      "previous_close": 24.08,
+      "change_pct": -2.37,
+      "market_cap": 670676218.2693748,
+      "headlines": [
+        {
+          "title": "Custom AI Chip Stocks To Watch As Oracle Backs OpenAI Hardware Buildout",
+          "url": "https://finance.yahoo.com/technology/ai/articles/custom-ai-chip-stocks-watch-110906118.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-30T11:09:06Z"
+        },
+        {
+          "title": "Cadence (CDNS) Stock Down 14%: Overreaction After Chip Bill?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cadence-cdns-stock-down-14-131236998.html",
+          "publisher": "Trefis",
+          "published": "2026-12-23T13:12:36Z"
+        },
+        {
+          "title": "CEVA: 3 Key Takeaways for Long-Term Investors",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ceva-3-key-takeaways-long-223124392.html",
+          "publisher": "Motley Fool",
+          "published": "2026-11-29T22:31:24Z"
+        }
+      ]
     }
   ],
   "etfs": [
@@ -401,8 +427,8 @@
           "name": "Samsung Electronics Co",
           "short": "Samsung",
           "weight_pct": 19.2,
-          "change_pct": -2.76,
-          "price": 176100.0,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "KRW"
         },
         {
@@ -491,8 +517,8 @@
         "name": "Samsung Electronics Co",
         "short": "Samsung",
         "weight_pct": 19.2,
-        "change_pct": -2.76,
-        "price": 176100.0,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "KRW"
       },
       {
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 47709.26,
-      "change_pct": -3.27
+      "price": 47761.11,
+      "change_pct": -3.17
     },
     {
       "label": "Nasdaq100",

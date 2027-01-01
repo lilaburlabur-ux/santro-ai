@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2027-01-01T18:49:42+00:00",
-  "as_of_local": "2027-01-01 18:49:42 UTC",
+  "as_of_utc": "2027-01-01T18:54:45+00:00",
+  "as_of_local": "2027-01-01 18:54:45 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "SYNA"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -343,6 +341,34 @@
       ]
     },
     {
+      "symbol": "SYNA",
+      "name": "Synaptics",
+      "price": 116.66,
+      "previous_close": 116.61,
+      "change_pct": 0.04,
+      "market_cap": 4634728822.050171,
+      "headlines": [
+        {
+          "title": "ON Semiconductor Could Be an Interesting Contrarian Semiconductor Bet",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/semiconductor-could-interesting-contrarian-semiconductor-150430923.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2027-01-01T15:04:30Z"
+        },
+        {
+          "title": "ON Semiconductor\u2019s 25% Downturn Over 6 Months: Why One Analyst is Predicting 85% Returns in The Next 12 Months",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/semiconductor-25-downturn-over-6-121719506.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-31T12:17:19Z"
+        },
+        {
+          "title": "onsemi Declines 46% in 6 Months: Buy, Sell or Hold the Stock?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/onsemi-declines-46-6-months-155700409.html",
+          "publisher": "Zacks",
+          "published": "2026-12-22T15:57:00Z"
+        }
+      ]
+    },
+    {
       "symbol": "CEVA",
       "name": "CEVA",
       "price": 23.51,
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 49007.57,
-      "change_pct": -0.64
+      "price": 48985.42,
+      "change_pct": -0.68
     },
     {
       "label": "Nasdaq100",

@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2027-01-01T22:51:10+00:00",
-  "as_of_local": "2027-01-01 22:51:10 UTC",
+  "as_of_utc": "2027-01-01T22:56:24+00:00",
+  "as_of_local": "2027-01-01 22:56:24 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AMD"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -85,34 +87,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-ceo-dismissed-rival-154517339.html",
           "publisher": "24/7 Wall St.",
           "published": "2027-01-01T15:45:17Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AMD",
-      "name": "AMD",
-      "price": 466.37,
-      "previous_close": 473.05,
-      "change_pct": -1.41,
-      "market_cap": 771872923198.6351,
-      "headlines": [
-        {
-          "title": "EXCLUSIVE: \u2018It\u2019s Been All Nvidia\u2019 \u2014 but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says",
-          "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-ai-customers-starting-190008788.html",
-          "publisher": "Benzinga",
-          "published": "2027-01-01T19:00:08Z"
-        },
-        {
-          "title": "AI Compute Is \u201cReally a Race of Two,\u201d Nvidia and Broadcom, per Gil Luria. So Where Does That Leave AMD?",
-          "url": "https://finance.yahoo.com/technology/ai/articles/ai-compute-really-race-two-170715816.html",
-          "publisher": "TIKR",
-          "published": "2027-01-01T17:07:15Z"
-        },
-        {
-          "title": "\u2018NVIDIA Is Rigorous About Consistent Pricing,\u2019 Says Elon Musk. NVDA Sank 27% in 2026. Here\u2019s What It Means for a 64-Year-Old With $200,000 in NVIDIA",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-rigorous-consistent-pricing-says-170545935.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2027-01-01T17:05:45Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 47512.7,
-      "change_pct": -3.67
+      "price": 47566.19,
+      "change_pct": -3.56
     },
     {
       "label": "Nasdaq100",

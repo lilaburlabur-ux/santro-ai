@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2027-01-01T14:25:50+00:00",
-  "as_of_local": "2027-01-01 14:25:50 UTC",
+  "as_of_utc": "2027-01-01T14:31:04+00:00",
+  "as_of_local": "2027-01-01 14:31:04 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AVAV"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -21,16 +19,16 @@
           "published": "2027-01-01T13:00:00Z"
         },
         {
-          "title": "One Stock Surged 464% on AI Memory While CoreWeave Bled 28%\u2014Retail Bought the Wrong Side of the Data Center",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/one-stock-surged-464-ai-135952414.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2027-01-01T13:59:52Z"
+          "title": "If You\u2019d Invested $10,000 in This Rare Earth Stock 3 Years Ago, You\u2019d Have $21,300 Today. Here\u2019s What\u2019s Next.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/d-invested-10-000-rare-142002834.html",
+          "publisher": "Motley Fool",
+          "published": "2027-01-01T14:20:02Z"
         },
         {
-          "title": "Nvidia Or Anthropic? Being Right Can Still Cost You",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-anthropic-being-still-cost-133145431.html",
-          "publisher": "Trefis",
-          "published": "2027-01-01T13:31:45Z"
+          "title": "Here's What $10,000 Split Across Lockheed Martin, RTX, and Northrop Grumman Could Be Worth by 2035",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/heres-10-000-split-across-142002855.html",
+          "publisher": "Motley Fool",
+          "published": "2027-01-01T14:20:02Z"
         }
       ]
     },
@@ -315,6 +313,34 @@
       ]
     },
     {
+      "symbol": "AVAV",
+      "name": "AeroVironment",
+      "price": 127.37,
+      "previous_close": 128.67,
+      "change_pct": -1.01,
+      "market_cap": 6472649187.5049515,
+      "headlines": [
+        {
+          "title": "Joby Aviation and Ondas Are Down 65%+ From Their Highs: Which Is the Better Buy?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/joby-aviation-ondas-down-65-133814132.html",
+          "publisher": "TIKR",
+          "published": "2026-12-31T13:38:14Z"
+        },
+        {
+          "title": "Here's How Much a $1000 Investment in AeroVironment Made 10 Years Ago Would Be Worth Today",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/heres-much-1000-investment-aerovironment-123002635.html",
+          "publisher": "Zacks",
+          "published": "2026-12-31T12:30:02Z"
+        },
+        {
+          "title": "Kratos Is Down 59% in 2026 While GE Aerospace Is Up 15%: Which Is the Better Buy?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/kratos-down-59-2026-while-014023945.html",
+          "publisher": "TIKR",
+          "published": "2026-12-31T01:40:23Z"
+        }
+      ]
+    },
+    {
       "symbol": "SYNA",
       "name": "Synaptics",
       "price": 116.66,
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 49245.59,
-      "change_pct": -0.16
+      "price": 49088.28,
+      "change_pct": -0.48
     },
     {
       "label": "Nasdaq100",

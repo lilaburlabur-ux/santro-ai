@@ -1,11 +1,37 @@
 {
-  "as_of_utc": "2027-01-01T22:30:50+00:00",
-  "as_of_local": "2027-01-01 22:30:50 UTC",
+  "as_of_utc": "2027-01-01T22:35:49+00:00",
+  "as_of_local": "2027-01-01 22:35:49 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "NVDA"
-  ],
+  "errors": [],
   "stocks": [
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "price": 134.85,
+      "previous_close": 136.67,
+      "change_pct": -1.33,
+      "market_cap": 3236400146484.375,
+      "headlines": [
+        {
+          "title": "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-tesla-anthropic-and-crypto-taught-me-5-investing-lessons-for-the-new-year-130000861.html",
+          "publisher": "Yahoo Finance",
+          "published": "2027-01-01T13:00:00Z"
+        },
+        {
+          "title": "US chip curbs on China set to become law, risking renewed trade tensions",
+          "url": "https://finance.yahoo.com/news/us-chip-curbs-china-set-143115081.html",
+          "publisher": "Reuters",
+          "published": "2027-01-01T22:32:56Z"
+        },
+        {
+          "title": "What Warren Buffett's Investing Philosophy Can Teach Stock Buyers in 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/warren-buffetts-investing-philosophy-teach-213501928.html",
+          "publisher": "Motley Fool",
+          "published": "2027-01-01T21:35:01Z"
+        }
+      ]
+    },
     {
       "symbol": "AVGO",
       "name": "Broadcom",
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 47737.21,
-      "change_pct": -3.22
+      "price": 47779.61,
+      "change_pct": -3.13
     },
     {
       "label": "Nasdaq100",

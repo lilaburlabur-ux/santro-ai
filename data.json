@@ -1,37 +1,11 @@
 {
-  "as_of_utc": "2027-01-01T00:10:01+00:00",
-  "as_of_local": "2027-01-01 00:10:01 UTC",
+  "as_of_utc": "2027-01-01T00:15:18+00:00",
+  "as_of_local": "2027-01-01 00:15:18 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "NVDA"
+  ],
   "stocks": [
-    {
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "price": 134.85,
-      "previous_close": 136.67,
-      "change_pct": -1.33,
-      "market_cap": 3236400146484.375,
-      "headlines": [
-        {
-          "title": "Growth stocks got punched in the mouth in 2026. Don't count them out.",
-          "url": "https://finance.yahoo.com/markets/article/growth-stocks-got-punched-in-the-mouth-in-2026-dont-count-them-out-131902149.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-31T13:19:02Z"
-        },
-        {
-          "title": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day",
-          "url": "https://finance.yahoo.com/markets/article/nvidia-lost-the-stock-market-crown-history-says-that-usually-ends-in-a-rebound-chart-of-the-day-110000278.html",
-          "publisher": "Yahoo Finance",
-          "published": "2026-12-31T11:00:00Z"
-        },
-        {
-          "title": "Prediction: Nvidia Stock Will Trade at This Price by the End of 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-nvidia-stock-trade-price-225301026.html",
-          "publisher": "Motley Fool",
-          "published": "2026-12-31T22:53:01Z"
-        }
-      ]
-    },
     {
       "symbol": "AVGO",
       "name": "Broadcom",
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 49362.58,
-      "change_pct": -1.15
+      "price": 49368.66,
+      "change_pct": -1.14
     },
     {
       "label": "Nasdaq100",

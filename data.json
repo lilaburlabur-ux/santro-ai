@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2027-01-01T05:55:01+00:00",
-  "as_of_local": "2027-01-01 05:55:01 UTC",
+  "as_of_utc": "2027-01-01T06:10:10+00:00",
+  "as_of_local": "2027-01-01 06:10:10 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -13,6 +13,12 @@
       "market_cap": 3236400146484.375,
       "headlines": [
         {
+          "title": "Our five-step guide to smart investing in 2027",
+          "url": "https://finance.yahoo.com/news/five-step-guide-smart-investing-060000352.html",
+          "publisher": "The Telegraph",
+          "published": "2027-01-01T06:00:00Z"
+        },
+        {
           "title": "Should You Forget IonQ and Buy This Other Quantum Computing Stock Instead?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/forget-ionq-buy-other-quantum-052003253.html",
           "publisher": "Motley Fool",
@@ -23,12 +29,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-marvell-google-michael-burry-023005191.html",
           "publisher": "Benzinga",
           "published": "2027-01-01T02:30:05Z"
-        },
-        {
-          "title": "Should You Sell the Semiconductor ETF After One of Its Worst Quarters Ever?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/sell-semiconductor-etf-one-worst-015701757.html",
-          "publisher": "Motley Fool",
-          "published": "2027-01-01T01:57:01Z"
         }
       ]
     },
@@ -401,8 +401,8 @@
     {
       "symbol": "DRAM",
       "name": "Roundhill Memory ETF",
-      "price": 37.32,
-      "change_pct": -0.98,
+      "price": null,
+      "change_pct": 0.0,
       "holdings": [
         {
           "symbol": "MU",
@@ -491,8 +491,8 @@
   "etf": {
     "symbol": "DRAM",
     "name": "Roundhill Memory ETF",
-    "price": 37.32,
-    "change_pct": -0.98,
+    "price": null,
+    "change_pct": 0.0,
     "holdings": [
       {
         "symbol": "MU",
@@ -585,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 49097.98,
-      "change_pct": -1.68
+      "price": 49106.82,
+      "change_pct": -1.66
     },
     {
       "label": "Nasdaq100",

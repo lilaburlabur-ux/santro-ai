@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2027-01-01T10:02:42+00:00",
-  "as_of_local": "2027-01-01 10:02:42 UTC",
+  "as_of_utc": "2027-01-01T10:07:44+00:00",
+  "as_of_local": "2027-01-01 10:07:44 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "TSM"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -59,6 +57,34 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-reportedly-agrees-lend-oracle-212025271.html",
           "publisher": "TIKR",
           "published": "2026-12-31T21:20:25Z"
+        }
+      ]
+    },
+    {
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor (TSMC)",
+      "price": 339.09,
+      "previous_close": 341.38,
+      "change_pct": -0.67,
+      "market_cap": 1758681108542.0286,
+      "headlines": [
+        {
+          "title": "Broadcom (AVGO) Customers Face Up To Two Year Waits For AI Chips",
+          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-customers-face-two-210756010.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-31T21:07:56Z"
+        },
+        {
+          "title": "Montaka Exited Taiwan Semiconductor Manufacturing Company Limited (TSM) Following Strong Gain",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/montaka-exited-taiwan-semiconductor-manufacturing-162231937.html",
+          "publisher": "Insider Monkey",
+          "published": "2026-12-31T16:22:31Z"
+        },
+        {
+          "title": "Broadcom, Marvell Can\u2019t Keep Up With Demand for Key AI Chips, Leaving Some Buyers Waiting Up to 2 Years",
+          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-marvell-t-keep-demand-154506116.html",
+          "publisher": "Benzinga Prediction Markets",
+          "published": "2026-12-31T15:45:06Z"
         }
       ]
     },
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 49464.17,
-      "change_pct": 0.29
+      "price": 49513.34,
+      "change_pct": 0.39
     },
     {
       "label": "Nasdaq100",

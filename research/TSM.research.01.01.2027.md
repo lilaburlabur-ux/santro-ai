@@ -4,24 +4,24 @@ Signed file: `TSM.research.01.01.2027`
 
 | Field | Value |
 |---|---|
-| Current price | $nan (2027-01-01, ~15-min delayed) |
+| Current price | $339.09 (2027-01-01, ~15-min delayed) |
 | Market cap | $1.76T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
-| Current stance | Moderate technical momentum, strong fundamentals, value: reasonable, risk: elevated. |
+| Current stance | Low technical momentum, strong fundamentals, value: reasonable, risk: elevated. |
 
 > Research journal, not financial advice. For education and decision journaling only — not a recommendation to buy, hold, or sell. Public Yahoo Finance data retrieved 2027-01-01.
 
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Moderate | 1Y +nan%; price +nan% vs SMA200. |
-| Fresh setup quality | Moderate / wait | +nan% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | Low | Below SMA200 (-15.20%) with negative half-year (-21.44%). |
+| Fresh setup quality | Poor / broken | -29.98% from 52w high — base needs to rebuild. |
 | Fundamental quality | Strong | Profit margin 51.12%, revenue growth 50.90%. |
 | Value attractiveness | Reasonable | Forward P/E 14.49, EV/Sales 2.26. |
-| Risk level | Elevated | Beta 1.24, ATR nan% of price, short float 0.67%. |
+| Risk level | Elevated | Beta 1.24, ATR 3.9% of price, short float 0.67%. |
 
-**Bottom line:** Moderate technical momentum, strong fundamentals, value: reasonable, risk: elevated.
+**Bottom line:** Low technical momentum, strong fundamentals, value: reasonable, risk: elevated.
 
 **Key questions before any trade (standard):**
 - Is the stock forming a new tight base, or is it simply extended after news-driven gaps?
@@ -36,29 +36,29 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 
 | Headline | Source | Date |
 |---|---|---|
-| Broadcom (AVGO) Customers Face Up To Two Year Waits For AI Chips | Simply Wall St. | 2026-12-31 |
-| Montaka Exited Taiwan Semiconductor Manufacturing Company Limited (TSM) Following Strong Gain | Insider Monkey | 2026-12-31 |
-| Broadcom, Marvell Can’t Keep Up With Demand for Key AI Chips, Leaving Some Buyers Waiting Up to 2 Years | Benzinga Prediction Markets | 2026-12-31 |
-| Lam Research Is Up 3% in 2026 and ASML 41%: Which Is the Better Buy? | TIKR | 2026-12-31 |
+| Opinion: Broadcom, Micron and Nvidia “Should Do Very Well Next Year,” per Bryn Talkington. The Market’s Earnings Growth Lives There | TIKR | 2027-01-01 |
+| ‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk. NVDA Sank 27% in 2026. Here’s What It Means for a 64-Year-Old With $200,000 in NVIDIA | 24/7 Wall St. | 2027-01-01 |
+| Taiwan Semiconductor’s CEO Dismissed Rival Fabs With “There Are No Shortcuts”—Why I Can’t Stop Buying | 24/7 Wall St. | 2027-01-01 |
+| TSMC’s Taiwan Shares Beat Its U.S. Shares 39% to 12% in 2026 | 24/7 Wall St. | 2027-01-01 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $nan; 52w high $484.29 (+nan%); 52w low $300.58 (+nan%) |
-| Trend | +nan% vs SMA200, +nan% vs SMA50, +nan% vs SMA20 |
-| Momentum | RSI(14) 44.9 (neutral) |
-| Volatility | ATR(14) 13.83 (~nan% of price); beta 1.24 |
-| Setup perspective | +nan% from 52w high; no clean fresh pivot by default. |
+| Price vs 52-week range | Close $339.09; 52w high $484.29 (-29.98%); 52w low $300.58 (+12.81%) |
+| Trend | -15.20% vs SMA200, -8.10% vs SMA50, -1.20% vs SMA20 |
+| Momentum | RSI(14) 44.0 (neutral) |
+| Volatility | ATR(14) 13.30 (~3.9% of price); beta 1.24 |
+| Setup perspective | -29.98% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +nan% |
-| Month | +nan% |
-| Quarter | +nan% |
-| Half Y | +nan% |
-| 1Y | +nan% |
+| Week | -3.1% |
+| Month | -10.1% |
+| Quarter | -25.9% |
+| Half Y | -21.4% |
+| 1Y | +14.4% |
 | YTD | — |
 
 ## 4. Fundamental Analysis
@@ -69,7 +69,7 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 | Profitability | Gross 65.85%, operating 57.96%, net 51.12% | ROA 20.58%, ROE 41.86% |
 | Balance sheet | Cash $4.02T, debt $1.07T | Current ratio 2.58, debt/equity 15.19 |
 | Valuation | P/E 21.98, forward P/E 14.49, P/S 0.36, P/B 65.13 | EV/Sales 2.26, EV/EBITDA 3.10 |
-| Growth expectations | Earnings growth 68.70%, EPS q/q 68.70% | Analyst mean target $592.09 (20 analysts) |
+| Growth expectations | Earnings growth 68.70%, EPS q/q 68.70% | Analyst mean target $596.94 (19 analysts) |
 
 ## 5. Institutional Investors and Ownership
 | Metric | Value |
@@ -95,7 +95,8 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 | Price (T.Rowe) Associates Inc | 12,370,378 | 0.24% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 1.24, ATR nan% of price, short float 0.67%. Size positions accordingly.
+- **Volatility risk:** Beta 1.24, ATR 3.9% of price, short float 0.67%. Size positions accordingly.
+- **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
 ### Setup checklist for your journal
@@ -110,21 +111,21 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $nan | EV/Sales | 2.26 |
+| Price | $339.09 | EV/Sales | 2.26 |
 | Market cap | $1.76T | EV/EBITDA | 3.10 |
 | Beta | 1.24 | Gross margin | 65.85% |
-| RSI(14) | 44.9 | Operating margin | 57.96% |
-| ATR(14) | 13.83 | Profit margin | 51.12% |
-| SMA20 dist | +nan% | ROA | 20.58% |
-| SMA50 dist | +nan% | ROE | 41.86% |
-| SMA200 dist | +nan% | Revenue (ttm) | $4.94T |
+| RSI(14) | 44.0 | Operating margin | 57.96% |
+| ATR(14) | 13.30 | Profit margin | 51.12% |
+| SMA20 dist | -1.20% | ROA | 20.58% |
+| SMA50 dist | -8.10% | ROE | 41.86% |
+| SMA200 dist | -15.20% | Revenue (ttm) | $4.94T |
 | 52W high | $484.29 | Revenue growth y/y | 50.90% |
 | 52W low | $300.58 | Inst. ownership | 15.43% |
 | P/E (ttm) | 21.98 | Insider ownership | 0.02% |
 | Forward P/E | 14.49 | Short float | 0.67% |
-| PEG (trailing) | — | Avg volume | 14,168,077 |
+| PEG (trailing) | — | Avg volume | 14,155,192 |
 | P/S | 0.36 | Employees | 76,907 |
-| P/B | 65.13 | Analyst rec (1=buy..5=sell) | — |
+| P/B | 65.13 | Analyst rec (1=buy..5=sell) | 1.4 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
@@ -139,7 +140,7 @@ Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiari
 | 2026-07-27 | main | Needham | Buy → Buy |
 
 ## 9. Conclusion
-TSM: Moderate momentum / strong fundamentals / reasonable value / elevated risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
+TSM: Low momentum / strong fundamentals / reasonable value / elevated risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
 
 ## Sources
 | Source | URL | Used for |

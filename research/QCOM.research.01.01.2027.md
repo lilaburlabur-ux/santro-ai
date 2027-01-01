@@ -4,24 +4,24 @@ Signed file: `QCOM.research.01.01.2027`
 
 | Field | Value |
 |---|---|
-| Current price | $nan (2027-01-01, ~15-min delayed) |
+| Current price | $158.28 (2027-01-01, ~15-min delayed) |
 | Market cap | $169.36B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
-| Current stance | Moderate technical momentum, mixed fundamentals, value: reasonable, risk: elevated. |
+| Current stance | Low technical momentum, mixed fundamentals, value: reasonable, risk: elevated. |
 
 > Research journal, not financial advice. For education and decision journaling only — not a recommendation to buy, hold, or sell. Public Yahoo Finance data retrieved 2027-01-01.
 
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Moderate | 1Y +nan%; price +nan% vs SMA200. |
-| Fresh setup quality | Moderate / wait | +nan% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | Low | Below SMA200 (-8.07%) with negative half-year (-9.21%). |
+| Fresh setup quality | Poor / broken | -36.01% from 52w high — base needs to rebuild. |
 | Fundamental quality | Mixed | Profit margin 31.61%, revenue growth -8.40%. |
-| Value attractiveness | Reasonable | Forward P/E 12.97, EV/Sales 4.12. |
-| Risk level | Elevated | Beta 1.73, ATR nan% of price, short float 4.22%. |
+| Value attractiveness | Reasonable | Forward P/E 13.03, EV/Sales 4.12. |
+| Risk level | Elevated | Beta 1.73, ATR 4.2% of price, short float 4.22%. |
 
-**Bottom line:** Moderate technical momentum, mixed fundamentals, value: reasonable, risk: elevated.
+**Bottom line:** Low technical momentum, mixed fundamentals, value: reasonable, risk: elevated.
 
 **Key questions before any trade (standard):**
 - Is the stock forming a new tight base, or is it simply extended after news-driven gaps?
@@ -36,29 +36,29 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 
 | Headline | Source | Date |
 |---|---|---|
+| Can QUALCOMM (QCOM) Stay Cheap As Cash Flow Faces Export Risk? | Simply Wall St. | 2027-01-01 |
 | Apple Will Reportedly Pay Samsung About 30% More for Phone DRAM. So Much for Cheap Chinese Memory Rescuing Apple | TIKR | 2026-12-31 |
 | The Stock Nobody Expected Just Delivered Wall Street's Biggest 2026 Rally | BeInCrypto | 2026-12-31 |
 | Inflation-Protected Treasuries Now Yield More Than IBM and Qualcomm Before Inflation Is Even Factored In | 24/7 Wall St. | 2026-12-31 |
-| Qualcomm vs. Western Digital: Which Technology Stock Is a Better Buy for 2027? | Motley Fool | 2026-12-31 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $nan; 52w high $247.37 (+nan%); 52w low $122.27 (+nan%) |
-| Trend | +nan% vs SMA200, +nan% vs SMA50, +nan% vs SMA20 |
-| Momentum | RSI(14) 47.6 (neutral) |
-| Volatility | ATR(14) 6.81 (~nan% of price); beta 1.73 |
-| Setup perspective | +nan% from 52w high; no clean fresh pivot by default. |
+| Price vs 52-week range | Close $158.28; 52w high $247.37 (-36.01%); 52w low $122.27 (+29.46%) |
+| Trend | -8.07% vs SMA200, -4.47% vs SMA50, -1.16% vs SMA20 |
+| Momentum | RSI(14) 45.8 (neutral) |
+| Volatility | ATR(14) 6.64 (~4.2% of price); beta 1.73 |
+| Setup perspective | -36.01% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +nan% |
-| Month | +nan% |
-| Quarter | +nan% |
-| Half Y | +nan% |
-| 1Y | +nan% |
+| Week | -3.6% |
+| Month | -6.7% |
+| Quarter | -12.6% |
+| Half Y | -9.2% |
+| 1Y | -6.9% |
 | YTD | — |
 
 ## 4. Fundamental Analysis
@@ -68,13 +68,13 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 | Revenue (ttm) | $43.12B | Revenue growth -8.40% y/y |
 | Profitability | Gross 53.10%, operating 20.85%, net 31.61% | ROA 10.13%, ROE 52.81% |
 | Balance sheet | Cash $7.68B, debt $15.99B | Current ratio 1.86, debt/equity 52.60 |
-| Valuation | P/E 12.46, forward P/E 12.97, P/S 3.93, P/B 5.58 | EV/Sales 4.12, EV/EBITDA 16.73 |
+| Valuation | P/E 12.46, forward P/E 13.03, P/S 3.93, P/B 5.58 | EV/Sales 4.12, EV/EBITDA 16.73 |
 | Growth expectations | Earnings growth —, EPS q/q — | Analyst mean target $188.86 (29 analysts) |
 
 ## 5. Institutional Investors and Ownership
 | Metric | Value |
 |---|---|
-| Institutional ownership | 82.25% |
+| Institutional ownership | 82.22% |
 | Insider ownership | 0.14% |
 | Short float | 4.22% |
 | Short ratio (days to cover) | 3.5 |
@@ -95,7 +95,8 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 | NORGES BANK | 16,209,022 | 1.51% | 2026-06-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 1.73, ATR nan% of price, short float 4.22%. Size positions accordingly.
+- **Volatility risk:** Beta 1.73, ATR 4.2% of price, short float 4.22%. Size positions accordingly.
+- **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
 ### Setup checklist for your journal
@@ -110,26 +111,25 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $nan | EV/Sales | 4.12 |
+| Price | $158.28 | EV/Sales | 4.12 |
 | Market cap | $169.36B | EV/EBITDA | 16.73 |
 | Beta | 1.73 | Gross margin | 53.10% |
-| RSI(14) | 47.6 | Operating margin | 20.85% |
-| ATR(14) | 6.81 | Profit margin | 31.61% |
-| SMA20 dist | +nan% | ROA | 10.13% |
-| SMA50 dist | +nan% | ROE | 52.81% |
-| SMA200 dist | +nan% | Revenue (ttm) | $43.12B |
+| RSI(14) | 45.8 | Operating margin | 20.85% |
+| ATR(14) | 6.64 | Profit margin | 31.61% |
+| SMA20 dist | -1.16% | ROA | 10.13% |
+| SMA50 dist | -4.47% | ROE | 52.81% |
+| SMA200 dist | -8.07% | Revenue (ttm) | $43.12B |
 | 52W high | $247.37 | Revenue growth y/y | -8.40% |
-| 52W low | $122.27 | Inst. ownership | 82.25% |
+| 52W low | $122.27 | Inst. ownership | 82.22% |
 | P/E (ttm) | 12.46 | Insider ownership | 0.14% |
-| Forward P/E | 12.97 | Short float | 4.22% |
-| PEG (trailing) | — | Avg volume | 11,700,639 |
+| Forward P/E | 13.03 | Short float | 4.22% |
+| PEG (trailing) | — | Avg volume | 11,616,860 |
 | P/S | 3.93 | Employees | 57,000 |
 | P/B | 5.58 | Analyst rec (1=buy..5=sell) | 2.6 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
 |---|---|---|---|
-| 2026-11-18 | main | Baird | Outperform → Outperform |
 | 2026-11-09 | down | Freedom Broker | Buy → Hold |
 | 2026-11-06 | main | UBS | Neutral → Neutral |
 | 2026-11-05 | main | JP Morgan | Neutral → Neutral |
@@ -137,9 +137,10 @@ QUALCOMM Incorporated engages in the development and commercialization of founda
 | 2026-11-05 | main | Rosenblatt | Buy → Buy |
 | 2026-11-05 | main | Barclays | Underweight → Underweight |
 | 2026-11-05 | main | Evercore ISI Group | In-Line → In-Line |
+| 2026-11-05 | main | Susquehanna | Neutral → Neutral |
 
 ## 9. Conclusion
-QCOM: Moderate momentum / mixed fundamentals / reasonable value / elevated risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
+QCOM: Low momentum / mixed fundamentals / reasonable value / elevated risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
 
 ## Sources
 | Source | URL | Used for |

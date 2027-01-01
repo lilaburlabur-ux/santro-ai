@@ -4,24 +4,24 @@ Signed file: `LSCC.research.01.01.2027`
 
 | Field | Value |
 |---|---|
-| Current price | $nan (2027-01-01, ~15-min delayed) |
+| Current price | $175.84 (2027-01-01, ~15-min delayed) |
 | Market cap | $25.01B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
-| Current stance | Moderate technical momentum, mixed fundamentals, value: low (expensive), risk: high. |
+| Current stance | High technical momentum, mixed fundamentals, value: low (expensive), risk: high. |
 
 > Research journal, not financial advice. For education and decision journaling only — not a recommendation to buy, hold, or sell. Public Yahoo Finance data retrieved 2027-01-01.
 
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Moderate | 1Y +nan%; price +nan% vs SMA200. |
-| Fresh setup quality | Moderate / wait | +nan% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | High | 1Y +135.77%; price +40.28% vs SMA200. |
+| Fresh setup quality | Moderate / wait | -7.49% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Mixed | Profit margin 5.53%, revenue growth 118.30%. |
 | Value attractiveness | Low (expensive) | Forward P/E 40.05, EV/Sales 31.91. |
-| Risk level | High | Beta 1.81, ATR nan% of price, short float 15.50%. |
+| Risk level | High | Beta 1.81, ATR 5.8% of price, short float 15.50%. |
 
-**Bottom line:** Moderate technical momentum, mixed fundamentals, value: low (expensive), risk: high.
+**Bottom line:** High technical momentum, mixed fundamentals, value: low (expensive), risk: high.
 
 **Key questions before any trade (standard):**
 - Is the stock forming a new tight base, or is it simply extended after news-driven gaps?
@@ -44,21 +44,21 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $nan; 52w high $190.08 (+nan%); 52w low $73.58 (+nan%) |
-| Trend | +nan% vs SMA200, +nan% vs SMA50, +nan% vs SMA20 |
-| Momentum | RSI(14) 68.9 (neutral) |
-| Volatility | ATR(14) 10.26 (~nan% of price); beta 1.81 |
-| Setup perspective | +nan% from 52w high; no clean fresh pivot by default. |
+| Price vs 52-week range | Close $175.84; 52w high $190.08 (-7.49%); 52w low $73.58 (+138.98%) |
+| Trend | +40.28% vs SMA200, +35.09% vs SMA50, +6.47% vs SMA20 |
+| Momentum | RSI(14) 64.7 (neutral) |
+| Volatility | ATR(14) 10.15 (~5.8% of price); beta 1.81 |
+| Setup perspective | -7.49% from 52w high; no clean fresh pivot by default. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +nan% |
-| Month | +nan% |
-| Quarter | +nan% |
-| Half Y | +nan% |
-| 1Y | +nan% |
+| Week | -4.4% |
+| Month | +44.4% |
+| Quarter | +36.5% |
+| Half Y | +28.8% |
+| 1Y | +135.8% |
 | YTD | — |
 
 ## 4. Fundamental Analysis
@@ -96,8 +96,9 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 
 ## 6. Risk Review and Setup Plan
 - **Valuation risk:** Forward P/E 40.05, EV/Sales 31.91. Multiple compression is the main downside if growth disappoints.
-- **Volatility risk:** Beta 1.81, ATR nan% of price, short float 15.50%. Size positions accordingly.
+- **Volatility risk:** Beta 1.81, ATR 5.8% of price, short float 15.50%. Size positions accordingly.
 - **Short interest risk:** short float 15.50% can fuel squeezes both ways around news.
+- **Technical trap:** near 52-week highs — do not confuse an old breakout that already worked with a fresh entry.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
 ### Setup checklist for your journal
@@ -112,26 +113,25 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $nan | EV/Sales | 31.91 |
+| Price | $175.84 | EV/Sales | 31.91 |
 | Market cap | $25.01B | EV/EBITDA | 162.84 |
 | Beta | 1.81 | Gross margin | 69.49% |
-| RSI(14) | 68.9 | Operating margin | 13.09% |
-| ATR(14) | 10.26 | Profit margin | 5.53% |
-| SMA20 dist | +nan% | ROA | 3.83% |
-| SMA50 dist | +nan% | ROE | 4.21% |
-| SMA200 dist | +nan% | Revenue (ttm) | $808.80M |
+| RSI(14) | 64.7 | Operating margin | 13.09% |
+| ATR(14) | 10.15 | Profit margin | 5.53% |
+| SMA20 dist | +6.47% | ROA | 3.83% |
+| SMA50 dist | +35.09% | ROE | 4.21% |
+| SMA200 dist | +40.28% | Revenue (ttm) | $808.80M |
 | 52W high | $190.08 | Revenue growth y/y | 118.30% |
 | 52W low | $73.58 | Inst. ownership | 108.89% |
 | P/E (ttm) | 567.23 | Insider ownership | 0.58% |
 | Forward P/E | 40.05 | Short float | 15.50% |
-| PEG (trailing) | — | Avg volume | 3,443,822 |
+| PEG (trailing) | — | Avg volume | 3,479,003 |
 | P/S | 30.92 | Employees | 1,174 |
 | P/B | 17.63 | Analyst rec (1=buy..5=sell) | 1.4 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
 |---|---|---|---|
-| 2026-12-04 | main | Rosenblatt | Buy → Buy |
 | 2026-11-03 | main | Stifel | Buy → Buy |
 | 2026-11-03 | main | Rosenblatt | Buy → Buy |
 | 2026-10-19 | main | TD Cowen | Buy → Buy |
@@ -139,9 +139,10 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 | 2026-08-05 | main | RBC Capital | Outperform → Outperform |
 | 2026-08-05 | main | Keybanc | Overweight → Overweight |
 | 2026-08-05 | main | Needham | Buy → Buy |
+| 2026-08-05 | main | Jefferies | Buy → Buy |
 
 ## 9. Conclusion
-LSCC: Moderate momentum / mixed fundamentals / low (expensive) value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
+LSCC: High momentum / mixed fundamentals / low (expensive) value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
 
 ## Sources
 | Source | URL | Used for |

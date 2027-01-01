@@ -3,20 +3,20 @@
 
 | Ticker | Mkt cap | 1Y | Fwd P/E | Net margin | Momentum | Value | Risk |
 |---|---|---|---|---|---|---|---|
-| NVDA | $3.24T | +nan% | 8.1 | 63% | Moderate | Reasonable | High |
-| TSM | $1.76T | +nan% | 14.5 | 51% | Moderate | Reasonable | Elevated |
-| AVGO | $1.85T | +nan% | 12.6 | 43% | Moderate | Reasonable | Elevated |
-| MU | $768.88B | +nan% | 3.3 | 69% | Moderate | Reasonable | High |
-| AMD | $771.87B | +nan% | 26.4 | 17% | Moderate | Fair-to-demanding | High |
-| INTC | $295.09B | +nan% | 30.9 | -20% | Moderate | Fair-to-demanding | High |
-| ARM | $183.57B | +nan% | 55.4 | 17% | Moderate | Low (expensive) | High |
-| MRVL | $139.88B | +nan% | 17.9 | 14% | Moderate | Reasonable | High |
-| QCOM | $169.36B | +nan% | 13.0 | 32% | Moderate | Reasonable | Elevated |
-| NXPI | $65.98B | +nan% | 14.3 | 23% | Moderate | Reasonable | Elevated |
-| LSCC | $25.01B | +nan% | 40.1 | 6% | Moderate | Low (expensive) | High |
-| SYNA | $4.63B | +nan% | 18.4 | -41% | Moderate | Reasonable | High |
-| CEVA | $670.68M | +nan% | 31.3 | -9% | Moderate | Fair-to-demanding | High |
-| AVAV | $6.47B | +nan% | 27.5 | -8% | Moderate | Fair-to-demanding | High |
+| NVDA | $3.24T | -28% | 8.1 | 63% | Low | Reasonable | High |
+| TSM | $1.76T | +14% | 14.5 | 51% | Low | Reasonable | Elevated |
+| AVGO | $1.85T | +11% | 12.6 | 43% | Moderate | Reasonable | Elevated |
+| MU | $768.88B | +133% | 3.3 | 69% | High | Reasonable | High |
+| AMD | $771.87B | +117% | 26.4 | 17% | High | Fair-to-demanding | High |
+| INTC | $295.09B | +49% | 30.9 | -20% | Low | Fair-to-demanding | High |
+| ARM | $183.57B | +55% | 55.5 | 17% | Low | Low (expensive) | High |
+| MRVL | $139.88B | +80% | 18.0 | 14% | High | Reasonable | High |
+| QCOM | $169.36B | -7% | 13.0 | 32% | Low | Reasonable | Elevated |
+| NXPI | $65.98B | +21% | 14.3 | 23% | Moderate | Reasonable | Elevated |
+| LSCC | $25.01B | +136% | 40.1 | 6% | High | Low (expensive) | High |
+| SYNA | $4.63B | +56% | 18.4 | -41% | Moderate | Reasonable | High |
+| CEVA | $670.68M | +8% | 31.3 | -9% | Low | Fair-to-demanding | High |
+| AVAV | $6.47B | -48% | 27.5 | -8% | Low | Fair-to-demanding | High |
 
 14 reports generated; failed: none.
 

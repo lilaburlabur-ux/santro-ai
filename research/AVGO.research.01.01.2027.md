@@ -4,7 +4,7 @@ Signed file: `AVGO.research.01.01.2027`
 
 | Field | Value |
 |---|---|
-| Current price | $nan (2027-01-01, ~15-min delayed) |
+| Current price | $386.85 (2027-01-01, ~15-min delayed) |
 | Market cap | $1.85T |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
@@ -15,11 +15,11 @@ Signed file: `AVGO.research.01.01.2027`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Moderate | 1Y +nan%; price +nan% vs SMA200. |
-| Fresh setup quality | Moderate / wait | +nan% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | Moderate | 1Y +11.39%; price +4.71% vs SMA200. |
+| Fresh setup quality | Moderate / wait | -19.25% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Strong | Profit margin 42.68%, revenue growth 96.70%. |
 | Value attractiveness | Reasonable | Forward P/E 12.56, EV/Sales 17.64. |
-| Risk level | Elevated | Beta 1.50, ATR nan% of price, short float 1.36%. |
+| Risk level | Elevated | Beta 1.50, ATR 4.0% of price, short float 1.36%. |
 
 **Bottom line:** Moderate technical momentum, strong fundamentals, value: reasonable, risk: elevated.
 
@@ -36,29 +36,29 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 
 | Headline | Source | Date |
 |---|---|---|
-| Broadcom Reportedly Agrees to Lend Oracle Up to $15.7 Billion for OpenAI’s Chips as Nvidia Pushes Back. That’s More OpenAI Risk for Broadcom | TIKR | 2026-12-31 |
-| Why Credo Technology Group Holding (CRDO) Is Getting Attention Today | Simply Wall St. | 2026-12-31 |
-| Broadcom (AVGO) Customers Face Up To Two Year Waits For AI Chips | Simply Wall St. | 2026-12-31 |
-| OpenAI’s Own Chips Just Got $15.7 Billion of Broadcom Financing. AMD Has a Big Problem | TIKR | 2026-12-31 |
+| Opinion: Broadcom, Micron and Nvidia “Should Do Very Well Next Year,” per Bryn Talkington. The Market’s Earnings Growth Lives There | TIKR | 2027-01-01 |
+| Oracle and Broadcom line up $15.7 billion bet on OpenAI | TheStreet | 2027-01-01 |
+| AI Compute Is “Really a Race of Two,” Nvidia and Broadcom, per Gil Luria. So Where Does That Leave AMD? | TIKR | 2027-01-01 |
+| ‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk. NVDA Sank 27% in 2026. Here’s What It Means for a 64-Year-Old With $200,000 in NVIDIA | 24/7 Wall St. | 2027-01-01 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $nan; 52w high $479.05 (+nan%); 52w low $290.99 (+nan%) |
-| Trend | +nan% vs SMA200, +nan% vs SMA50, +nan% vs SMA20 |
-| Momentum | RSI(14) 62.6 (neutral) |
-| Volatility | ATR(14) 16.08 (~nan% of price); beta 1.50 |
-| Setup perspective | +nan% from 52w high; no clean fresh pivot by default. |
+| Price vs 52-week range | Close $386.85; 52w high $479.05 (-19.25%); 52w low $290.99 (+32.94%) |
+| Trend | +4.71% vs SMA200, +12.98% vs SMA50, +6.36% vs SMA20 |
+| Momentum | RSI(14) 59.2 (neutral) |
+| Volatility | ATR(14) 15.53 (~4.0% of price); beta 1.50 |
+| Setup perspective | -19.25% from 52w high; no clean fresh pivot by default. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +nan% |
-| Month | +nan% |
-| Quarter | +nan% |
-| Half Y | +nan% |
-| 1Y | +nan% |
+| Week | -3.2% |
+| Month | +13.4% |
+| Quarter | +12.8% |
+| Half Y | +7.7% |
+| 1Y | +11.4% |
 | YTD | — |
 
 ## 4. Fundamental Analysis
@@ -74,7 +74,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 ## 5. Institutional Investors and Ownership
 | Metric | Value |
 |---|---|
-| Institutional ownership | 79.55% |
+| Institutional ownership | 79.53% |
 | Insider ownership | 1.95% |
 | Short float | 1.36% |
 | Short ratio (days to cover) | 1.9 |
@@ -95,7 +95,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Capital International Investors | 82,221,573 | 1.72% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 1.50, ATR nan% of price, short float 1.36%. Size positions accordingly.
+- **Volatility risk:** Beta 1.50, ATR 4.0% of price, short float 1.36%. Size positions accordingly.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
 ### Setup checklist for your journal
@@ -110,33 +110,33 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $nan | EV/Sales | 17.64 |
+| Price | $386.85 | EV/Sales | 17.64 |
 | Market cap | $1.85T | EV/EBITDA | 29.42 |
 | Beta | 1.50 | Gross margin | 74.15% |
-| RSI(14) | 62.6 | Operating margin | 51.74% |
-| ATR(14) | 16.08 | Profit margin | 42.68% |
-| SMA20 dist | +nan% | ROA | 18.41% |
-| SMA50 dist | +nan% | ROE | 46.92% |
-| SMA200 dist | +nan% | Revenue (ttm) | $106.53B |
+| RSI(14) | 59.2 | Operating margin | 51.74% |
+| ATR(14) | 15.53 | Profit margin | 42.68% |
+| SMA20 dist | +6.36% | ROA | 18.41% |
+| SMA50 dist | +12.98% | ROE | 46.92% |
+| SMA200 dist | +4.71% | Revenue (ttm) | $106.53B |
 | 52W high | $479.05 | Revenue growth y/y | 96.70% |
-| 52W low | $290.99 | Inst. ownership | 79.55% |
+| 52W low | $290.99 | Inst. ownership | 79.53% |
 | P/E (ttm) | 41.55 | Insider ownership | 1.95% |
 | Forward P/E | 12.56 | Short float | 1.36% |
-| PEG (trailing) | — | Avg volume | 28,716,595 |
+| PEG (trailing) | — | Avg volume | 28,551,201 |
 | P/S | 17.37 | Employees | 31,000 |
 | P/B | 16.45 | Analyst rec (1=buy..5=sell) | 1.3 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
 |---|---|---|---|
-| 2026-12-02 | main | Mizuho | Outperform → Outperform |
-| 2026-11-13 | down | Rothschild & Co | Buy → Neutral |
 | 2026-10-27 | main | Rosenblatt | Buy → Buy |
 | 2026-10-27 | up | DA Davidson | Neutral → Buy |
 | 2026-10-22 | init | Tigress Financial | — → Buy |
 | 2026-09-10 | init | Piper Sandler | — → Overweight |
 | 2026-09-04 | main | Citigroup | Buy → Buy |
 | 2026-09-04 | main | DA Davidson | Neutral → Neutral |
+| 2026-09-03 | up | Macquarie | Neutral → Outperform |
+| 2026-09-03 | main | Raymond James | Outperform → Outperform |
 
 ## 9. Conclusion
 AVGO: Moderate momentum / strong fundamentals / reasonable value / elevated risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.

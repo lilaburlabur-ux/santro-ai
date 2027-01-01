@@ -1,15 +1,15 @@
 {
  "signed": "01.01.2027",
- "generated_utc": "2027-01-01T01:56:42+00:00",
+ "generated_utc": "2027-01-01T20:16:14+00:00",
  "macro": {
-  "score": "Headwind",
-  "note": "Watchlist median 1Y +nan%; 0/14 names positive. Sector-level proxy."
+  "score": "Neutral",
+  "note": "Watchlist median 1Y +35%; 11/14 names positive. Sector-level proxy."
  },
  "stocks": {
   "NVDA": {
    "name": "NVIDIA Corporation",
-   "thesis": "Strong fundamentals (63% net margin, 103% growth) at 8x forward; moderate momentum \u2014 extended \u2014 wait.",
-   "close": NaN,
+   "thesis": "Strong fundamentals (63% net margin, 103% growth) at 8x forward; low momentum \u2014 broken \u2014 no zone.",
+   "close": 134.85,
    "close_date": "2026-12-31",
    "pe_ttm": 14.484426,
    "fwd_pe": 8.10366,
@@ -18,36 +18,36 @@
    "target": 231.90237,
    "analysts": 59,
    "scores": {
-    "technical": "Moderate",
-    "narrative": "Supportive",
-    "entry_zone": "Extended \u2014 wait",
-    "rr": null
+    "technical": "Low",
+    "narrative": "Strong",
+    "entry_zone": "Broken \u2014 no zone",
+    "rr": 5.8
    },
    "report": "NVDA.research.01.01.2027.md"
   },
   "TSM": {
    "name": "Taiwan Semiconductor Manufacturing Company Limited",
-   "thesis": "Strong fundamentals (51% net margin, 51% growth) at 14x forward; moderate momentum \u2014 extended \u2014 wait.",
-   "close": NaN,
+   "thesis": "Strong fundamentals (51% net margin, 51% growth) at 14x forward; low momentum \u2014 broken \u2014 no zone.",
+   "close": 339.09,
    "close_date": "2026-12-31",
    "pe_ttm": 21.97602,
    "fwd_pe": 14.49315,
    "short_float": 0.67,
    "market_cap": 1758681104384,
-   "target": 592.09296,
-   "analysts": 20,
+   "target": 596.93994,
+   "analysts": 19,
    "scores": {
-    "technical": "Moderate",
-    "narrative": "\u2014",
-    "entry_zone": "Extended \u2014 wait",
-    "rr": null
+    "technical": "Low",
+    "narrative": "Strong",
+    "entry_zone": "Broken \u2014 no zone",
+    "rr": "10+"
    },
    "report": "TSM.research.01.01.2027.md"
   },
   "AVGO": {
    "name": "Broadcom Inc.",
-   "thesis": "Strong fundamentals (43% net margin, 97% growth) at 13x forward; moderate momentum \u2014 extended \u2014 wait.",
-   "close": NaN,
+   "thesis": "Strong fundamentals (43% net margin, 97% growth) at 13x forward; moderate momentum \u2014 deep pullback \u2014 needs base.",
+   "close": 386.85,
    "close_date": "2026-12-31",
    "pe_ttm": 41.552094,
    "fwd_pe": 12.55658,
@@ -57,16 +57,16 @@
    "analysts": 46,
    "scores": {
     "technical": "Moderate",
-    "narrative": "Supportive",
-    "entry_zone": "Extended \u2014 wait",
-    "rr": null
+    "narrative": "Strong",
+    "entry_zone": "Deep pullback \u2014 needs base",
+    "rr": 1.4
    },
    "report": "AVGO.research.01.01.2027.md"
   },
   "MU": {
    "name": "Micron Technology, Inc.",
-   "thesis": "Strong fundamentals (69% net margin, 366% growth) at 3x forward; moderate momentum \u2014 extended \u2014 wait.",
-   "close": NaN,
+   "thesis": "Strong fundamentals (69% net margin, 366% growth) at 3x forward; high momentum \u2014 broken \u2014 no zone.",
+   "close": 680.03,
    "close_date": "2026-12-31",
    "pe_ttm": 6.1341333,
    "fwd_pe": 3.2688854,
@@ -75,112 +75,112 @@
    "target": 1249.3112,
    "analysts": 45,
    "scores": {
-    "technical": "Moderate",
-    "narrative": "Supportive",
-    "entry_zone": "Extended \u2014 wait",
-    "rr": null
+    "technical": "High",
+    "narrative": "Strong",
+    "entry_zone": "Broken \u2014 no zone",
+    "rr": "10+"
    },
    "report": "MU.research.01.01.2027.md"
   },
   "AMD": {
    "name": "Advanced Micro Devices, Inc.",
-   "thesis": "Strong fundamentals (17% net margin, 45% growth) at 26x forward; moderate momentum \u2014 extended \u2014 wait.",
-   "close": NaN,
+   "thesis": "Strong fundamentals (17% net margin, 45% growth) at 26x forward; high momentum \u2014 deep pullback \u2014 needs base.",
+   "close": 466.37,
    "close_date": "2026-12-31",
    "pe_ttm": 99.65171,
-   "fwd_pe": 26.437248,
+   "fwd_pe": 26.418919,
    "short_float": 2.51,
    "market_cap": 771872915456,
    "target": 644.2375,
    "analysts": 48,
    "scores": {
-    "technical": "Moderate",
-    "narrative": "Supportive",
-    "entry_zone": "Extended \u2014 wait",
-    "rr": null
+    "technical": "High",
+    "narrative": "Strong",
+    "entry_zone": "Deep pullback \u2014 needs base",
+    "rr": 2.8
    },
    "report": "AMD.research.01.01.2027.md"
   },
   "INTC": {
    "name": "Intel Corporation",
-   "thesis": "Weak fundamentals (-20% net margin, 21% growth) at 31x forward; moderate momentum \u2014 extended \u2014 wait.",
-   "close": NaN,
+   "thesis": "Weak fundamentals (-20% net margin, 21% growth) at 31x forward; low momentum \u2014 broken \u2014 no zone.",
+   "close": 55.52,
    "close_date": "2026-12-31",
    "pe_ttm": null,
    "fwd_pe": 30.94743,
    "short_float": 3.52,
    "market_cap": 295088783360,
-   "target": 86.80952,
-   "analysts": 42,
+   "target": 87.21951,
+   "analysts": 41,
    "scores": {
-    "technical": "Moderate",
+    "technical": "Low",
     "narrative": "Neutral",
-    "entry_zone": "Extended \u2014 wait",
-    "rr": null
+    "entry_zone": "Broken \u2014 no zone",
+    "rr": 7.5
    },
    "report": "INTC.research.01.01.2027.md"
   },
   "ARM": {
    "name": "Arm Holdings plc",
-   "thesis": "Strong fundamentals (17% net margin, 27% growth) at 55x forward; moderate momentum \u2014 extended \u2014 wait.",
-   "close": NaN,
+   "thesis": "Strong fundamentals (17% net margin, 27% growth) at 55x forward; low momentum \u2014 broken \u2014 no zone.",
+   "close": 171.56,
    "close_date": "2026-12-31",
    "pe_ttm": 197.1954,
-   "fwd_pe": 55.444057,
+   "fwd_pe": 55.465927,
    "short_float": 15.39,
    "market_cap": 183569203200,
    "target": 264.905,
    "analysts": 40,
    "scores": {
-    "technical": "Moderate",
-    "narrative": "Supportive",
-    "entry_zone": "Extended \u2014 wait",
-    "rr": null
+    "technical": "Low",
+    "narrative": "Strong",
+    "entry_zone": "Broken \u2014 no zone",
+    "rr": 4.1
    },
    "report": "ARM.research.01.01.2027.md"
   },
   "MRVL": {
    "name": "Marvell Technology, Inc.",
-   "thesis": "Mixed fundamentals (14% net margin, 52% growth) at 18x forward; moderate momentum \u2014 extended \u2014 wait.",
-   "close": NaN,
+   "thesis": "Mixed fundamentals (14% net margin, 52% growth) at 18x forward; high momentum \u2014 broken \u2014 no zone.",
+   "close": 155.54,
    "close_date": "2026-12-31",
    "pe_ttm": 97.212494,
-   "fwd_pe": 17.948532,
+   "fwd_pe": 17.974562,
    "short_float": 5.46,
    "market_cap": 139875368960,
    "target": 254.8569,
    "analysts": 38,
    "scores": {
-    "technical": "Moderate",
+    "technical": "High",
     "narrative": "\u2014",
-    "entry_zone": "Extended \u2014 wait",
-    "rr": null
+    "entry_zone": "Broken \u2014 no zone",
+    "rr": 6.0
    },
    "report": "MRVL.research.01.01.2027.md"
   },
   "QCOM": {
    "name": "QUALCOMM Incorporated",
-   "thesis": "Mixed fundamentals (32% net margin, -8% growth) at 13x forward; moderate momentum \u2014 extended \u2014 wait.",
-   "close": NaN,
+   "thesis": "Mixed fundamentals (32% net margin, -8% growth) at 13x forward; low momentum \u2014 broken \u2014 no zone.",
+   "close": 158.28,
    "close_date": "2026-12-31",
    "pe_ttm": 12.462993,
-   "fwd_pe": 12.968944,
+   "fwd_pe": 13.034637,
    "short_float": 4.22,
    "market_cap": 169359605760,
    "target": 188.86208,
    "analysts": 29,
    "scores": {
-    "technical": "Moderate",
+    "technical": "Low",
     "narrative": "Neutral",
-    "entry_zone": "Extended \u2014 wait",
-    "rr": null
+    "entry_zone": "Broken \u2014 no zone",
+    "rr": 2.5
    },
    "report": "QCOM.research.01.01.2027.md"
   },
   "NXPI": {
    "name": "NXP Semiconductors N.V.",
-   "thesis": "Strong fundamentals (23% net margin, 19% growth) at 14x forward; moderate momentum \u2014 extended \u2014 wait.",
-   "close": NaN,
+   "thesis": "Strong fundamentals (23% net margin, 19% growth) at 14x forward; moderate momentum \u2014 deep pullback \u2014 needs base.",
+   "close": 261.78,
    "close_date": "2026-12-31",
    "pe_ttm": 20.59638,
    "fwd_pe": 14.280182,
@@ -191,15 +191,15 @@
    "scores": {
     "technical": "Moderate",
     "narrative": "Supportive",
-    "entry_zone": "Extended \u2014 wait",
-    "rr": null
+    "entry_zone": "Deep pullback \u2014 needs base",
+    "rr": 1.8
    },
    "report": "NXPI.research.01.01.2027.md"
   },
   "LSCC": {
    "name": "Lattice Semiconductor Corporation",
-   "thesis": "Mixed fundamentals (6% net margin, 118% growth) at 40x forward; moderate momentum \u2014 extended \u2014 wait.",
-   "close": NaN,
+   "thesis": "Mixed fundamentals (6% net margin, 118% growth) at 40x forward; high momentum \u2014 extended \u2014 wait.",
+   "close": 175.84,
    "close_date": "2026-12-31",
    "pe_ttm": 567.22577,
    "fwd_pe": 40.051384,
@@ -208,17 +208,17 @@
    "target": 165.64923,
    "analysts": 13,
    "scores": {
-    "technical": "Moderate",
+    "technical": "High",
     "narrative": "Supportive",
     "entry_zone": "Extended \u2014 wait",
-    "rr": null
+    "rr": 0.3
    },
    "report": "LSCC.research.01.01.2027.md"
   },
   "SYNA": {
    "name": "Synaptics Incorporated",
-   "thesis": "Weak fundamentals (-41% net margin, 0% growth) at 18x forward; moderate momentum \u2014 extended \u2014 wait.",
-   "close": NaN,
+   "thesis": "Weak fundamentals (-41% net margin, 0% growth) at 18x forward; moderate momentum \u2014 deep pullback \u2014 needs base.",
+   "close": 116.66,
    "close_date": "2026-12-31",
    "pe_ttm": null,
    "fwd_pe": 18.422424,
@@ -229,15 +229,15 @@
    "scores": {
     "technical": "Moderate",
     "narrative": "Neutral",
-    "entry_zone": "Extended \u2014 wait",
-    "rr": null
+    "entry_zone": "Deep pullback \u2014 needs base",
+    "rr": 4.1
    },
    "report": "SYNA.research.01.01.2027.md"
   },
   "CEVA": {
    "name": "CEVA, Inc.",
-   "thesis": "Weak fundamentals (-9% net margin, 2% growth) at 31x forward; moderate momentum \u2014 extended \u2014 wait.",
-   "close": NaN,
+   "thesis": "Weak fundamentals (-9% net margin, 2% growth) at 31x forward; low momentum \u2014 broken \u2014 no zone.",
+   "close": 23.51,
    "close_date": "2026-12-31",
    "pe_ttm": null,
    "fwd_pe": 31.287014,
@@ -246,29 +246,29 @@
    "target": 37.11111,
    "analysts": 9,
    "scores": {
-    "technical": "Moderate",
+    "technical": "Low",
     "narrative": "\u2014",
-    "entry_zone": "Extended \u2014 wait",
-    "rr": null
+    "entry_zone": "Broken \u2014 no zone",
+    "rr": 9.9
    },
    "report": "CEVA.research.01.01.2027.md"
   },
   "AVAV": {
    "name": "AeroVironment, Inc.",
-   "thesis": "Weak fundamentals (-8% net margin, 16% growth) at 28x forward; moderate momentum \u2014 extended \u2014 wait.",
-   "close": NaN,
+   "thesis": "Weak fundamentals (-8% net margin, 16% growth) at 28x forward; low momentum \u2014 broken \u2014 no zone.",
+   "close": 127.37,
    "close_date": "2026-12-31",
    "pe_ttm": null,
-   "fwd_pe": 27.52012,
+   "fwd_pe": 27.519705,
    "short_float": 15.17,
    "market_cap": 6472649216,
    "target": 199.1987,
    "analysts": 23,
    "scores": {
-    "technical": "Moderate",
-    "narrative": "Supportive",
-    "entry_zone": "Extended \u2014 wait",
-    "rr": null
+    "technical": "Low",
+    "narrative": "Strong",
+    "entry_zone": "Broken \u2014 no zone",
+    "rr": 2.4
    },
    "report": "AVAV.research.01.01.2027.md"
   }

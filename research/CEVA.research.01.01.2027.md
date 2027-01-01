@@ -4,24 +4,24 @@ Signed file: `CEVA.research.01.01.2027`
 
 | Field | Value |
 |---|---|
-| Current price | $nan (2027-01-01, ~15-min delayed) |
+| Current price | $23.51 (2027-01-01, ~15-min delayed) |
 | Market cap | $670.68M |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
-| Current stance | Moderate technical momentum, weak fundamentals, value: fair-to-demanding, risk: high. |
+| Current stance | Low technical momentum, weak fundamentals, value: fair-to-demanding, risk: high. |
 
 > Research journal, not financial advice. For education and decision journaling only — not a recommendation to buy, hold, or sell. Public Yahoo Finance data retrieved 2027-01-01.
 
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Moderate | 1Y +nan%; price +nan% vs SMA200. |
-| Fresh setup quality | Moderate / wait | +nan% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | Low | Below SMA200 (-25.34%) with negative half-year (-41.84%). |
+| Fresh setup quality | Poor / broken | -53.04% from 52w high — base needs to rebuild. |
 | Fundamental quality | Weak | Negative profit margin (-9.25%). |
 | Value attractiveness | Fair-to-demanding | Forward P/E 31.29, EV/Sales 4.01. |
-| Risk level | High | Beta 2.01, ATR nan% of price, short float 8.99%. |
+| Risk level | High | Beta 2.01, ATR 5.9% of price, short float 8.99%. |
 
-**Bottom line:** Moderate technical momentum, weak fundamentals, value: fair-to-demanding, risk: high.
+**Bottom line:** Low technical momentum, weak fundamentals, value: fair-to-demanding, risk: high.
 
 **Key questions before any trade (standard):**
 - Is the stock forming a new tight base, or is it simply extended after news-driven gaps?
@@ -44,21 +44,21 @@ CEVA, Inc. provides silicon and software intellectual property (IP) solutions to
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $nan; 52w high $50.06 (+nan%); 52w low $17.21 (+nan%) |
-| Trend | +nan% vs SMA200, +nan% vs SMA50, +nan% vs SMA20 |
-| Momentum | RSI(14) 43.1 (neutral) |
-| Volatility | ATR(14) 1.43 (~nan% of price); beta 2.01 |
-| Setup perspective | +nan% from 52w high; no clean fresh pivot by default. |
+| Price vs 52-week range | Close $23.51; 52w high $50.06 (-53.04%); 52w low $17.21 (+36.61%) |
+| Trend | -25.34% vs SMA200, -10.27% vs SMA50, -7.71% vs SMA20 |
+| Momentum | RSI(14) 41.0 (neutral) |
+| Volatility | ATR(14) 1.38 (~5.9% of price); beta 2.01 |
+| Setup perspective | -53.04% from 52w high — base needs to rebuild. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +nan% |
-| Month | +nan% |
-| Quarter | +nan% |
-| Half Y | +nan% |
-| 1Y | +nan% |
+| Week | -11.0% |
+| Month | -10.3% |
+| Quarter | -33.8% |
+| Half Y | -41.8% |
+| 1Y | +8.0% |
 | YTD | — |
 
 ## 4. Fundamental Analysis
@@ -74,7 +74,7 @@ CEVA, Inc. provides silicon and software intellectual property (IP) solutions to
 ## 5. Institutional Investors and Ownership
 | Metric | Value |
 |---|---|
-| Institutional ownership | 101.15% |
+| Institutional ownership | 101.18% |
 | Insider ownership | 3.45% |
 | Short float | 8.99% |
 | Short ratio (days to cover) | 5.8 |
@@ -96,9 +96,10 @@ CEVA, Inc. provides silicon and software intellectual property (IP) solutions to
 
 ## 6. Risk Review and Setup Plan
 - **Valuation risk:** Forward P/E 31.29, EV/Sales 4.01. Multiple compression is the main downside if growth disappoints.
-- **Volatility risk:** Beta 2.01, ATR nan% of price, short float 8.99%. Size positions accordingly.
+- **Volatility risk:** Beta 2.01, ATR 5.9% of price, short float 8.99%. Size positions accordingly.
 - **Short interest risk:** short float 8.99% can fuel squeezes both ways around news.
 - **Profitability risk:** trailing margins are negative; not yet a proven compounding earnings story.
+- **Trend risk:** far below the 52-week high; falling-knife entries without a base are low-quality setups.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
 ### Setup checklist for your journal
@@ -113,26 +114,25 @@ CEVA, Inc. provides silicon and software intellectual property (IP) solutions to
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $nan | EV/Sales | 4.01 |
+| Price | $23.51 | EV/Sales | 4.01 |
 | Market cap | $670.68M | EV/EBITDA | -62.79 |
 | Beta | 2.01 | Gross margin | 86.81% |
-| RSI(14) | 43.1 | Operating margin | -9.51% |
-| ATR(14) | 1.43 | Profit margin | -9.25% |
-| SMA20 dist | +nan% | ROA | -1.99% |
-| SMA50 dist | +nan% | ROE | -3.52% |
-| SMA200 dist | +nan% | Revenue (ttm) | $116.41M |
+| RSI(14) | 41.0 | Operating margin | -9.51% |
+| ATR(14) | 1.38 | Profit margin | -9.25% |
+| SMA20 dist | -7.71% | ROA | -1.99% |
+| SMA50 dist | -10.27% | ROE | -3.52% |
+| SMA200 dist | -25.34% | Revenue (ttm) | $116.41M |
 | 52W high | $50.06 | Revenue growth y/y | 2.40% |
-| 52W low | $17.21 | Inst. ownership | 101.15% |
+| 52W low | $17.21 | Inst. ownership | 101.18% |
 | P/E (ttm) | — | Insider ownership | 3.45% |
 | Forward P/E | 31.29 | Short float | 8.99% |
-| PEG (trailing) | — | Avg volume | 463,955 |
+| PEG (trailing) | — | Avg volume | 463,298 |
 | P/S | 5.76 | Employees | 394 |
 | P/B | 1.96 | Analyst rec (1=buy..5=sell) | — |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
 |---|---|---|---|
-| 2026-11-18 | main | Rosenblatt | Buy → Buy |
 | 2026-11-10 | main | UBS | Buy → Buy |
 | 2026-11-10 | main | JP Morgan | Neutral → Neutral |
 | 2026-11-10 | reit | Oppenheimer | Outperform → Outperform |
@@ -140,9 +140,10 @@ CEVA, Inc. provides silicon and software intellectual property (IP) solutions to
 | 2026-11-09 | main | Needham | Buy → Buy |
 | 2026-11-02 | main | UBS | Buy → Buy |
 | 2026-10-19 | main | TD Cowen | Buy → Buy |
+| 2026-09-14 | up | StoneX | Hold → Buy |
 
 ## 9. Conclusion
-CEVA: Moderate momentum / weak fundamentals / fair-to-demanding value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
+CEVA: Low momentum / weak fundamentals / fair-to-demanding value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.
 
 ## Sources
 | Source | URL | Used for |

@@ -4,7 +4,7 @@ Signed file: `NXPI.research.01.01.2027`
 
 | Field | Value |
 |---|---|
-| Current price | $nan (2027-01-01, ~15-min delayed) |
+| Current price | $261.78 (2027-01-01, ~15-min delayed) |
 | Market cap | $65.98B |
 | Sector / Industry | Technology / Semiconductors |
 | Main theme | Semiconductors — see catalysts below |
@@ -15,11 +15,11 @@ Signed file: `NXPI.research.01.01.2027`
 ## 1. Executive Summary
 | Area | Score / Read | Reason |
 |---|---|---|
-| Technical momentum | Moderate | 1Y +nan%; price +nan% vs SMA200. |
-| Fresh setup quality | Moderate / wait | +nan% from 52w high; no clean fresh pivot by default. |
+| Technical momentum | Moderate | 1Y +21.05%; price +3.94% vs SMA200. |
+| Fresh setup quality | Moderate / wait | -20.37% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Strong | Profit margin 23.39%, revenue growth 19.30%. |
 | Value attractiveness | Reasonable | Forward P/E 14.28, EV/Sales 5.32. |
-| Risk level | Elevated | Beta 1.84, ATR nan% of price, short float 3.25%. |
+| Risk level | Elevated | Beta 1.84, ATR 4.2% of price, short float 3.25%. |
 
 **Bottom line:** Moderate technical momentum, strong fundamentals, value: reasonable, risk: elevated.
 
@@ -36,29 +36,29 @@ NXP Semiconductors N.V. provides semiconductor products in the United States, Ge
 
 | Headline | Source | Date |
 |---|---|---|
+| The Chip Crash Spared Just 4 of 21 Stocks, Led by Broadcom and NXP | 24/7 Wall St. | 2027-01-01 |
 | Can ADI Sustain Free Cash Flow Growth Despite Rising Capex? | Zacks | 2026-12-31 |
 | ON Semiconductor’s 25% Downturn Over 6 Months: Why One Analyst is Predicting 85% Returns in The Next 12 Months | 24/7 Wall St. | 2026-12-31 |
 | NXP Semiconductors (NXPI) Registers a Bigger Fall Than the Market: Important Facts to Note | Zacks | 2026-12-29 |
-| NXPI vs QCOM: value and growth compared | Investing.com | 2026-12-28 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
 |---|---|
-| Price vs 52-week range | Close $nan; 52w high $328.75 (+nan%); 52w low $185.18 (+nan%) |
-| Trend | +nan% vs SMA200, +nan% vs SMA50, +nan% vs SMA20 |
-| Momentum | RSI(14) 53.1 (neutral) |
-| Volatility | ATR(14) 11.32 (~nan% of price); beta 1.84 |
-| Setup perspective | +nan% from 52w high; no clean fresh pivot by default. |
+| Price vs 52-week range | Close $261.78; 52w high $328.75 (-20.37%); 52w low $185.18 (+41.36%) |
+| Trend | +3.94% vs SMA200, +1.91% vs SMA50, -0.37% vs SMA20 |
+| Momentum | RSI(14) 50.4 (neutral) |
+| Volatility | ATR(14) 11.09 (~4.2% of price); beta 1.84 |
+| Setup perspective | -20.37% from 52w high; no clean fresh pivot by default. |
 
 **Performance snapshot:**
 
 | Window | Return |
 |---|---|
-| Week | +nan% |
-| Month | +nan% |
-| Quarter | +nan% |
-| Half Y | +nan% |
-| 1Y | +nan% |
+| Week | -3.0% |
+| Month | -2.8% |
+| Quarter | +9.9% |
+| Half Y | -3.4% |
+| 1Y | +21.0% |
 | YTD | — |
 
 ## 4. Fundamental Analysis
@@ -74,7 +74,7 @@ NXP Semiconductors N.V. provides semiconductor products in the United States, Ge
 ## 5. Institutional Investors and Ownership
 | Metric | Value |
 |---|---|
-| Institutional ownership | 101.12% |
+| Institutional ownership | 101.10% |
 | Insider ownership | 0.39% |
 | Short float | 3.25% |
 | Short ratio (days to cover) | 1.4 |
@@ -95,7 +95,7 @@ NXP Semiconductors N.V. provides semiconductor products in the United States, Ge
 | Boston Partners | 5,095,582 | 2.02% | 2026-09-30 |
 
 ## 6. Risk Review and Setup Plan
-- **Volatility risk:** Beta 1.84, ATR nan% of price, short float 3.25%. Size positions accordingly.
+- **Volatility risk:** Beta 1.84, ATR 4.2% of price, short float 3.25%. Size positions accordingly.
 - **Macro/sector risk:** semis are high-beta to AI capex sentiment, rates, and export-control headlines.
 
 ### Setup checklist for your journal
@@ -110,33 +110,33 @@ NXP Semiconductors N.V. provides semiconductor products in the United States, Ge
 ## 7. Full Data Snapshot
 | Metric | Value | Metric | Value |
 |---|---|---|---|
-| Price | $nan | EV/Sales | 5.32 |
+| Price | $261.78 | EV/Sales | 5.32 |
 | Market cap | $65.98B | EV/EBITDA | 13.62 |
 | Beta | 1.84 | Gross margin | 56.46% |
-| RSI(14) | 53.1 | Operating margin | 33.84% |
-| ATR(14) | 11.32 | Profit margin | 23.39% |
-| SMA20 dist | +nan% | ROA | 10.82% |
-| SMA50 dist | +nan% | ROE | 28.67% |
-| SMA200 dist | +nan% | Revenue (ttm) | $13.80B |
+| RSI(14) | 50.4 | Operating margin | 33.84% |
+| ATR(14) | 11.09 | Profit margin | 23.39% |
+| SMA20 dist | -0.37% | ROA | 10.82% |
+| SMA50 dist | +1.91% | ROE | 28.67% |
+| SMA200 dist | +3.94% | Revenue (ttm) | $13.80B |
 | 52W high | $328.75 | Revenue growth y/y | 19.30% |
-| 52W low | $185.18 | Inst. ownership | 101.12% |
+| 52W low | $185.18 | Inst. ownership | 101.10% |
 | P/E (ttm) | 20.60 | Insider ownership | 0.39% |
 | Forward P/E | 14.28 | Short float | 3.25% |
-| PEG (trailing) | — | Avg volume | 4,673,698 |
+| PEG (trailing) | — | Avg volume | 4,667,631 |
 | P/S | 4.78 | Employees | 32,169 |
 | P/B | 5.46 | Analyst rec (1=buy..5=sell) | 1.9 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
 |---|---|---|---|
-| 2026-12-03 | down | Goldman Sachs | Buy → Neutral |
-| 2026-11-19 | init | StoneX | — → Buy |
 | 2026-10-28 | main | Jefferies | Buy → Buy |
 | 2026-10-28 | main | Citigroup | Neutral → Neutral |
 | 2026-10-28 | main | Truist Securities | Buy → Buy |
 | 2026-10-28 | main | TD Cowen | Buy → Buy |
 | 2026-10-28 | main | Stifel | Hold → Hold |
 | 2026-10-28 | main | Wells Fargo | Equal-Weight → Equal-Weight |
+| 2026-10-28 | main | Evercore ISI Group | Outperform → Outperform |
+| 2026-10-28 | main | Keybanc | Overweight → Overweight |
 
 ## 9. Conclusion
 NXPI: Moderate momentum / strong fundamentals / reasonable value / elevated risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.

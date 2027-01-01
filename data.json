@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2027-01-01T10:12:45+00:00",
-  "as_of_local": "2027-01-01 10:12:45 UTC",
+  "as_of_utc": "2027-01-01T10:17:49+00:00",
+  "as_of_local": "2027-01-01 10:17:49 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AMD"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -87,6 +85,34 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-marvell-t-keep-demand-154506116.html",
           "publisher": "Benzinga Prediction Markets",
           "published": "2026-12-31T15:45:06Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AMD",
+      "name": "AMD",
+      "price": 466.37,
+      "previous_close": 473.05,
+      "change_pct": -1.41,
+      "market_cap": 771872923198.6351,
+      "headlines": [
+        {
+          "title": "Intel Stock Is Up About 50% in 2026, and AMD's Has More Than Doubled. My Choice Between Them for 2027 Comes Down to Price.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/intel-stock-50-2026-amds-005602648.html",
+          "publisher": "Motley Fool",
+          "published": "2027-01-01T00:56:02Z"
+        },
+        {
+          "title": "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-31-223921054.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-31T22:39:21Z"
+        },
+        {
+          "title": "Bad Timing for Meta: Its AI Chief Says AI Will Beat Humans \u201cat Building Businesses\u201d Before Zuckerberg Testifies",
+          "url": "https://finance.yahoo.com/technology/ai/articles/bad-timing-meta-ai-chief-212027146.html",
+          "publisher": "TIKR",
+          "published": "2026-12-31T21:20:27Z"
         }
       ]
     },
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 49482.89,
-      "change_pct": 0.32
+      "price": 49476.84,
+      "change_pct": 0.31
     },
     {
       "label": "Nasdaq100",

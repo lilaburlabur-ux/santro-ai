@@ -38,8 +38,8 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 |---|---|---|
 | Growth stocks got punched in the mouth in 2026. Don't count them out. | Yahoo Finance | 2026-12-31 |
 | Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day | Yahoo Finance | 2026-12-31 |
+| Why JetBlue Stock Dived by Almost 14% Today | Motley Fool | 2027-01-01 |
 | This Is the Biggest Lesson for Investors After a Month of Stock Market Volatility | Motley Fool | 2027-01-01 |
-| Why Savara Stock Flatlined on Thursday | Motley Fool | 2027-01-01 |
 
 ## 3. Technical Analysis
 | Technical item | Read |
@@ -122,21 +122,21 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 | 52W low | $119.22 | Inst. ownership | 71.93% |
 | P/E (ttm) | 14.48 | Insider ownership | 4.05% |
 | Forward P/E | 8.10 | Short float | 1.60% |
-| PEG (trailing) | — | Avg volume | 233,776,552 |
+| PEG (trailing) | — | Avg volume | 233,791,695 |
 | P/S | 8.95 | Employees | 42,000 |
 | P/B | 12.17 | Analyst rec (1=buy..5=sell) | 1.7 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
 |---|---|---|---|
-| 2026-11-12 | down | Melius Research | Buy → Hold |
-| 2026-11-12 | main | DA Davidson | Buy → Buy |
-| 2026-11-12 | down | Craig-Hallum | Buy → Hold |
-| 2026-11-12 | main | B of A Securities | Buy → Buy |
-| 2026-11-12 | main | BMO Capital | Outperform → Outperform |
-| 2026-11-12 | reit | Baird | Neutral → Neutral |
-| 2026-11-12 | main | Goldman Sachs | Buy → Buy |
-| 2026-11-12 | main | Citigroup | Buy → Buy |
+| 2026-12-09 | init | Canaccord Genuity | — → Buy |
+| 2026-12-08 | main | Argus Research | Buy → Buy |
+| 2026-12-07 | main | UBS | Buy → Buy |
+| 2026-12-07 | main | Citigroup | Buy → Buy |
+| 2026-12-07 | main | Baird | Neutral → Neutral |
+| 2026-11-24 | up | StoneX | Hold → Buy |
+| 2026-11-24 | main | Rosenblatt | Buy → Buy |
+| 2026-11-23 | reit | Needham | Buy → Buy |
 
 ## 9. Conclusion
 NVDA: Moderate momentum / strong fundamentals / reasonable value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.

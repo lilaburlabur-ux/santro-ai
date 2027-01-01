@@ -122,21 +122,21 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | 52W low | $290.99 | Inst. ownership | 79.55% |
 | P/E (ttm) | 41.55 | Insider ownership | 1.95% |
 | Forward P/E | 12.56 | Short float | 1.36% |
-| PEG (trailing) | — | Avg volume | 28,716,271 |
+| PEG (trailing) | — | Avg volume | 28,716,595 |
 | P/S | 17.37 | Employees | 31,000 |
 | P/B | 16.45 | Analyst rec (1=buy..5=sell) | 1.3 |
 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
 |---|---|---|---|
+| 2026-12-02 | main | Mizuho | Outperform → Outperform |
+| 2026-11-13 | down | Rothschild & Co | Buy → Neutral |
 | 2026-10-27 | main | Rosenblatt | Buy → Buy |
 | 2026-10-27 | up | DA Davidson | Neutral → Buy |
 | 2026-10-22 | init | Tigress Financial | — → Buy |
 | 2026-09-10 | init | Piper Sandler | — → Overweight |
 | 2026-09-04 | main | Citigroup | Buy → Buy |
 | 2026-09-04 | main | DA Davidson | Neutral → Neutral |
-| 2026-09-03 | up | Macquarie | Neutral → Outperform |
-| 2026-09-03 | main | Raymond James | Outperform → Outperform |
 
 ## 9. Conclusion
 AVGO: Moderate momentum / strong fundamentals / reasonable value / elevated risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.

@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2027-01-01T08:41:28+00:00",
-  "as_of_local": "2027-01-01 08:41:28 UTC",
+  "as_of_utc": "2027-01-01T08:47:04+00:00",
+  "as_of_local": "2027-01-01 08:47:04 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "ARM"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -21,14 +19,14 @@
           "published": "2027-01-01T08:35:01Z"
         },
         {
-          "title": "Prediction: What a $10,000 Investment in Micron Right Now Could Be Worth\u00a0by the End of 2027 in a Best-Case and Worst-Case Scenario",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-10-000-investment-micron-082702751.html",
+          "title": "Most U.S. Stocks Have Lost to Treasury Bills Since 1926. Here's Whether I Think Picking 25 of Them Beats 1 Index Fund.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/most-u-stocks-lost-treasury-082702282.html",
           "publisher": "Motley Fool",
           "published": "2027-01-01T08:27:02Z"
         },
         {
-          "title": "Most U.S. Stocks Have Lost to Treasury Bills Since 1926. Here's Whether I Think Picking 25 of Them Beats 1 Index Fund.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/most-u-stocks-lost-treasury-082702282.html",
+          "title": "Prediction: What a $10,000 Investment in Micron Right Now Could Be Worth\u00a0by the End of 2027 in a Best-Case and Worst-Case Scenario",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-10-000-investment-micron-082702751.html",
           "publisher": "Motley Fool",
           "published": "2027-01-01T08:27:02Z"
         }
@@ -171,6 +169,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-stock-could-cheap-220550086.html",
           "publisher": "Simply Wall St.",
           "published": "2026-12-31T22:05:50Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ARM",
+      "name": "Arm Holdings",
+      "price": 171.56,
+      "previous_close": 175.4,
+      "change_pct": -2.19,
+      "market_cap": 183569197387.6953,
+      "headlines": [
+        {
+          "title": "Navitas Semiconductor Is Down 18% in 2026 While Arm Is Up 56%: Which Is the Better Buy?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/navitas-semiconductor-down-18-2026-190741246.html",
+          "publisher": "TIKR",
+          "published": "2026-12-30T19:07:41Z"
+        },
+        {
+          "title": "Arm Is Up 56% in 2026 but Slipped This Week. Our Model Sees 42% More Upside",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/arm-56-2026-slipped-week-160304436.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-30T16:03:04Z"
+        },
+        {
+          "title": "ARM vs. Western Digital: Steady Revenue Expansion Against Hyper-Growth Sales",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/arm-vs-western-digital-steady-185521827.html",
+          "publisher": "Motley Fool",
+          "published": "2026-12-29T18:55:21Z"
         }
       ]
     },
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 49328.2,
-      "change_pct": 0.01
+      "price": 49346.0,
+      "change_pct": 0.05
     },
     {
       "label": "Nasdaq100",

@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2027-01-01T09:12:11+00:00",
-  "as_of_local": "2027-01-01 09:12:11 UTC",
+  "as_of_utc": "2027-01-01T09:17:16+00:00",
+  "as_of_local": "2027-01-01 09:17:16 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "QCOM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -19,14 +21,14 @@
           "published": "2027-01-01T08:35:01Z"
         },
         {
-          "title": "Prediction: What a $10,000 Investment in Micron Right Now Could Be Worth\u00a0by the End of 2027 in a Best-Case and Worst-Case Scenario",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-10-000-investment-micron-082702751.html",
+          "title": "Most U.S. Stocks Have Lost to Treasury Bills Since 1926. Here's Whether I Think Picking 25 of Them Beats 1 Index Fund.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/most-u-stocks-lost-treasury-082702282.html",
           "publisher": "Motley Fool",
           "published": "2027-01-01T08:27:02Z"
         },
         {
-          "title": "Most U.S. Stocks Have Lost to Treasury Bills Since 1926. Here's Whether I Think Picking 25 of Them Beats 1 Index Fund.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/most-u-stocks-lost-treasury-082702282.html",
+          "title": "Prediction: What a $10,000 Investment in Micron Right Now Could Be Worth\u00a0by the End of 2027 in a Best-Case and Worst-Case Scenario",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-10-000-investment-micron-082702751.html",
           "publisher": "Motley Fool",
           "published": "2027-01-01T08:27:02Z"
         }
@@ -197,34 +199,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/arm-vs-western-digital-steady-185521827.html",
           "publisher": "Motley Fool",
           "published": "2026-12-29T18:55:21Z"
-        }
-      ]
-    },
-    {
-      "symbol": "QCOM",
-      "name": "Qualcomm",
-      "price": 158.28,
-      "previous_close": 160.38,
-      "change_pct": -1.31,
-      "market_cap": 169359598693.84766,
-      "headlines": [
-        {
-          "title": "Apple Will Reportedly Pay Samsung About 30% More for Phone DRAM. So Much for Cheap Chinese Memory Rescuing Apple",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/apple-reportedly-pay-samsung-30-170721040.html",
-          "publisher": "TIKR",
-          "published": "2026-12-31T17:07:21Z"
-        },
-        {
-          "title": "The Stock Nobody Expected Just Delivered Wall Street's Biggest 2026 Rally",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-nobody-expected-just-delivered-161027455.html",
-          "publisher": "BeInCrypto",
-          "published": "2026-12-31T16:10:27Z"
-        },
-        {
-          "title": "Inflation-Protected Treasuries Now Yield More Than IBM and Qualcomm Before Inflation Is Even Factored In",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/inflation-protected-treasuries-now-yield-154735679.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-31T15:47:35Z"
         }
       ]
     },
@@ -401,8 +375,8 @@
     {
       "symbol": "DRAM",
       "name": "Roundhill Memory ETF",
-      "price": null,
-      "change_pct": 0.0,
+      "price": 37.32,
+      "change_pct": -0.98,
       "holdings": [
         {
           "symbol": "MU",
@@ -491,8 +465,8 @@
   "etf": {
     "symbol": "DRAM",
     "name": "Roundhill Memory ETF",
-    "price": null,
-    "change_pct": 0.0,
+    "price": 37.32,
+    "change_pct": -0.98,
     "holdings": [
       {
         "symbol": "MU",
@@ -579,14 +553,9 @@
   },
   "tape": [
     {
-      "label": "SPX",
-      "price": 7265.61,
-      "change_pct": -0.9
-    },
-    {
       "label": "BTC",
-      "price": 49459.98,
-      "change_pct": 0.28
+      "price": 49425.07,
+      "change_pct": 0.21
     },
     {
       "label": "Nasdaq100",

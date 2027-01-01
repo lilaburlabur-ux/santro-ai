@@ -132,7 +132,6 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
 |---|---|---|---|
-| 2026-12-04 | main | Rosenblatt | Buy → Buy |
 | 2026-11-03 | main | Stifel | Buy → Buy |
 | 2026-11-03 | main | Rosenblatt | Buy → Buy |
 | 2026-10-19 | main | TD Cowen | Buy → Buy |
@@ -140,6 +139,7 @@ Lattice Semiconductor Corporation, together with its subsidiaries, develops and 
 | 2026-08-05 | main | RBC Capital | Outperform → Outperform |
 | 2026-08-05 | main | Keybanc | Overweight → Overweight |
 | 2026-08-05 | main | Needham | Buy → Buy |
+| 2026-08-05 | main | Jefferies | Buy → Buy |
 
 ## 9. Conclusion
 LSCC: High momentum / mixed fundamentals / low (expensive) value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.

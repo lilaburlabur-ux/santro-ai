@@ -133,7 +133,6 @@ CEVA, Inc. provides silicon and software intellectual property (IP) solutions to
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
 |---|---|---|---|
-| 2026-11-18 | main | Rosenblatt | Buy → Buy |
 | 2026-11-10 | main | UBS | Buy → Buy |
 | 2026-11-10 | main | JP Morgan | Neutral → Neutral |
 | 2026-11-10 | reit | Oppenheimer | Outperform → Outperform |
@@ -141,6 +140,7 @@ CEVA, Inc. provides silicon and software intellectual property (IP) solutions to
 | 2026-11-09 | main | Needham | Buy → Buy |
 | 2026-11-02 | main | UBS | Buy → Buy |
 | 2026-10-19 | main | TD Cowen | Buy → Buy |
+| 2026-09-14 | up | StoneX | Hold → Buy |
 
 ## 9. Conclusion
 CEVA: Low momentum / weak fundamentals / fair-to-demanding value / high risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.

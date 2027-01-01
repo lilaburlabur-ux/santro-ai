@@ -18,7 +18,7 @@ Signed file: `AVGO.research.01.01.2027`
 | Technical momentum | Moderate | 1Y +11.39%; price +4.71% vs SMA200. |
 | Fresh setup quality | Moderate / wait | -19.25% from 52w high; no clean fresh pivot by default. |
 | Fundamental quality | Strong | Profit margin 42.68%, revenue growth 96.70%. |
-| Value attractiveness | Reasonable | Forward P/E 12.57, EV/Sales 17.64. |
+| Value attractiveness | Reasonable | Forward P/E 12.56, EV/Sales 17.64. |
 | Risk level | Elevated | Beta 1.50, ATR 4.0% of price, short float 1.36%. |
 
 **Bottom line:** Moderate technical momentum, strong fundamentals, value: reasonable, risk: elevated.
@@ -68,7 +68,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | Revenue (ttm) | $106.53B | Revenue growth 96.70% y/y |
 | Profitability | Gross 74.15%, operating 51.74%, net 42.68% | ROA 18.41%, ROE 46.92% |
 | Balance sheet | Cash $29.61B, debt $58.38B | Current ratio 2.94, debt/equity 51.90 |
-| Valuation | P/E 41.55, forward P/E 12.57, P/S 17.37, P/B 16.45 | EV/Sales 17.64, EV/EBITDA 29.42 |
+| Valuation | P/E 41.55, forward P/E 12.56, P/S 17.37, P/B 16.45 | EV/Sales 17.64, EV/EBITDA 29.42 |
 | Growth expectations | Earnings growth 84.50%, EPS q/q 84.50% | Analyst mean target $504.28 (46 analysts) |
 
 ## 5. Institutional Investors and Ownership
@@ -121,7 +121,7 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 | 52W high | $479.05 | Revenue growth y/y | 96.70% |
 | 52W low | $290.99 | Inst. ownership | 79.53% |
 | P/E (ttm) | 41.55 | Insider ownership | 1.95% |
-| Forward P/E | 12.57 | Short float | 1.36% |
+| Forward P/E | 12.56 | Short float | 1.36% |
 | PEG (trailing) | — | Avg volume | 28,551,201 |
 | P/S | 17.37 | Employees | 31,000 |
 | P/B | 16.45 | Analyst rec (1=buy..5=sell) | 1.3 |
@@ -129,14 +129,14 @@ Broadcom Inc. designs, develops, and supplies various semiconductor devices and 
 ## 8. Analyst Actions
 | Date | Action | Firm | Rating change |
 |---|---|---|---|
-| 2026-12-02 | main | Mizuho | Outperform → Outperform |
-| 2026-11-13 | down | Rothschild & Co | Buy → Neutral |
 | 2026-10-27 | main | Rosenblatt | Buy → Buy |
 | 2026-10-27 | up | DA Davidson | Neutral → Buy |
 | 2026-10-22 | init | Tigress Financial | — → Buy |
 | 2026-09-10 | init | Piper Sandler | — → Overweight |
 | 2026-09-04 | main | Citigroup | Buy → Buy |
 | 2026-09-04 | main | DA Davidson | Neutral → Neutral |
+| 2026-09-03 | up | Macquarie | Neutral → Outperform |
+| 2026-09-03 | main | Raymond James | Outperform → Outperform |
 
 ## 9. Conclusion
 AVGO: Moderate momentum / strong fundamentals / reasonable value / elevated risk. Per the journal method: act only on a defined setup (new tight base, controlled pullback, or confirmed reclaim of a key level) with risk sized in advance — never chase an extended move.

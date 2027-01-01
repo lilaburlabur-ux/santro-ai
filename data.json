@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2027-01-01T14:20:48+00:00",
-  "as_of_local": "2027-01-01 14:20:48 UTC",
+  "as_of_utc": "2027-01-01T14:25:50+00:00",
+  "as_of_local": "2027-01-01 14:25:50 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AVAV"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -313,34 +315,6 @@
       ]
     },
     {
-      "symbol": "AVAV",
-      "name": "AeroVironment",
-      "price": 127.37,
-      "previous_close": 128.67,
-      "change_pct": -1.01,
-      "market_cap": 6472649187.5049515,
-      "headlines": [
-        {
-          "title": "Joby Aviation and Ondas Are Down 65%+ From Their Highs: Which Is the Better Buy?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/joby-aviation-ondas-down-65-133814132.html",
-          "publisher": "TIKR",
-          "published": "2026-12-31T13:38:14Z"
-        },
-        {
-          "title": "Here's How Much a $1000 Investment in AeroVironment Made 10 Years Ago Would Be Worth Today",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/heres-much-1000-investment-aerovironment-123002635.html",
-          "publisher": "Zacks",
-          "published": "2026-12-31T12:30:02Z"
-        },
-        {
-          "title": "Kratos Is Down 59% in 2026 While GE Aerospace Is Up 15%: Which Is the Better Buy?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/kratos-down-59-2026-while-014023945.html",
-          "publisher": "TIKR",
-          "published": "2026-12-31T01:40:23Z"
-        }
-      ]
-    },
-    {
       "symbol": "SYNA",
       "name": "Synaptics",
       "price": 116.66,
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 49312.45,
-      "change_pct": -0.02
+      "price": 49245.59,
+      "change_pct": -0.16
     },
     {
       "label": "Nasdaq100",

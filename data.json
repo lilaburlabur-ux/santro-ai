@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2027-01-01T12:29:57+00:00",
-  "as_of_local": "2027-01-01 12:29:57 UTC",
+  "as_of_utc": "2027-01-01T12:34:08+00:00",
+  "as_of_local": "2027-01-01 12:34:08 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AVGO"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -31,6 +29,34 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/humanoid-robots-over-ces-2027-122002068.html",
           "publisher": "Motley Fool",
           "published": "2027-01-01T12:20:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "price": 386.85,
+      "previous_close": 393.69,
+      "change_pct": -1.74,
+      "market_cap": 1850681262014.624,
+      "headlines": [
+        {
+          "title": "Latest News In AI Chips - Geopolitical Factors Impact AI Chip Stocks",
+          "url": "https://finance.yahoo.com/technology/ai/articles/latest-news-ai-chips-geopolitical-113718696.html",
+          "publisher": "Simply Wall St.",
+          "published": "2027-01-01T11:37:18Z"
+        },
+        {
+          "title": "Forget Google: Broadcom Is the Real Winner if Google\u2019s TPUs Match Nvidia\u2019s Chip Volumes in 2027",
+          "url": "https://finance.yahoo.com/technology/ai/articles/forget-google-broadcom-real-winner-111633982.html",
+          "publisher": "TIKR",
+          "published": "2027-01-01T11:16:33Z"
+        },
+        {
+          "title": "President Trump's Portfolio Sells Broadcom Stock and Buys an AI Stock That Could Soar More Than 60%",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/president-trumps-portfolio-sells-broadcom-101702684.html",
+          "publisher": "Motley Fool",
+          "published": "2027-01-01T10:17:02Z"
         }
       ]
     },
@@ -559,7 +585,7 @@
     },
     {
       "label": "BTC",
-      "price": 49362.99,
+      "price": 49360.92,
       "change_pct": 0.08
     },
     {

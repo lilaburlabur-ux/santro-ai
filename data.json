@@ -1,9 +1,9 @@
 {
-  "as_of_utc": "2027-01-01T22:56:24+00:00",
-  "as_of_local": "2027-01-01 22:56:24 UTC",
+  "as_of_utc": "2027-01-01T23:01:15+00:00",
+  "as_of_local": "2027-01-01 23:01:15 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [
-    "AMD"
+    "MRVL"
   ],
   "stocks": [
     {
@@ -87,6 +87,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-ceo-dismissed-rival-154517339.html",
           "publisher": "24/7 Wall St.",
           "published": "2027-01-01T15:45:17Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AMD",
+      "name": "AMD",
+      "price": 466.37,
+      "previous_close": 473.05,
+      "change_pct": -1.41,
+      "market_cap": 771872923198.6351,
+      "headlines": [
+        {
+          "title": "EXCLUSIVE: \u2018It\u2019s Been All Nvidia\u2019 \u2014 but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says",
+          "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-ai-customers-starting-190008788.html",
+          "publisher": "Benzinga",
+          "published": "2027-01-01T19:00:08Z"
+        },
+        {
+          "title": "AI Compute Is \u201cReally a Race of Two,\u201d Nvidia and Broadcom, per Gil Luria. So Where Does That Leave AMD?",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ai-compute-really-race-two-170715816.html",
+          "publisher": "TIKR",
+          "published": "2027-01-01T17:07:15Z"
+        },
+        {
+          "title": "\u2018NVIDIA Is Rigorous About Consistent Pricing,\u2019 Says Elon Musk. NVDA Sank 27% in 2026. Here\u2019s What It Means for a 64-Year-Old With $200,000 in NVIDIA",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-rigorous-consistent-pricing-says-170545935.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2027-01-01T17:05:45Z"
         }
       ]
     },
@@ -199,34 +227,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/stock-nobody-expected-just-delivered-161027455.html",
           "publisher": "BeInCrypto",
           "published": "2026-12-31T16:10:27Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MRVL",
-      "name": "Marvell Technology",
-      "price": 155.54,
-      "previous_close": 157.96,
-      "change_pct": -1.53,
-      "market_cap": 139875370803.49457,
-      "headlines": [
-        {
-          "title": "Opinion: Broadcom, Micron and Nvidia \u201cShould Do Very Well Next Year,\u201d per Bryn Talkington. The Market\u2019s Earnings Growth Lives There",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-broadcom-micron-nvidia-very-183624763.html",
-          "publisher": "TIKR",
-          "published": "2027-01-01T18:36:24Z"
-        },
-        {
-          "title": "Astera Labs Is Down 12% in a Month. What Will It Take to Get ALAB Stock Back to $210?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/astera-labs-down-12-month-152046118.html",
-          "publisher": "TIKR",
-          "published": "2027-01-01T15:20:46Z"
-        },
-        {
-          "title": "Is Trending Stock Marvell Technology, Inc. (MRVL) a Buy Now?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/trending-stock-marvell-technology-inc-130006071.html",
-          "publisher": "Zacks",
-          "published": "2027-01-01T13:00:06Z"
         }
       ]
     },
@@ -559,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 47566.19,
-      "change_pct": -3.56
+      "price": 47445.68,
+      "change_pct": -3.81
     },
     {
       "label": "Nasdaq100",

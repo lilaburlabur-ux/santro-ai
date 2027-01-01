@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2027-01-01T10:43:17+00:00",
-  "as_of_local": "2027-01-01 10:43:17 UTC",
+  "as_of_utc": "2027-01-01T10:48:23+00:00",
+  "as_of_local": "2027-01-01 10:48:23 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "NXPI"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -25,8 +27,8 @@
           "published": "2027-01-01T08:35:01Z"
         },
         {
-          "title": "Prediction: What a $10,000 Investment in Micron Right Now Could Be Worth\u00a0by the End of 2027 in a Best-Case and Worst-Case Scenario",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-10-000-investment-micron-082702751.html",
+          "title": "Most U.S. Stocks Have Lost to Treasury Bills Since 1926. Here's Whether I Think Picking 25 of Them Beats 1 Index Fund.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/most-u-stocks-lost-treasury-082702282.html",
           "publisher": "Motley Fool",
           "published": "2027-01-01T08:27:02Z"
         }
@@ -253,34 +255,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/technology-stock-could-approaching-major-183302536.html",
           "publisher": "24/7 Wall St.",
           "published": "2026-12-31T18:33:02Z"
-        }
-      ]
-    },
-    {
-      "symbol": "NXPI",
-      "name": "NXP Semiconductors",
-      "price": 261.78,
-      "previous_close": 266.3,
-      "change_pct": -1.7,
-      "market_cap": 65982430890.95813,
-      "headlines": [
-        {
-          "title": "Can ADI Sustain Free Cash Flow Growth Despite Rising Capex?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/adi-sustain-free-cash-flow-124000027.html",
-          "publisher": "Zacks",
-          "published": "2026-12-31T12:40:00Z"
-        },
-        {
-          "title": "ON Semiconductor\u2019s 25% Downturn Over 6 Months: Why One Analyst is Predicting 85% Returns in The Next 12 Months",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/semiconductor-25-downturn-over-6-121719506.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-31T12:17:19Z"
-        },
-        {
-          "title": "NXP Semiconductors (NXPI) Registers a Bigger Fall Than the Market: Important Facts to Note",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nxp-semiconductors-nxpi-registers-bigger-221504504.html",
-          "publisher": "Zacks",
-          "published": "2026-12-29T22:15:04Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 49450.83,
-      "change_pct": 0.26
+      "price": 49463.59,
+      "change_pct": 0.28
     },
     {
       "label": "Nasdaq100",

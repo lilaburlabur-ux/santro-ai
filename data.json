@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2027-01-01T13:40:10+00:00",
-  "as_of_local": "2027-01-01 13:40:10 UTC",
+  "as_of_utc": "2027-01-01T13:45:16+00:00",
+  "as_of_local": "2027-01-01 13:45:16 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AVGO"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -29,34 +31,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/advisor-worth-1-131534600.html",
           "publisher": "Trefis",
           "published": "2027-01-01T13:15:34Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AVGO",
-      "name": "Broadcom",
-      "price": 386.85,
-      "previous_close": 393.69,
-      "change_pct": -1.74,
-      "market_cap": 1850681262014.624,
-      "headlines": [
-        {
-          "title": "Oracle (ORCL) Stock May Be 41% Undervalued Despite Fresh AI Chip Financing",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-orcl-stock-may-41-130707472.html",
-          "publisher": "Simply Wall St.",
-          "published": "2027-01-01T13:07:07Z"
-        },
-        {
-          "title": "Own Nvidia? Its Recovery Waits On Trust, Not Rates",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/own-nvidia-recovery-waits-trust-125532674.html",
-          "publisher": "Trefis",
-          "published": "2027-01-01T12:55:32Z"
-        },
-        {
-          "title": "Will JPMorgan's JEPQ Hold Up When Stocks Fall?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgans-jepq-hold-stocks-fall-123549027.html",
-          "publisher": "Trefis",
-          "published": "2027-01-01T12:35:49Z"
         }
       ]
     },
@@ -585,7 +559,7 @@
     },
     {
       "label": "BTC",
-      "price": 49499.01,
+      "price": 49501.61,
       "change_pct": 0.36
     },
     {

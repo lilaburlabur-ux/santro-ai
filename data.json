@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2027-01-01T00:20:22+00:00",
-  "as_of_local": "2027-01-01 00:20:22 UTC",
+  "as_of_utc": "2027-01-01T00:25:33+00:00",
+  "as_of_local": "2027-01-01 00:25:33 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "SYNA"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -341,34 +343,6 @@
       ]
     },
     {
-      "symbol": "SYNA",
-      "name": "Synaptics",
-      "price": 116.66,
-      "previous_close": 116.61,
-      "change_pct": 0.04,
-      "market_cap": 4634728822.050171,
-      "headlines": [
-        {
-          "title": "ON Semiconductor\u2019s 25% Downturn Over 6 Months: Why One Analyst is Predicting 85% Returns in The Next 12 Months",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/semiconductor-25-downturn-over-6-121719506.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-31T12:17:19Z"
-        },
-        {
-          "title": "onsemi Declines 46% in 6 Months: Buy, Sell or Hold the Stock?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/onsemi-declines-46-6-months-155700409.html",
-          "publisher": "Zacks",
-          "published": "2026-12-22T15:57:00Z"
-        },
-        {
-          "title": "ON Semiconductor Could Be Positioned for a Bigger Recovery Than Investors Expect",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/semiconductor-could-positioned-bigger-recovery-140431642.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-22T14:04:31Z"
-        }
-      ]
-    },
-    {
       "symbol": "CEVA",
       "name": "CEVA",
       "price": 23.51,
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 49402.69,
-      "change_pct": -1.07
+      "price": 49365.6,
+      "change_pct": -1.15
     },
     {
       "label": "Nasdaq100",

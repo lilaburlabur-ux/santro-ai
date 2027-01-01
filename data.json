@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2027-01-01T07:35:59+00:00",
-  "as_of_local": "2027-01-01 07:35:59 UTC",
+  "as_of_utc": "2027-01-01T07:50:54+00:00",
+  "as_of_local": "2027-01-01 07:50:54 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AVGO"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -31,6 +29,34 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-marvell-google-michael-burry-023005191.html",
           "publisher": "Benzinga",
           "published": "2027-01-01T02:30:05Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "price": 386.85,
+      "previous_close": 393.69,
+      "change_pct": -1.74,
+      "market_cap": 1850681262014.624,
+      "headlines": [
+        {
+          "title": "Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia\u2019s Fall",
+          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-marvell-google-michael-burry-023005191.html",
+          "publisher": "Benzinga",
+          "published": "2027-01-01T02:30:05Z"
+        },
+        {
+          "title": "Broadcom Reportedly Agrees to Lend Oracle Up to $15.7 Billion for OpenAI\u2019s Chips as Nvidia Pushes Back. That\u2019s More OpenAI Risk for Broadcom",
+          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-reportedly-agrees-lend-oracle-212025271.html",
+          "publisher": "TIKR",
+          "published": "2026-12-31T21:20:25Z"
+        },
+        {
+          "title": "Why Credo Technology Group Holding (CRDO) Is Getting Attention Today",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-credo-technology-group-holding-210835166.html",
+          "publisher": "Simply Wall St.",
+          "published": "2026-12-31T21:08:35Z"
         }
       ]
     },
@@ -559,7 +585,7 @@
     },
     {
       "label": "BTC",
-      "price": 49303.07,
+      "price": 49304.99,
       "change_pct": -0.04
     },
     {

@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2027-01-02T06:34:04+00:00",
-  "as_of_local": "2027-01-02 06:34:04 UTC",
+  "as_of_utc": "2027-01-02T06:49:29+00:00",
+  "as_of_local": "2027-01-02 06:49:29 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "AVGO"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -14,6 +12,12 @@
       "change_pct": -1.33,
       "market_cap": 3236400146484.375,
       "headlines": [
+        {
+          "title": "3 Top Consumer Stocks to Buy in January and Hold for 10 Years",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/3-top-consumer-stocks-buy-063502643.html",
+          "publisher": "Motley Fool",
+          "published": "2027-01-02T06:35:02Z"
+        },
         {
           "title": "US restricts China's access to AI chips following Nvidia scandal",
           "url": "https://finance.yahoo.com/news/us-chip-curbs-china-set-143115081.html",
@@ -25,12 +29,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-jensen-huang-nvidias-ceo-052002717.html",
           "publisher": "Motley Fool",
           "published": "2027-01-02T05:20:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "price": 386.85,
+      "previous_close": 393.69,
+      "change_pct": -1.74,
+      "market_cap": 1850681262014.624,
+      "headlines": [
+        {
+          "title": "US restricts China's access to AI chips following Nvidia scandal",
+          "url": "https://finance.yahoo.com/news/us-chip-curbs-china-set-143115081.html",
+          "publisher": "Reuters",
+          "published": "2027-01-02T05:32:34Z"
         },
         {
-          "title": "Vanguard's Growth ETF Finished 2026 Within a Penny of Where It Started. Here's Why I Think That's Good News for Buyers.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/vanguards-growth-etf-finished-2026-043202792.html",
-          "publisher": "Motley Fool",
-          "published": "2027-01-02T04:32:02Z"
+          "title": "Opinion: Broadcom, Micron and Nvidia \u201cShould Do Very Well Next Year,\u201d per Bryn Talkington. The Market\u2019s Earnings Growth Lives There",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-broadcom-micron-nvidia-very-183624763.html",
+          "publisher": "TIKR",
+          "published": "2027-01-01T18:36:24Z"
+        },
+        {
+          "title": "Oracle and Broadcom line up $15.7 billion bet on OpenAI",
+          "url": "https://finance.yahoo.com/technology/ai/articles/oracle-broadcom-line-15-7-183237547.html",
+          "publisher": "TheStreet",
+          "published": "2027-01-01T18:32:37Z"
         }
       ]
     },
@@ -392,8 +418,8 @@
           "name": "SK hynix",
           "short": "SK hynix",
           "weight_pct": 27.17,
-          "change_pct": -2.85,
-          "price": 1124000.0,
+          "change_pct": 0.0,
+          "price": null,
           "currency": "KRW"
         },
         {
@@ -482,8 +508,8 @@
         "name": "SK hynix",
         "short": "SK hynix",
         "weight_pct": 27.17,
-        "change_pct": -2.85,
-        "price": 1124000.0,
+        "change_pct": 0.0,
+        "price": null,
         "currency": "KRW"
       },
       {
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 46877.61,
-      "change_pct": -4.96
+      "price": 46897.5,
+      "change_pct": -4.92
     },
     {
       "label": "Nasdaq100",

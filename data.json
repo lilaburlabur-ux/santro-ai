@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2027-01-02T05:59:01+00:00",
-  "as_of_local": "2027-01-02 05:59:01 UTC",
+  "as_of_utc": "2027-01-02T06:13:50+00:00",
+  "as_of_local": "2027-01-02 06:13:50 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "MRVL"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -225,34 +227,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/stock-nobody-expected-just-delivered-161027455.html",
           "publisher": "BeInCrypto",
           "published": "2026-12-31T16:10:27Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MRVL",
-      "name": "Marvell Technology",
-      "price": 155.54,
-      "previous_close": 157.96,
-      "change_pct": -1.53,
-      "market_cap": 139875370803.49457,
-      "headlines": [
-        {
-          "title": "Opinion: Broadcom, Micron and Nvidia \u201cShould Do Very Well Next Year,\u201d per Bryn Talkington. The Market\u2019s Earnings Growth Lives There",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-broadcom-micron-nvidia-very-183624763.html",
-          "publisher": "TIKR",
-          "published": "2027-01-01T18:36:24Z"
-        },
-        {
-          "title": "Astera Labs Is Down 12% in a Month. What Will It Take to Get ALAB Stock Back to $210?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/astera-labs-down-12-month-152046118.html",
-          "publisher": "TIKR",
-          "published": "2027-01-01T15:20:46Z"
-        },
-        {
-          "title": "Is Trending Stock Marvell Technology, Inc. (MRVL) a Buy Now?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/trending-stock-marvell-technology-inc-130006071.html",
-          "publisher": "Zacks",
-          "published": "2027-01-01T13:00:06Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 46852.93,
-      "change_pct": -5.01
+      "price": 46966.58,
+      "change_pct": -4.78
     },
     {
       "label": "Nasdaq100",

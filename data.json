@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2027-01-02T07:19:37+00:00",
-  "as_of_local": "2027-01-02 07:19:37 UTC",
+  "as_of_utc": "2027-01-02T07:24:22+00:00",
+  "as_of_local": "2027-01-02 07:24:22 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AMD"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -12,6 +14,12 @@
       "change_pct": -1.33,
       "market_cap": 3236400146484.375,
       "headlines": [
+        {
+          "title": "Elon Musk's Grok 5 Could Trigger AI Compute Boom, Gavin Baker Says \u2014 'Scaling Laws' Are Back",
+          "url": "https://finance.yahoo.com/technology/ai/articles/elon-musks-grok-5-could-070932370.html",
+          "publisher": "Stocktwits",
+          "published": "2027-01-02T07:09:32Z"
+        },
         {
           "title": "The 3 Best ETFs to Buy for 2027 in Case the Sell-Off Comes Back",
           "url": "https://finance.yahoo.com/markets/options/articles/3-best-etfs-buy-2027-070302665.html",
@@ -23,12 +31,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/3-top-consumer-stocks-buy-063502643.html",
           "publisher": "Motley Fool",
           "published": "2027-01-02T06:35:02Z"
-        },
-        {
-          "title": "US restricts China's access to AI chips following Nvidia scandal",
-          "url": "https://finance.yahoo.com/news/us-chip-curbs-china-set-143115081.html",
-          "publisher": "Reuters",
-          "published": "2027-01-02T05:32:34Z"
         }
       ]
     },
@@ -85,34 +87,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-ceo-dismissed-rival-154517339.html",
           "publisher": "24/7 Wall St.",
           "published": "2027-01-01T15:45:17Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AMD",
-      "name": "AMD",
-      "price": 466.37,
-      "previous_close": 473.05,
-      "change_pct": -1.41,
-      "market_cap": 771872923198.6351,
-      "headlines": [
-        {
-          "title": "US restricts China's access to AI chips following Nvidia scandal",
-          "url": "https://finance.yahoo.com/news/us-chip-curbs-china-set-143115081.html",
-          "publisher": "Reuters",
-          "published": "2027-01-02T05:32:34Z"
-        },
-        {
-          "title": "AMD Was an $11 Stock 10 Years Ago. Here\u2019s What a $1,000 Investment Became",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/amd-11-stock-10-years-230749405.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2027-01-01T23:07:49Z"
-        },
-        {
-          "title": "EXCLUSIVE: \u2018It\u2019s Been All Nvidia\u2019 \u2014 but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says",
-          "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-ai-customers-starting-190008788.html",
-          "publisher": "Benzinga",
-          "published": "2027-01-01T19:00:08Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 46944.45,
-      "change_pct": -0.85
+      "price": 46974.05,
+      "change_pct": -0.79
     },
     {
       "label": "Nasdaq100",

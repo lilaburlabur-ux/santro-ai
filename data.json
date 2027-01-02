@@ -1,10 +1,8 @@
 {
-  "as_of_utc": "2027-01-02T09:58:08+00:00",
-  "as_of_local": "2027-01-02 09:58:08 UTC",
+  "as_of_utc": "2027-01-02T10:03:17+00:00",
+  "as_of_local": "2027-01-02 10:03:17 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [
-    "NXPI"
-  ],
+  "errors": [],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -255,6 +253,34 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/astera-labs-down-12-month-152046118.html",
           "publisher": "TIKR",
           "published": "2027-01-01T15:20:46Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NXPI",
+      "name": "NXP Semiconductors",
+      "price": 261.78,
+      "previous_close": 266.3,
+      "change_pct": -1.7,
+      "market_cap": 65982430890.95813,
+      "headlines": [
+        {
+          "title": "The Chip Crash Spared Just 4 of 21 Stocks, Led by Broadcom and NXP",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/chip-crash-spared-just-4-162738099.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2027-01-01T16:27:38Z"
+        },
+        {
+          "title": "Can ADI Sustain Free Cash Flow Growth Despite Rising Capex?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/adi-sustain-free-cash-flow-124000027.html",
+          "publisher": "Zacks",
+          "published": "2026-12-31T12:40:00Z"
+        },
+        {
+          "title": "ON Semiconductor\u2019s 25% Downturn Over 6 Months: Why One Analyst is Predicting 85% Returns in The Next 12 Months",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/semiconductor-25-downturn-over-6-121719506.html",
+          "publisher": "24/7 Wall St.",
+          "published": "2026-12-31T12:17:19Z"
         }
       ]
     },
@@ -559,8 +585,8 @@
     },
     {
       "label": "BTC",
-      "price": 46873.08,
-      "change_pct": -1.0
+      "price": 46913.51,
+      "change_pct": -0.91
     },
     {
       "label": "Nasdaq100",

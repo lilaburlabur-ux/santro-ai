@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2027-01-02T21:10:08+00:00",
-  "as_of_local": "2027-01-02 21:10:08 UTC",
+  "as_of_utc": "2027-01-02T21:25:01+00:00",
+  "as_of_local": "2027-01-02 21:25:01 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "NXPI"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -25,10 +27,10 @@
           "published": "2027-01-02T13:00:00Z"
         },
         {
-          "title": "Opinion: AI Capex Is \u201cHanding It to Nvidia and Micron,\u201d per Mike Santoli, at Single-Digit Multiples. That\u2019s Why the AI Trade Is Stuck",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-ai-capex-handing-nvidia-204258500.html",
-          "publisher": "TIKR",
-          "published": "2027-01-02T20:42:58Z"
+          "title": "Want $1,000 a Month in Passive Dividend Income? This Brilliant ETF Can Help Get You There.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/want-1-000-month-passive-210902045.html",
+          "publisher": "Motley Fool",
+          "published": "2027-01-02T21:09:02Z"
         }
       ]
     },
@@ -253,34 +255,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-rose-12-2026-marvell-152033366.html",
           "publisher": "TIKR",
           "published": "2027-01-02T15:20:33Z"
-        }
-      ]
-    },
-    {
-      "symbol": "NXPI",
-      "name": "NXP Semiconductors",
-      "price": 261.78,
-      "previous_close": 266.3,
-      "change_pct": -1.7,
-      "market_cap": 65982430890.95813,
-      "headlines": [
-        {
-          "title": "The Chip Crash Spared Just 4 of 21 Stocks, Led by Broadcom and NXP",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/chip-crash-spared-just-4-162738099.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2027-01-01T16:27:38Z"
-        },
-        {
-          "title": "Can ADI Sustain Free Cash Flow Growth Despite Rising Capex?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/adi-sustain-free-cash-flow-124000027.html",
-          "publisher": "Zacks",
-          "published": "2026-12-31T12:40:00Z"
-        },
-        {
-          "title": "ON Semiconductor\u2019s 25% Downturn Over 6 Months: Why One Analyst is Predicting 85% Returns in The Next 12 Months",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/semiconductor-25-downturn-over-6-121719506.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-31T12:17:19Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 47102.37,
-      "change_pct": -0.51
+      "price": 46938.15,
+      "change_pct": -0.86
     },
     {
       "label": "Nasdaq100",

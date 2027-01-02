@@ -1,7 +1,7 @@
 {
  "meta": {
   "source": "Finviz theme:artificialintelligence",
-  "as_of": "2027-01-02 01:08 UTC",
+  "as_of": "2027-01-02 01:12 UTC",
   "total_tickers": 111,
   "min_bubble_size": 7,
   "render_spec": {
@@ -18,7 +18,7 @@
    "label": "AI Chips & Compute",
    "color": "#4F8EF7",
    "count": 14,
-   "total_market_cap_b": 9141.79,
+   "total_market_cap_b": 9141.8,
    "avg_change_pct": -1.44,
    "industries_included": [
     "Semiconductors"
@@ -222,7 +222,7 @@
       476.95,
       466.37
      ],
-     "fwd_eps": 17.65
+     "fwd_eps": 17.67
     },
     {
      "ticker": "MU",
@@ -734,7 +734,7 @@
    "label": "AI Software & Cloud Infrastructure",
    "color": "#9B6BF7",
    "count": 6,
-   "total_market_cap_b": 4250.87,
+   "total_market_cap_b": 4250.9,
    "avg_change_pct": -1.14,
    "industries_included": [
     "Software - Infrastructure"
@@ -1049,7 +1049,7 @@
    "label": "AI Applications & Data Software",
    "color": "#F7A14F",
    "count": 11,
-   "total_market_cap_b": 838.37,
+   "total_market_cap_b": 838.4,
    "avg_change_pct": -0.04,
    "industries_included": [
     "Software - Application"
@@ -2284,7 +2284,7 @@
    "label": "AI Platforms, Internet & AdTech",
    "color": "#F75F8E",
    "count": 12,
-   "total_market_cap_b": 13483.46,
+   "total_market_cap_b": 13483.5,
    "avg_change_pct": -0.54,
    "industries_included": [
     "Advertising Agencies",
@@ -2902,7 +2902,7 @@
    "label": "Data Center, Power & Energy",
    "color": "#5FD97A",
    "count": 8,
-   "total_market_cap_b": 416.39,
+   "total_market_cap_b": 416.4,
    "avg_change_pct": -1.49,
    "industries_included": [
     "Electrical Equipment & Parts",
@@ -3322,7 +3322,7 @@
    "label": "Applied AI: Industrial, Defense & Vertical",
    "color": "#D9C84F",
    "count": 14,
-   "total_market_cap_b": 4015.12,
+   "total_market_cap_b": 4015.1,
    "avg_change_pct": 0.46,
    "industries_included": [
     "Aerospace & Defense",
@@ -4046,7 +4046,7 @@
    "label": "Powering AI",
    "color": "#3BE08F",
    "count": 15,
-   "total_market_cap_b": 658.96,
+   "total_market_cap_b": 659.0,
    "avg_change_pct": -1.35,
    "industries_included": [
     "Electrical Equipment & Parts",
@@ -4162,58 +4162,6 @@
      "fwd_eps": 16.36
     },
     {
-     "ticker": "SO",
-     "company": "Southern Co",
-     "sector": "Utilities",
-     "industry": "Utilities - Regulated Electric",
-     "country": "United States",
-     "market_cap_b": 96.52,
-     "pe": 21.34,
-     "price": 92.63,
-     "change_pct": -0.69,
-     "volume": 3952900,
-     "sub_theme": "grid_utilities",
-     "seed": true,
-     "perf": {
-      "1W": -0.9,
-      "1M": -1.5,
-      "1Y": 9.8
-     },
-     "spark": [
-      85.45,
-      86.33,
-      88.65,
-      90.44,
-      89.97,
-      93.06,
-      91.82,
-      90.78,
-      92.95,
-      92.99,
-      92.58,
-      92.81,
-      93.08,
-      92.83,
-      93.6,
-      93.29,
-      93.11,
-      95.0,
-      94.4,
-      95.89,
-      95.82,
-      95.31,
-      93.93,
-      92.4,
-      90.74,
-      91.78,
-      92.81,
-      94.38,
-      94.09,
-      92.63
-     ],
-     "fwd_eps": 4.95
-    },
-    {
      "ticker": "CEG",
      "company": "Constellation Energy Corp",
      "sector": "Utilities",
@@ -4264,6 +4212,58 @@
       267.2
      ],
      "fwd_eps": 13.38
+    },
+    {
+     "ticker": "SO",
+     "company": "Southern Co",
+     "sector": "Utilities",
+     "industry": "Utilities - Regulated Electric",
+     "country": "United States",
+     "market_cap_b": 96.52,
+     "pe": 21.34,
+     "price": 92.63,
+     "change_pct": -0.69,
+     "volume": 3952900,
+     "sub_theme": "grid_utilities",
+     "seed": true,
+     "perf": {
+      "1W": -0.9,
+      "1M": -1.5,
+      "1Y": 9.8
+     },
+     "spark": [
+      85.45,
+      86.33,
+      88.65,
+      90.44,
+      89.97,
+      93.06,
+      91.82,
+      90.78,
+      92.95,
+      92.99,
+      92.58,
+      92.81,
+      93.08,
+      92.83,
+      93.6,
+      93.29,
+      93.11,
+      95.0,
+      94.4,
+      95.89,
+      95.82,
+      95.31,
+      93.93,
+      92.4,
+      90.74,
+      91.78,
+      92.81,
+      94.38,
+      94.09,
+      92.63
+     ],
+     "fwd_eps": 4.95
     },
     {
      "ticker": "VST",
@@ -5731,7 +5731,7 @@
    ],
    "count": 18,
    "avg_change_pct": -1.17,
-   "total_market_cap_b": 1239.99,
+   "total_market_cap_b": 1240.0,
    "pe_harmonic": 164.2,
    "pe_excluded": 6,
    "industries_included": [

@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2027-01-02T15:59:27+00:00",
-  "as_of_local": "2027-01-02 15:59:27 UTC",
+  "as_of_utc": "2027-01-02T16:14:36+00:00",
+  "as_of_local": "2027-01-02 16:14:36 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "NXPI"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -19,16 +21,16 @@
           "published": "2027-01-02T13:00:00Z"
         },
         {
-          "title": "Every Dollar of AI Capex Brings \u201ca Five, Six Dollar Multiply,\u201d per Dan Ives. Nvidia Isn\u2019t the Only Winner",
-          "url": "https://finance.yahoo.com/technology/ai/articles/every-dollar-ai-capex-brings-154245566.html",
-          "publisher": "TIKR",
-          "published": "2027-01-02T15:42:45Z"
+          "title": "What Does An Hour Of Your Work Buy?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/does-hour-buy-155004602.html",
+          "publisher": "Trefis",
+          "published": "2027-01-02T15:50:04Z"
         },
         {
-          "title": "Amazon \u201cMay Over Rotate a Little Bit\u201d on AI, Admits Its CEO. Its Free Cash Flow Already Shows the Cost",
-          "url": "https://finance.yahoo.com/technology/ai/articles/amazon-may-over-rotate-little-153758577.html",
-          "publisher": "TIKR",
-          "published": "2027-01-02T15:37:58Z"
+          "title": "Wall Street Expects Archer Aviation to Soar 247% in 2027. Here's Why the Analysts Could Be Right.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-expects-archer-aviation-155002812.html",
+          "publisher": "Motley Fool",
+          "published": "2027-01-02T15:50:02Z"
         }
       ]
     },
@@ -125,6 +127,12 @@
       "market_cap": 768879404456.9404,
       "headlines": [
         {
+          "title": "Micron Fell Nearly 10% By December 30: Market, Sector Or Micron?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-fell-nearly-10-december-154624795.html",
+          "publisher": "Trefis",
+          "published": "2027-01-02T15:46:24Z"
+        },
+        {
           "title": "Super Micro Computer Fell 12% in 2026 While Micron Rose 138%: Which Is the Better Buy?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/super-micro-computer-fell-12-152040511.html",
           "publisher": "TIKR",
@@ -135,12 +143,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/netlist-down-9-october-high-132033615.html",
           "publisher": "TIKR",
           "published": "2027-01-02T13:20:33Z"
-        },
-        {
-          "title": "Apple Reportedly Swallowed a 30% Memory Price Hike From Samsung",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/apple-reportedly-swallowed-30-memory-131841219.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2027-01-02T13:18:41Z"
         }
       ]
     },
@@ -253,34 +255,6 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/3-us-ai-infrastructure-stocks-090722406.html",
           "publisher": "Simply Wall St.",
           "published": "2027-01-02T09:07:22Z"
-        }
-      ]
-    },
-    {
-      "symbol": "NXPI",
-      "name": "NXP Semiconductors",
-      "price": 261.78,
-      "previous_close": 266.3,
-      "change_pct": -1.7,
-      "market_cap": 65982430890.95813,
-      "headlines": [
-        {
-          "title": "The Chip Crash Spared Just 4 of 21 Stocks, Led by Broadcom and NXP",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/chip-crash-spared-just-4-162738099.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2027-01-01T16:27:38Z"
-        },
-        {
-          "title": "Can ADI Sustain Free Cash Flow Growth Despite Rising Capex?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/adi-sustain-free-cash-flow-124000027.html",
-          "publisher": "Zacks",
-          "published": "2026-12-31T12:40:00Z"
-        },
-        {
-          "title": "ON Semiconductor\u2019s 25% Downturn Over 6 Months: Why One Analyst is Predicting 85% Returns in The Next 12 Months",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/semiconductor-25-downturn-over-6-121719506.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-31T12:17:19Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 46903.86,
-      "change_pct": -0.93
+      "price": 46959.8,
+      "change_pct": -0.82
     },
     {
       "label": "Nasdaq100",

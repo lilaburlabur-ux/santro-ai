@@ -36,10 +36,10 @@ Micron Technology, Inc. engages in the provision of semiconductor memory and sto
 
 | Headline | Source | Date |
 |---|---|---|
+| Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First. | Motley Fool | 2027-01-02 |
 | Micron’s $250 Billion US Build “Will Create 90,000 Plus Jobs,” Says Its CEO. Washington Has Reason to Protect Its Margins | TIKR | 2027-01-01 |
 | The Best Growth Stocks to Buy in 2027 With $1,000 | Motley Fool | 2027-01-01 |
 | Opinion: Broadcom, Micron and Nvidia “Should Do Very Well Next Year,” per Bryn Talkington. The Market’s Earnings Growth Lives There | TIKR | 2027-01-01 |
-| Memory Makers’ Gains “Exceed the Total Market Cap Creation of Anthropic,” per Chamath Palihapitiya. Micron’s Profits Back Him Up | TIKR | 2027-01-01 |
 
 ## 3. Technical Analysis
 | Technical item | Read |

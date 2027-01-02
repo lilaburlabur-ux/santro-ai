@@ -37,9 +37,9 @@ NVIDIA Corporation operates as a data center scale AI infrastructure company in 
 | Headline | Source | Date |
 |---|---|---|
 | Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year | Yahoo Finance | 2027-01-01 |
+| Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First. | Motley Fool | 2027-01-02 |
 | Inflation Is Running Hot. 3 Ways Retirees Can Protect Their Income in 2027. | Motley Fool | 2027-01-02 |
 | NVIDIA Stock And California Tech Shares After The Tax Fight ముగ | Simply Wall St. | 2027-01-02 |
-| AMD Was an $11 Stock 10 Years Ago. Here’s What a $1,000 Investment Became | 24/7 Wall St. | 2027-01-01 |
 
 ## 3. Technical Analysis
 | Technical item | Read |

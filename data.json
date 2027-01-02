@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2027-01-02T20:11:32+00:00",
-  "as_of_local": "2027-01-02 20:11:32 UTC",
+  "as_of_utc": "2027-01-02T20:26:53+00:00",
+  "as_of_local": "2027-01-02 20:26:53 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
   "errors": [],
   "stocks": [
@@ -25,10 +25,10 @@
           "published": "2027-01-02T13:00:00Z"
         },
         {
-          "title": "Adobe Could Afford a 7% Dividend Yield. Here's What I Expect It to Do With the Cash.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/adobe-could-afford-7-dividend-195802289.html",
-          "publisher": "Motley Fool",
-          "published": "2027-01-02T19:58:02Z"
+          "title": "3 AI Chip Stocks Retail Investors Are Watching After New US Export Rules",
+          "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-retail-200736698.html",
+          "publisher": "Simply Wall St.",
+          "published": "2027-01-02T20:07:36Z"
         }
       ]
     },
@@ -125,6 +125,12 @@
       "market_cap": 768879404456.9404,
       "headlines": [
         {
+          "title": "Micron\u2019s Second Idaho Fab \u201cEffectively Slips to Mid-2029,\u201d per SemiAnalysis. New Memory Supply Just Got Further Away",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-second-idaho-fab-effectively-195036183.html",
+          "publisher": "TIKR",
+          "published": "2027-01-02T19:50:36Z"
+        },
+        {
           "title": "5 Cheap Jim Cramer Stock Picks Wall Street Expects to Deliver Double-Digit Earnings Growth",
           "url": "https://finance.yahoo.com/markets/stocks/articles/5-cheap-jim-cramer-stock-194529244.html",
           "publisher": "Insider Monkey",
@@ -135,12 +141,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/tech-biggest-non-mag-7-165122723.html",
           "publisher": "TIKR",
           "published": "2027-01-02T16:51:22Z"
-        },
-        {
-          "title": "Micron Fell Nearly 10% By December 30: Market, Sector Or Micron?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-fell-nearly-10-december-154624795.html",
-          "publisher": "Trefis",
-          "published": "2027-01-02T15:46:24Z"
         }
       ]
     },
@@ -579,9 +579,14 @@
   },
   "tape": [
     {
+      "label": "SPX",
+      "price": 7265.61,
+      "change_pct": -0.9
+    },
+    {
       "label": "BTC",
-      "price": 47070.92,
-      "change_pct": -0.58
+      "price": 47056.82,
+      "change_pct": -0.61
     },
     {
       "label": "Nasdaq100",

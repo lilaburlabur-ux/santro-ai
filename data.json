@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2027-01-02T09:43:07+00:00",
-  "as_of_local": "2027-01-02 09:43:07 UTC",
+  "as_of_utc": "2027-01-02T09:58:08+00:00",
+  "as_of_local": "2027-01-02 09:58:08 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "NXPI"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -12,6 +14,12 @@
       "change_pct": -1.33,
       "market_cap": 3236400146484.375,
       "headlines": [
+        {
+          "title": "Prediction: AMD Will Be a $1 Trillion Company in 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-amd-1-trillion-company-095002547.html",
+          "publisher": "Motley Fool",
+          "published": "2027-01-02T09:50:02Z"
+        },
         {
           "title": "The 4 Best Growth Stocks to Buy for 2027 If You're Done With Chip Stocks",
           "url": "https://finance.yahoo.com/markets/stocks/articles/4-best-growth-stocks-buy-092902778.html",
@@ -23,12 +31,6 @@
           "url": "https://finance.yahoo.com/economy/policy/articles/inflation-report-portends-disaster-president-092601735.html",
           "publisher": "Motley Fool",
           "published": "2027-01-02T09:26:01Z"
-        },
-        {
-          "title": "Anthropic vs. SpaceX: Which 2026 IPO Is the Best Pick for 2027?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-vs-spacex-2026-ipo-090502127.html",
-          "publisher": "Motley Fool",
-          "published": "2027-01-02T09:05:02Z"
         }
       ]
     },
@@ -97,6 +99,12 @@
       "market_cap": 771872923198.6351,
       "headlines": [
         {
+          "title": "Prediction: AMD Will Be a $1 Trillion Company in 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-amd-1-trillion-company-095002547.html",
+          "publisher": "Motley Fool",
+          "published": "2027-01-02T09:50:02Z"
+        },
+        {
           "title": "3 US AI Infrastructure Stocks as Marvell, Cadence and AMD Face a Strong Dollar",
           "url": "https://finance.yahoo.com/technology/ai/articles/3-us-ai-infrastructure-stocks-090722406.html",
           "publisher": "Simply Wall St.",
@@ -107,12 +115,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/broadcoms-ai-business-growing-245-073502098.html",
           "publisher": "Motley Fool",
           "published": "2027-01-02T07:35:02Z"
-        },
-        {
-          "title": "US restricts China's access to AI chips following Nvidia scandal",
-          "url": "https://finance.yahoo.com/news/us-chip-curbs-china-set-143115081.html",
-          "publisher": "Reuters",
-          "published": "2027-01-02T05:32:34Z"
         }
       ]
     },
@@ -253,34 +255,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/astera-labs-down-12-month-152046118.html",
           "publisher": "TIKR",
           "published": "2027-01-01T15:20:46Z"
-        }
-      ]
-    },
-    {
-      "symbol": "NXPI",
-      "name": "NXP Semiconductors",
-      "price": 261.78,
-      "previous_close": 266.3,
-      "change_pct": -1.7,
-      "market_cap": 65982430890.95813,
-      "headlines": [
-        {
-          "title": "The Chip Crash Spared Just 4 of 21 Stocks, Led by Broadcom and NXP",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/chip-crash-spared-just-4-162738099.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2027-01-01T16:27:38Z"
-        },
-        {
-          "title": "Can ADI Sustain Free Cash Flow Growth Despite Rising Capex?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/adi-sustain-free-cash-flow-124000027.html",
-          "publisher": "Zacks",
-          "published": "2026-12-31T12:40:00Z"
-        },
-        {
-          "title": "ON Semiconductor\u2019s 25% Downturn Over 6 Months: Why One Analyst is Predicting 85% Returns in The Next 12 Months",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/semiconductor-25-downturn-over-6-121719506.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2026-12-31T12:17:19Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 47016.1,
-      "change_pct": -0.7
+      "price": 46873.08,
+      "change_pct": -1.0
     },
     {
       "label": "Nasdaq100",

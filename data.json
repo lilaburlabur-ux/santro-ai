@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2027-01-02T03:07:17+00:00",
-  "as_of_local": "2027-01-02 03:07:17 UTC",
+  "as_of_utc": "2027-01-02T03:12:23+00:00",
+  "as_of_local": "2027-01-02 03:12:23 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "QCOM"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -197,34 +199,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/arm-vs-western-digital-steady-185521827.html",
           "publisher": "Motley Fool",
           "published": "2026-12-29T18:55:21Z"
-        }
-      ]
-    },
-    {
-      "symbol": "QCOM",
-      "name": "Qualcomm",
-      "price": 158.28,
-      "previous_close": 160.38,
-      "change_pct": -1.31,
-      "market_cap": 169359598693.84766,
-      "headlines": [
-        {
-          "title": "Can QUALCOMM (QCOM) Stay Cheap As Cash Flow Faces Export Risk?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-qcom-stay-cheap-cash-150732325.html",
-          "publisher": "Simply Wall St.",
-          "published": "2027-01-01T15:07:32Z"
-        },
-        {
-          "title": "Apple Will Reportedly Pay Samsung About 30% More for Phone DRAM. So Much for Cheap Chinese Memory Rescuing Apple",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/apple-reportedly-pay-samsung-30-170721040.html",
-          "publisher": "TIKR",
-          "published": "2026-12-31T17:07:21Z"
-        },
-        {
-          "title": "The Stock Nobody Expected Just Delivered Wall Street's Biggest 2026 Rally",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-nobody-expected-just-delivered-161027455.html",
-          "publisher": "BeInCrypto",
-          "published": "2026-12-31T16:10:27Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 47136.26,
-      "change_pct": -4.43
+      "price": 47295.02,
+      "change_pct": -4.11
     },
     {
       "label": "Nasdaq100",

@@ -1,8 +1,10 @@
 {
-  "as_of_utc": "2027-01-02T04:17:48+00:00",
-  "as_of_local": "2027-01-02 04:17:48 UTC",
+  "as_of_utc": "2027-01-02T04:32:55+00:00",
+  "as_of_local": "2027-01-02 04:32:55 UTC",
   "delay_note": "Quotes delayed ~15 min \u2014 free Yahoo Finance data, no API key.",
-  "errors": [],
+  "errors": [
+    "AMD"
+  ],
   "stocks": [
     {
       "symbol": "NVDA",
@@ -85,34 +87,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-ceo-dismissed-rival-154517339.html",
           "publisher": "24/7 Wall St.",
           "published": "2027-01-01T15:45:17Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AMD",
-      "name": "AMD",
-      "price": 466.37,
-      "previous_close": 473.05,
-      "change_pct": -1.41,
-      "market_cap": 771872923198.6351,
-      "headlines": [
-        {
-          "title": "AMD Was an $11 Stock 10 Years Ago. Here\u2019s What a $1,000 Investment Became",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/amd-11-stock-10-years-230749405.html",
-          "publisher": "24/7 Wall St.",
-          "published": "2027-01-01T23:07:49Z"
-        },
-        {
-          "title": "EXCLUSIVE: \u2018It\u2019s Been All Nvidia\u2019 \u2014 but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says",
-          "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-ai-customers-starting-190008788.html",
-          "publisher": "Benzinga",
-          "published": "2027-01-01T19:00:08Z"
-        },
-        {
-          "title": "AI Compute Is \u201cReally a Race of Two,\u201d Nvidia and Broadcom, per Gil Luria. So Where Does That Leave AMD?",
-          "url": "https://finance.yahoo.com/technology/ai/articles/ai-compute-really-race-two-170715816.html",
-          "publisher": "TIKR",
-          "published": "2027-01-01T17:07:15Z"
         }
       ]
     },
@@ -585,8 +559,8 @@
     },
     {
       "label": "BTC",
-      "price": 47108.08,
-      "change_pct": -4.49
+      "price": 47074.12,
+      "change_pct": -4.56
     },
     {
       "label": "Nasdaq100",
